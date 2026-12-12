@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/letter-to-the-church-and-edward-partridge-20-march-1839/1
 citation: Smith, Joseph, et al. 'Letter to the Church and Edward Partridge, 20 March 1839.' The Joseph Smith Papers.
 notes: Written after four winter months in Liberty Jail during the Missouri expulsions; contains his famous lament ('O God, where art thou?') and teachings on persuasion vs. unrighteous dominion.
-fetched_at: '2026-12-12T15:52:48.533515+00:00'
+fetched_at: '2026-12-12T21:28:57.661753+00:00'
 sha256: 0c81079f10e64992bc2107d5394651feef9d0c1dfce48d25e86d0ed5f72396e0
 word_count: 5384
 ---

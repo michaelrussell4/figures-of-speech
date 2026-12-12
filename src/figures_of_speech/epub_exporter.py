@@ -501,12 +501,14 @@ def _render_figure_dossier_xhtml(
     # 6. Personality, Intimate Writings & Further Reading
     ip = fig.get("intimatePortrait")
     if ip:
-        parts.append(f"<h2>6. {_xml_safe(ip['heading'])}</h2>")
+        parts.append(f"<h2>6. Up Close: {_xml_safe(ip['heading'])}</h2>")
         parts.append(f"<p>{_xml_safe(ip['intro'])}</p>")
         for gl in ip.get("glimpses", []):
             parts.append(f"<h3>{_xml_safe(gl['title'])} ({_xml_safe(gl['date'])})</h3>")
             parts.append(f'<p class="note"><em>Setting:</em> {_xml_safe(gl["setting"])}</p>')
-            parts.append(f"<blockquote><p>\"{_xml_safe(gl['excerpt'])}\"</p></blockquote>")
+            ex_paras = [p.strip() for p in re.split(r"\n{2,}", gl["excerpt"]) if p.strip()]
+            ex_html = "".join(f"<p>{_xml_safe(ep)}</p>" for ep in ex_paras)
+            parts.append(f"<blockquote>{ex_html}</blockquote>")
             parts.append(f"<p>{_xml_safe(gl['sourceLabel'])}: {_xml_safe(gl['whyItRevealsThem'])}</p>")
         if ip.get("furtherReading"):
             parts.append("<h3>Recommended Further Reading</h3><ul>")

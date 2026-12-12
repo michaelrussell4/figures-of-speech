@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/1
 citation: Smith, Joseph. 'History, 1838–1856, volume A-1 [23 December 1805–30 August 1834].' The Joseph Smith Papers.
 notes: Publicly serialized 1842 manuscript detailing the 1820 grove vision, Moroni's 1823 visits, and early persecution.
-fetched_at: '2026-12-12T15:52:48.323397+00:00'
+fetched_at: '2026-12-12T21:28:57.562406+00:00'
 sha256: 8075a0805c424f15a26c489f26507438a828100562ae6fe8142c42b34cf5f852
 word_count: 5413
 ---

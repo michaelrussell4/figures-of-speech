@@ -161,38 +161,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg"
   },
   "intimatePortrait": {
-    "heading": "Vulnerability, Illness, and Fierce Maternal Honesty",
-    "intro": "Popular memes celebrate Hildegard solely as a triumphant medieval polymath; her own private letters reveal how terrified she was to speak in public—confessing tears of anxiety to St. Bernard while writing brisk, motherly candor to Queen Eleanor of Aquitaine.",
+    "heading": "Secret Fears, Sharp Rebukes, and Healing Tenderness",
+    "intro": "Hildegard's letters strip off stained-glass stiffness completely: we hear a forty-eight-year-old nun sick in bed terrified to publish what she had seen since childhood—right alongside crisp four-line letters telling the Queen of England to calm her restless mind.",
     "glimpses": [
       {
-        "title": "Confessing Terror and Weeping to St. Bernard",
+        "title": "Never One Hour Free From Anxiety Until She Confided in St. Bernard",
         "date": "1146–1147",
-        "setting": "Private Latin letter seeking reassurance before publishing Scivias",
-        "excerpt": "More than two years ago, indeed, I saw you in a vision, like a man looking straight into the sun, bold and unafraid. And I wept, because I myself am so timid and fearful.",
+        "setting": "Private Latin plea sent from Disibodenberg monastery",
+        "excerpt": "Steadfast and gentle father, in your kindness respond to me, your unworthy servant, who has never, from her earliest childhood, lived one hour free from anxiety. In your piety and wisdom look in your spirit, as you have been taught by the Holy Spirit, and from your heart bring comfort to your handmaiden. Through this vision which touches my heart and soul like a burning flame, teaching me profundities of meaning, I have an inward understanding of the Psalter, the Gospels, and other volumes. Nevertheless, I do not receive this knowledge in German. Indeed, I have no formal training at all, for I know how to read only on the most elementary level, certainly with no deep analysis. But please give me your opinion in this matter, because I am untaught and untrained in exterior material, but am only taught inwardly, in my spirit. Hence my halting, unsure speech.",
         "sourceId": "hildegard-letter-bernard-1146",
         "sourceLabel": "Letter to Bernard of Clairvaux (1146–47)",
-        "whyItRevealsThem": "She admits falling bedridden whenever she tried to stay silent—humanizing her monumental confidence as courage won right through trembling fear."
+        "whyItRevealsThem": "Before publishing Scivias, Hildegard admits she felt completely untrained and terrified of heresy charges—hiding her inner fire behind a modest monastic wall."
       },
       {
-        "title": "Zero Flattery for a Restless Queen",
+        "title": "Falling Bedridden Whenever She Stayed Silent",
+        "date": "1146–1147",
+        "setting": "Continuing her confession of physical illness tied to suppressed speech",
+        "excerpt": "In the meantime, because I have kept silent about this vision, I have been laid low, bedridden in my infirmities, and am unable to raise myself up. Therefore, I weep with sorrow before you. For in my nature, I am unstable because I am caught in the winepress, that tree rooted in Adam by the devil's deceit which brought about his exile into this wayward world. Yet, now, rising up, I run to you. And I say to you: You are not inconstant, but are always lifting up the tree, a victor in your spirit, lifting up not only yourself but also the whole world unto salvation. You are indeed the eagle gazing directly at the sun. And so I beseech your aid, through the serenity of the Father and through His wondrous Word and through the sweet moisture of compunction, the Spirit of truth [cf.",
+        "sourceId": "hildegard-letter-bernard-1146",
+        "sourceLabel": "Letter to Bernard of Clairvaux (1146–47)",
+        "whyItRevealsThem": "Connects her lifelong psychosomatic migraines and exhaustion directly to holding back what she felt impelled to share."
+      },
+      {
+        "title": "No Royal Flattery for Restless Queen Eleanor of Aquitaine",
         "date": "c. 1154–1170",
-        "setting": "Direct spiritual counsel to Eleanor of Aquitaine",
-        "excerpt": "Your mind is like a wall which is covered with clouds, and you look everywhere but have no rest. Flee this and attain stability with God and men...",
+        "setting": "Spare four-sentence counsel across the English Channel",
+        "excerpt": "Sender Hildegard of Bingen Receiver Eleanor of Aquitaine Translated letter: Your mind is like a wall which is covered with clouds, and you look everywhere but have no rest. Flee this and attain stability with God and men, and God will help you in all your tribulations. May God give you his blessing and help in all your works. Original letter: Mens tua similis est parieti, qui est in vicissitudine nubis, et undique circrumspicis, sed requiem non habes. Istud fuge et sta in stabilitate cum Deo et hominibus, et in omnibus tribulationibus tuis Deus adiuuabit te. Deus benedictionem et auxilium suum in omnibus operibus tuis tibi det. Historical context: Presumably the queen wrote asking Hildegard for advice or comfort but we have only Hildegard's response.",
         "sourceId": "hildegard-letter-eleanor-1154",
         "sourceLabel": "Letter to Eleanor of Aquitaine",
-        "whyItRevealsThem": "Four spare sentences—zero royal flattery, piercing psychological insight straight from a cloistered German abbess to Europe's most glamorous queen."
+        "whyItRevealsThem": "Zero courtly padding—direct psychological medicine offered woman-to-woman between abbess and queen."
+      },
+      {
+        "title": "Visions, Herbal Medicine & Letters Compiled in Her Schriften",
+        "date": "1922 German Anthology (with EN Companion)",
+        "setting": "Translating her spiritual and natural-history prose from Disibodenberg & Rupertsberg",
+        "excerpt": "# Writings of Hildegard of Bingen (1922 Edition — English Companion)\n\n## Editorial Introduction (Translated from German)\n\n> \"Hildegard was born in 1098 or 1099 as the daughter of noble parents. At eight years of age the child was entrusted to the convent on the Disibodenberg for her education. Later she took the veil herself, became Abbess, and then founded a monastery on the Rupertsberg at the mouth of the Nahe on the Rhine. On September 17, 1179, she died in her eighty-second year.\n>\n> Yet one would remain merely on the surface if one sought to examine Hildegard's writings primarily from the standpoint of the history of natural science or as a collector of curiosities... The deepest essence of her being opens only to one who can attune to her mysticism.\n>\n> Although Hildegard entered deeply into the practical value of things—as her numerous recipes and instructions for health care prove—it was by no means science as understood today that governed her thought and striving. Like all my",
+        "sourceId": "hildegard-schriften-1922-de",
+        "sourceLabel": "Hildegard Schriften (English Companion Translation)",
+        "whyItRevealsThem": "Shows how naturally her mind wove spiritual awe together with practical botany, music, and daily abbey care."
       }
     ],
     "furtherReading": [
       {
-        "title": "Letter to Bernard of Clairvaux (Full Latin & English Text)",
+        "title": "Letter to Bernard of Clairvaux (Full Latin & English)",
         "sourceId": "hildegard-letter-bernard-1146",
-        "note": "One of the most candid spiritual self-disclosures of the twelfth century."
+        "note": "Start here to meet her authentic inner voice before Scivias."
       },
       {
-        "title": "Hildegard von Bingen — Schriften (with English Translation)",
+        "title": "Hildegard Schriften (German + English Companion)",
         "sourceId": "hildegard-schriften-1922-de",
-        "note": "Anthology of her visions, natural healing writings, and luminous songs."
+        "note": "Rich selections across her visions, healing treatises, and hymns."
+      },
+      {
+        "title": "Columbia Epistolae Correspondence Catalog",
+        "sourceId": "hildegard-epistolae-catalog",
+        "note": "Browse who wrote to Hildegard—emperors, popes, troubled abbesses, and ordinary priests."
       }
     ]
   }

@@ -158,38 +158,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg"
   },
   "intimatePortrait": {
-    "heading": "Nineteen Years Old Inside a Hostile Courtroom",
-    "intro": "Through cold notary ink at Rouen in 1431, Joan's spontaneous humor, homesickness, blunt peasant common sense, and quick loyalty burst off the page whenever hostile theologians try to trip her up.",
+    "heading": "Nineteen Years Old, Blunt, Cheeky, and Loyal Under Oath",
+    "intro": "If Joan of Arc had never been captured, nobody would hear her actual teenage voice; irony gave us exact shorthand trial transcripts recording her childhood chores in Domrémy, pride in sewing her own banner, and disarming common sense before sixty doctors of theology.",
     "glimpses": [
       {
-        "title": "Designing Her Own White Linen Banner",
-        "date": "February 1431",
-        "setting": "Cross-examined under oath in Rouen Castle",
-        "excerpt": "...she had a banner, with a field sown with lilies; the world was depicted on it, and two angels, one at each side; it was white, of white linen...",
+        "title": "Remembering Childhood Sewing, Spinning & Village Fields in Domrémy",
+        "date": "February 22, 1431",
+        "setting": "First interrogation at Rouen Castle when asked about her ordinary childhood",
+        "excerpt": "Asked if in her youth she had learned any craft, she said yes, to sew and spin: and in sewing and spinning, she feared no woman in Rouen. And moreover she confessed that for dread of the Burgundians she left her father's house and went to the town of Neufchâteau, in Lorraine, to the house of a certain woman called La Rousse, where she stayed about a fortnight. She added too, that as long as she was at home with her father, she saw to the ordinary domestic tasks; and that she did not go to the fields to look after the sheep and other animals. Asked if she confessed her sins once a year, she said yes, to her own cure; and when he was prevented, she confessed to another priest, with his permission. Sometimes, too, twice or thrice perhaps, she confessed to mendicant friars: but that was in the town of Neufchâteau.",
         "sourceId": "joan-rouen-trial-1431",
-        "sourceLabel": "Rouen Trial Transcripts (1431)",
-        "whyItRevealsThem": "Asked repeatedly about witchcraft or enchanted swords, Joan explains her banner with proud craftsmanlike simplicity—she liked her banner forty times better than her sword because she never wanted to kill anyone."
+        "sourceLabel": "Trial of Jeanne d'Arc (Rouen, Feb. 22, 1431)",
+        "whyItRevealsThem": "Teenaged Joan calmly tells aristocratic churchmen she can sew and spin alongside any woman in Rouen—proud of ordinary peasant skill."
       },
       {
-        "title": "Her Disarming Reply on Grace",
-        "date": "February 24, 1431",
-        "setting": "Answering a lethal theological trap before sixty doctors of law",
-        "excerpt": "If I am not, may God put me there; and if I am, may God so keep me. I should be the saddest creature in the world if I knew I were not in His grace.",
+        "title": "Hearing the First Voice at Thirteen in Her Father's Garden",
+        "date": "February 1431",
+        "setting": "Testifying how terrified she felt on a summer noon in Lorraine",
+        "excerpt": "Afterwards she declared that at the age of thirteen she had a voice from God to help her and guide her. And the first time she was much afraid. And this voice came towards noon, in summer, in her father's garden: and the said Jeanne had [not] fasted on the preceding day. She heard the voice on her right, in the direction of the church; and she seldom heard it without a light. This light [43] came from the same side as the voice, and generally there was a great light. When she came to France she often heard the voice. Asked how she could see the light of which she spoke, since it was at the side, she made no reply, and went on to other things. She said that if she was in a wood she easily heard the voices come to her.",
         "sourceId": "joan-rouen-trial-1431",
         "sourceLabel": "Rouen Trial Transcripts (1431)",
-        "whyItRevealsThem": "The courtroom notaries themselves recorded that the assembled doctors were stunned speechless by an illiterate teenager's lucid answer."
+        "whyItRevealsThem": "No theatrical bravado—she tells judges honestly how frightened she felt as a thirteen-year-old girl told she must go into France."
+      },
+      {
+        "title": "Why She Loved Her White Linen Banner Forty Times Better Than Her Sword",
+        "date": "February 27, 1431",
+        "setting": "Cross-examined about battle weapons and superstition",
+        "excerpt": "Asked if she liked her sword better than her standard, she answered that she liked her standard forty times better. Asked who made her paint it in this fashion, she answered: \"I have told you often enough that I have done nothing except at God's command.\" She said she herself bore the standard when going among her enemies, to avoid killing any one; she said she had never killed a man. On Saturday, March 3rd, she said her standard was in the church of Reims, she thought, fairly near the altar; she bore it for a short time., but did not know whether brother Richard did. On Saturday, March 10th, asked whether the world with two angels was painted on her standard, she answered yes, she had but one. Asked what this signified to take God holding the world, and two angels, she answered that St. Catherine and St.",
+        "sourceId": "joan-rouen-trial-1431",
+        "sourceLabel": "Rouen Trial Transcripts (Feb. 27, 1431)",
+        "whyItRevealsThem": "Exposes both her personal tenderness (carrying her painted banner into danger specifically so she wouldn't kill anyone herself) and quiet wit."
+      },
+      {
+        "title": "Silencing Sixty Doctors With One Clear Sentence on Grace",
+        "date": "February 24, 1431",
+        "setting": "Trapped by an unanswerable scholastic question on salvation",
+        "excerpt": "I should be the saddest creature in the world if I knew I were not in His grace.\" She added, if she were in a state of sin, she did not think that the voice would come to her; and she wished every one could hear the voice as well as she did. She thought she was about thirteen when the voice came to her for the first time. Asked whether in her youth she had played in the fields with the other children, she answered that she certainly went sometimes, but she did not know at what age. Asked if the people of Domrémy sided with the Burgundians or the other party, she answered that she only knew one Burgundian; and she would have been quite willing for him to have his head cut off, that is if it had pleased God.",
+        "sourceId": "joan-rouen-trial-1431",
+        "sourceLabel": "Rouen Trial Transcripts (Feb. 24, 1431)",
+        "whyItRevealsThem": "Notaries actually noted 'all present were stupefied' by a nineteen-year-old farm girl's lucid humility."
       }
     ],
     "furtherReading": [
       {
-        "title": "The Trial of Jeanne d'Arc (Full 1431 English Transcripts)",
+        "title": "Complete Rouen Trial Transcripts (1431 English Translation)",
         "sourceId": "joan-rouen-trial-1431",
-        "note": "Read her day-by-day exchanges directly—her personality is sharper than any movie ever filmed about her."
+        "note": "Read her day-by-day exchanges—sharp, funny, tearful, and human from page one to the stake."
       },
       {
-        "title": "Quicherat, Procès de condamnation (French + English Companion)",
+        "title": "Gower, Archival Documents & Rehabilitation Witnesses (1893)",
+        "sourceId": "joan-gower-documents-1893",
+        "note": "Childhood neighbors from Domrémy remembering the girl who wept when bell-ringers forgot the evening Angelus."
+      },
+      {
+        "title": "Quicherat, Procès de condamnation (French + EN Companion)",
         "sourceId": "joan-quicherat-proces-1841",
-        "note": "Foundational bilingual critical edition preserving authentic fifteenth-century courtroom minutes."
+        "note": "Crucial French textual baseline matching the English courtroom record."
       }
     ]
   }

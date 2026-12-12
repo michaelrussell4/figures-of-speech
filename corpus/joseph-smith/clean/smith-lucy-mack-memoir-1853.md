@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/BiographicalSketchesOfJosephSmithTheProphet
 citation: 'Smith, Lucy Mack. Biographical Sketches of Joseph Smith the Prophet, and His Progenitors for Many Generations. Liverpool: S. W. Richards, 1853. Internet Archive (BiographicalSketchesOfJosephSmithTheProphet).'
 notes: Firsthand family memoir by Joseph Smith's mother documenting the family's Vermont/New York hardships, early visions, gold plates, and persecution.
-fetched_at: '2026-12-12T15:52:48.933204+00:00'
+fetched_at: '2026-12-12T21:28:57.936237+00:00'
 sha256: 749f002ee802064f032d645e3bc572f1eb1aab01530871ace3ac215284f80259
 word_count: 104546
 ---

@@ -159,38 +159,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG"
   },
   "intimatePortrait": {
-    "heading": "Restless Wit, Scrap-Paper Fragments, and Human Fragility",
-    "intro": "Because Pascal died at thirty-nine leaving unedited paper bundles threaded with string, Pensées reads like overhearing a genius whispering in a quiet room—tossing in sharp maxims about human vanity, boredom, and Cleopatra's nose.",
+    "heading": "Headaches, Scrap Paper, Irony, and Solitary Midnight Fire",
+    "intro": "Pascal died at thirty-nine leaving unorganized paper slips threaded on string—which is why Pensées reads like sitting quietly in a candlelit Paris study listening to an honest, fragile genius dissect human vanity, boredom, and grace.",
     "glimpses": [
       {
-        "title": "Dreading Quiet Rooms & Infinite Spaces",
+        "title": "Dreading Infinite Silent Skies & Small Human Pride",
         "date": "c. 1658–1662",
-        "setting": "Scraps written between chronic headaches in Paris",
-        "excerpt": "The eternal silence of these infinite spaces frightens me. How many kingdoms know us not!",
+        "setting": "Unfinished aphorisms scratched between violent chronic migraines",
+        "excerpt": "The eternal silence of these infinite spaces frightens me.\n\n207\n\nHow many kingdoms know us not!\n\n208\n\nWhy is my knowledge limited? Why my stature? Why my life to one hundred years rather than to a thousand? What reason has nature had for giving me such, and for choosing this number rather than another in the infinity of those from which there is no more reason to choose one than another, trying nothing else?\n\n209",
         "sourceId": "pascal-pensees-1670",
-        "sourceLabel": "Pensées (Section III, #206–207)",
-        "whyItRevealsThem": "Eight words capture both his scientific awe at the new Copernican universe and a lonely man's honest chill."
+        "sourceLabel": "Pensées (Section III)",
+        "whyItRevealsThem": "Most mathematicians cheered Copernican space triumphantly; Pascal shivered honestly at how tiny mortal hearts feel underneath endless dark stars."
       },
       {
-        "title": "Dry Irony on History's Hinges",
+        "title": "Witty One-Liners About Nose Lengths & Pompous Emperors",
         "date": "c. 1658–1662",
-        "setting": "Short reflections on vanity and accident",
-        "excerpt": "If the nose of Cleopatra had been shorter, the whole face of the earth would have been changed.",
+        "setting": "Fragment notes preserved by family editor Gilberte Périer",
+        "excerpt": "•([ Whoever would fully know the vanity ! of man, has only to consider the causes and effects of love. The cause of it is \" an I-know-not-what ;\" and its effects are frightful. This \" I-know-not-what,\" so insignificant a thing that we can scarcely recognize it, moves the whole earth, princes, armies, the entire world. If the nose of Cleopatra had been shorter, the whole face of the earth would have been changed.2\n\nXXX.",
+        "sourceId": "pascal-thoughts-letters-opuscules-1890",
+        "sourceLabel": "Thoughts, Letters, and Opuscules (Wight Ed.)",
+        "whyItRevealsThem": "Beneath his austere ascetic reputation lived razor-sharp Parisian irony mocking every illusion of world-historical destiny."
+      },
+      {
+        "title": "His Sister's Portrait: Polite Society Youth Before Solitude",
+        "date": "c. 1650–1654 (Gilberte Périer Bio)",
+        "setting": "Young mathematician dining with Paris wits before his 1654 Mémorial conversion",
+        "excerpt": "With this brief exception, Pascal may be said to have prac tically abandoned science from the age of twenty-six. Yet h did not at once become a religious recluse. For some years he lived a cheerful, and even gay, though never dissipated life, in Paris, in the centre of literary and polite society, loved and admired by a wide circle of friends, and especially by his pat ron, the Duke de Roannez. To the accomplished sister of this nobleman, M. Faugere conjectures (as we think plausibly) that Pascal was secretly attached, but, from timidity and humility, M never told his love.\" Perhaps, in part, from the melancholy which this hopeless attachment inspired, but certainly much more in consequence of the deeper religious convictions, pro duced by a memorable escape from an appalling death, in 1654, his indifference to the world increased ; and he at length sought for solitude at Port-Royal, already endeared to him by the residence there of his sister Jacqueline.",
+        "sourceId": "pascal-thoughts-letters-opuscules-1890",
+        "sourceLabel": "Wight Edition Biographical Intro / Gilberte Périer",
+        "whyItRevealsThem": "Reminds us he wasn't born a dour hermit—before November 1654 he loved witty Parisian company and worldly friends."
+      },
+      {
+        "title": "Thinking Reeds and Tears Over Pain",
+        "date": "c. 1658–1662",
+        "setting": "Severe bodily pain while giving away his own bedroom to a destitute family with smallpox",
+        "excerpt": "Congest, considering his intense study and his feeble constitu tion — was yet made briefer by these pernicious practices. We are told, not only that he lived on the plainest fare and per formed the most menial offices for himself; not only that he practised the severest abstinence and the most rigid devotions, but that he wore beneath his clothes a girdle of iron, with sharp points affixed to it : and that, whenever he found his mind disposed to wander from religious subjects, or take de light in things around him, he struck the girdle with his elbow, and forced the sharp points of the iron into his side. We even see but too clearly that his views of life, to a considerable ex tent, became perverted. He cherished mistrust even of its blessings, and acted, though he meant it not, as if the very gifts of God were to be received with suspicion — as the smiling tempters to evil — the secret enemies of our well-being.",
         "sourceId": "pascal-thoughts-letters-opuscules-1890",
         "sourceLabel": "Thoughts, Letters, and Opuscules",
-        "whyItRevealsThem": "Reveals his razor-dry French wit—pricking pompous empires and romantic infatuation alike in one unforgettable line."
+        "whyItRevealsThem": "His sisters begged him to stop sleeping without fire or servants, capturing his fierce, sometimes frighteningly extreme earnestness."
       }
     ],
     "furtherReading": [
       {
-        "title": "Thoughts, Letters, and Opuscules (Wight 1890 Edition)",
+        "title": "Thoughts, Letters, and Opuscules (1890 Complete Edition)",
         "sourceId": "pascal-thoughts-letters-opuscules-1890",
-        "note": "Includes his sister Gilberte Périer's intimate biography alongside the Pensées and personal letters."
+        "note": "Contains personal letters, Gilberte's family biography, and the famous Prayer in Sickness."
       },
       {
-        "title": "The Provincial Letters (1657)",
+        "title": "The Provincial Letters (1657 Satires)",
         "sourceId": "pascal-provincial-letters-1657",
-        "note": "Showcases Pascal's sparkling comedic satire—revered by Molière and Voltaire alike."
+        "note": "Read Letters 1–4 and Letter 16 ('made this letter longer because I hadn't time to make it shorter')."
+      },
+      {
+        "title": "Pensées (Section III & IV)",
+        "sourceId": "pascal-pensees-1670",
+        "note": "Raw unedited fragments on restlessness, diversion, and the wager."
       }
     ]
   }

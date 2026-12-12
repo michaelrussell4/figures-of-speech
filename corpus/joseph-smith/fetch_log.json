@@ -1,66 +1,72 @@
 {
   "figure": "joseph-smith",
-  "updated_at": "2026-12-12T15:52:32.092911+00:00",
+  "updated_at": "2026-12-12T21:28:54.825022+00:00",
   "results": [
     {
       "id": "smith-jsp-first-vision-1832",
-      "status": "fetched",
+      "status": "cached",
       "raw_file": "smith-jsp-first-vision-1832.json",
       "bytes": 832181
     },
     {
       "id": "smith-jsp-history-1838",
-      "status": "fetched",
+      "status": "cached",
       "raw_file": "smith-jsp-history-1838.json",
       "bytes": 549264
     },
     {
       "id": "smith-jsp-liberty-jail-1839",
-      "status": "fetched",
+      "status": "cached",
       "raw_file": "smith-jsp-liberty-jail-1839.json",
       "bytes": 1786354
     },
     {
       "id": "smith-jsp-wentworth-1842",
-      "status": "fetched",
+      "status": "cached",
       "raw_file": "smith-jsp-wentworth-1842.json",
       "bytes": 698631
     },
     {
       "id": "smith-jsp-king-follett-1844",
-      "status": "fetched",
+      "status": "cached",
       "raw_file": "smith-jsp-king-follett-1844.json",
       "bytes": 132840
     },
     {
       "id": "smith-jsp-nauvoo-council-1844",
-      "status": "fetched",
+      "status": "cached",
       "raw_file": "smith-jsp-nauvoo-council-1844.json",
       "bytes": 358697
     },
     {
       "id": "smith-lucy-mack-memoir-1853",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
+      "status": "cached",
       "raw_file": "smith-lucy-mack-memoir-1853.txt",
       "bytes": 669211
     },
     {
       "id": "smith-history-church-vol1-1902",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
+      "status": "cached",
       "raw_file": "smith-history-church-vol1-1902.txt",
       "bytes": 1746843
     },
     {
       "id": "smith-book-of-mormon-1830",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
+      "status": "cached",
       "raw_file": "smith-book-of-mormon-1830.txt",
       "bytes": 1518918
+    },
+    {
+      "id": "smith-jsp-letter-emma-1832",
+      "status": "fetched",
+      "raw_file": "smith-jsp-letter-emma-1832.json",
+      "bytes": 324904
+    },
+    {
+      "id": "smith-jsp-letter-emma-1838",
+      "status": "fetched",
+      "raw_file": "smith-jsp-letter-emma-1838.json",
+      "bytes": 167022
     }
   ]
 }

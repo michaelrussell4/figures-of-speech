@@ -190,38 +190,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnny_Appleseed_1855.png"
   },
   "intimatePortrait": {
-    "heading": "Barefoot Hospitality, Campfire Theology, and Gentle Eccentricity",
-    "intro": "Eyewitness frontier memoirs rescued John Chapman from flat nursery cartoons—remembering an odd, fearless wanderer who slept barefoot on log-cabin floors, traded Swedenborg pamphlets by tearing pages apart so two families could read simultaneously, and delighted frontier children.",
+    "heading": "Barefoot Woodsman, Gentle Humor, and Torn Swedenborg Pages",
+    "intro": "Frontier settlers who knew John Chapman in person recalled an unforgettable contradiction: tough enough to sleep outdoors barefoot in winter snow yet tender enough to put out a campfire over a scorched mosquito—while eagerly sharing torn Swedenborg tract pages along Ohio trails.",
     "glimpses": [
       {
-        "title": "Marching Barefoot Through Briars to Check on His Saplings",
-        "date": "c. 1820s–1840s (Published 1922)",
-        "setting": "Ohio frontier woods in his sixties",
-        "excerpt": "...plodded on barefoot through the woods and briars until we arrived at the fence in question. He at once commenced an examination, he measured them, counted them, and viewed the roots from whence they came...",
+        "title": "Walking Barefoot Across Briars Just to Inspect His Nursery Fences",
+        "date": "c. 1820s–1840s (Recalled 1922)",
+        "setting": "Ohio frontier clearings remembered by pioneering farm boys",
+        "excerpt": "His last visit to Ohio, was in October 1842; Mr. Nathaniel Chapman was a neighbor to me at the time and a very warm friend with all ; Johnny made it his home with him while on his visit to his friends. A Mr. John Whitney who married Sally, lived in the neighborhood, was a farmer, and during the summer the lightning had struck a very large black oak tree on Whitney's land, and knocked it to pieces from the top to the roots ; and some of the fragments were converted into very comfortable sized rails, and of such lengths as made them convenient for that purpose.",
         "sourceId": "appleseed-knew-him-1922",
-        "sourceLabel": "People Who Knew Johnny Appleseed (1922 Recollections)",
-        "whyItRevealsThem": "Shows how seriously the 'eccentric dreamer' inspected every orchard fence—he was both a tender mystic and a meticulous nurseryman."
+        "sourceLabel": "People Who Knew Johnny Appleseed (1922)",
+        "whyItRevealsThem": "Deflates lazy 'wandering hobo' stereotypes: he knew every nursery deed and measured fences carefully barefoot in old age."
       },
       {
-        "title": "Refusing Even to Kill Mosquitoes for Comfort",
-        "date": "c. 1820s (Published 1871)",
-        "setting": "By an Ohio campfire",
-        "excerpt": "God forbid that I should build a fire for my comfort which should be the means of destroying any of his creatures...",
+        "title": "Refusing Even to Kill Mosquitoes Around His Evening Fire",
+        "date": "1871 Collection",
+        "setting": "Camping outdoors beside Ohio creeks",
+        "excerpt": "fellow, he only just touched me, when I, in the heat of my ungodly passion, put the heel of my scythe in hinn and went away. Sonne time afterward I went back, and there lay the poor fellow dead. \" Numerous anecdotes bearing upon his respect for every form of life are preserved and form the staple of pioneer recollections. On one occasion, a cool au- tumnal night, when Johnny, who always camped out in pref- erence to sleeping in a house, had built a fire near which he intended to pass the night, he noticed that the blaze attracted large numbers of mosquitoes, many of whom flew too near to his fire and were burned. He immediately brought water and quenched the fire, accounting for his conduct afterward by saying, \"God forbid that I should build a fire for my com- fort which should be the means of destroying any of His crea- tures!\" At another time he removed the fire he had built near a hollow log and slept on the snow, because he found that the log contained a bear and her cubs, whom, he said, he did not wish to disturb.",
+        "sourceId": "appleseed-haley-1871",
+        "sourceLabel": "W. D. Haley, Johnny Appleseed (1871)",
+        "whyItRevealsThem": "His reverence for small living creatures felt almost St.-Francis-like to hardened rifle-carrying frontiersmen."
+      },
+      {
+        "title": "Treating Swedenborg's Heavenly Visions as Real Frontier 'News'",
+        "date": "1871 / Frontier Memories",
+        "setting": "Reading aloud beside log cabin hearths after dinner",
+        "excerpt": "In this instance, as in his whole life, the peculiar re- ligious ideas of Johnny Appleseed were exemplified. He was a most earnest disciple of the faith taught by Emanuel Swe- denborg, and himself claimed to have frequent conversations with angels and spirits; two of the latter, of the feminine gender, he asserted, had revealed to him that they were to be his wives in a future state if he abstained from a matri- monial alliance on earth. He entertained a profound rever- ence for the revelations of the Swedish seer and always carried a few old volumes with him. These he was very anxious should be read by every one, and he was probably not only the first colporteur in the wilderness of Ohio, but as he had no tract society to furnish him supplies, he cer- tainly devised an original method of multiplying one book in- to a number.",
         "sourceId": "appleseed-haley-1871",
         "sourceLabel": "W. D. Haley, Johnny Appleseed (Harper's 1871)",
-        "whyItRevealsThem": "Whether over a mosquito in his campfire or a bruised horse bought from a cruel drover, his tenderness toward living things stunned rough settlers."
+        "whyItRevealsThem": "Shows why children and mothers loved hosting him: he wasn't peddling apple seeds alone—he brought books, calico scraps, and 'news right fresh from heaven.'"
+      },
+      {
+        "title": "Henry Howe's 1848 Interviews With Living Ohio Pioneers",
+        "date": "1848 (Three Years After Chapman's Death)",
+        "setting": "Collected directly in Richland and Ashland Counties, Ohio",
+        "excerpt": "His name was Jonathan Chapman, but he was usually known as 432 KICHLAND COUNTT. Johnny Appleseed. He was originally, it is supposed, from New England. He had imbibed a remarkable passion for the rearing and cultivation of apple trees from the seed. He first made his appearance in western Pennsylvania, and from thence made his way into Ohio, keeping on the outskirts of the settlements, and following his favorite pursuit. He was accustomed to clear spots in the loamy lands on the banks of the streams, plant his seeds, enclose the ground, and then leave the place until the trees had in a measure grown. When the settlers began to flock in and open their \" clearings,\" Johnny was ready for them with his young trees, which he either gave away or sold for some trifle, as an old coat, or any article of which he could make use.",
+        "sourceId": "appleseed-howe-ohio-1848",
+        "sourceLabel": "Henry Howe, Historical Collections of Ohio (1848)",
+        "whyItRevealsThem": "Earliest county history capturing living neighbors' astonishment at his generosity, bare feet, and War of 1812 warning ride."
       }
     ],
     "furtherReading": [
       {
-        "title": "They Knew Johnny Appleseed (1922 Eyewitness Accounts)",
+        "title": "Eyewitness Recollections (They Knew Johnny Appleseed, 1922)",
         "sourceId": "appleseed-knew-him-1922",
-        "note": "Real memories from aging Ohio and Indiana pioneers who hosted Chapman at their hearths as children."
+        "note": "Treasured frontier interviews telling concrete campfire, medicine, and orchard stories."
+      },
+      {
+        "title": "W. D. Haley, 'Johnny Appleseed, a Pioneer Hero' (1871)",
+        "sourceId": "appleseed-haley-1871",
+        "note": "Classic 1871 portrait restoring his Swedenborgian passion."
       },
       {
         "title": "Emanuel Swedenborg, Heaven and Hell",
         "sourceId": "appleseed-swedenborg-heaven-hell",
-        "note": "The exact book John Chapman carried inside his shirt and read aloud across frontier settlements."
+        "note": "The exact mystical theology John Chapman carried across frontier creeks."
       }
     ]
   }

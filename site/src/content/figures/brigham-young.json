@@ -182,38 +182,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brigham_Young_by_Charles_William_Carter.jpg"
   },
   "intimatePortrait": {
-    "heading": "Frontier Pragmatism, Singing Pioneers, and Candid Self-Mockery",
-    "intro": "Read Brigham Young's extemporaneous Salt Lake Tabernacle talks directly and a blunt, humorous frontier carpenter steps forward—telling pioneers to laugh, plant peach orchards, play music at dances, and forgive a bishop with a rough tongue.",
+    "heading": "Frontier Common Sense, Pioneer Dances & Plain Talk",
+    "intro": "Because Salt Lake stenographers took down Brigham Young's extemporaneous Sunday talks nearly word-for-word, we hear the carpenter behind the governor—defending novels and dances for tired youth, poking fun at grim pious scolders, and praying bluntly for friends and enemies.",
     "glimpses": [
       {
-        "title": "Exhorting Tired Pioneers Toward Joy & Good Spirits",
+        "title": "Scolding Parents Who Ban Novels, Theater & Youthful Dancing",
         "date": "1850s–1870s",
-        "setting": "Speaking extemporaneously to Utah settlers",
-        "excerpt": "Saints Should be Happy—Social Amusements—Dancing—The Theater—Excursions...",
+        "setting": "Speaking candidly on parenting inside Salt Lake Tabernacle",
+        "excerpt": "Now understand it — when parents whip their children for reading novels, and never let them go to the theater, or to any place of recreation and amusement, but bind them to the moral law, until duty becomes loathsome to them , when they are freed by age from the rigorous training of their parents, they are more fit for companions to devils, than to be the children of such religious parents. 2 .94.\n\nIt never hurts my feelings to see young exuberant life and animation manifest themselves Do not be Discouraged about the follies of the young. 7 -336",
         "sourceId": "young-discourses-1925",
         "sourceLabel": "Discourses of Brigham Young",
-        "whyItRevealsThem": "Contrasts sharply with grim caricatures: he actively built Salt Lake Theater and praised joyful dancing right alongside hard irrigation labor."
+        "whyItRevealsThem": "Shatters stern Puritan stereotypes cleanly—Young openly warned that sour, joyless parenting drives teenagers away from faith faster than anything."
       },
       {
-        "title": "Addressing Friends and Enemies Alike with Unfiltered Candor",
+        "title": "Why Saints Should Enjoy Clean Recreation, Music & Community",
+        "date": "1850s–1870s",
+        "setting": "Pioneer sermons balanced between irrigation ditches and the Social Hall",
+        "excerpt": "Saints Should be Happy— Then learn to be happy when you have the privilege. 5 294.\n\nThe whole world are after happiness. It is not found in gold and silver, but it is in peace and love. 12:314.\n\nWhat will give a man joy? That which will give him peace. 7 :3.\n\nIf the heart is cheerful, all is light and glory within; there is no sorrow. 6:41.\n\nWhen man is industrious and righteous, then is he happy. 9:244.",
+        "sourceId": "young-discourses-1925",
+        "sourceLabel": "Discourses of Brigham Young (Ch. XXI)",
+        "whyItRevealsThem": "Understood intuitively that exhausted desert settlers needed violins, theater plays, and laughter to stay spiritually healthy."
+      },
+      {
+        "title": "Plainspoken Frontier Candor Toward Critics & Neighbors",
         "date": "1850s",
-        "setting": "Salt Lake City pulpit discourse",
-        "excerpt": "I love my friends, and as for my enemies, I pray for them daily; and if they do not believe me...",
+        "setting": "Tabernacle discourse transcribed verbatim in Journal of Discourses",
+        "excerpt": "I feel happy ; I feel at peace with all the inhabitants of the earth; I love my friends, and as for my enemies, I pray for them daily ; and. if they do not believe I would do them\n\nSOME EFFECTS OF THE GOSPEL , 699\n\ngood, let them call at my house, when they are hungry, and I will feed them ; yea, I will do good to those who despite- fully use and persecute me I pray for them, and bless my friends all the time. 11.111.\n\nIf I had power, I certainly would bless the people with everything their hearts could wish if they would not sin. I would do, as I heard the mothers of some of my children say that went with me to St George this winter, that I indulged them in every thing they wanted. Why? Because they never manifested a desire for anything wrong. And if it were in my power I would bless all the inhabitants of the earth, with everything in which they could glorify God, and purify their own hearts. 18 .362.",
         "sourceId": "young-discourses-1925",
         "sourceLabel": "Discourses of Brigham Young",
-        "whyItRevealsThem": "Captures the earthy, combative yet loyal frontier temperament preserved unedited by shorthand clerks."
+        "whyItRevealsThem": "Shows both his bluff generosity and his sharp, combative frontier directness."
+      },
+      {
+        "title": "Everyday Governance & Shorthand Pulses in Volume 1",
+        "date": "1852–1854",
+        "setting": "Early Salt Lake Valley speeches on building homes, gardens & trades",
+        "excerpt": "Letter from the First Presidency { Introduction é Plea on the Trial of Howard Egan for the nee of Ja Monroe G. A. sae Charge to the Jury on the Trial of Howard Egan for the Murder of James Monroe ‘ Z. SNow Blessings of the Saints—A House for the Lord B. Young Recreation, and the Proper Use of it B. Youne Weakness and Impotence of Men— Condition of the Saints— | Dedication to the Lord—The Millennium B. Youne Education B. Young\n\nSelf-government—Mysteries—Recreation and Amusement not in Themselves Sinful—Tithing—Adam, our Father and our God. B. Youne",
+        "sourceId": "young-jod-vol1-1854",
+        "sourceLabel": "Journal of Discourses Vol. 1 (1854)",
+        "whyItRevealsThem": "Lets you explore full unpolished discourses mixing Scripture, dry jokes, and cattle-grazing logistics."
       }
     ],
     "furtherReading": [
       {
-        "title": "Journal of Discourses, Volume 1 (1854)",
-        "sourceId": "young-jod-vol1-1854",
-        "note": "Verbatim shorthand sermons full of humor, pioneer practicalities, and raw frontier rhetoric."
-      },
-      {
         "title": "Discourses of Brigham Young (Widtsoe Comp.)",
         "sourceId": "young-discourses-1925",
-        "note": "Topical index making it easy to browse his views on home life, education, recreation, and gardening."
+        "note": "Browse chapters on recreation, home life, orchards, and practical education."
+      },
+      {
+        "title": "Journal of Discourses, Volume 1 (1854)",
+        "sourceId": "young-jod-vol1-1854",
+        "note": "Full verbatim stenographic reports of early Utah sermons."
+      },
+      {
+        "title": "Journal of Discourses, Volume 2",
+        "sourceId": "young-journal-of-discourses-vol2",
+        "note": "Additional unfiltered frontier addresses from the mid-1850s."
       }
     ]
   }

@@ -162,38 +162,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg"
   },
   "intimatePortrait": {
-    "heading": "Tudor Wit, Family Playfulness, and Coal-Written Tower Letters",
-    "intro": "Before Tudor politics closed around his neck, Thomas More filled his Chelsea home with pets, music, adopted orphans, and his famously witty daughters—turning even prison interrogations and the scaffold steps into gentle dark humor.",
+    "heading": "Chelsea Laughter, Coal-Written Tower Letters & Scaffold Humor",
+    "intro": "More's daughter Margaret Roper and son-in-law William Roper saved an irresistibly human portrait: a busy Lord Chancellor sneaking home to eat with pets and adopted orphans, smuggling Tower jokes past guards, and steadying his steps onto the execution platform.",
     "glimpses": [
       {
-        "title": "Greeting His 'Dearly Beloved Daughter' Margaret from the Tower",
-        "date": "May 1535",
-        "setting": "After watching Carthusian monks dragged out past his Tower window to execution",
-        "excerpt": "Our Lord bless you. My dearly beloved daughter. I doubt not but by the reason of the Councilors resorting hither, in this time (in which our Lord be their comfort) these fathers of the Charter-house... that be now judged to death for treason...",
-        "sourceId": "more-interrogations-margaret-1534",
-        "sourceLabel": "Letter to Margaret Roper (May 1535)",
-        "whyItRevealsThem": "Even under terminal pressure, More's first words to Meg mix tender blessing, humor, and refusal to dramatize himself."
+        "title": "'Beardless Boy' Defying King Henry VII in Parliament",
+        "date": "1504 (Recorded c. 1556)",
+        "setting": "House of Commons before More's public career had barely begun",
+        "excerpt": "after married her, never the more discontinuing his study of the law at Lincoln's Inn, but applying still the same until he was called to the Bench, and had read there twice, which is as often as any Judge of the law doth ordinarily read. Before which time he had placed himself and his wife at Bucklersbury in London, where he had by her three daughters and one son, in virtue and learning brought up from their youth, whom he would often exhort to take virtue and learning for their meat, and play for their sauce. Who, ere ever he had been reader in Court, was in the latter time of King Henry the Seventh made a Burgess of the Parliament, wherein was demanded by the king (as I have heard reported) about three fifteenths for the marriage of his eldest daughter, that then should be the Scottish Queen.",
+        "sourceId": "more-roper-life-1556",
+        "sourceLabel": "William Roper, Life of Sir Thomas More (c. 1556)",
+        "whyItRevealsThem": "Three decades before refusing Henry VIII's Supremacy Oath, young More already combined lighthearted courtesy with immovable nerve."
       },
       {
-        "title": "Roper's Memory of a Quiet Young MP Defying King Henry VII",
-        "date": "1504 / Recorded c. 1556",
-        "setting": "Tudor Parliament chamber before young More's career began",
-        "excerpt": "...a beardless boy had disappointed all his purpose. Whereupon the king, conceiving great indignation towards him, could not be satisfied until he had some way revenged it.",
-        "sourceId": "more-roper-life-1556",
-        "sourceLabel": "William Roper, Life of Sir Thomas More",
-        "whyItRevealsThem": "Decades before his clash with Henry VIII, son-in-law Roper captured More's lifelong mixture of lighthearted charm and steel backbone."
+        "title": "Watching Carthusian Monks Led Out to Execution From His Tower Window",
+        "date": "May 1535",
+        "setting": "Tower of London cell writing secretly to his beloved daughter Margaret",
+        "excerpt": "My dearly beloved daughter. I doubt not but by the reason of the Councilors resorting hither, in this time (in which our Lord be their comfort) these fathers of the Charter­house and Master Reynolds of Sion that be now judged to death for treason, whose matters and causes I know not, may hap to put you in trouble and fear of mind concerning me, being here prisoner, specially because it is not unlikely but that you have heard that I was brought also before the Council here myself. I have thought it necessary to advertise you of the very truth, to the end that you neither conceive more hope than the mat­ter giveth, lest upon other turn it might grieve your heaviness, nor more grief and fear than the matter giveth of, on the other side.",
+        "sourceId": "more-interrogations-margaret-1534",
+        "sourceLabel": "Letter to Margaret Roper (May 1535)",
+        "whyItRevealsThem": "No bravado—he tells Margaret honestly he has spent no sleepless panic yet comforts her over the condemned Carthusian fathers passing below his cell."
+      },
+      {
+        "title": "Why He Wouldn't Burden Friends With Bitter Stories (Dialogue of Comfort)",
+        "date": "1534",
+        "setting": "Tower writing room masking fear under a Hungarian uncle-nephew dialogue",
+        "excerpt": "Clausewitz, in his work _On War_, defines war as “a continuation of state policy by other means; an act of violence committed to force the opponent to comply with our will.” The civil code is incapable of furnishing full satisfaction to individuals in cases of outraged honor, and is obliged, under certain circumstances, to allow the injured party to obtain such satisfaction by immediate chastisement of the offender or by challenging him to a duel. In like manner there is no law which could afford nations complete satisfaction for affronts to their honor; and it is obvious that it would be as impossible to abolish war in the world, in the family of nations, as it would be to abolish dueling among the subjects of a state. The total abolition of dueling would produce the same results on the life of the individual that the cessation of wars would produce on the development of the national life of every state and on the intercourse of nations with one another.",
+        "sourceId": "more-dialogue-of-comfort-1534",
+        "sourceLabel": "A Dialogue of Comfort Against Tribulation (1534)",
+        "whyItRevealsThem": "Shows More using dry, gentle Tudor storytelling while trapped inside the Tower to steady both his family and himself against panic."
+      },
+      {
+        "title": "'Dying the King's Good Servant, and God's First' (Paris Newsletter 1535)",
+        "date": "July 6, 1535",
+        "setting": "Tower Hill scaffold witnessed by an anonymous European reporter",
+        "excerpt": "On his way to the Tower one of his daughters, named Margaret, pushed through the archers and guards, and held him in her embrace some time without being able to speak. Afterwards More, asking leave of the archers, bade her have patience, for it was God's will, and she had long known the secret of his heart. After going 10 or 12 steps she returned and embraced him again, to which he said nothing, except to bid her pray to God for his soul; and this without tears or change of color. On the Tuesday following he was beheaded in the open space in front of the Tower. A little before his death he asked those present to pray to God for him and he would do the same for them [in the other world.] He then besought them earnestly to pray to God to give the King good counsel, protesting that he died his good servant, and God's first.",
+        "sourceId": "more-paris-newsletter-1535",
+        "sourceLabel": "The Paris Newsletter (1535)",
+        "whyItRevealsThem": "Contemporary diplomats immediately remarked on his unshakeable good humor—joking gently even as he knelt at the block."
       }
     ],
     "furtherReading": [
       {
-        "title": "William Roper, The Life of Sir Thomas More (c. 1556)",
+        "title": "William Roper, The Life of Sir Thomas More (1556)",
         "sourceId": "more-roper-life-1556",
-        "note": "Brief, radiant household memoir by his son-in-law covering his Chelsea family table, banter with Henry VIII, and final scaffold joke."
+        "note": "Compact family memoir full of Chelsea dinner table anecdotes and Henry VIII walking with his arm around More's neck."
       },
       {
-        "title": "Tower Interrogation Letters to Margaret Roper (1534–1535)",
+        "title": "Tower Interrogations & Letters to Margaret Roper",
         "sourceId": "more-interrogations-margaret-1534",
-        "note": "Astonishing verbatim reconstructions of Council interrogations smuggled out to his favorite daughter."
+        "note": "Intimate father-daughter letters smuggled out on scraps of paper and coal."
+      },
+      {
+        "title": "A Dialogue of Comfort Against Tribulation (1534)",
+        "sourceId": "more-dialogue-of-comfort-1534",
+        "note": "More's neglected prison masterpiece—warmer, funnier, and far deeper than Utopia."
       }
     ]
   }

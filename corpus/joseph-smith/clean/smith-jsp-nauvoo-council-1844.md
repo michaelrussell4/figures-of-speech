@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/nauvoo-city-council-rough-minute-book-february-1844-january-1845/30
 citation: '''Nauvoo City Council Rough Minute Book, February 1844–January 1845.'' The Joseph Smith Papers.'
 notes: Primary municipal record of the June 8–10, 1844 council deliberations declaring the Nauvoo Expositor a public nuisance under Blackstone's Commentaries.
-fetched_at: '2026-12-12T15:52:48.877836+00:00'
+fetched_at: '2026-12-12T21:28:57.896776+00:00'
 sha256: b9f3b6e53c5600b28a7fe5b35632e14ddc0a43ff5e0f5e11d9773d0541f61625
 word_count: 2031
 ---

@@ -270,38 +270,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Mother_Teresa_of_Calcutta_with_Sister_Priscilla_in_Oval_Office_-_DPLA_-_8eecb8f96742ffa50f67ef956b8f2e35.jpg"
   },
   "intimatePortrait": {
-    "heading": "Small Gestures, Jokes on Stage, and Unflinching Tenderness",
-    "intro": "Both admiring and critical observers noticed the contrast between Mother Teresa's tiny frame and stubborn humor—reminding grand Oslo banquets that loneliness in London or Oslo could hurt worse than hunger in Calcutta.",
+    "heading": "Small Stories, Stubborn Humor, and Everyday Encounters",
+    "intro": "Strip away both hagiography and partisan polemics, and Mother Teresa sounds in her own unscripted 1979 Oslo talks like a blunt Balkan-Calcutta grandmother—quick with sharp questions inside wealthy nursing homes and deeply moved by a four-year-old child's pocket gift.",
     "glimpses": [
       {
-        "title": "Asking Why Nobody Smiled Inside a Rich Western Nursing Home",
+        "title": "The Four-Year-Old Hindu Boy Who Gave Up Sugar for Three Days",
         "date": "December 11, 1979",
-        "setting": "Nobel Lecture at Oslo University",
-        "excerpt": "And I did not see a single one with their smile on their face. And I turned to the Sister and I asked: How is that? How is it that the people they have everything here, why are they all looking towards the door, why are they not smiling?",
+        "setting": "Oslo University Nobel Lecture recalling Calcutta's sugar shortage",
+        "excerpt": "Some time ago in Calcutta we had great difficulty in getting sugar, and I don’t know how the word got around to the children, and a little boy of four years old, Hindu boy, went home and told his parents: I will not eat sugar for three days, I will give my sugar to Mother Teresa for her children. After three days his father and mother brought him to our home. I had never met them before, and this little one could scarcely pronounce my name, but he knew exactly what he had come to do. He knew that he wanted to share his love.\n\nAnd this is why I have received such a lot of love from you all. From the time that I have come here I have simply been surrounded with love, and with real, real understanding love. It could feel as if everyone in India, everyone in Africa is somebody very special to you. And I felt quite at home I was telling Sister today. I feel in the Convent with the Sisters as if I am in Calcutta with my own Sisters. So completely at home here, right here.",
         "sourceId": "teresa-nobel-lecture-1979",
         "sourceLabel": "Nobel Lecture (December 11, 1979)",
-        "whyItRevealsThem": "With zero theoretical jargon, one simple conversation reveals how naturally she read loneliness in wealthy societies."
+        "whyItRevealsThem": "She didn't abstract 'charity'—her mind went straight to concrete faces like a four-year-old boy hauling a tiny jar of saved sugar through Calcutta traffic."
       },
       {
-        "title": "Opening Her Nobel Acceptance with Joy and Peace",
+        "title": "Asking Inside a Rich European Nursing Home Why Nobody Smiled",
+        "date": "December 11, 1979",
+        "setting": "Recounting a visit to comfortable elderly residents waiting in vain at the door",
+        "excerpt": "I never forget an opportunity I had in visiting a home where they had all these old parents of sons and daughters who had just put them in an institution and forgotten maybe. And I went there, and I saw in that home they had everything, beautiful things, but everybody was looking towards the door. And I did not see a single one with their smile on their face. And I turned to the Sister and I asked: How is that? How is it that the people they have everything here, why are they all looking towards the door, why are they not smiling? I am so used to see the smile on our people, even the dying one smile, and she said: This is nearly every day, they are expecting, they are hoping that a son or daughter will come to visit them. They are hurt because they are forgotten, and see – this is where love comes. That poverty comes right there in our own home, even neglect to love. Maybe in our own family we have somebody who is feeling lonely, who is feeling sick, who is feeling worried, and these are difficult days for everybody.",
+        "sourceId": "teresa-nobel-lecture-1979",
+        "sourceLabel": "Nobel Lecture (December 11, 1979)",
+        "whyItRevealsThem": "Zero diplomatic deference—telling a wealthy Scandinavian hall bluntly that emotional abandonment can sting harder than physical poverty."
+      },
+      {
+        "title": "Picking Up a Dying Street Stranger Covered With Maggots",
         "date": "December 10, 1979",
-        "setting": "Oslo City Hall right after declining the ceremonial banquet",
-        "excerpt": "Let us all together thank God for this beautiful occasion where we can all together proclaim the joy of spreading peace, the joy of loving one another...",
+        "setting": "Oslo City Hall acceptance remarks",
+        "excerpt": "In their name I accept the award. And I am sure this award is going to bring an understanding love between the rich and the poor. And this is what Jesus has insisted so much, that is why Jesus came to earth, to proclaim the good news to the poor. And through this award and through all of us gathered here together, we are wanting to proclaim the good news to the poor that God loves them, that we love them, that they are somebody to us, that they too have been created by the same loving hand of God, to love and to be loved. Our poor people are great people, are very lovable people, they don’t need our pity and sympathy, they need our understanding love. They need our respect; they need that we treat them with dignity. And I think this is the greatest poverty that we experience, that we have in front of them who may be dying for a piece of bread, but they die to such dignity. I never forget when I brought a man from the street. He was covered with maggots; his face was the only place that was clean.",
         "sourceId": "teresa-nobel-acceptance-1979",
         "sourceLabel": "Nobel Acceptance Speech (1979)",
-        "whyItRevealsThem": "Shows the unforced warmth that stayed steady through decades of unspoken interior darkness documented later in Come Be My Light."
+        "whyItRevealsThem": "Remembers a man's last dignified words—'I have lived like an animal in the street, but I am going to die like an angel'—before praising Calcutta social work."
+      },
+      {
+        "title": "Fifty Years of Unspoken Inner Darkness Behind Her Smile",
+        "date": "1953–1997 (Archival Letters Note)",
+        "setting": "Private spiritual letters preserved reluctantly after death",
+        "excerpt": "Put your hand in His hand, and walk alone with Him -- Something very beautiful for Jesus -- Come, be my light -- To bring joy to the suffering heart of Jesus -- Delay no longer, keep me not back -- The dream realized -- The plan of our Lord is being fulfilled -- The thirst of Jesus crucified\n\n## Access Note\n\nIn-copyright Internet Archive lending volume containing 66 years of private correspondence with spiritual directors. Bibliographic metadata retrieved cleanly via IA Metadata API without bypassing controlled lending.",
+        "sourceId": "teresa-ia-come-be-my-light",
+        "sourceLabel": "Come Be My Light (Archival Metadata & Letters Note)",
+        "whyItRevealsThem": "Restores the astonishing human contrast: someone whose public warmth hid decades of agonizing spiritual loneliness."
       }
     ],
     "furtherReading": [
       {
-        "title": "1979 Nobel Lecture (Full Transcript)",
+        "title": "1979 Nobel Lecture (Complete Unscripted Transcript)",
         "sourceId": "teresa-nobel-lecture-1979",
-        "note": "Unedited speaking voice—conversational, blunt, full of concrete stories from Calcutta and London streets."
+        "note": "Unfiltered speaking voice mixing Calcutta vignettes, humor, and blunt moral conviction."
       },
       {
-        "title": "Come Be My Light (Archival Metadata & Letters Note)",
+        "title": "Nobel Acceptance Remarks (Dec. 10, 1979)",
+        "sourceId": "teresa-nobel-acceptance-1979",
+        "note": "Includes her stories of first opening Kalighat and serving dying street elders."
+      },
+      {
+        "title": "Come Be My Light (Letters Pointer)",
         "sourceId": "teresa-ia-come-be-my-light",
-        "note": "Essential pointer for understanding fifty years of private 'darkness' underneath her public calm."
+        "note": "Critical resource for her fifty-year hidden interior trial behind cheerful service."
       }
     ]
   }

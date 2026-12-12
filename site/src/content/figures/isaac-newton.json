@@ -174,38 +174,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg"
   },
   "intimatePortrait": {
-    "heading": "Reluctant Author, Meticulous Clerk, and Midnight Scholar",
-    "intro": "Far from purely abstract mathematics, Newton spent thirty years running the Royal Mint catching counterfeiters like William Chaloner—bringing the same obsessive ink-stained ledger discipline to coins, prophecies, and Opticks alike.",
+    "heading": "Darkened Window Shutters, Prisms, and Tireless Ink Ledgers",
+    "intro": "Newton hated messy public fights and locked most of his personal life inside Cambridge drawers—yet reading his Opticks experiments and Oxford Mint/Theology manuscripts lets us watch him quietly boring holes in window shutters and balancing treasury receipts by candlelight.",
     "glimpses": [
       {
-        "title": "Obsessive Precision in His Own Royal Mint Ledgers",
-        "date": "c. 1711–1715",
-        "setting": "Master of the Royal Mint, Tower of London",
-        "excerpt": "Holograph table of receipts and expenditure for each year...",
-        "sourceId": "newton-project-mint-catalog",
-        "sourceLabel": "The Newton Project — Mint Papers Catalog",
-        "whyItRevealsThem": "Newton wasn't an absent-minded professor drifting in clouds: he turned his mind just as fiercely onto silver coinage standards and Treasury receipts."
+        "title": "Boring a One-Third-Inch Hole in His Cambridge Window Shutter",
+        "date": "1666 / Published 1704",
+        "setting": "Darkened room at Trinity College testing sunlight through glass prisms",
+        "excerpt": "In a very dark Chamber, at a round Hole, about one third Part of an Inch broad, made in the Shut of a Window, I placed a Glass Prism, whereby the Beam of the Sun's Light, which came in at that Hole, might be refracted upwards toward the opposite Wall of the Chamber, and there form a colour'd Image of the Sun. The Axis of the Prism (that is, the Line passing through the middle of the Prism from one end of it to the other end parallel to the edge of the Refracting Angle) was in this and the following Experiments perpendicular to the incident Rays. About this Axis I turned the Prism slowly, and saw the refracted Light on the Wall, or coloured Image of the Sun, first to descend, and then to ascend. Between the Descent and Ascent, when the Image seemed Stationary, I stopp'd the Prism, and fix'd it in that Posture, that it should be moved no more.",
+        "sourceId": "newton-opticks-1704",
+        "sourceLabel": "Opticks (Book I, Experiment 3)",
+        "whyItRevealsThem": "No high abstractions—you are standing right inside Newton's quiet darkened bedroom watching him rotate a prism slowly with both hands."
       },
       {
-        "title": "Patient Experimental Revision to His Very Last Years",
-        "date": "1721 / Published 1730",
-        "setting": "Correcting the Third Edition of Opticks by hand",
-        "excerpt": "...from the Third Edition, as it was corrected by the Author's own Hand, and left before his Death with the Bookseller.",
+        "title": "Correcting His Own Prose Until the Week Before Death",
+        "date": "1721–1730 Preface",
+        "setting": "Old Sir Isaac revising Opticks at Kensington",
+        "excerpt": "_This new Edition of Sir_ Isaac Newton's Opticks _is carefully printed from the Third Edition, as it was corrected by the Author's own Hand, and left before his Death with the Bookseller. Since Sir_ Isaac's Lectiones Opticæ, _which he publickly read in the University of_ Cambridge _in the Years 1669, 1670, and 1671, are lately printed, it has been thought proper to make at the bottom of the Pages several Citations from thence, where may be found the Demonstrations, which the Author omitted in these_ Opticks.\n\n* * * * *",
         "sourceId": "newton-opticks-1704",
         "sourceLabel": "Opticks (Preface / Frontmatter)",
-        "whyItRevealsThem": "Even into his eighties, Newton kept tinkering directly with wording, prisms, and speculative Queries right until death."
+        "whyItRevealsThem": "Shows his obsessive craftsman's reluctance to ever declare a text 'finished' while still alive."
+      },
+      {
+        "title": "Relentless Ledger Discipline as Warden of the Royal Mint",
+        "date": "c. 1711–1715",
+        "setting": "Tower of London Mint office auditing silver receipts",
+        "excerpt": "## Holograph table of receipts and expenditure for each year 1711-15, preceded by a copy of the last few words of MINT00140 (Mint 19/1/325)\n\nAuthor: Isaac Newton\n\nMetadata: Ca. February 1715 [= 1716] , c. 172 words.\n\nSource: MINT 19/1/331, National Archives, Kew, Richmond, Surrey, UK\n\nNewton Catalogue ID: MINT00136\n\n[ Diplomatic text ] [ Catalogue Entry ]\n\n## John Bates: Untitled, 8 November 1698",
+        "sourceId": "newton-project-mint-catalog",
+        "sourceLabel": "The Newton Project — Mint Papers",
+        "whyItRevealsThem": "Newton took government auditing and counterfeiter investigations with the exact same obsessive rigor he brought to planetary orbits."
+      },
+      {
+        "title": "Private Historical Notebooks Tracing the Fall of Rome (Latin THEM00001)",
+        "date": "c. 1670s–1680s",
+        "setting": "Secret Trinity College study reading Procopius & Cassiodorus beside Revelation",
+        "excerpt": "# *Tuba Quarta* (\"The Fourth Trumpet\") — English Companion\n\nIn this private theological manuscript (Keynes Ms. 1, King's College, Cambridge), Isaac Newton applies the same historical and chronological rigor he brought to physics to interpreting the fourth trumpet of Revelation (Revelation 8:12) through late-antique Mediterranean history.\n\n## Opening Chronological Argument (Translated from Latin)\n\n> \"In the years 533 and 534 war was waged in Africa, by which the Kingdom of the Vandals was brought to an end by the hand of Belisarius. In the following year began that most celebrated Ostrogothic War in Italy, in which the whole region was most wretchedly devastated for twenty continuous years and more. Until then, from the beginning of the Trumpets, no prolonged war had been waged on the northern quarter of Rome. And therefore, since almost this entire war was waged in Dalmatia, Liburnia, Venetia, Lombardy, Tuscany, and the remaining regions of the Gothic Empire which lay toward the northern parts of Rome, we rightly establish that the no",
+        "sourceId": "newton-project-them00001",
+        "sourceLabel": "Theological Manuscript THEM00001 (EN Translation)",
+        "whyItRevealsThem": "Shows Newton spending far more midnight oil comparing Procopius's Gothic Wars against biblical prophecy than modern textbooks ever admit."
       }
     ],
     "furtherReading": [
       {
-        "title": "Opticks (Complete English Edition with Queries)",
+        "title": "Opticks (1704 / Third Edition Queries)",
         "sourceId": "newton-opticks-1704",
-        "note": "Much more accessible than Principia—read the closing Queries to watch Newton muse aloud on light, matter, and God."
+        "note": "Clear, concrete, and endlessly curious—especially Book I's room experiments and Book III's closing Queries."
       },
       {
         "title": "Theological Manuscript THEM00001 (Latin + EN Companion)",
         "sourceId": "newton-project-them00001",
-        "note": "A rare window into the private historical-prophetic notebooks Newton locked inside a trunk."
+        "note": "Peek inside the private prophetic notebooks Newton concealed during his lifetime."
+      },
+      {
+        "title": "Newton Project Alchemical & Mint Catalogs",
+        "sourceId": "newton-project-mint-catalog",
+        "note": "Follow his surprising second career prosecuting coin-clippers inside the Tower of London."
       }
     ]
   }

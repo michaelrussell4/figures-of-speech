@@ -1,0 +1,46 @@
+{
+  "figure": "booker-t-washington",
+  "updated_at": "2026-12-12T21:28:46.920540+00:00",
+  "results": [
+    {
+      "id": "washington-up-from-slavery-1901",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "washington-up-from-slavery-1901.txt",
+      "bytes": 449257
+    },
+    {
+      "id": "washington-negro-problem-1903",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "washington-negro-problem-1903.txt",
+      "bytes": 237494
+    },
+    {
+      "id": "washington-story-of-my-life-1900",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "washington-story-of-my-life-1900.txt",
+      "bytes": 561019
+    },
+    {
+      "id": "washington-working-with-hands-1904",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "washington-working-with-hands-1904.txt",
+      "bytes": 355782
+    },
+    {
+      "id": "washington-my-larger-education-1911",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "washington-my-larger-education-1911.txt",
+      "bytes": 418604
+    }
+  ]
+}

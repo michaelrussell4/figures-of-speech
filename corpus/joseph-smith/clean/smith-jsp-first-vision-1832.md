@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/history-circa-summer-1832/1
 citation: Smith, Joseph. 'History, circa Summer 1832.' The Joseph Smith Papers.
 notes: Earliest surviving narrative in Joseph Smith's own handwriting recounting his youthful spiritual distress, prayer for forgiveness, and vision of the Lord.
-fetched_at: '2026-12-12T15:52:48.239539+00:00'
+fetched_at: '2026-12-12T21:28:57.523614+00:00'
 sha256: 8b0bf74aedf4b54a80d625b5cd8a7cc654e74fe6eff60fb1884df65f3b16e6e0
 word_count: 3694
 ---

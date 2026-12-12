@@ -8,7 +8,11 @@
   "eraBand": "Renaissance & Early Modern",
   "era": "English Restoration / Stuart Naval Administration",
   "region": "London & Huntingdonshire, England",
-  "roles": ["Chief Secretary to the Admiralty", "President of the Royal Society", "Diarist"],
+  "roles": [
+    "Chief Secretary to the Admiralty",
+    "President of the Royal Society",
+    "Diarist"
+  ],
   "editorialStance": "Honest Scrutiny: Unvarnished Everyday Life",
   "summary": "Remembered vaguely as a gossipy Restoration rake ending sentences with 'and so to bed,' Samuel Pepys was actually a brilliant, self-made civil servant whose shorthand cipher diary recorded the Great Plague, the Fire of London, Newton's Royal Society presidency, and breathtakingly honest personal flaws.",
   "leadThesis": "If Samuel Pepys's six locked shorthand volumes in Magdalene College, Cambridge, had never been deciphered in the 1820s, history would remember him solely as the hardworking tailor's son who modernized Royal Navy administration and stood alongside Isaac Newton as President of the Royal Society. Because his cipher Diary survived completely uncut from 1660 to 1669, we get history's most astonishing double exposure: the heroic public official riding to warn Charles II as the Great Fire consumed London—side by side with the petty, music-obsessed, unfaithful, anxious husband burying his pricey Parmesan cheese in the garden.",
@@ -161,38 +165,61 @@
     }
   ],
   "intimatePortrait": {
-    "heading": "Unfiltered Life Inside Seventeenth-Century London",
-    "intro": "No other figure in our entire 24-person archive wrote so candidly without any intention of public readers ever seeing a word—preserving marriage fights, absurd luxuries, eye pain, and tender moments alike.",
+    "heading": "Unfiltered London Life, Fire-Trench Cheese & Eye Pain",
+    "intro": "Because Samuel Pepys wrote his nine-year shorthand cipher exclusively for his own eyes, we catch history's rarest intimate self-portrait—laughing at his own vanity over new wigs, weeping when London burned, arguing with Elizabeth, and painfully locking his notebook when eyesight faltered.",
     "glimpses": [
       {
-        "title": "Saving His Wine and Parmesan Cheese From the Great Fire",
+        "title": "Digging a Hole in the Garden for His Wine and Parmesan Cheese",
         "date": "September 4, 1666",
-        "setting": "His smoke-filled backyard garden off Seething Lane",
-        "excerpt": "did dig another, and put our wine in it; and I my Parmazan cheese, as well as my wine and some other things... This afternoon, sitting melancholy with Sir W. Pen in our garden...",
+        "setting": "As the Great Fire of London roared down Seething Lane",
+        "excerpt": "4th. Up by break of day to get away the remainder of my things; which I did by a lighter at the Iron gate and my hands so few, that it was the afternoon before we could get them all away. Sir W. Pen and I to Tower-streete, and there met the fire burning three or four doors beyond Mr. Howell’s, whose goods, poor man, his trayes, and dishes, shovells, &c., were flung all along Tower-street in the kennels, and people working therewith from one end to the other; the fire coming on in that narrow streete, on both sides, with infinite fury. Sir W. Batten not knowing how to remove his wine, did dig a pit in the garden, and laid it in there; and I took the opportunity of laying all the papers of my office that I could not otherwise dispose of. And in the evening Sir W. Pen and I did dig another, and put our wine in it; and I my Parmazan cheese, as well as my wine and some other things. The Duke of Yorke was at the office this day, at Sir W. Pen’s; but I happened not to be within. This afternoon, sitting melancholy with Sir W.",
         "sourceId": "pepys-diary-complete",
-        "sourceLabel": "The Diary of Samuel Pepys (Sept 4, 1666)",
-        "whyItRevealsThem": "Between advising King Charles II and pulling down burning buildings, Pepys's eye zooms right into his stomach and garden trench."
+        "sourceLabel": "The Diary of Samuel Pepys (Sept. 4, 1666)",
+        "whyItRevealsThem": "Saving official Navy papers in the morning, burying luxury cheese with Sir William Pen in the afternoon—pure, comical human realism."
       },
       {
-        "title": "Guilt, Domestic Tenderness, and Polyglot Whispering",
-        "date": "1667–1669",
-        "setting": "Working in his home office with his wife ill upstairs",
-        "excerpt": "Up, and my wife, poor wretch, still in pain, and then to dress myself and down to my chamber to settle some papers, and thither come to me Willet with an errand from her mistress...",
+        "title": "Domestic Tenderness Mixed With Guilty Shorthand Confessions",
+        "date": "October 1667",
+        "setting": "Home office while wife Elizabeth lay upstairs in pain",
+        "excerpt": "22nd (Lord’s day). Up, and my wife, poor wretch, still in pain, and then to dress myself and down to my chamber to settle some papers, and thither come to me Willet with an errand from her mistress, and this time I first did give her a little kiss, she being a very pretty humoured girle, and so one that I do love mightily. Thence to my office, and there did a little business, and so to church, where a dull sermon, and then home, and Cozen Kate Joyce come and dined with me and Mr. Holliard; but by chance I offering occasion to him to discourse of the Church of Rome, Lord! how he run on to discourse with the greatest vehemence and importunity in the world, as the only thing in the world that he is full of, and it was good sport to me to see him so earnest on so little occasion. She come to see us and to tell me that her husband is going to build his house again, and would borrow of me L300, which I shall upon good security be willing to do, and so told her, being willing to have some money out of my hands upon good security.",
         "sourceId": "pepys-diary-complete",
         "sourceLabel": "The Diary of Samuel Pepys",
-        "whyItRevealsThem": "'My wife, poor wretch' (used affectionately) sitting two lines before a flirtation captures Pepys's divided heart better than any biographer could."
+        "whyItRevealsThem": "Two lines apart he shows real protective pity for Elizabeth and secret French-Spanish code hiding his own wandering eye."
+      },
+      {
+        "title": "New Frost, Broken Nights & 'So to Bed' in January 1660",
+        "date": "January 2–3, 1660",
+        "setting": "Early struggling winter before Restoration wealth arrived",
+        "excerpt": "and there sat with Mr. Ashwell talking and singing till nine o’clock, and so home, there, having not eaten anything but bread and cheese, my wife cut me a slice of brawn which. I received from my Lady;--[Jemima, wife of Sir Edward Montagu, daughter of John Crew of Stene, afterwards Lord Crew.]--which proves as good as ever I had any. So to bed, and my wife had a very bad night of it through wind and cold.\n\n3rd. I went out in the morning, it being a great frost, and walked to Mrs. Turner’s",
+        "sourceId": "pepys-diary-complete",
+        "sourceLabel": "The Diary of Samuel Pepys (1660)",
+        "whyItRevealsThem": "Captures how humble, broke, and cold-drafty Samuel and Elizabeth's early marriage started before Admiralty wealth transformed their house."
+      },
+      {
+        "title": "Closing His Diary Forever Out of Dread of Going Blind",
+        "date": "May 31, 1669",
+        "setting": "Final aching evening putting down his cipher pen at thirty-six",
+        "excerpt": "And thus ends all that I doubt I shall ever be able to do with my own eyes in the keeping of my journal, I being not able to do it any longer, having done now so long as to undo my eyes almost every time that I take a pen in my hand; and, therefore, whatever comes of it, I must forbear: and, therefore, resolve, from this time forward, to have it kept by my people in long-hand, and must therefore be contented to set down no more than is fit for them and all the world to know; or, if there be any thing, which cannot be much, now my amours to Deb. are past, and my eyes hindering me in almost all other pleasures, I must endeavour to keep a margin in my book open, to add, here and there, a note in short-hand with my own hand.\n\nAnd so I betake myself to that course, which is almost as much as to see myself go into my grave: for which, and all the discomforts that will accompany my being blind, the good God prepare me!",
+        "sourceId": "pepys-diary-1669-closing",
+        "sourceLabel": "Diary of Samuel Pepys — Complete 1669 (May 31, 1669)",
+        "whyItRevealsThem": "Stopping his daily confidant felt 'almost as much as to see myself go into my grave'—proof of how deeply writing had become his private mirror."
       }
     ],
     "furtherReading": [
       {
         "title": "Diary of Samuel Pepys — Complete 1660",
         "sourceId": "pepys-diary-1660-opening",
-        "note": "Start here for a manageable year-long slice—watching the King return to England alongside Pepys buying his first new coat."
+        "note": "Watch Charles II sail back to England through a twenty-seven-year-old clerk's dazzled eyes."
       },
       {
         "title": "Diary of Samuel Pepys — Complete 1669",
         "sourceId": "pepys-diary-1669-closing",
-        "note": "His dramatic final five months leading up to the heartbreaking May 31 farewell."
+        "note": "Final months of failing eyes, domestic reconciliation, and the poignant May 31 farewell."
+      },
+      {
+        "title": "The Diary of Samuel Pepys (Full 1660–1669 Edition)",
+        "sourceId": "pepys-diary-complete",
+        "note": "Search 'fire', 'plague', 'Newton', or 'Elizabeth' inside our complete index."
       }
     ]
   },

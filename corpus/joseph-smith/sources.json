@@ -134,6 +134,36 @@
       "fetch_url": "https://www.gutenberg.org/cache/epub/17/pg17.txt",
       "citation": "The Book of Mormon: An Account Written by the Hand of Mormon upon Plates Taken from the Plates of Nephi. 1830. Project Gutenberg #17.",
       "notes": "Published in March 1830 in Palmyra, New York; includes the signed formal testimonies of the Three Witnesses (Cowdery, Whitmer, Harris) and Eight Witnesses."
+    },
+    {
+      "id": "smith-jsp-letter-emma-1832",
+      "title": "Letter to Emma Smith (Greenville, Indiana, June 6, 1832)",
+      "author": "Joseph Smith",
+      "date": "1832-06-06",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-6-june-1832/1",
+      "fetch_strategy": "jsp_multipage",
+      "fetch_url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-6-june-1832",
+      "max_pages": 4,
+      "citation": "Smith, Joseph. 'Letter to Emma Smith, 6 June 1832.' The Joseph Smith Papers.",
+      "notes": "Tender early holograph letter written while stranded with a poisoned companion in Indiana, mourning the loss of their infant son and walking alone into the woods weeping."
+    },
+    {
+      "id": "smith-jsp-letter-emma-1838",
+      "title": "Letter to Emma Smith (Richmond Jail, November 12, 1838)",
+      "author": "Joseph Smith",
+      "date": "1838-11-12",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-12-november-1838/1",
+      "fetch_strategy": "jsp_multipage",
+      "fetch_url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-12-november-1838",
+      "max_pages": 4,
+      "citation": "Smith, Joseph. 'Letter to Emma Smith, 12 November 1838.' The Joseph Smith Papers.",
+      "notes": "Chained inside Richmond, Missouri jail during treason court-martial, Joseph writes gently to Emma asking for kisses for their four young children and promising mutual faithfulness unto death."
     }
   ]
 }

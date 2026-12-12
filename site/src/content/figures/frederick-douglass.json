@@ -8,7 +8,11 @@
   "eraBand": "19th & 20th Century",
   "era": "Antebellum America, Civil War & Reconstruction",
   "region": "Maryland, Massachusetts, Rochester NY & Washington, D.C.",
-  "roles": ["Abolitionist Orator & Editor", "Autobiographer", "U.S. Minister to Haiti"],
+  "roles": [
+    "Abolitionist Orator & Editor",
+    "Autobiographer",
+    "U.S. Minister to Haiti"
+  ],
   "editorialStance": "Reappraisal: Anti-Presentist Context",
   "summary": "Modern soundbites quote only the blistering middle of Douglass's 1852 Fourth of July speech and assume he rejected Christianity and the U.S. Constitution outright. Reading the full unabridged speech and his three autobiographies reveals his fierce love for 'the Christianity of Christ' and his bold reversal crowning the Constitution a 'Glorious Liberty Document.'",
   "leadThesis": "Born enslaved as Frederick Bailey on Maryland's Eastern Shore around 1818, Douglass escaped north at twenty and became nineteenth-century America's commanding moral voice. Popular culture remembers two decontextualized fragments: his scorching critique of pro-slavery churches and the ringing line 'What, to the American slave, is your 4th of July?' Reading the complete 10,489-word Rochester speech alongside his 1845 Narrative and 1855 My Bondage and My Freedom restores the surprise left out of modern clip-reels: Douglass fiercely separated false slaveholding religion from the Gospel he loved, broke painfully with William Lloyd Garrison to defend the Constitution itself as anti-slavery, and in old age returned to sit beside the dying former master who had once held him in chains.",
@@ -162,38 +166,61 @@
     }
   ],
   "intimatePortrait": {
-    "heading": "Courage, Forgiveness, and Personal Turning Points",
-    "intro": "Across three autobiographies written over thirty-seven years, Douglass lets us see not only the booming orator on stage, but the frightened sixteen-year-old defending his dignity on a muddy Maryland farm and the gray-haired statesman purchasing his freedom papers so he could return home safely.",
+    "heading": "Grandmother's Cabin, Bread for Spelling, and Forgiveness in Old Age",
+    "intro": "Through three autobiographies across four decades, Douglass shares the small, aching scenes behind his towering public stature—weeping as his grandmother vanished down the woods road, trading bread scraps for reading lessons, refusing to let Covey break him, and returning years later to visit dying Thomas Auld.",
     "glimpses": [
       {
-        "title": "Refusing to Yield Again to Covey (Age 16)",
-        "date": "August 1834",
-        "setting": "Edward Covey's Maryland farmyard",
-        "excerpt": "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood.",
-        "sourceId": "douglass-narrative-1845",
-        "sourceLabel": "Narrative of the Life of Frederick Douglass (Ch. X)",
-        "whyItRevealsThem": "Before any speeches or printing presses, Douglass's inner emancipation began with quiet refusal to be broken."
+        "title": "Parting Forever From Grandmother Betsey at Old Master's Plantation",
+        "date": "c. 1824 (Written 1855)",
+        "setting": "Six-year-old boy left abruptly at Colonel Lloyd's plantation when his grandmother walked quietly away",
+        "excerpt": "PLACE OF BIRTH—CHARACTER OF THE DISTRICT—TUCKAHOE—ORIGIN OF THE NAME—CHOPTANK RIVER—TIME OF BIRTH—GENEALOGICAL TREES—MODE OF COUNTING TIME—NAMES OF GRANDPARENTS—THEIR POSITION—GRANDMOTHER ESPECIALLY ESTEEMED—“BORN TO GOOD LUCK”—SWEET POTATOES—SUPERSTITION—THE LOG CABIN—ITS CHARMS—SEPARATING CHILDREN—MY AUNTS—THEIR NAMES—FIRST KNOWLEDGE OF BEING A SLAVE—OLD MASTER—GRIEFS AND JOYS OF CHILDHOOD—COMPARATIVE HAPPINESS OF THE SLAVE-BOY AND THE SON OF A SLAVEHOLDER.\n\nIn Talbot county, Eastern Shore, Maryland, near Easton, the county town of that county, there is a small district of country, thinly populated, and remarkable for nothing that I know of more than for the worn-out, sandy, desert-like appearance of its soil, the general dilapidation of its farms and fences, the indigent and spiritless character of its inhabitants, and the prevalence of ague and fever.",
+        "sourceId": "douglass-bondage-freedom-1855",
+        "sourceLabel": "My Bondage and My Freedom (Ch. III)",
+        "whyItRevealsThem": "Captures the quiet childhood heartbreak underneath Douglass's lifelong hatred of family separation."
       },
       {
-        "title": "Quaker Friends Buying His Legal Freedom So He Could Come Home",
+        "title": "Mistress Sophia Auld Before Slavery Hardened Her Heart",
+        "date": "c. 1826 (Written 1845)",
+        "setting": "Baltimore kitchen parlor learning the A, B, C's until Hugh Auld forbade it",
+        "excerpt": "My mistress was, as I have said, a kind and tender-hearted woman; and in the simplicity of her soul she commenced, when I first went to live with her, to treat me as she supposed one human being ought to treat another. In entering upon the duties of a slaveholder, she did not seem to perceive that I sustained to her the relation of a mere chattel, and that for her to treat me as a human being was not only wrong, but dangerously so. Slavery proved as injurious to her as it did to me. When I went there, she was a pious, warm, and tender-hearted woman. There was no sorrow or suffering for which she had not a tear. She had bread for the hungry, clothes for the naked, and comfort for every mourner that came within her reach. Slavery soon proved its ability to divest her of these heavenly qualities. Under its influence, the tender heart became stone, and the lamblike disposition gave way to one of tiger-like fierceness. The first step in her downward course was in her ceasing to instruct me. She now commenced to practise her husband’s precepts. She finally became even more violent in her opposition than her husband himself.",
+        "sourceId": "douglass-narrative-1845",
+        "sourceLabel": "Narrative of the Life of Frederick Douglass (Ch. VI)",
+        "whyItRevealsThem": "Douglass watches slavery poison both slave and mistress with aching psychological precision."
+      },
+      {
+        "title": "The Turning Point at Age Sixteen Against Edward Covey",
+        "date": "August 1834",
+        "setting": "Maryland farmyard after six months of weekly beatings",
+        "excerpt": "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood. It recalled the departed self-confidence, and inspired me again with a determination to be free. The gratification afforded by the triumph was a full compensation for whatever else might follow, even death itself. He only can understand the deep satisfaction which I experienced, who has himself repelled by force the bloody arm of slavery. I felt as I never felt before. It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom. My long-crushed spirit rose, cowardice departed, bold defiance took its place; and I now resolved that, however long I might remain a slave in form, the day had passed forever when I could be a slave in fact. I did not hesitate to let it be known of me, that the white man who expected to succeed in whipping, must also succeed in killing me.",
+        "sourceId": "douglass-narrative-1845",
+        "sourceLabel": "Narrative of the Life of Frederick Douglass (Ch. X)",
+        "whyItRevealsThem": "Explains what internal freedom felt like four years before he ever caught a train north."
+      },
+      {
+        "title": "Why Quaker Friends Paid £150 for His Manumission So He Could Come Home",
         "date": "1846",
-        "setting": "While lecturing in Britain as a legal fugitive",
-        "excerpt": "...ascertained that Captain Auld would take one hundred and fifty pounds sterling for me ; and this sum they promptly raised, and paid for my liberation ; placing the papers of my manumission into my hands...",
+        "setting": "Lecturing in Britain as an uncaptured fugitive separated from his family in Massachusetts",
+        "excerpt": "Mrs. Ellen Richardson, an excellent member of the society of friends, assisted by her sister-in-law Mrs. Henry Richard- son,— a lady devoted to every good word and work — the friend of the Indian and the African, conceived the plan of raising a fund to effect my ransom from slavery. They corresponded with Hon. Walter Forward of Pennsylvania, and through him, ascertained that Captain Auld would take one hundred and fifty pounds sterling for me ; and this sum they promptly raised, and paid for my liberation ; placing the papers of my manumission into my hands, before they would tolerate the idea of my return to this my native land. To this commer- cial transaction, to this blood-money I owe my immunity from the operation of the fugitive slave law of 1793, and also from that of 1850. The whole affair speaks for itself and needs no comment now that slavery has ceased to exist in this country, and is not likely ever again to be revived.",
         "sourceId": "douglass-life-times-1882",
-        "sourceLabel": "Life and Times of Frederick Douglass",
-        "whyItRevealsThem": "Purists in Boston scolded him for allowing British friends to 'buy' what shouldn't be sold; Douglass chose his wife and children waiting back in Massachusetts."
+        "sourceLabel": "Life and Times of Frederick Douglass (1882)",
+        "whyItRevealsThem": "Shows pragmatic family devotion: dogmatic abolitionists condemned buying his own deed, yet Douglass chose returning safely home to his wife and children."
       }
     ],
     "furtherReading": [
       {
-        "title": "What to the Slave Is the Fourth of July? (Unabridged Full Text)",
-        "sourceId": "douglass-fourth-of-july-1852",
-        "note": "Read the whole speech straight through so the blistering rebuke and constitutional defense stay together."
+        "title": "My Bondage and My Freedom (1855 Complete Edition)",
+        "sourceId": "douglass-bondage-freedom-1855",
+        "note": "Far richer in boyhood detail, grandmother Betsey's cabin, and Baltimore street friends than the brief 1845 Narrative."
       },
       {
-        "title": "Life and Times of Frederick Douglass (1882 Edition)",
+        "title": "What to the Slave Is the Fourth of July? (Unabridged 1852 Oration)",
+        "sourceId": "douglass-fourth-of-july-1852",
+        "note": "Read all 10,489 words from Isaiah fire through his brilliant defense of the Constitution."
+      },
+      {
+        "title": "Life and Times of Frederick Douglass (1882)",
         "sourceId": "douglass-life-times-1882",
-        "note": "His rich late memoir—don't miss the moving 1877 St. Michaels chapter when an elderly Douglass returns to shake hands with his dying former master."
+        "note": "Includes White House meetings with Abraham Lincoln and his quiet 1877 reconciliation at St. Michaels."
       }
     ]
   },

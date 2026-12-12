@@ -166,38 +166,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
   },
   "intimatePortrait": {
-    "heading": "Humor, Friendship, and Quiet Domestic Tenderness",
-    "intro": "Behind the formidable street interrogator of Athens sits an affectionate friend who teased young companions in gymnasia, calmed weeping students on death row, and remembered tiny household obligations seconds before the hemlock took effect.",
+    "heading": "Friendship, Practical Advice, and Serenity in Prison",
+    "intro": "Far from an aloof debater hunting contradictions for sport, Plato and Xenophon let us spend time inside Socrates's warm friendships—calming weeping youths in a prison cell, talking a grumpy son into appreciating his mother, and settling small obligations cheerfully before drinking hemlock.",
     "glimpses": [
       {
-        "title": "His Final Debt Before Closing His Eyes",
+        "title": "Crito's Pre-Dawn Prison Plot to Save His Old Friend",
         "date": "399 BCE",
-        "setting": "Athenian prison cell moments after drinking hemlock",
-        "excerpt": "he said--they were his last words--he said: Crito, I owe a cock to Asclepius; will you remember to pay the debt?",
-        "sourceId": "socrates-plato-phaedo",
-        "sourceLabel": "Plato, Phaedo",
-        "whyItRevealsThem": "Even at the edge of death—perhaps thanking the god of healing for curing him of life—Socrates cares about settling a small personal debt accurately."
-      },
-      {
-        "title": "Refusing Crito's Pre-Dawn Escape Plot",
-        "date": "399 BCE",
-        "setting": "Visited before daybreak by his oldest friend",
-        "excerpt": "Think not of life and children first, and of justice afterwards, but of justice first...",
+        "setting": "Sitting quietly beside a sleeping Socrates before daybreak in Athens prison",
+        "excerpt": "'Listen, then, Socrates, to us who have brought you up. Think not of life and children first, and of justice afterwards, but of justice first, that you may be justified before the princes of the world below. For neither will you nor any that belong to you be happier or holier or juster in this life, or happier in another, if you do as Crito bids. Now you depart in innocence, a sufferer and not a doer of evil; a victim, not of the laws, but of men. But if you go forth, returning evil for evil, and injury for injury, breaking the covenants and agreements which you have made with us, and wronging those whom you ought least of all to wrong, that is to say, yourself, your friends, your country, and us, we shall be angry with you while you live, and our brethren, the laws in the world below, will receive you as an enemy; for they will know that you have done your best to destroy us. Listen, then, to us and not to Crito.'",
         "sourceId": "socrates-plato-crito",
         "sourceLabel": "Plato, Crito",
-        "whyItRevealsThem": "Shows how tenderly his wealthy friend Crito tried to rescue him—and the warm, stubborn integrity with which Socrates declined."
+        "whyItRevealsThem": "Crito has already bribed the guard and lined up friends in Thessaly; Socrates answers his anxious oldest companion with calm affection and stubborn integrity."
+      },
+      {
+        "title": "Asking Apollodorus and Crito Not to Break Down in Tears",
+        "date": "399 BCE",
+        "setting": "Closing hour inside his cell before sunset as the jailer brings the cup",
+        "excerpt": "Now the hour of sunset was near, for a good deal of time had passed while he was within. When he came out, he sat down with us again after his bath, but not much was said. Soon the jailer, who was the servant of the Eleven, entered and stood by him, saying:--To you, Socrates, whom I know to be the noblest and gentlest and best of all who ever came to this place, I will not impute the angry feelings of other men, who rage and swear at me, when, in obedience to the authorities, I bid them drink the poison--indeed, I am sure that you will not be angry with me; for others, as you are aware, and not I, are to blame. And so fare you well, and try to bear lightly what must needs be--you know my errand. Then bursting into tears he turned away and went out.",
+        "sourceId": "socrates-plato-phaedo",
+        "sourceLabel": "Plato, Phaedo",
+        "whyItRevealsThem": "When tough grown men—including the prison attendant himself—burst into tears, Socrates gently teases them that he sent the women home specifically to avoid noisy lamentation."
+      },
+      {
+        "title": "Counseling His Eldest Son Lamprocles Over Maternal Nagging",
+        "date": "c. 405 BCE",
+        "setting": "Down-to-earth father-son conversation preserved by Xenophon",
+        "excerpt": "At another time, he had noticed the angry temper shown by Lamprocles, the elder of his sons, towards their mother, and thus addressed himself to the lad.\n\nSoc. Pray, my son, did you ever hear of certain people being called ungrateful?\n\nThat I have (replied the young man).\n\nSoc. And have you understood what it is they do to get that bad name?\n\nLamp. Yes, I have: when any one has been kindly treated, and has it in his power to requite the kindness but neglects to do so, men call him ungrateful.\n\nSoc. And you admit that people reckon the ungrateful among wrongdoers?",
+        "sourceId": "socrates-xenophon-memorabilia",
+        "sourceLabel": "Xenophon, Memorabilia (Book II, Ch. 2)",
+        "whyItRevealsThem": "Here is Socrates at the kitchen table—reminding an exasperated teenager how many sleepless nights his sharp-tongued mother Xanthippe endured caring for him as an infant."
+      },
+      {
+        "title": "Settling One Last Household Debt Before Closing His Eyes",
+        "date": "399 BCE",
+        "setting": "Final moments after walking until his legs grew heavy in the cell",
+        "excerpt": "Crito made a sign to the servant, who was standing by; and he went out, and having been absent for some time, returned with the jailer carrying the cup of poison. Socrates said: You, my good friend, who are experienced in these matters, shall give me directions how I am to proceed. The man answered: You have only to walk about until your legs are heavy, and then to lie down, and the poison will act. At the same time he handed the cup to Socrates, who in the easiest and gentlest manner, without the least fear or change of colour or feature, looking at the man with all his eyes, Echecrates, as his manner was, took the cup and said: What do you say about making a libation out of this cup to any god? May I, or not? The man answered: We only prepare, Socrates, just so much as we deem enough.",
+        "sourceId": "socrates-plato-phaedo",
+        "sourceLabel": "Plato, Phaedo",
+        "whyItRevealsThem": "Even at the threshold of death, he remembers a small thanksgiving debt owed to Asclepius—and asks Crito to see it paid accurately."
       }
     ],
     "furtherReading": [
       {
-        "title": "Plato, Phaedo (Complete Prison Dialogue)",
+        "title": "Plato, Phaedo (Complete Last-Afternoon Narrative)",
         "sourceId": "socrates-plato-phaedo",
-        "note": "Unforgettable portrait of Socrates playfully stroking Phaedo's hair while discussing the immortality of the soul on his final afternoon."
+        "note": "Unmatched intimate portrait of Socrates among friends during his final hours."
       },
       {
-        "title": "Xenophon, Memorabilia",
+        "title": "Xenophon, Memorabilia (Book II)",
         "sourceId": "socrates-xenophon-memorabilia",
-        "note": "Earth-bound anecdotes of Socrates counseling anxious friends on farming, estranged brothers, and practical hospitality."
+        "note": "Full of everyday conversations on family, stubborn brothers, money troubles, and friendship."
+      },
+      {
+        "title": "Plato, Crito (Prison Dawn Dialogue)",
+        "sourceId": "socrates-plato-crito",
+        "note": "Short, luminous portrait of an old friend trying to rescue Socrates before execution."
       }
     ]
   }

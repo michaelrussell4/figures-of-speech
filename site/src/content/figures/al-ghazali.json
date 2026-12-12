@@ -8,7 +8,10 @@
   "eraBand": "Medieval",
   "era": "Seljuk Golden Age / Abbasid Baghdad & Khorasan",
   "region": "Baghdad, Damascus, Jerusalem & Tus (Persia)",
-  "roles": ["Nizamiyya Jurist & Rector", "Sufi Mystic & Philosopher"],
+  "roles": [
+    "Nizamiyya Jurist & Rector",
+    "Sufi Mystic & Philosopher"
+  ],
   "editorialStance": "Reappraisal: Anti-Presentist Context",
   "summary": "Frequently blamed in pop histories for 'killing Islamic science,' Al-Ghazali actually defended mathematics and astronomy against sloppy dogmatism while documenting a astonishing nervous breakdown in Baghdad that drove him away from fame into ten years of quiet spiritual search.",
   "leadThesis": "At thirty-three, Abu Hamid al-Ghazali held the most prestigious academic chair in the Islamic world at Baghdad's Nizamiyya college, lecturing to hundreds of students and advising the Seljuk court. Then in 1095, as he confessed honestly in Al-Munqidh min al-Dalal ('The Confessions of Al Ghazzali'), conscience hit like a paralysis: he saw his own famous piety was actually fueled by vanity and applause. Struck physically mute in front of his pupils, he walked away from Baghdad in secret for a decade of wandering across Damascus, Jerusalem, and Mecca before synthesizing mysticism, law, and reason.",
@@ -162,38 +165,61 @@
     }
   ],
   "intimatePortrait": {
-    "heading": "The Burned-Out Star Who Packed His Bags in Secret",
-    "intro": "Al-Ghazali's autobiographical Confessions reads astonishingly like a modern memoir of impostor syndrome, midlife reckoning, and giving up celebrity to recover an authentic life.",
+    "heading": "Impostor Syndrome, Muteness, and Sweeping Floors in Damascus",
+    "intro": "Al-Ghazali wrote medieval Islam's most disarmingly intimate spiritual memoir—confessing how thirst for truth seized him in youth, how Baghdad fame exposed his inner vanity until his tongue literally refused to lecture, and how poetry and music healed weary hearts.",
     "glimpses": [
       {
-        "title": "Pretending to Pack for Mecca Just to Escape Baghdad",
-        "date": "1095 CE",
-        "setting": "Secretly winding up his Baghdad household before fleeing fame",
-        "excerpt": "The silence to which I was condemned cast me into a violent despair ; my stomach became weak ; I lost all appetite ; I could neither swallow a morsel of bread nor drink a drop of water.",
+        "title": "A Boy's Restless Thirst to Question Everything Inherited",
+        "date": "c. 1070s CE (Written c. 1107)",
+        "setting": "Opening reflection in Al-Munqidh min al-Dalal ('Deliverance from Error')",
+        "excerpt": "HIS THIRST FOR KNOWLEDGE 13\n\nhave ventured into this vast ocean ; I have fearlessly sounded its depths, and, hke a resolute diver, I have penetrated its darkness and dared its dangers and abysses. I have interrogated the beliefs of each sect and scrutinised the mysteries of each doctrine, in order to disentangle truth from error and orthodoxy from heresy. I have never met one who maintained the hidden meaning of the Koran without investigating the nature of his belief, nor a partisan of its exterior sense without inquiring into the results of his doctrine. There is no philosopher whose system I have not fathomed, nor theologian the in- tricacies of whose doctrine I have not followed out.",
         "sourceId": "ghazali-confessions-1909",
-        "sourceLabel": "The Confessions of Al Ghazzali",
-        "whyItRevealsThem": "Admitting his body literally rebelled against his dishonest ambition reveals how deeply hypocrisy agonized him."
+        "sourceLabel": "The Confessions of Al Ghazzali (Ch. I)",
+        "whyItRevealsThem": "Even as a teenager, blind conformity never sat right—he had to dissect every school's claim firsthand."
       },
       {
-        "title": "Defending Music & Harmony Against Joyless Legalists",
+        "title": "Losing His Voice & Appetite From Moral Burnout in Baghdad",
+        "date": "July–November 1095 CE",
+        "setting": "Rector's podium at Nizamiyya College before walking away secretly",
+        "excerpt": "Thus I remained, torn asunder by the opposite forces of earthly passions and religious aspirations, for about six months from the month Rajab of the year a.d. 1096. At the close of them my will yielded and I gave myself up to destiny. God caused an impediment to chain my tongue and prevented me from lecturing. Vainly I desired, in the interest of my pupils, to go on with my teaching, but my mouth became dumb. The silence to which I was condemned cast me into a violent despair ; my stomach became weak ; I lost all appetite ; I could neither swallow a morsel of bread nor drink a drop of water.\n\nThe enfeeblement of my physical powers was such that the doctors, despairing of saving me, said, “ The mischief is in the heart, and has communicated itself to the whole organism ; there",
+        "sourceId": "ghazali-confessions-1909",
+        "sourceLabel": "The Confessions of Al Ghazzali",
+        "whyItRevealsThem": "Shockingly candid admission that psychosomatic collapse stopped him from continuing an insincere academic performance."
+      },
+      {
+        "title": "Two Years Hiding Anonymously in Damascus",
+        "date": "1095–1097 CE",
+        "setting": "Escaping Baghdad acclaim into quiet mosque solitude",
+        "excerpt": "At last I left Bagdad, giving up all my fortune. Only, as lands and property in Irak can afford an endowment for pious purposes, I obtained a legal authorisation to preserve as much as was necessary for my support and that of my children; for there is surely nothing more lawful in the world than that a learned man should provide suj 08 .cient to support his family. I then betook myself to Syria, where I remained for two years, which I devoted to retirement, meditation, and devout exercises. I only thought of self-improvement and discipline and of purification of the heart by prayer in going through the forms of devotion which the Sufis had taught me, I used to live a solitaryflife in the Mosque of Damascus, and was in the habit of spending my days on the minaret after closing the door behind me.",
+        "sourceId": "ghazali-confessions-1909",
+        "sourceLabel": "The Confessions of Al Ghazzali",
+        "whyItRevealsThem": "Trading grand silk robes and court patronage for solitary prayer high inside a Damascus minaret tower."
+      },
+      {
+        "title": "Why Music, Beauty & Love Belong to Religious Life",
         "date": "c. 1105 CE",
-        "setting": "Chapter V of The Alchemy of Happiness",
-        "excerpt": "...the eye finds delight in beautiful objects, and the ear in hearing harmonious sounds. The highest function of the soul of man is the perception of truth...",
+        "setting": "Teaching seekers through Kimiya-yi Sa'adat ('The Alchemy of Happiness')",
+        "excerpt": "Any one who will look into the matter will see that happiness is necessarily linked with the knowledge of God. Each faculty of ours delights in that for which it was created : lust delights in accomplishing desire, anger in taking vengeance, the eye in seeing beautiful objects, and the ear in hearing harmonious sounds. The highest function of the soul of man is the perception of truth ; in this accordingly it finds its special delight. Even in trifling matters, such as learning chess, this holds good, and the higher the subject- matter of the knowledge obtained the greater the delight. A man would be pleased at being ad- mitted into the confidence of a prime minister, but how much more if the king makes an intimate of him and discloses state secrets to him !\n\nAn astronomer who, by his knowledge, can map the stars and describe their courses, derives more pleasure from his knowledge than the chess- player from his. Seeing, then, that nothing is higher than God, how great must be the delight",
         "sourceId": "ghazali-alchemy-happiness-1910",
         "sourceLabel": "The Alchemy of Happiness (Ch. V)",
-        "whyItRevealsThem": "Contrary to austere clichés, Al-Ghazali argued beauty, poetry, and song can unlock awe and spiritual longing in human hearts."
+        "whyItRevealsThem": "Refutes rigid stereotypes: Al-Ghazali understood intimately how human beauty, harmonious sound, and poetry stir longing for God."
       }
     ],
     "furtherReading": [
       {
-        "title": "The Confessions of Al Ghazzali (Complete)",
+        "title": "The Confessions of Al Ghazzali (Complete Text)",
         "sourceId": "ghazali-confessions-1909",
-        "note": "Short, electric read—can be finished in a single evening and stands beside Augustine's Confessions."
+        "note": "Crisp, deeply human autobiography you can read in one sitting."
       },
       {
-        "title": "The Alchemy of Happiness",
+        "title": "The Alchemy of Happiness (Complete Chapters)",
         "sourceId": "ghazali-alchemy-happiness-1910",
-        "note": "Especially chapters V–VIII on music as an aid to religious life, self-examination, marriage, and love."
+        "note": "Read Chapters I, V, and VIII on self-knowledge, music, and the love of God."
+      },
+      {
+        "title": "Ihya' Ulum al-Din Archival Pointer",
+        "sourceId": "ghazali-inward-awakening-archival",
+        "note": "Gateway to the forty-book masterwork he wrote during quiet wandering years."
       }
     ]
   },

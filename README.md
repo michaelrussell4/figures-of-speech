@@ -4,7 +4,7 @@
 
 Live site: **https://michaelrussell4.github.io/figures-of-speech/**
 
-## Profiled Figures (24 Live Dossiers · 126 Sources · 10,081,809 Cleaned Words)
+## Profiled Figures (25 Live Dossiers · 133 Sources · 10,418,154 Cleaned Words)
 
 - **Socrates** (*470–399 BCE*) — Plato (*Apology*, *Crito*, *Phaedo*), Xenophon (*Memorabilia*, *Apology*), and Aristophanes (*The Clouds*).
 - **Marcus Aurelius** (*121–180 CE*) — *Meditations* (George Long), complete Fronto correspondence (Haines Loeb Vol. 1), and Eusebius's *Ecclesiastical History* Book V (*Martyrs of Lyons*).
@@ -25,9 +25,10 @@ Live site: **https://michaelrussell4.github.io/figures-of-speech/**
 - **Johann Sebastian Bach** (*1685–1750*) — Forkel (1802) and Philipp Spitta's documentary appendices (Arnstadt consistory, Weimar arrest, 1730 *Entwurf* & Erdmann letter).
 - **Johnny Appleseed (John Chapman)** (*1774–1845*) — Haley (1871), Henry Howe (1848), 1922 witness recollections, and Emanuel Swedenborg's *Heaven and Hell*.
 - **Brigham Young** (*1801–1877*) — *Journal of Discourses* Vols. 1–2, *Discourses of Brigham Young*, and Utah territorial/Office Files archival records.
-- **Joseph Smith** (*1805–1844*) — *The Joseph Smith Papers* (1832 & 1838 First Visions, 1839 Liberty Jail letter, 1842 Wentworth Letter, 1844 King Follett Discourse & Nauvoo Council minutes), Lucy Mack Smith memoir, and *Book of Mormon*.
+- **Joseph Smith** (*1805–1844*) — *The Joseph Smith Papers* (1832 & 1838 First Visions, 1832 & 1838 Letters to Emma Smith, 1839 Liberty Jail letter, 1842 Wentworth Letter, 1844 King Follett Discourse & Nauvoo Council minutes), Lucy Mack Smith memoir, and *Book of Mormon*.
 - **Frederick Douglass** (*c. 1818–1895*) — *Narrative* (1845), *My Bondage and My Freedom* (1855), *Life and Times* (1882), and the unabridged July 5, 1852 Rochester Oration (*What to the Slave Is the Fourth of July?*).
 - **Oscar Wilde** (*1854–1900*) — *De Profundis*, *Ballad of Reading Gaol*, *Soul of Man*, *Intentions*, and 1906 shorthand reports of the 1895 trials.
+- **Booker T. Washington** (*1856–1915*) — *Up from Slavery* (1901), *The Story of My Life and Work* (1900), *The Negro Problem* (1903 alongside W. E. B. Du Bois), *Working with the Hands* (1904), and *My Larger Education* (1911).
 - **Napoleon Hill** (*1883–1970*) — *The Law of Success* (1928) audited against Andrew Carnegie's *Autobiography* (1920), *Think and Grow Rich* metadata, and 1908–1920 legal/FTC archival records.
 - **Mother Teresa** (*1910–1997*) — 1979 Oslo Nobel speeches, Vatican 2003/2016 dossiers, *Lancet* medical records, India 1985 NDPS Act palliative context, and *Come Be My Light*.
 

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/church-history-1-march-1842/1
 citation: 'Smith, Joseph. ''Church History, 1 March 1842 [Wentworth Letter].'' Times and Seasons 3 (March 1, 1842): 706–710. The Joseph Smith Papers.'
 notes: Concise doctrinal and historical summary sent to Chicago Democrat editor John Wentworth, concluding with the thirteen Articles of Faith.
-fetched_at: '2026-12-12T15:52:48.704594+00:00'
+fetched_at: '2026-12-12T21:28:57.806645+00:00'
 sha256: 87b7e85fb17c8e87a8f176670665164ce993e0891e62ece0977a698cf77fa506
 word_count: 4685
 ---

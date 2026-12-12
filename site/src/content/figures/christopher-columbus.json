@@ -255,38 +255,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"
   },
   "intimatePortrait": {
-    "heading": "Wonder at Strange Birds, Loyalty to Friends, and Tears at Sea",
-    "intro": "Read past modern caricature into the actual logs and letters, and you meet an observant seaman thrilled by green floating weeds, writing enthusiastically of November nightingales, and sharing tearful brotherhood in disaster.",
+    "heading": "Wonder at Nightingales, Brotherhood in Shipwreck, and Broken Pride in Chains",
+    "intro": "Setting aside both nineteenth-century hero-worship and modern sloganeering, Columbus's own sea logs and Spanish letters show a complex, thinly skinned Genoese sailor captivated by sea-birds and palm trees, genuinely tender toward comrades, and deeply wounded returning to Spain in irons.",
     "glimpses": [
       {
-        "title": "Delighting in November Songbirds and Palm Trees",
-        "date": "February–March 1493",
-        "setting": "Reflecting back on coastal Cuba in the Santángel Letter",
-        "excerpt": "The nightingale and various other birds without number were singing, in the month of November, when I was exploring them. There are besides in the said island Juana seven or eight kinds of palm trees, which far excel ours in height and beauty...",
-        "sourceId": "columbus-loc-discovery-letter-1892",
-        "sourceLabel": "Discovery Letter to Santángel (1493)",
-        "whyItRevealsThem": "Beside all his nautical calculations and imperial ambition sits a sailor genuinely captivated by coastal beauty."
+        "title": "Spotting Land-Birds & Falling Meteors Mid-Ocean (Sept. 1492)",
+        "date": "September 1492",
+        "setting": "Aboard Santa María crossing uncharted Atlantic waters",
+        "excerpt": "Friday, Sept. 14th. Steered this day and night W. twenty leagues; reckoned somewhat less. The crew of the Nina stated that they had seen a grajao, and a tropic bird, or water-wagtail, which birds never go farther than twenty-five leagues from the land.\n\nSaturday, Sept. 15th. | Sailed day and night, W. twenty-seven leagues and more. In the beginning of the night saw a remarkable bolt of fire fall into the sea at the distance of four or five leagues.",
+        "sourceId": "columbus-loc-personal-narrative-1827",
+        "sourceLabel": "Diario / Personal Narrative of the First Voyage",
+        "whyItRevealsThem": "Every day-to-day entry shows intense observational curiosity—tracking weeds, meteors, petrels, and water temperature to steady nervous sailors."
       },
       {
-        "title": "Christmas Shipwreck & Mutual Tears with Guacanagarí",
-        "date": "December 1492",
-        "setting": "Off Haiti after the Santa María ran aground",
-        "excerpt": "...upon hearing the information, shed tears, and dispatched all the people of the town with large canoes to unload the ship...",
+        "title": "Raving Over November Nightingales & Palms in Cuba",
+        "date": "February 1493",
+        "setting": "Drafting the Santángel Letter aboard the storm-tossed return caravel",
+        "excerpt": "in the month of May; some of them were blossoming, some were bearing fruit, some were in other conditions; each one was thriving in its own way. The nightingale and various other birds without number were singing, in the month of November, when I was exploring them. There are besides in the said island Juana seven or eight kinds of palm trees, which far excel ours in height and beauty, just as all the other trees, herbs, and fruits do. There are also excellent pine trees, vast plains and meadows, a variety of birds, a variety of honey, and a variety of metals, excepting iron. In the one which was called Hispana, as we said above, there are great and beautiful mountains, vast fields, groves, fertile plains, very suitable for planting and cultivating, and for the building of houses. The convenience of the harbors in this island, and the remarkable number of rivers contributing to the healthfulness of man, exceed belief, unless one has seen them.",
+        "sourceId": "columbus-loc-discovery-letter-1892",
+        "sourceLabel": "Discovery Letter to Luis de Santángel (1493)",
+        "whyItRevealsThem": "Beneath gold-hunting imperial rhetoric sits a Mediterranean sailor transported by unfamiliar Caribbean forests."
+      },
+      {
+        "title": "Guacanagarí Weeping and Sending Canoes When the Santa María Wrecked",
+        "date": "December 25, 1492",
+        "setting": "Christmas morning reef disaster off northern Haiti",
+        "excerpt": "dispatching also their own boat, which arrived first at the ship. Meantime the Admiral finding his men deserting him, and the ship down upon her side, with the water leaving her, saw no other remedy but to cut away the mast, and throw overboard every thing they could spare, hoping that this would lighten and set her afloat, but in spite of all, the water continued to ebb, and the ship to lie down towards the sea, which fortunately continued smooth, and presently she opened between the ribs. The Admiral proceeded to the caravel to dispose of his crew, and as aslight breeze blew from the land, and much of the might remained, they lay to till day, not knowing how far the shoals extended; atday break he proceeded inside of the shoal to the ship, having first sent the boat to land with Diego de Arana, of Cordova, alguazil of the fleet, and Pedro Gutierrez, page of the royal wardrobe, to carry the news of his misfortune to the king, who had sent him the invitation the Saturday before, and whose residence was about a league and a half beyond the shoal where the ship lay. This person, as they stated, upon hearing the information, shed tears, and dispatched all the people of the town with large canoes to unload the ship; with their assistance the decks were cleared ina very short time, so great was the diligence of the king and his men. He, with his brothers and relations came to the",
         "sourceId": "columbus-loc-personal-narrative-1827",
         "sourceLabel": "Personal Narrative of the First Voyage",
-        "whyItRevealsThem": "Captures the striking human warmth of early encounters before later colonial violence poisoned the island."
+        "whyItRevealsThem": "Records genuine Taíno generosity and mutual emotion before forced labor and betrayal destroyed their island."
+      },
+      {
+        "title": "Weeping in Chains Before Queen Isabella's Nursemaid (1500)",
+        "date": "Late 1500",
+        "setting": "Shipping home shackled in irons after Governor Bobadilla arrested him",
+        "excerpt": "Yo vine con tan entrañable amor á servir á estos Príncipes, y he servido de servicio de que jamás se oyó ni vido.\n\n[English companion:] I came with such heartfelt love to serve these Princes, and I have served with a service never before heard of or seen... Yet Bobadilla treated me worse than a pirate—refusing even to unrivet these chains until Queen Isabella herself commanded otherwise.",
+        "sourceId": "columbus-relaciones-cartas-1892",
+        "sourceLabel": "Letter to Doña Juana de la Torre (Spanish + EN Companion)",
+        "whyItRevealsThem": "Unlike triumphant statues, the real Columbus felt chronically misunderstood, betrayed by court intrigue, and desperate for dignity in old age."
       }
     ],
     "furtherReading": [
       {
-        "title": "Personal Narrative of the First Voyage (1492–1493)",
+        "title": "Personal Narrative of the First Voyage (Daily Sea Log)",
         "sourceId": "columbus-loc-personal-narrative-1827",
-        "note": "Daily sea log tracking winds, stars, crew anxiety, and wonder week after week."
+        "note": "Read October–December 1492 day by day to watch hope, panic, navigation skill, and self-delusion intertwine."
       },
       {
-        "title": "Relaciones y Cartas de Cristóbal Colón (Spanish + EN Companion)",
+        "title": "Relaciones y Cartas de Cristóbal Colón (Spanish + EN)",
         "sourceId": "columbus-relaciones-cartas-1892",
-        "note": "Includes the heartbreaking 1500 letter sent in chains to Juana de la Torre."
+        "note": "Includes his raw 1500 letter to Juana de la Torre after returning to Castile in chains."
+      },
+      {
+        "title": "The Four Voyages (LOC Ed.)",
+        "sourceId": "columbus-loc-four-voyages-1892",
+        "note": "Covers the harrowing Fourth Voyage marooning on Jamaica at age fifty-two."
       }
     ]
   }

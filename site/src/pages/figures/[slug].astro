@@ -114,7 +114,7 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
           <li><a href="#claims">3. Claims vs. Primary Record</a></li>
           <li><a href="#timeline">4. Chronology</a></li>
           <li><a href="#own-words">5. In Their Own Words</a></li>
-          <li><a href="#personality">6. Personality &amp; Further Reading</a></li>
+          <li><a href="#personality">6. Up Close &amp; Personal Writings</a></li>
           <li><a href="#reckoning">7. Honest Reckoning</a></li>
           <li><a href="#sources">8. Source Corpus ({sources.length})</a></li>
         </ul>
@@ -299,32 +299,37 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
       </section>
 
       <section id="personality" class="dossier-section">
-        <div class="eyebrow">Character, Candor &amp; Further Reading</div>
-        <h2>6. {figure.intimatePortrait.heading}</h2>
-        <p style="color: var(--ink-muted); font-size: 1.03rem; margin-bottom: 1.2rem;">
+        <div class="eyebrow">Personhood, Character &amp; Further Reading</div>
+        <h2>6. Up Close: {figure.intimatePortrait.heading}</h2>
+        <p style="color: var(--ink-muted); font-size: 1.04rem; line-height: 1.72; margin-bottom: 1.35rem;">
           {figure.intimatePortrait.intro}
         </p>
 
-        <div style="display: flex; flex-direction: column; gap: 1.05rem;">
+        <div style="display: flex; flex-direction: column; gap: 1.35rem;">
           {
-            figure.intimatePortrait.glimpses.map((gl) => (
-              <article class="card" style="border-left: 3px solid var(--slate);">
-                <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.3rem;">
-                  <h3 style="font-size: 1.2rem; margin: 0;">{gl.title}</h3>
-                  <span class="mono" style="font-size: 0.78rem; color: var(--slate);">{gl.date}</span>
-                </div>
-                <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted); margin-bottom: 0.55rem;">
-                  <em>Setting:</em> {gl.setting}
-                </div>
-                <figure class="primary-quote" style="margin: 0.55rem 0 0.7rem; border-left-color: var(--slate);">
-                  <blockquote>"{gl.excerpt}"</blockquote>
-                  <figcaption>
-                    <a href={withBase(`/corpus/${gl.sourceId}/`)}>{gl.sourceLabel} →</a>
-                  </figcaption>
-                </figure>
-                <p style="margin: 0; font-size: 0.95rem; color: var(--ink-muted);">{gl.whyItRevealsThem}</p>
-              </article>
-            ))
+            figure.intimatePortrait.glimpses.map((gl) => {
+              const excerptParas = gl.excerpt.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+              return (
+                <article class="card intimate-card">
+                  <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.35rem;">
+                    <h3 style="font-size: 1.24rem; margin: 0;">{gl.title}</h3>
+                    <span class="mono" style="font-size: 0.78rem; color: var(--slate);">{gl.date}</span>
+                  </div>
+                  <div class="ui" style="font-size: 0.85rem; color: var(--ink-muted); margin-bottom: 0.75rem;">
+                    <em>Setting:</em> {gl.setting}
+                  </div>
+                  <figure class="intimate-excerpt">
+                    <blockquote>
+                      {excerptParas.map((para) => <p>{para}</p>)}
+                    </blockquote>
+                    <figcaption>
+                      Source: <a href={withBase(`/corpus/${gl.sourceId}/`)}>{gl.sourceLabel} →</a>
+                    </figcaption>
+                  </figure>
+                  <p class="intimate-note">{gl.whyItRevealsThem}</p>
+                </article>
+              );
+            })
           }
         </div>
 
@@ -634,5 +639,44 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
   }
   .source-row {
     padding: 1.1rem 1.25rem;
+  }
+  .intimate-card {
+    padding: 1.35rem 1.45rem;
+    border-left: 3px solid var(--slate);
+  }
+  .intimate-excerpt {
+    margin: 0.6rem 0 0.9rem;
+    padding: 1rem 1.2rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--brass);
+    border-radius: var(--radius);
+  }
+  .intimate-excerpt blockquote {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 1.02rem;
+    line-height: 1.72;
+    color: var(--ink);
+  }
+  .intimate-excerpt blockquote p {
+    margin: 0 0 0.85rem;
+  }
+  .intimate-excerpt blockquote p:last-child {
+    margin-bottom: 0;
+  }
+  .intimate-excerpt figcaption {
+    margin-top: 0.75rem;
+    padding-top: 0.55rem;
+    border-top: 1px dashed var(--border);
+    font-family: var(--font-ui);
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+  }
+  .intimate-note {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--ink-muted);
   }
 </style>

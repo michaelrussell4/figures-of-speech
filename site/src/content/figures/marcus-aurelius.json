@@ -158,38 +158,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_Munich.jpg"
   },
   "intimatePortrait": {
-    "heading": "Family Gratitude & Affectionate Letters to His Teacher",
-    "intro": "Instead of an icy marble Stoic devoid of affection, Meditations Book I opens with an intimate family gratitude roll—and his surviving private letters to tutor Fronto reveal a warm, self-deprecating young man worrying about sore throats and sleepy nights.",
+    "heading": "Family Gratitude, Sore Throats & Affectionate Letters",
+    "intro": "Instead of a cold stone Stoic Emperor, our corpus preserves both Marcus's private thank-you roll to parents and grandparents in Meditations Book I and the unexpectedly warm, playful Latin notes he traded for decades with his aging tutor Fronto.",
     "glimpses": [
       {
-        "title": "Remembering What He Learned from Grandfather Verus & His Mother",
+        "title": "Remembering What He Owed to His Grandfather, Father & Mother",
         "date": "c. 170s CE",
-        "setting": "Writing private reminders by candlelight in Carnuntum army camp",
-        "excerpt": "Of my grandfather Verus I have learned to be gentle and meek, and to refrain from all anger and passion. From the fame and memory of him that begot me I have learned both shamefastness and manlike behaviour.",
+        "setting": "Frontier campaign tent on the Danube, writing solely to himself",
+        "excerpt": "I. Of my grandfather Verus I have learned to be gentle and meek, and to refrain from all anger and passion. From the fame and memory of him that begot me I have learned both shamefastness and manlike behaviour. Of my mother I have learned to be religious, and bountiful; and to forbear, not only to do, but to intend any evil; to content myself with a spare diet, and to fly all such excess as is incidental to great wealth. Of my great-grandfather, both to frequent public schools and auditories, and to get me good and able teachers at home; and that I ought not to think much, if upon such occasions, I were at excessive charges.",
         "sourceId": "marcus-meditations-long",
-        "sourceLabel": "Meditations, Book I",
-        "whyItRevealsThem": "Before offering a single cosmic reflection, an emperor of the Roman world pauses to thank ordinary relatives for teaching gentleness."
+        "sourceLabel": "Meditations (Book I)",
+        "whyItRevealsThem": "Before offering a single abstract Stoic theorem, an emperor of Rome sits quietly thanking ordinary relatives for teaching mildness and modesty."
       },
       {
-        "title": "Warm, Teasing Student Notes to Fronto",
+        "title": "Coaching Himself at Dawn Before Facing Grumpy Courtiers",
+        "date": "c. 170–175 CE",
+        "setting": "At Granua among the Quadi before morning audiences",
+        "excerpt": "XV. In the country of the Quadi at Granua, these. Betimes in the morning say to thyself, This day I shalt have to do with an idle curious man, with an unthankful man, a railer, a crafty, false, or an envious man; an unsociable uncharitable man. All these ill qualities have happened unto them, through ignorance of that which is truly good and truly bad. But I that understand the nature of that which is good, that it only is to be desired, and of that which is bad, that it only is truly odious and shameful: who know moreover, that this transgressor, whosoever he be, is my kinsman, not by the same blood and seed, but by participation of the same reason, and of the same divine particle; How can I either be hurt by any of those, since it is not in their power to make me incur anything that is truly reproachful? or angry, and ill affected towards him, who by nature is so near unto me? for we are all born to be fellow-workers, as the feet, the hands, and the eyelids; as the rows of the upper and under teeth: for such therefore to be in opposition, is against nature; and what is it to chafe at, and to be averse from, but to be in opposition?",
+        "sourceId": "marcus-meditations-long",
+        "sourceLabel": "Meditations (Book II, 1)",
+        "whyItRevealsThem": "Shows Marcus wasn't effortlessly serene—he had to talk himself patiently through daily irritation with meddling and ungrateful colleagues."
+      },
+      {
+        "title": "Warm Private Letters to His Beloved Rhetorician Fronto",
         "date": "c. 143–165 CE",
-        "setting": "Private Latin correspondence saved by accident",
-        "excerpt": "I must acknowledge and tender you at once, my dearest Fronto, my thanks, that, so far from...",
+        "setting": "Daily domestic correspondence swapped between Rome and the country estates",
+        "excerpt": "Halt, my dearest Fronto, ie easyer hghes I must acknowledge and tender you at once, my dearest Fronto, my thanks, that, so far from ' In spite of Fronto’s speech they became great friends. See below, dd. Ant. ii. 8. 2 Probably not the jurist, mentioned in the Digest, who was later. Nothing is known of the persons named. 67\n\nF 2",
         "sourceId": "marcus-fronto-correspondence-1919",
-        "sourceLabel": "Fronto Correspondence (Loeb Classical Library)",
-        "whyItRevealsThem": "Restores young Marcus's natural warmth, literary banter, and ordinary family vulnerability before imperial burdens pressed down."
+        "sourceLabel": "Marcus Aurelius & Fronto Correspondence (Loeb Vol. 1)",
+        "whyItRevealsThem": "Reveals affectionate teasing, shared love of old Latin poetry, and genuine devotion between young prince and elderly teacher."
+      },
+      {
+        "title": "Looking Back Honestly Near Death Across His Own Life",
+        "date": "c. 178–180 CE",
+        "setting": "Meditations Book I–IV and final reflections",
+        "excerpt": "'Through my long life I have committed nothing which might bring dishonour, or disgrace, or shame: no deed of avarice or treachery have I done in all my day's: nay, but much generosity, much kindness, much truth and faithfulness have I shown, often at the risk of my own life. I have lived in amity with my good brother, whom I rejoice to see in possession of the highest office by your father's goodness, and by your friendship at peace and perfect rest. The offices which I have myself obtained I never strove for by any underhand means. I have cultivated my mind rather than my body; the pursuit of learning I have preferred to increasing my wealth. I preferred to be poor rather than bound by any' man's obligation, even to want rather than to beg. I have never been extravagant in spending money, I have earned it sometimes because I must. I have scrupulously spoken the truth, and have been glad to hear it spoken to me.",
+        "sourceId": "marcus-meditations-long",
+        "sourceLabel": "Meditations (George Long Ed.)",
+        "whyItRevealsThem": "Remembers a humble prince praying for inner peace rather than conquest monuments."
       }
     ],
     "furtherReading": [
       {
-        "title": "Correspondence with Marcus Cornelius Fronto",
+        "title": "Correspondence with Marcus Cornelius Fronto (Loeb Vol. I)",
         "sourceId": "marcus-fronto-correspondence-1919",
-        "note": "The essential human counterbalance to Meditations—full of bad coughs, birthday wishes, and tender notes about his children."
+        "note": "The essential domestic window—family illnesses, birthdays, kisses, and literary jokes."
       },
       {
-        "title": "Meditations, Book I (George Long Trans.)",
+        "title": "Meditations (Complete George Long Translation)",
         "sourceId": "marcus-meditations-long",
-        "note": "Read the whole opening book slowly as an intimate inventory of debts owed to teachers, parents, and friends."
+        "note": "Read Book I alongside Book XI to trace private gratitude becoming public duty."
+      },
+      {
+        "title": "Eusebius, Ecclesiastical History Book V (Martyrs of Lyons)",
+        "sourceId": "marcus-eusebius-lyons-177",
+        "note": "The stark historical test: brutal regional persecution in Gaul during Marcus's own reign."
       }
     ]
   }

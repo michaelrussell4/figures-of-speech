@@ -1,0 +1,241 @@
+{
+  "slug": "booker-t-washington",
+  "name": "Booker T. Washington",
+  "epithet": "The Coal-Miner Who Built Tuskegee Out of a Shanty While Fighting Jim Crow Beneath the Surface",
+  "lifespan": "1856–1915",
+  "birthYear": 1856,
+  "deathYear": 1915,
+  "eraBand": "19th & 20th Century",
+  "era": "Reconstruction, Jim Crow South & Tuskegee Institute",
+  "region": "Virginia & Tuskegee, Alabama",
+  "roles": ["Educator & Founder of Tuskegee Institute", "Autobiographer", "Presidential Advisor & Philanthropic Broker"],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "Caricatured by soundbite summaries of his 1895 Atlanta speech as an accommodationist 'sellout,' Booker T. Washington actually built an all-black institution from scratch in violent Alabama, openly condemned disenfranchisement and lynching inside Up from Slavery, and secretly bankrolled civil rights lawsuits against segregation and peonage.",
+  "leadThesis": "Born enslaved on a small Virginia farm without knowing even the year of his birth or a surname, Booker Taliaferro Washington walked 500 miles with almost no money to clean a recitation room at Hampton Institute and went on to build Tuskegee Institute out of an abandoned chicken coop and leaky shanty. Popular retellings flatten him opposite W. E. B. Du Bois as a meek accommodator who traded away black voting rights for white philanthropy. Reading his five archived volumes—especially Up from Slavery, My Larger Education, and The Negro Problem alongside Du Bois's essay in the exact same book—shows both a cautious public diplomat trying to keep Alabama schools from being burned down and a determined strategist quietly funding court battles against grandfather clauses and peonage.",
+  "portraitInitials": "BW",
+  "portrait": {
+    "image": "/images/portraits/booker-t-washington.jpg",
+    "alt": "Portrait photograph of Booker T. Washington by Frances Benjamin Johnston, c. 1895",
+    "caption": "Booker T. Washington (photograph by Frances Benjamin Johnston, c. 1895)",
+    "credit": "Frances Benjamin Johnston (c. 1895), Library of Congress / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Booker_T_Washington_by_Frances_B_Johnston,_c1895-crop.jpg"
+  },
+  "accentColor": "#4B3B2B",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "Navigating Post-Reconstruction Alabama Violence",
+      "body": "When twenty-five-year-old Washington arrived in Macon County, Alabama, in 1881, Reconstruction protections had collapsed and lynchings, convict leasing, and arson threatened any black institution seen as defying local planters. Winning Southern white neighbors' tolerance was often a literal prerequisite for keeping students alive."
+    },
+    {
+      "title": "Two Audiences: The Story of My Life (1900) vs. Up from Slavery (1901)",
+      "body": "Comparing Washington's 1900 subscription book prepared for Southern black readers alongside his polished 1901 national autobiography reveals how carefully he calibrated tone—preserving raw details of slave cabins and West Virginia salt mines while addressing skeptical Northern industrialists."
+    },
+    {
+      "title": "Behind-the-Scenes Civil Rights Litigation",
+      "body": "Publicly avoiding incendiary speeches to keep Tuskegee safe, Washington privately funded lawsuits attacking Alabama's disenfranchisement constitutions (Giles v. Harris), rail segregation, and forced convict peonage—and openly rebuked white ballot cheating inside Up from Slavery."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Refusing Hatred, the Hampton Example, and Sunday Night Chapel Talks",
+    "summary": "Washington's public pragmatism grew out of a disciplined moral and religious conviction learned from Hampton founder Samuel C. Armstrong and Tuskegee's Sunday evening chapel gatherings: hatred destroys the hater first, and genuine dignity is forged through self-mastery and service.",
+    "experiences": [
+      {
+        "title": "General Armstrong's Living Example at Hampton (1872)",
+        "date": "1872–1875",
+        "detail": "Exhausted from coal-mine labor and hungry after walking 500 miles to Hampton, teenaged Washington saw in former Union commander Samuel C. Armstrong a relentless, selfless faith in liberated people that convinced him education meant character before books.",
+        "sourceId": "washington-up-from-slavery-1901",
+        "quote": "Fresh from the degrading influences of the slave plantation and the coal-mines, it was a rare privilege to be permitted to come into direct contact with such a character as General Armstrong."
+      },
+      {
+        "title": "The Discipline Against Bitterness",
+        "date": "1901",
+        "detail": "Throughout Up from Slavery, Washington framed his refusal to nurse racial hatred not as weakness or flattering denial of injustice, but as spiritual self-preservation.",
+        "sourceId": "washington-up-from-slavery-1901",
+        "quote": "I resolved that I would permit no man, no matter what his colour might be, to narrow and degrade my soul by making me hate him."
+      },
+      {
+        "title": "Sunday Evening Tuskegee Chapel Spirituals",
+        "date": "1881–1915",
+        "detail": "Whether hosting impoverished Alabama farmers or white Northern trustees, Washington anchored every Tuskegee week in Sunday evening chapel singing of historic slave spirituals—honoring ancestors' endurance without bitterness.",
+        "sourceId": "washington-working-with-hands-1904"
+      }
+    ],
+    "whyItMatters": "Without understanding Washington's inward moral rule against bitterness and his deep reverence for slave spirituals, his measured diplomacy gets mistaken for shallow cynicism or self-interest."
+  },
+  "timeline": [
+    {
+      "date": "1856–1872",
+      "title": "Slave Cabin in Franklin County, Virginia & West Virginia Mines",
+      "detail": "Born enslaved near Hale's Ford, Virginia; works packing salt and hauling coal in Malden, West Virginia after emancipation while reading Webster's spelling-book by night.",
+      "sourceId": "washington-up-from-slavery-1901"
+    },
+    {
+      "date": "1872–1875",
+      "title": "500-Mile Journey to Hampton Institute",
+      "detail": "Walks, rides wagons, sleeps under an elevated Richmond sidewalk, and passes Miss Mary Mackie's sweeping 'entrance examination' at Hampton.",
+      "sourceId": "washington-up-from-slavery-1901"
+    },
+    {
+      "date": "1881 & 1895",
+      "title": "Founds Tuskegee Institute & Delivers the Atlanta Exposition Address",
+      "detail": "Opens Tuskegee in a leaking shanty with thirty students; delivers the 1895 'Cast down your bucket' Atlanta speech calling for shared economic advancement while preserving white political goodwill.",
+      "sourceId": "washington-up-from-slavery-1901"
+    },
+    {
+      "date": "1901–1915",
+      "title": "White House Dinner, The Negro Problem & Later Reflections",
+      "detail": "Dines with President Theodore Roosevelt at the White House (provoking fierce racist press backlash), debates Du Bois in The Negro Problem (1903), and teaches until his death at fifty-nine in 1915.",
+      "sourceId": "washington-my-larger-education-1911"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "uncle-tom-capitulated-rights",
+      "claim": "Washington accepted white supremacy passively and never objected to disenfranchisement, lynching, or injustice.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "In Up from Slavery itself—right after his famous line refusing hatred—Washington bluntly condemns cheating the Negro out of the ballot and warns that lynching corrupts white morality and rule of law.",
+      "analysis": "Modern soundbites rarely read five pages past his 1895 Atlanta speech. Yet Washington spoke out against lynching in public letters, warned Southern whites directly that rigging black ballots destroys white democracy too, and privately funded Supreme Court challenges to disenfranchisement.",
+      "primaryEvidence": [
+        {
+          "quote": "The white man who begins by cheating a Negro usually ends by cheating a white man. The white man who begins to break the law by lynching a Negro soon yields to the temptation to lynch a white man.",
+          "sourceId": "washington-up-from-slavery-1901",
+          "sourceLabel": "Washington, Up from Slavery (1901)",
+          "date": "1901",
+          "originalLanguage": "en",
+          "contextNote": "Written inside his most famous book—showing he opposed disenfranchisement and mob violence directly even while urging economic self-reliance."
+        }
+      ]
+    },
+    {
+      "id": "atlanta-cast-down-bucket-sellout",
+      "claim": "His 1895 Atlanta 'Cast down your bucket where you are' speech asked freedpeople only for submission to Southern whites.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "The metaphor addressed both races simultaneously—telling Southern white industrialists to 'cast down your bucket' among loyal black Southerners instead of importing European labor, while telling black farmers to anchor economic roots at home.",
+      "analysis": "Speaking as the first African American invited on a major Southern Exposition platform alongside white governors, Washington crafted a double-edged economic appeal under intense political danger.",
+      "primaryEvidence": [
+        {
+          "quote": "To those of my race who depend on bettering their condition in a foreign land or who underestimate the importance of cultivating friendly relations with the Southern white man... I would say: 'Cast down your bucket where you are'...",
+          "sourceId": "washington-up-from-slavery-1901",
+          "sourceLabel": "Washington, Atlanta Address in Up from Slavery",
+          "date": "1895 / 1901",
+          "originalLanguage": "en",
+          "contextNote": "His parallel appeal to white business owners directly afterward urged equal opportunity in commerce, farms, and trades."
+        }
+      ]
+    },
+    {
+      "id": "washington-vs-dubois-hegemony",
+      "claim": "Washington's rigid Tuskegee emphasis and 'Tuskegee Machine' marginalized liberal arts colleges and silenced Black critics like W. E. B. Du Bois.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "There is real historical substance here: in 1903 Du Bois (appearing in the same symposium volume with Washington) argued eloquently for 'The Talented Tenth,' and historians verify Washington used tight influence over donors and friendly presses to sideline rivals.",
+      "analysis": "Pairing Washington and Du Bois side-by-side inside The Negro Problem (1903) shows a real ideological conflict: Washington didn't despise higher learning—his own children attended liberal arts colleges—yet his overwhelming donor leverage genuinely squeezed classically oriented institutions while his diplomatic silence frustrated Northern activists.",
+      "primaryEvidence": [
+        {
+          "quote": "The problem of education, then, among Negroes must first of all deal with the Talented Tenth; it is the problem of developing the Best of this race that they may guide the Mass...",
+          "sourceId": "washington-negro-problem-1903",
+          "sourceLabel": "W. E. B. Du Bois, 'The Talented Tenth' (in The Negro Problem, 1903)",
+          "date": "1903",
+          "originalLanguage": "en",
+          "contextNote": "Printed alongside Washington's own opening essay in one historic volume."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Refusing Hatred While Exposing Ballot Fraud (1901)",
+      "date": "1901",
+      "sourceId": "washington-up-from-slavery-1901",
+      "sourceLabel": "Up from Slavery",
+      "quote": "I resolved that I would permit no man, no matter what his colour might be, to narrow and degrade my soul by making me hate him... The white man who begins by cheating a Negro usually ends by cheating a white man.",
+      "commentary": "Pairing inward spiritual freedom directly with an explicit rebuke of ballot cheating."
+    },
+    {
+      "title": "Educating Minds Through Great People (On General Armstrong)",
+      "date": "1901",
+      "sourceId": "washington-up-from-slavery-1901",
+      "sourceLabel": "Up from Slavery",
+      "quote": "Instead of studying books so constantly, how I wish that our schools and colleges might learn to study men and things!",
+      "commentary": "Washington's lifelong conviction that real education starts with lived character and craft."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Naming Himself, Sleeping Under Sidewalks, and Teaching Under Umbrellas",
+    "intro": "Before Booker T. Washington became an adviser to presidents and tycoons, his own writings preserve unforgettable scenes of poverty, humor, quiet stubbornness, and small-town humanity—giving us a warm window into the person underneath the statesman.",
+    "glimpses": [
+      {
+        "title": "Inventing His Own Last Name at Roll Call",
+        "date": "c. 1865",
+        "setting": "First morning attending a freedpeople's school in Malden, West Virginia",
+        "excerpt": "My second difficulty was with regard to my name, or rather A name. From the time when I could remember anything, I had been called simply “Booker.” Before going to school it had never occurred to me that it was needful or appropriate to have an additional name. When I heard the school-roll called, I noticed that all of the children had at least two names, and some of them indulged in what seemed to me the extravagance of having three. I was in deep perplexity, because I knew that the teacher would demand of me at least two names, and I had only one.\n\nBy the time the occasion came for the enrolling of my name, an idea occurred to me which I thought would make me equal to the situation; and so, when the teacher asked me what my full name was, I calmly told him “Booker Washington,” as if I had been called by that name all my life; and by that name I have since been known. Later in my life I found that my mother had given me the name of “Booker Taliaferro” soon after I was born, but in some way that part of my name seemed to disappear and for a long while was forgotten, but as soon as I found out about it I revived it, and made my full name “Booker Taliaferro Washington.”",
+        "sourceId": "washington-up-from-slavery-1901",
+        "sourceLabel": "Up from Slavery (Chapter II)",
+        "whyItRevealsThem": "Nothing illustrates slavery's erasure—or young Booker's cool poise under pressure—better than quietly inventing a surname on the spot so he wouldn't look smaller than classmates."
+      },
+      {
+        "title": "Sleeping Under a Richmond Board Sidewalk at Sixteen",
+        "date": "Autumn 1872",
+        "setting": "Stranded penniless halfway along his 500-mile journey from West Virginia to Hampton",
+        "excerpt": "I must have walked the streets till after midnight. At last I became so exhausted that I could walk no longer. I was tired, I was hungry, I was everything but discouraged. Just about the time when I reached extreme physical exhaustion, I came upon a portion of a street where the board sidewalk was considerably elevated. I waited for a few minutes, till I was sure that no passers-by could see me, and then crept under the sidewalk and lay for the night upon the ground, with my satchel of clothing for a pillow.\n\nNearly all night I could hear the tramp of feet over my head. The next morning I found myself somewhat refreshed, but I was extremely hungry, because it had been a long time since I had had sufficient food. As soon as it became light enough for me to see my surroundings I noticed that I was near a large ship, and that this ship seemed to be unloading a cargo of pig iron.",
+        "sourceId": "washington-up-from-slavery-1901",
+        "sourceLabel": "Up from Slavery (Chapter III)",
+        "whyItRevealsThem": "He doesn't ask for pity—even remembering footsteps overhead in Richmond, he notices the cargo ship first thing at dawn and immediately asks the captain for work to earn breakfast and boat fare."
+      },
+      {
+        "title": "Sweeping the Recitation Room Three Times as His Entrance Exam",
+        "date": "Autumn 1872",
+        "setting": "Arriving dusty and ragged before Hampton head teacher Mary Mackie",
+        "excerpt": "I swept the recitation-room three times. Then I got a dusting-cloth and dusted it four times. All the woodwork around the walls, every bench, table, and desk, I went over four times with my dusting-cloth. Besides, every piece of furniture had been moved and every closet and corner in the room had been thoroughly cleaned. I had the feeling that in a large measure my future depended upon the impression I made upon the teacher in the cleaning of that room.\n\nWhen I was through, I reported to the head teacher. She was a “Yankee” woman who knew just where to look for dirt. She went into the room and inspected the floor and closets; then she took her handkerchief and rubbed it on the woodwork about the walls, and over the table and benches. When she was unable to find one bit of dirt on the floor, or a particle of dust on any of the furniture, she quietly remarked, “I guess you will do to enter this institution.”",
+        "sourceId": "washington-up-from-slavery-1901",
+        "sourceLabel": "Up from Slavery (Chapter III)",
+        "whyItRevealsThem": "Reveals why dignity in physical work became his lifelong creed: sweeping one floor thoroughly literally unlocked an education when he had zero diplomas or tuition money."
+      },
+      {
+        "title": "Teaching Under a Student's Umbrella in a Leaking Alabama Shanty",
+        "date": "Summer 1881",
+        "setting": "The first primitive weeks of Tuskegee Institute in Macon County, Alabama",
+        "excerpt": "My first task was to find a place in which to open the school. After looking the town over with some care, the most suitable place that could be secured seemed to be a rather dilapidated shanty near the coloured Methodist church, together with the church itself as a sort of assembly-room. Both the church and the shanty were in about as bad condition as was possible.\n\nI recall that during the first months of school that I taught in this building it was in such poor repair that, whenever it rained, one of the older students would very kindly leave his lessons and hold an umbrella over me while I heard the recitations of the others. I remember, also, that on more than one occasion my landlady held an umbrella over me while I ate breakfast.",
+        "sourceId": "washington-up-from-slavery-1901",
+        "sourceLabel": "Up from Slavery (Chapter VIII)",
+        "whyItRevealsThem": "Far from stepping into a funded campus, Tuskegee began with humor under dripping roofs—making later brick buildings built by students' own hands deeply personal."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Up from Slavery: An Autobiography (Complete Text)",
+        "sourceId": "washington-up-from-slavery-1901",
+        "note": "Read Chapters I–VIII for childhood in the slave quarters, the salt mines, Hampton, and starting Tuskegee in a shanty."
+      },
+      {
+        "title": "The Story of My Life and Work (1900 Edition)",
+        "sourceId": "washington-story-of-my-life-1900",
+        "note": "Earlier companion memoir written specifically for Southern African American readers, rich with down-to-earth details omitted later."
+      },
+      {
+        "title": "The Negro Problem (1903 Washington & Du Bois Essays Together)",
+        "sourceId": "washington-negro-problem-1903",
+        "note": "Essential side-by-side comparison of Washington's opening essay and Du Bois's famous 'The Talented Tenth'."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Washington was neither weak nor indifferent to civil rights: he risked arson and violence to educate black families in Alabama, spoke openly against lynching and ballot cheating in Up from Slavery, and quietly bankrolled segregation and disenfranchisement lawsuits.",
+      "His prose reveals warm humor, relentless optimism, and intense gratitude toward mentors and humble rural students."
+    ],
+    "whatSurvivesScrutiny": [
+      "His diplomatic caution led him to publicly downplay federal voting enforcement during a crucial window when Southern states locked Jim Crow laws into place.",
+      "He consolidated remarkable behind-the-scenes patronage control—sometimes punishing dissenting black editors and competing classical colleges."
+    ],
+    "closingSynthesis": "Booker T. Washington deserves neither cartoon vilification nor uncritical worship: read firsthand, he stands out as an extraordinarily resourceful institution-builder navigating ruthless racial peril—a coal-miner's stepson who carried a nation of former slaves' hopes onto the White House lawn and the world stage."
+  },
+  "sourceIds": [
+    "washington-up-from-slavery-1901",
+    "washington-negro-problem-1903",
+    "washington-story-of-my-life-1900",
+    "washington-working-with-hands-1904",
+    "washington-my-larger-education-1911"
+  ]
+}

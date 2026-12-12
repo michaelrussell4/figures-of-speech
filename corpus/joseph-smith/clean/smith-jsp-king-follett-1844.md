@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/discourse-7-april-1844-as-reported-by-william-clayton/1
 citation: Smith, Joseph. 'Discourse, 7 April 1844, as Reported by William Clayton.' The Joseph Smith Papers.
 notes: Contemporaneous shorthand report of his capstone theological sermon on the nature of God, eternal progression, and human potential, delivered eleven weeks before Carthage.
-fetched_at: '2026-12-12T15:52:48.760615+00:00'
+fetched_at: '2026-12-12T21:28:57.839593+00:00'
 sha256: 0e4fe44c4450694c39896a40fd59af344e6e7c31be99be8c01705aa5784c477f
 word_count: 3052
 ---

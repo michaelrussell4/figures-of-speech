@@ -182,38 +182,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napoleon_Hill_headshot.jpg"
   },
   "intimatePortrait": {
-    "heading": "Bawdy Pitches, Small-Town Bluster, and Comic Salesmanship",
-    "intro": "Unlike solemn philosophers, reading Napoleon Hill alongside real 1920s records is darkly comical—watching an audacious former lumber-clerk and failed business promoter invent millionaire confidants while sprinkling earnest frontier preaching between confidence tricks.",
+    "heading": "Appalachian Hustle, Comic Chutzpah & Tall Tales",
+    "intro": "Unlike tragic figures in this archive, reading Napoleon Hill closely has a dark, comic Americana charm: watching an audacious small-town promoter from Wise County, Virginia name-drop giants like Carnegie and Ford while stitching folksy sermons and wild pseudo-science into massive correspondence books.",
     "glimpses": [
       {
-        "title": "Dedicating Eight Volumes to a Patron He Likely Never Met",
+        "title": "Dedicating Eight Volumes to Billionaires He Never Showed Receipts For",
         "date": "1928",
-        "setting": "Frontmatter dedication of The Law of Success",
-        "excerpt": "Dedicated to ANDREW CARNEGIE Who suggested the writing of the course, and to HENRY FORD Whose astounding achievements form the foundation for practically all of the Sixteen Lessons...",
+        "setting": "Opening dedication page of The Law of Success",
+        "excerpt": "Of the men named, perhaps Henry Ford and Andrew Carnegie should be acknowledged as having contributed most toward the building of this course, for the reason that it was Andrew Carnegie who first suggested the writing of the course and Henry Ford whose life-work supplied much of the material out of which the course was developed.\n\nSome of these men are now deceased, but to those who are still living the author wishes to make here grateful acknowledgment of the service they have rendered, without which this course never could have been written.",
         "sourceId": "hill-law-of-success-1928",
-        "sourceLabel": "The Law of Success (1928)",
-        "whyItRevealsThem": "Reads like classic American P. T. Barnum hustle: bold brass lettering upfront, zero paper trail back in Carnegie's actual letters."
+        "sourceLabel": "The Law of Success (1928 Frontmatter)",
+        "whyItRevealsThem": "Bold, shameless promotional audacity right on page one—zero mention back in Carnegie's own 117,000-word Autobiography."
       },
       {
-        "title": "Preaching Self-Help Against Six Human Fears",
+        "title": "Preaching Against the Six Basic Human Fears in Folksy Prose",
         "date": "1928",
-        "setting": "Instructional lectures inside Law of Success",
-        "excerpt": "...the fear of Poverty, the fear of Ill Health, the fear of Old Age, the fear of Criticism, the fear of Loss of Love of Someone and the fear of Death.",
+        "setting": "Lecture introduction hooking lonely correspondence-school buyers",
+        "excerpt": "II. SELF-CONFIDENCE will help you master the six basic fears with which every person is cursed-the fear of Poverty, the fear of Ill Health, the fear of Old Age, the fear of Criticism, the fear of Loss of Love of Someone and the fear of Death. It will teach you the difference between egotism and real self-confidence which is based upon definite, usable knowledge.\n\nIII. HABIT OF SAVING will teach you how to distribute your income systematically so that a definite percentage of it will steadily accumulate, thus forming one of the greatest known sources of personal power. No one may succeed in life without saving money. There is no exception to this rule, and no one may escape it.",
         "sourceId": "hill-law-of-success-1928",
         "sourceLabel": "The Law of Success (1928)",
-        "whyItRevealsThem": "Helps explain why sincere readers kept buying Hill's books despite his phony biography: his prose knew exactly how to flatter anxious ambition."
+        "whyItRevealsThem": "Explains why buyers kept forgiving Hill's tall tales—he spoke fluent frontier revivalist comfort to insecure salesmen."
+      },
+      {
+        "title": "Blending Wild Ether-Wave Telepathy Into 'Science'",
+        "date": "1928",
+        "setting": "Lesson chapters inventing 'Master Mind' electrical brains",
+        "excerpt": "\"Briefly, the hypothesis that mind can communicate directly with mind rests on the theory that thought or vital force is a form of electrical disturbance, that it can be taken up by induction and transmitted to a distance either through a wire or simply through the all-pervading ether, as in the case of wireless telegraph waves.\n\n\"There are many analogies which suggest that thought is of the nature of an electrical disturbance. A nerve, which is of the same substance as the brain, is an excellent conductor of the electric current. When we first passed an electrical current through the nerves of a dead man we were shocked and amazed to see him sit up and move. The electrified nerves produced contraction of the muscles very much as in life.",
+        "sourceId": "hill-law-of-success-1928",
+        "sourceLabel": "The Law of Success (1928)",
+        "whyItRevealsThem": "Half confidence trickster, half wide-eyed 1920s radio-era enthusiast pitching anything that sounded electric and profitable."
+      },
+      {
+        "title": "Andrew Carnegie's Actual Voice vs. Hill's Imaginary Mentor",
+        "date": "1920",
+        "setting": "Andrew Carnegie's genuine posthumous Autobiography",
+        "excerpt": "To begin, then, I was born in Dunfermline, in the attic of the small one-story house, corner of Moodie Street and Priory Lane, on the 25th of November, 1835, and, as the saying is, \"of poor but honest parents, of good kith and kin.\" Dunfermline had long been noted as the center of the damask trade in Scotland.[1] My father, William Carnegie, was a damask weaver, the son of Andrew Carnegie after whom I was named.\n\n[Footnote 1: The Eighteenth-Century Carnegies lived at the picturesque hamlet of Patiemuir, two miles south of Dunfermline. The growing importance of the linen industry in Dunfermline finally led the Carnegies to move to that town.]",
+        "sourceId": "hill-carnegie-autobiography-1920",
+        "sourceLabel": "Andrew Carnegie, Autobiography (1920)",
+        "whyItRevealsThem": "Reading the real Carnegie beside Hill makes the absurdity of Hill's twenty-year secret apprenticeship immediately unmistakable."
       }
     ],
     "furtherReading": [
       {
-        "title": "Andrew Carnegie's Autobiography (1920 Complete Text)",
+        "title": "Andrew Carnegie's Autobiography (Full Text)",
         "sourceId": "hill-carnegie-autobiography-1920",
-        "note": "Search this entire 117,000-word volume yourself—and verify how cleanly Carnegie disappears Hill's central origin myth."
+        "note": "Check yourself—Carnegie names dozens of secretaries and protégés, never mentioning Napoleon Hill once."
       },
       {
-        "title": "The Law of Success (1928 Complete 8-Lesson Text)",
+        "title": "The Law of Success (1928 Complete 8-Lesson Set)",
         "sourceId": "hill-law-of-success-1928",
-        "note": "Browse the bloated 1928 prototype before editors streamlined it into Think and Grow Rich."
+        "note": "See the sprawling raw prototype before slick Depression-era editors distilled Think and Grow Rich."
+      },
+      {
+        "title": "Early Legal & Newspaper Archival Pointer",
+        "sourceId": "hill-chronicling-america-archival",
+        "note": "Trace the pre-1920 business scandals, lumber lawsuits, and fraud warrants Hill scrubbed from his bio."
       }
     ]
   }

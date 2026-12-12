@@ -8,7 +8,11 @@
   "eraBand": "Antiquity",
   "era": "Late Antiquity / Roman North Africa",
   "region": "Thagaste & Hippo Regius (modern Algeria)",
-  "roles": ["Bishop of Hippo", "Philosopher & Theologian", "Former Imperial Rhetorician"],
+  "roles": [
+    "Bishop of Hippo",
+    "Philosopher & Theologian",
+    "Former Imperial Rhetorician"
+  ],
   "editorialStance": "Reappraisal: Anti-Presentist Context",
   "summary": "Caricatured online as a joyless prude who invented Christian guilt out of thin air, Augustine actually spent his thirties weeping in Milan gardens, fiercely defending the goodness of created matter against dualism, and writing candid letters as an overworked North African bishop.",
   "leadThesis": "Before Augustine of Hippo became a foundational Western bishop, he was a fiercely ambitious provincial teacher from Roman North Africa who lived fifteen years with an unnamed common-law partner, joined the Manichaean sect for nine years, and felt tormented by his inability to want what he admired. Reading the Confessions, The City of God, and his Select Letters overturns modern caricatures: Augustine did not hate beauty or the human body—he broke with Manichaeism precisely because he refused to blame evil on physical flesh—and his stark theology of grace grew out of radical psychological honesty about fractured human desire.",
@@ -162,38 +166,61 @@
     }
   ],
   "intimatePortrait": {
-    "heading": "The Man Behind the Bishop's Mitre",
-    "intro": "Far from a marble Church Father lecturing from an ivory tower, Augustine reveals himself in unguarded prayers, teasing confessions about adolescence, and candid letters to touchy correspondents like Jerome.",
+    "heading": "Boyhood Pranks, Bitter Grief, and Vulnerable Prayer",
+    "intro": "Augustine practically invented autobiographical candor in Western literature—confessing teenage peer pressure, paralyzing grief when a childhood friend died, and crying quietly beside his dying mother's bed at Ostia.",
     "glimpses": [
       {
-        "title": "Admitting He Prayed Not to Be Answered Too Soon",
-        "date": "Young Adulthood / Recorded c. 397 CE",
-        "setting": "Reflecting on his twenty-something ambivalence in Carthage and Rome",
-        "excerpt": "...had begged chastity of Thee, and said, \"Give me chastity and continency, only not yet.\"",
+        "title": "Why He Stole Those Worthless Pears With Neighborhood Boys",
+        "date": "Boyhood in Thagaste / Written c. 397 CE",
+        "setting": "Nighttime orchard prank remembered with razor-sharp psychological candor",
+        "excerpt": "Theft is punished by Thy law, O Lord, and the law written in the hearts of men, which iniquity itself effaces not. For what thief will abide a thief? not even a rich thief, one stealing through want. Yet I lusted to thieve, and did it, compelled by no hunger, nor poverty, but through a cloyedness of well-doing, and a pamperedness of iniquity. For I stole that, of which I had enough, and much better. Nor cared I to enjoy what I stole, but joyed in the theft and sin itself. A pear tree there was near our vineyard, laden with fruit, tempting neither for colour nor taste. To shake and rob this, some lewd young fellows of us went, late one night (having according to our pestilent custom prolonged our sports in the streets till then), and took huge loads, not for our eating, but to fling to the very hogs, having only tasted them. And this, but to do what we liked only, because it was misliked. Behold my heart, O God, behold my heart, which Thou hadst pity upon in the bottom of the bottomless pit. Now, behold, let my heart tell Thee what it sought there, that I should be gratuitously evil, having no temptation to ill, but the ill itself.",
         "sourceId": "augustine-confessions-400",
-        "sourceLabel": "Confessions, Book VIII",
-        "whyItRevealsThem": "That wry, self-incriminating confession has resonated for 1,600 years precisely because Augustine refuses to pretend his younger self was noble."
+        "sourceLabel": "Confessions (Book II)",
+        "whyItRevealsThem": "It's never about pears—Augustine dissects teenage insecurity and how much easier it feels to do something stupid in a laughing pack than alone."
       },
       {
-        "title": "Late-Night Gang Raids & Throwing Pears to Pigs",
-        "date": "Boyhood in Thagaste",
-        "setting": "A neighborhood orchard late at night with teenage friends",
-        "excerpt": "A pear tree there was near our vineyard, laden with fruit, tempting neither for colour nor taste. To shake and rob this, some lewd young fellows of us went, late one night...",
+        "title": "'Give Me Chastity, Only Not Yet' — His Young Ambivalence",
+        "date": "c. 375–385 CE",
+        "setting": "Teaching rhetoric in Carthage and Milan while wrestling with divided desires",
+        "excerpt": "But now, the more ardently I loved those whose healthful affections I heard of, that they had resigned themselves wholly to Thee to be cured, the more did I abhor myself, when compared with them. For many of my years (some twelve) had now run out with me since my nineteenth, when, upon the reading of Cicero's Hortensius, I was stirred to an earnest love of wisdom; and still I was deferring to reject mere earthly felicity, and give myself to search out that, whereof not the finding only, but the very search, was to be preferred to the treasures and kingdoms of the world, though already found, and to the pleasures of the body, though spread around me at my will. But I wretched, most wretched, in the very commencement of my early youth, had begged chastity of Thee, and said, \"Give me chastity and continency, only not yet.\" For I feared lest Thou shouldest hear me soon, and soon cure me of the disease of concupiscence, which I wished to have satisfied, rather than extinguished.",
         "sourceId": "augustine-confessions-400",
-        "sourceLabel": "Confessions, Book II",
-        "whyItRevealsThem": "He remembers the exact texture of boyhood boredom and the bizarre shame of fearing being called cowardly in front of friends."
+        "sourceLabel": "Confessions (Book VIII)",
+        "whyItRevealsThem": "Unmatched human honesty: admitting we half-want transformation while quietly hoping God won't schedule it this afternoon."
+      },
+      {
+        "title": "The Unforgettable Window Conversation at Ostia With Monica",
+        "date": "387 CE",
+        "setting": "Leaning over an interior courtyard garden five days before his mother's final fever",
+        "excerpt": "The day now approaching whereon she was to depart this life (which day Thou well knewest, we knew not), it came to pass, Thyself, as I believe, by Thy secret ways so ordering it, that she and I stood alone, leaning in a certain window, which looked into the garden of the house where we now lay, at Ostia; where removed from the din of men, we were recruiting from the fatigues of a long journey, for the voyage. We were discoursing then together, alone, very sweetly; and forgetting those things which are behind, and reaching forth unto those things which are before, we were enquiring between ourselves in the presence of the Truth, which Thou art, of what sort the eternal life of the saints was to be, which eye hath not seen, nor ear heard, nor hath it entered into the heart of man. But yet we gasped with the mouth of our heart, after those heavenly streams of Thy fountain, the fountain of life, which is with Thee; that being bedewed thence according to our capacity, we might in some sort meditate upon so high a mystery.",
+        "sourceId": "augustine-confessions-400",
+        "sourceLabel": "Confessions (Book IX)",
+        "whyItRevealsThem": "Mother and son rest tired feet from travel and speak 'very sweetly' together of eternal peace—pure warmth before loss strikes."
+      },
+      {
+        "title": "Kept Letters & Heated Scholarly Exchanges With Jerome",
+        "date": "c. 395–420 CE",
+        "setting": "North African bishop's study managing correspondence across the Mediterranean",
+        "excerpt": "number of the marginal annotations Et alia ma7iu.^ The letter finished, it was folded and sealed, and Augustine tells a correspondent on one occasion the emblem on his seal : it depicts a human face in profile, perhaps that of the \\^Titer himself. The bearers of the missives were almost always private individuals, and only rarely was it possible to secure the ser\\ices of the public tahellarii. Sometimes the wTiter v/as fortunate enough to find someone travelHng at least near to the person he desired to address, as when Augustine transmits a letter to Paulinus of Nola by Fortunatianus, who is journeying to Rome.^ More usually one of his own clergy, a presbyter or a deacon, was entrusted with the letter and made a special journey in order to deliver it ; ° once or tAvice an acolyte is sent ^\\•ith letters,^ and once the agent of a Roman lady carries letters to the African shore and employed someone to bear them thence to Augustine at Hippo.* Naturally, a special bearer was always insistent upon receiving an answer and no less in- sistent upon the need for an early departure. Of all letters, received or transmitted, Augustine appears to have kept copies ; in ^\\Titing to Jerome,^ for example, he speaks of his own earlier communications ; sometimes he quotes verbally from them, and one letter at least owes its preservation only to his inclusion of it in a later treatise.^ In the list of his works com- piled by Possidius, many of his letters are mentioned as existing in the library of the church of Hippo, and Augustine in his Retractations amends or qualifies",
+        "sourceId": "augustine-select-letters-1930",
+        "sourceLabel": "Select Letters (Loeb Classical Library)",
+        "whyItRevealsThem": "Watching Augustine carefully pacify touchy St. Jerome across delayed Mediterranean mail ships feels remarkably human."
       }
     ],
     "furtherReading": [
       {
-        "title": "The Confessions (Books I–XIII Complete)",
+        "title": "The Confessions (Books I–IX Complete)",
         "sourceId": "augustine-confessions-400",
-        "note": "Start with Books I–IX for his boyhood, grief for an unnamed friend in Book IV, his mother Monica, and the Milan conversion."
+        "note": "Especially Book IV (grief for his unnamed childhood friend) and Book IX (his mother Monica's death)."
       },
       {
-        "title": "St. Augustine: Select Letters (Loeb Classical Library)",
+        "title": "St. Augustine: Select Letters (Loeb Edition)",
         "sourceId": "augustine-select-letters-1930",
-        "note": "Read his tense scholarly epistles to St. Jerome and everyday North African pastoral dilemmas."
+        "note": "Candid correspondence with Jerome, Roman magistrates, and worried North African clergy."
+      },
+      {
+        "title": "The City of God, Vol. I",
+        "sourceId": "augustine-city-of-god-vol1",
+        "note": "Augustine's passionate critique of Roman imperial arrogance right after Rome's 410 CE fall."
       }
     ]
   },

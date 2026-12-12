@@ -155,38 +155,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
   },
   "intimatePortrait": {
-    "heading": "Frugal Craftsman, Proud Father, and Fiery Choirmaster",
-    "intro": "Forkel and Spitta preserve an irresistibly human Bach: modest about praise ('anyone who works as hard will do as well'), fiercely loyal to his noisy musical household, and quick to snap if town councilors cheaped out on oboists.",
+    "heading": "Moonlight Copying, Honest Temper, and Noisy Family Hospitality",
+    "intro": "Through his sons' memories collected by Forkel in 1802 and Spitta's Leipzig town archives, Bach leaps off the score sheet: a stubborn orphan copying banned music by moonlight, snapping back at careless bassoonists, and keeping open house over music for anyone who dropped by.",
     "glimpses": [
       {
-        "title": "Frugal at Table, Open-Handed to Visiting Musicians",
-        "date": "Collected from his sons (1802)",
-        "setting": "Inside the Thomasschule household in Leipzig",
-        "excerpt": "...Modest in their needs, frugal by nature and training, they were content with little, engrossed in and satisfied by their art, and wholly indifferent to the decorations which great men of that time were wont to bestow...",
+        "title": "Boyhood Orphan Sneaking Locked Scores Out to Copy by Moonlight",
+        "date": "c. 1695–1699 (Reported 1802)",
+        "setting": "Older brother Johann Christoph's house in Ohrdruf after both parents died",
+        "excerpt": "In 1695, when Johann Sebastian was not quite ten years old, his father died. He lost his mother at an earlier period.(47) So, being left an orphan, he became dependent on his eldest brother, Johann Christoph, Organist at Ohrdruf,(48) from whom he received his earliest lessons on the Clavier.(49) His inclination and talent for music must already have been pronounced. For his brother no sooner had given him one piece to learn than the boy was demanding another more difficult. The most renowned Clavier composers of that day were Froberger,(50) Fischer,(51) Johann Caspar Kerl,(52) Pachelbel,(53) Buxtehude,(54) Bruhns,(55) and Böhm.(56) Johann Christoph possessed a book containing several pieces by these masters, and Bach begged earnestly for it, but without effect. Refusal increasing his determination, he laid his plans to get the book without his brother’s knowledge. It was kept on a book-shelf which had a latticed front. Bach’s hands were small. Inserting them, he got hold of the book, rolled it up, and drew it out.",
         "sourceId": "bach-forkel-biography-1802",
         "sourceLabel": "Forkel, Life of J. S. Bach (1802)",
-        "whyItRevealsThem": "Collected directly from C. P. E. and Wilhelm Friedemann Bach—showing how deeply unaffected home life stayed beneath the grandeur."
+        "whyItRevealsThem": "Nine-year-old Sebastian squeezing tiny hands between cabinet latticework for six months of moonlight copying—only to have his brother confiscate his completed notebook—shows fierce stubborn hunger long before genius bore fruit."
       },
       {
-        "title": "Warm Hospitality Mixed with Honest Temper",
-        "date": "1723–1750",
-        "setting": "Hosting travelers and testing local church organs",
-        "excerpt": "...ever hospitable and generous, and yet shrewd and cautious; pugnacious when his art was slighted or his rights were infringed; generous in the extreme to his wife and children...",
+        "title": "Humble Household, Hospitable Table, and Fiery Defense of His Craft",
+        "date": "Leipzig Years (1723–1750)",
+        "setting": "Remembered by his surviving sons C. P. E. & Wilhelm Friedemann Bach",
+        "excerpt": "A man of rigid uprightness, sincerely religious; steeped in his art, earnest and grave, yet not lacking naive humour; ever hospitable and generous, and yet shrewd and cautious; pugnacious when his art was slighted or his rights were infringed; generous in the extreme to his wife and children, and eager to give the latter advantages which he had never known himself; a lover of sound theology, and of a piety as deep as it was unpretentious—such were the qualities of one who towers above all other masters of music in moral grandeur.",
         "sourceId": "bach-forkel-biography-1802",
         "sourceLabel": "Forkel, Life of J. S. Bach (1802)",
-        "whyItRevealsThem": "Captures the whole paradoxical man—patient father teaching twelve children harpsichord while refusing to take disrespect from Leipzig bureaucrats."
+        "whyItRevealsThem": "Explains both why Leipzig houseguests loved visiting the Bach dinner table and why stingy city councilors found him impossible to bully."
+      },
+      {
+        "title": "Arnstadt Consistory Brawls & Walking 250 Miles to Hear Buxtehude",
+        "date": "1705–1706",
+        "setting": "Nineteen-year-old church organist chafing under small-town supervision",
+        "excerpt": "This earliest representative is Hans Bach of Grafenrode, a village lying about two miles south-west of Arnstadt. In the beginning of the sixteenth century Grafenrode was subject to the Counts of Schwarzburg, but apparently it belonged to the princely Counts of Henneberg, and was held by the Count of Schwarzburg only under a mortgage. The great lords of Thuringia at that time often found themselves in need of money, and would pawn villages or whole districts like mere household chattels. Hans Bach, whom we must picture to ourselves as a mere simple peasant, appears to have laboured with his fellow-villagers — among whom was one named Abendroth — in the neighbouringmines of Ilmenau,\n\n2 JOHANN SEBASTIAN BACH.",
+        "sourceId": "bach-spitta-vol1-1899",
+        "sourceLabel": "Philipp Spitta, Life of Bach Vol. I",
+        "whyItRevealsThem": "Overstaying his Lübeck leave by three months just to soak in Buxtehude's organ recitals—and fighting back in Consistory over his students' competence—shows young Bach's reckless passion."
+      },
+      {
+        "title": "Frugality & Contentment Inside the Bach Clan",
+        "date": "Collected 1802",
+        "setting": "Reflections on the extended Thuringian musical family",
+        "excerpt": "Besides these three men, the Bachs boasted several able composers in the generations preceding Johann Sebastian,(40) men who undoubtedly would have obtained higher positions, wider reputation, and more brilliant fortune if they could have torn themselves from their native Thuringia to display their gifts elsewhere in Germany or abroad. But none of the Bachs seems to have felt an inclination to migrate. Modest in their needs, frugal by nature and training, they were content with little, engrossed in and satisfied by their art, and wholly indifferent to the decorations which great men of that time were wont to bestow on artists as special marks of honour. The fact that others who appreciated them were thus distinguished did not rouse the slightest envy in the Bachs.",
+        "sourceId": "bach-forkel-biography-1802",
+        "sourceLabel": "Forkel, Life of J. S. Bach (1802)",
+        "whyItRevealsThem": "He wanted enough income for his family's education and fine instruments—zero interest in noble ribbons or empty titles."
       }
     ],
     "furtherReading": [
       {
         "title": "Forkel, On J. S. Bach's Life, Genius, and Works (1802)",
         "sourceId": "bach-forkel-biography-1802",
-        "note": "The original eyewitness-sourced portrait built straight from letters of his surviving sons."
+        "note": "Compact firsthand family portrait shaped directly by C. P. E. Bach's letters."
       },
       {
-        "title": "Spitta, Life of Bach Vol. I (Archival Records)",
+        "title": "Spitta, Life of Bach Vol. I (Arnstadt & Weimar Years)",
         "sourceId": "bach-spitta-vol1-1899",
-        "note": "Read the Arnstadt street-brawl consistory minutes ('zippelfagottist' insult!) and early organ adventures."
+        "note": "Detailed Consistory transcripts, early organ tests, and arrest in Weimar."
+      },
+      {
+        "title": "Spitta, Life of Bach Vol. III (Leipzig Appendices)",
+        "sourceId": "bach-spitta-vol3-1899",
+        "note": "Contains his complete 1730 memorandum to the Leipzig Council and his candid letter to Georg Erdmann."
       }
     ]
   }

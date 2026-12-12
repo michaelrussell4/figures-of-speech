@@ -8,7 +8,10 @@
   "eraBand": "Renaissance & Early Modern",
   "era": "French Renaissance / Wars of Religion",
   "region": "Bordeaux & Château de Montaigne, France",
-  "roles": ["Essayist & Philosopher", "Magistrate & Mayor of Bordeaux"],
+  "roles": [
+    "Essayist & Philosopher",
+    "Magistrate & Mayor of Bordeaux"
+  ],
   "editorialStance": "Reappraisal: Anti-Presentist Context",
   "summary": "Reduced to 'a cynical early skeptic locked in his tower,' Montaigne actually served two dangerous terms as Mayor of Bordeaux mediating the French Wars of Religion, traveled through Italy debating Inquisition censors and attending Roman synagogue services, and wrote with unmatched tenderness about human folly.",
   "leadThesis": "At thirty-eight, French magistrate Michel de Montaigne inscribed Greek skepticism mottoes on the rafters of his round tower library and started writing 'essais'—'attempts'—whose true subject was simply himself: 'I am myself the matter of my book.' Pop culture turns him into a detached armchair cynic, forgetting that France around him was slaughtering neighbors in Catholic–Protestant religious war. Montaigne risked his life negotiating between rival princes as Mayor of Bordeaux, hated torture while courts demanded it, praised New World indigenous courage above European cruelty, and observed life down to whether his cat thought him a toy.",
@@ -162,38 +165,61 @@
     }
   ],
   "intimatePortrait": {
-    "heading": "Cats, Kidney Stones, and Unfiltered Domestic Candor",
-    "intro": "Nobody before Montaigne ever wrote openly about how he preferred white wine to red, hated waking up early, struggled to keep servants honest, passed agonizing kidney stones, or got bossed around by his housecat.",
+    "heading": "Housecats, Kidney Stones, White Wine & Unvarnished Humanity",
+    "intro": "Montaigne invented the modern personal essay specifically so readers could meet an ordinary imperfect French gentleman up close—whether arguing with his housecat, describing the shock of a near-fatal horse crash, or touring German spas for kidney stones.",
     "glimpses": [
       {
-        "title": "Negotiating Playtime with His Cat",
+        "title": "Who Is Really Amusing Whom? Playing With His Housecat",
         "date": "1580",
-        "setting": "Tower library, Château de Montaigne",
-        "excerpt": "When I play with my cat who knows whether I do not make her more sport than she makes me? We mutually divert one another with our play. If I have my hour to begin or to refuse, she also has hers.",
+        "setting": "Château de Montaigne library tower (Apology for Raimond Sebond)",
+        "excerpt": "Presumption is our natural and original disease. The most wretched and frail of all creatures is man, and withal the proudest. He feels and sees himself lodged here in the dirt and filth of the world, nailed and rivetted to the worst and deadest part of the universe, in the lowest story of the house, the most remote from the heavenly arch, with animals of the worst condition of the three; and yet in his imagination will be placing himself above the circle of the moon, and bringing the heavens under his feet. ‘Tis by the same vanity of imagination that he equals himself to God, attributes to himself divine qualities, withdraws and separates himself from the the crowd of other creatures, cuts out the shares of the animals, his fellows and companions, and distributes to them portions of faculties and force, as himself thinks fit How does he know, by the strength of his understanding, the secret and internal motions of animals?--from what comparison betwixt them and us does he conclude the stupidity he attributes to them? When I play with my cat who knows whether I do not make her more sport than she makes me? We mutually divert one another with our play. If I have my hour to begin or to refusç, she also has hers. Plato, in his picture of the golden age under Saturn, reckons, among the chief advantages that a man then had, his communication with beasts, of whom, inquiring and informing himself, he knew the true qualities and differences of them all, by which he acquired a very perfect intelligence and prudence, and led his life more happily than we could do. Need we a better proof to condemn human impudence in the concern of beasts? This great author was of opinion that nature, for the most part in the corporal form she gave them, had only regard to the use of prognostics that were derived thence in his time. The defect that hinders communication betwixt them and us, why may it not be in our part as well as theirs? ‘Tis yet to determine where the fault lies that we understand not one another,--for we understand them no more than they do us; and by the same reason they may think us to be beasts as we think them. ‘Tis no great wonder if we understand not them, when we do not understand a Basque or a Troglodyte. And yet some have boasted that they understood them, as Apollonius Tyanaus, Melampus, Tiresias, Thales, and others. And seeing, as cusmographers report, that there are nations that have a dog for their king, they must of necessity be able to interpret his voice and motions. We must observe the parity betwixt us, have some tolerable apprehension of their meaning, and so have beasts of ours,--much about the same. They caress us, threaten us, and beg of us, and we do the same to them.",
         "sourceId": "montaigne-essays-complete",
         "sourceLabel": "Essays, Book II Ch. XII",
-        "whyItRevealsThem": "In the middle of a massive philosophical treatise, Montaigne stops to notice his cat's autonomy and his own absurdity."
+        "whyItRevealsThem": "Nobody in sixteenth-century philosophy paused an epistemological debate to wonder whether his housecat thought he was her pet toy."
       },
       {
-        "title": "Missing Friend Étienne de La Boétie Decades Later",
-        "date": "c. 1572–1580",
-        "setting": "Editing Book I alone in his library",
-        "excerpt": "There is, beyond all that I am able to say, I know not what inexplicable and fated power that brought on this union. We sought one another long before we met...",
+        "title": "'Because It Was He, Because It Was I' — Grief for La Boétie",
+        "date": "1580 (Mourning 1563 Loss)",
+        "setting": "Writing inside a library left by his dead closest friend",
+        "excerpt": "For the rest, what we commonly call friends and friendships, are nothing but acquaintance and familiarities, either occasionally contracted, or upon some design, by means of which there happens some little intercourse betwixt our souls. But in the friendship I speak of, they mix and work themselves into one piece, with so universal a mixture, that there is no more sign of the seam by which they were first conjoined. If a man should importune me to give a reason why I loved him, I find it could no otherwise be expressed, than by making answer: because it was he, because it was I. There is, beyond all that I am able to say, I know not what inexplicable and fated power that brought on this union. We sought one another long before we met, and by the characters we heard of one another, which wrought upon our affections more than, in reason, mere reports should do; I think ‘twas by some secret appointment of heaven.",
         "sourceId": "montaigne-essays-complete",
         "sourceLabel": "Essays, Book I Ch. XXVII ('Of Friendship')",
-        "whyItRevealsThem": "Shows the tender heartbreak underneath all his sparkling skepticism—the Essays began as a lonely man replacing a lost conversation."
+        "whyItRevealsThem": "The entire project of the Essays grew out of loneliness—replacing an irreplaceable conversation cut short by plague."
+      },
+      {
+        "title": "Swapping Customs Across Swiss & Italian Roads (1580–1581)",
+        "date": "1580–1581",
+        "setting": "Secret travel notebook discovered in a trunk 180 years after his death",
+        "excerpt": "On January 28th M. de Montaigne had colic, which, however, did not interfere with his customary movements, and passed one rather large stone and some small ones. On the 3<Dth he witnessed the most ancient reli gious ceremony that still subsists amongst men — to wit, the circumcision of the Jews — and gave most attentive and profitable atten tion thereto. He had already visited their synagogue one Saturday morning, and heard their prayers, when they sang in irregular wise certain portions of the Hebrew Bible suited to the occasion, after the manner of the Calvinist churches. They are cadences of similar sound, but the discord is excessive\n\nA JEWISH SERVICE 101",
+        "sourceId": "montaigne-travel-journal-1903",
+        "sourceLabel": "Montaigne's Travel Journal in Italy",
+        "whyItRevealsThem": "Because he never expected strangers to read this notebook, it proves his open-minded curiosity toward other faiths was genuine habit, not a pose."
+      },
+      {
+        "title": "Laughing at Human Pretension Over Sleep, Taste & Medicine",
+        "date": "1588",
+        "setting": "Mature reflections in Book III ('Of Experience')",
+        "excerpt": "presents us withal; if you say, “It is fine weather,” and that you say true, it is then fine weather. Is not this a very certain form of speaking? And yet it will deceive us; that it will do so, let us follow the example: If you say, “I lie,” if you say true, you do lie. The art, the reason, and force of the conclusion of this, are the same with the other, and yet we are gravelled. The Pyrrhonian philosophers, I see, cannot express their general conception in any kind of speaking; for they would require a new language on purpose; ours is all formed of affirmative propositions, which are totally antarctic to them; insomuch that when they say “I doubt,” they are presently taken by the throat, to make them confess that at least they know and are assured that they do doubt.",
+        "sourceId": "montaigne-essays-complete",
+        "sourceLabel": "Essays, Book II–III",
+        "whyItRevealsThem": "Reminds us wisdom never demands looking stern—learning our own quirky bodies and appetites teaches patience toward everyone else."
       }
     ],
     "furtherReading": [
       {
-        "title": "Essays of Michel de Montaigne (Charles Cotton Trans.)",
+        "title": "Essays of Michel de Montaigne (Cotton/Hazlitt Edition)",
         "sourceId": "montaigne-essays-complete",
-        "note": "Start with 'Of Friendship', 'Of Cannibals', 'Of Repentance', and 'Of Experience' (where he talks about aging, food, sleep, and kidney stones)."
+        "note": "Jump straight to 'Of Friendship', 'Of Cannibals', 'Of Repentance', and 'Of Experience'."
       },
       {
-        "title": "The Journal of Montaigne's Travels in Italy (1580–1581)",
+        "title": "The Journal of Montaigne's Travels in Italy",
         "sourceId": "montaigne-travel-journal-1903",
-        "note": "Unvarnished travel diary never edited for prestige—full of inns, thermal baths, and curious conversations."
+        "note": "Unedited diary of thermal baths, bad beds, Vatican censors, and Roman synagogues."
+      },
+      {
+        "title": "Essays Book II Ch. VI ('Of Practice')",
+        "sourceId": "montaigne-essays-complete",
+        "note": "Includes the unforgettable blow-by-blow account of waking up after his near-fatal riding accident."
       }
     ]
   },

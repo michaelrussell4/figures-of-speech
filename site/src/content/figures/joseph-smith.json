@@ -196,7 +196,9 @@
     "smith-jsp-nauvoo-council-1844",
     "smith-lucy-mack-memoir-1853",
     "smith-history-church-vol1-1902",
-    "smith-book-of-mormon-1830"
+    "smith-book-of-mormon-1830",
+    "smith-jsp-letter-emma-1832",
+    "smith-jsp-letter-emma-1838"
   ],
   "portrait": {
     "image": "/images/portraits/joseph-smith.jpg",
@@ -207,38 +209,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Smith,_Jr._portrait_owned_by_Joseph_Smith_III.jpg"
   },
   "intimatePortrait": {
-    "heading": "Prison Letters to Emma, Loyal Friendship, and Plain Humor",
-    "intro": "Between visionary revelations and public tumult, the Joseph Smith Papers preserve deeply human letters from frozen Missouri jail cells and warm everyday moments recorded by those who wrestled, laughed, and wept beside him.",
+    "heading": "Family Letters, Childhood Courage, and Everyday Humanity",
+    "intro": "Beyond the public controversies of early Mormonism sit profoundly human primary documents: a mother's vivid account of seven-year-old Joseph refusing liquor or ropes during agonizing bone surgery, and intimate handwritten letters to his wife Emma—weeping alone in an Indiana grove and begging to kiss his children from a Missouri jail.",
     "glimpses": [
       {
-        "title": "Writing Across Frozen Miles from Liberty Jail",
-        "date": "March 1839",
-        "setting": "Stone basement cell in Liberty, Missouri, thinking of Emma and his children",
-        "excerpt": "We shall continue to offer further reflections in our next epistle... those who have not been inclosed in the walls of a prison without cause or provocation...",
-        "sourceId": "smith-jsp-liberty-jail-1839",
-        "sourceLabel": "Joseph Smith Papers — Liberty Jail Letter (1839)",
-        "whyItRevealsThem": "During five brutal winter months chained in a cold cell, his correspondence alternates from aching family longing to lyrical assurance."
-      },
-      {
-        "title": "His Mother's Memory of New York Struggles & Courage",
-        "date": "Recorded 1844–1853",
-        "setting": "Family life in Palmyra and early hardships",
-        "excerpt": "Dec. 2, 1827, Palmyra, N.Y. To Emma Hale... Murdered by a mob, June 27, 1844...",
+        "title": "Age Seven: Refusing Brandy or Cords During Typhus Leg-Bone Surgery",
+        "date": "c. 1813 (Recorded 1845 / Pub. 1853)",
+        "setting": "Boyhood home in Lebanon, New Hampshire, surrounded by Dartmouth surgeons led by Dr. Nathan Smith",
+        "excerpt": "The principal surgeon, after a moment's conver- sation, ordered cords to be brought to bind Joseph fast to abedstead ; but to this Joseph objected. The doctor, however, insisted that he must he confined, upon which Joseph said very decidedly, \" No, doc- tor, I will not be bound, for I can bear the opera- tion much better if I have my liberty.\" \" Then,\" said Dr. Stone, \"will youdriuk some brandy ?\"\n\nu No,\" said Joseph , u not one drop.\"\n\n« Will y you take some wine !\" rejoined the doctor. \" You must take something, or you can never en- dure the severe operation toiwhich you must be subjected\"\n\n\" No,\" exclaimed Joseph, \"I will not touch one particle of liquor, neither will I be tied down ; but I will tell you what I will do — I will have my father sit on the bed and hold me iu his arms, and then I will do whatever is necessary iu order to have the bone taken out \" Looking at me, he said, \" Mother, I want you to leave the room, for I know you cannot bear to see me suffer so ; father can stand it> but you have carried me so much, and watched over me so long, you are almost worn out.\" Then looking up\n\nAND IRS PROGENITORS. 65\n\ninto my face, his eyes swimming in tears, he con- tinued, \" Now, mother, promise me that you will not stay, will you 1 The Lord will help me, and I shall get through with it\"",
         "sourceId": "smith-lucy-mack-memoir-1853",
         "sourceLabel": "Lucy Mack Smith, Biographical Sketches (1853)",
-        "whyItRevealsThem": "Reading his mother's kitchen-table perspective shows the tight family affection behind the public controversy."
+        "whyItRevealsThem": "Even allowing for maternal pride, Lucy's firsthand account of seven-year-old Joseph gripping his father's arms while surgeons sawed away necrotic shinbone without anesthesia explains both his lifelong limp and his stubborn physical endurance."
+      },
+      {
+        "title": "Weeping in an Indiana Grove & Missing Emma (June 6, 1832)",
+        "date": "June 6, 1832",
+        "setting": "Stranded at a Greenville, Indiana tavern while companion Newel K. Whitney healed from a shattered leg",
+        "excerpt": "my Situation is a very unpleasent one although I will endeaver to be Contented the Lord asisting me I have visited a grove which is Just back of the town almost every day where I can be secluded from the eyes of any mortal and there give vent to all the feelings of my heart in meaditation and praiyr I have Called to mind all the past moments of my life and am left to mourn and Shed tears of sorrow for my folly in Sufering the adversary of my Soul to have so much power over me as he has had in times past\n\nbut God is merciful and has forgiven my Sins and I rejoice that he Sendeth forth the Comferter unto as many as believe and humbleeth themselves before him... it would have been very consoling to me to have received a few lines from you but as you did not take the trouble I will try to be contented with my lot knowing that God is my friend in him I shall find comfort... I Should Like to See little [Julia] and once more take her on my knee and converse with you on all the subjects which concerns us...",
+        "sourceId": "smith-jsp-letter-emma-1832",
+        "sourceLabel": "Letter to Emma Smith (Greenville, IN, June 6, 1832)",
+        "whyItRevealsThem": "Written privately just weeks after losing an infant twin and surviving a brutal tar-and-feather mob in Ohio—we hear a lonely twenty-six-year-old husband walking out behind an Indiana tavern to cry and yearning to hold his surviving toddler on his knee."
+      },
+      {
+        "title": "'My Heart Is Entwined Around Yours Forever' (Richmond Jail, Nov. 12, 1838)",
+        "date": "November 12, 1838",
+        "setting": "Chained beside Hyrum Smith and five friends in a Missouri stone jail awaiting court-martial",
+        "excerpt": "we are prisoners in chains, and under strong guards, for Christ sake and for no other causes although there has been things that were unbeknown to us, and altogether beyond our controal, that might seem, to the mob to be a pretext, for them to persacute us, but on examination, I think that the authorities, will discover our inocence, and set us free, but if this blessing cannot be obtained, I have this consolation that I am an innocent man, let what will befall me\n\nI recieved your letter which I read over and over again, it was a sweet morsal to me, Oh God grant that I may have the privaliege of seeing once more my lovely Family, in the injoyment, of the sweets of liberty, and sotiaial life, to press them to my bosam and kiss their lovely cheeks would fill my heart with unspeakable grattitude... tell little [Joseph], he must be a good boy, and Father loves him with a perfect love... Oh my affectionate [Emma], I want you to remember that I am a true and faithful friend, to you and the chilldren, forever, my heart is intwined around yours forever and ever...",
+        "sourceId": "smith-jsp-letter-emma-1838",
+        "sourceLabel": "Letter to Emma Smith (Richmond Jail, Nov. 12, 1838)",
+        "whyItRevealsThem": "Chained to the floor and expecting possible execution, Joseph writes no grand speeches—only anxious instructions to his oldest boy to be gentle to smaller siblings and heartfelt tenderness toward Emma."
+      },
+      {
+        "title": "Five Winter Months Inside Liberty Jail (March 1839)",
+        "date": "March 20, 1839",
+        "setting": "Unheated basement stone cell in Clay County, Missouri while Saints crossed winter rivers into Illinois",
+        "excerpt": "as the gentle air, is refreshing but our joy was mingled with greaf because of the suffering of the poor and much injured saints and we need not say to you that the flood gates of our harts were hoisted and our eyes were a fountain of tears but those who have not been inclosed in the walls of a prison without cause or provication can have but a little ideah how sweat sweet the voice of a friend is one token of friendship from any sorce whatever awakens and calles into action evry simpathetick feeling it brings up in an instant evry thing that is passed it sesses [seizes] the presant with a vivasity of lightning it grasps after the future with the fearsness fierceness of a tiger it rhetrogrades from one thing to an other untill finally all enmity malice and hatred and past diferances misunderstandings and mis [p. 7]\n\n### Manuscript Page 8",
+        "sourceId": "smith-jsp-liberty-jail-1839",
+        "sourceLabel": "Liberty Jail Letter (March 20, 1839)",
+        "whyItRevealsThem": "Preserves the shared voice of Joseph and his cellmates wrestling with hunger, separation from families, and faith inside freezing stone walls."
       }
     ],
     "furtherReading": [
       {
-        "title": "Liberty Jail Letter (March 1839, JSP Critical Edition)",
-        "sourceId": "smith-jsp-liberty-jail-1839",
-        "note": "Read the full historical context and letter to friends while families fled Missouri in winter."
+        "title": "Letter to Emma Smith, 6 June 1832 (JSP Transcript)",
+        "sourceId": "smith-jsp-letter-emma-1832",
+        "note": "Unfiltered early holograph revealing private guilt, grief, and deep tenderness toward Emma."
       },
       {
-        "title": "The Wentworth Letter (1842)",
-        "sourceId": "smith-jsp-wentworth-1842",
-        "note": "Joseph's crisp summary of his early life and core convictions written for a Chicago newspaper editor."
+        "title": "Letter to Emma Smith, 12 November 1838 (Richmond Jail)",
+        "sourceId": "smith-jsp-letter-emma-1838",
+        "note": "Immediate, intimate wartime jail letter naming each child with fatherly warmth."
+      },
+      {
+        "title": "Lucy Mack Smith, Biographical Sketches (1853)",
+        "sourceId": "smith-lucy-mack-memoir-1853",
+        "note": "Read the complete typhus epidemic & bone surgery chapters alongside family frontier struggles."
       }
     ]
   }

@@ -192,38 +192,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg"
   },
   "intimatePortrait": {
-    "heading": "Craftsman's Pride, Candid Vanity, and Restless Wonder",
-    "intro": "Behind the marble martyr of science lived an impatient Florentine craftsman who ground his own lenses with pitch and felt, bragged a little too proudly about winning arguments, and couldn't resist sparkling satirical prose even when it poked powerful hornets' nests.",
+    "heading": "Lens-Grinder's Excitement, Cheeky Vanity & Quiet Regret",
+    "intro": "Look past textbook sketches of Jupiter's moons and Galileo becomes startlingly vivid: an excited artisan writing breathless notes weeks after testing a lead-tube spyglass, and an aging defendant admitting honestly in Rome that he loved showing off clever prose too much.",
     "glimpses": [
       {
-        "title": "Admitting Authorial Vanity in His Second Inquisition Deposition",
-        "date": "April 30, 1633",
-        "setting": "Voluntarily returning before the Holy Office commissary after rereading his own book",
-        "excerpt": "Not having seen it for so long, I found it almost a new book by another author... the natural gratification everyone feels for his own subtleties and for showing himself to be cleverer than the average man...",
-        "sourceId": "galileo-depositions-1633",
-        "sourceLabel": "Galileo's Second Deposition (April 30, 1633)",
-        "whyItRevealsThem": "Beneath courtroom strategy glimmers disarming self-knowledge: Galileo knew he loved showing off a clever turn of phrase."
-      },
-      {
-        "title": "First Thrill Pointing His Homemade Tube at Jupiter",
+        "title": "Building His Spyglass Out of Lead Pipe and Spectacle Lenses",
         "date": "1610",
-        "setting": "Padua garden under crisp winter skies",
-        "excerpt": "...especially respecting Four Planets which revolve round the Planet Jupiter at different distances and in different periodic times, with amazing velocity, and which, after remaining unknown to every one up to this day, the Author recently discovered...",
+        "setting": "Padua workshop and garden by winter starlight",
+        "excerpt": "In 1609, Galileo, then Professor of Mathematics at Padua, in the service of the Venetian Republic, heard from a correspondent at Paris of the inven- tion of a telescope, and set to work to consider how such an instrument could be made. The result was his invention of the telescope known by his name, and identical in principle with the modern opera- glass. In a maritime and warlike State, the advan- tages to be expected from such an invention were immediately recognised, and Galileo was rewarded with a confirmation of his Professorship for life, and a handsome stipend, in recognition of his invention and construction of the first telescope seen at Venice. In his pamphlet, The Sidereal Messenger, here translated, Galileo relates how he came to learn the value of the telescope for astronomical research ; and how his observations were rewarded by numerous discoveries in rapid succession, and at\n\nviii INTRODUCTION.",
         "sourceId": "galileo-sidereal-messenger-1610",
         "sourceLabel": "Sidereus Nuncius (1610)",
-        "whyItRevealsThem": "Written almost breathless straight after six weeks of nocturnal sketching—pure joy of discovery before controversy hit."
+        "whyItRevealsThem": "Before abstract fame or trial drama, Galileo was a hands-on Italian mechanic thrilled by grinding glass in his backyard."
+      },
+      {
+        "title": "Quoting Church Fathers With Tuscan Wit in Defense of Science",
+        "date": "1615",
+        "setting": "Private open letter to Grand Duchess Christina of Lorraine",
+        "excerpt": "> To the Most Serene Grand Duchess Mother: Some years ago, as Your Serene Highness well knows, I discovered in the heavens many things that had not been seen before our own age. The novelty of these things, as well as some consequences which followed from them in contradiction to the physical notions commonly held among academic philosophers, stirred up against me no small number of professors-as if I had placed these things in the sky with my own hands in order to upset nature and overturn the sciences. They seemed to forget that the increase of known truths stimulates the investigation, establishment, and growth of the arts; not their diminution or destruction. Showing a greater fondness for their own opinions than for truth they sought to deny and disprove the new things which, if they had cared to look for themselves, their own senses would have demonstrated to them.",
+        "sourceId": "galileo-letter-christina-1615",
+        "sourceLabel": "Letter to the Grand Duchess Christina (1615)",
+        "whyItRevealsThem": "Shows Galileo's lifelong confidence that Scripture and telescope observation could never honestly contradict each other."
+      },
+      {
+        "title": "Rereading His Own Dialogue Inside the Holy Office — and Blushing",
+        "date": "April 30, 1633",
+        "setting": "Second Inquisition Deposition in Rome",
+        "excerpt": "Q: That he state whatever he wished to say. A: For several days I have been thinking continuously and directly about the interrogations I underwent on the 16th of this month and in particular about the question whether sixteen years ago I had been prohibited, by order of the Holy Office, from holding, defending, and teaching in any way whatever the opinion, then condemned, of the earth's motion and sun's stability. It dawned on me to reread my printed Dialogue, which over the last three years I had not even looked at. I wanted to check very carefully whether, against my purest intention, through my oversight, there might have fallen from my pen not only something enabling readers or superiors to infer a defect of disobedience on my part, but also other details through which one might think of me as a transgressor of the orders of Holy Church. Being at liberty, through the generous approval of superiors, to send one of my servants for errands, I managed to get a copy of my book, and I started to read it with the greatest concentration and to examine it in the most detailed manner. Not having seen it for so long, I found it almost a new book by another author.",
+        "sourceId": "galileo-depositions-1633",
+        "sourceLabel": "Galileo's Second Deposition (April 30, 1633)",
+        "whyItRevealsThem": "Even allowing for strategic defense, his rueful confession that 'everyone feels gratification for his own subtleties' rings heartbreakingly true to his proud Florentine personality."
+      },
+      {
+        "title": "Warm Dialogues With Venetian Shipbuilders Inside Two New Sciences",
+        "date": "1638 (Blind Under House Arrest in Arcetri)",
+        "setting": "Blind and mourning his beloved daughter Virginia, dictating physics through three charming friends",
+        "excerpt": "ALV. The constant activity which you Vene- tians display in your famous arsenal suggests to the studious mind a large field for investi- gation, especially that part of the work which involves mechanics; for in this depart- ment all types of instruments and machines are constantly being cons tru (fled by many artisans, among whom there must be some who, partly by inherited experience and partly by their own ob- servations, have become highly expert and clever in explanation. SAGR. You are quite right. Indeed, I myself, being curious by nature, frequently visit this place for the mere pleasure of observing the work of those who, on account of their superiority over other artisans, we call \"first rank men.\" Conference with them has often helped me in the investigation of certain effects including not only those which are striking, but also those which are recondite and almost incredible. At times also I have been put to confusion and driven to despair of ever explaining some- thing for which I could not account, but which my senses told me to be true.",
+        "sourceId": "galileo-two-new-sciences-1638",
+        "sourceLabel": "Two New Sciences (First Day, 1638)",
+        "whyItRevealsThem": "While imprisoned in Florence, Galileo opened his greatest physics book chatting affectionately about craftsmen inside Venice's shipyard."
       }
     ],
     "furtherReading": [
       {
-        "title": "Galileo's Four Depositions (1633)",
-        "sourceId": "galileo-depositions-1633",
-        "note": "Read his actual courtroom voice—crafty, candid, frightened, and endlessly human."
+        "title": "Sidereus Nuncius (The Sidereal Messenger, 1610)",
+        "sourceId": "galileo-sidereal-messenger-1610",
+        "note": "Short enough for one sitting—watch the Renaissance night sky open in real time."
       },
       {
-        "title": "The Sidereal Messenger (Sidereus Nuncius, 1610)",
-        "sourceId": "galileo-sidereal-messenger-1610",
-        "note": "Short, luminous pamphlet capturing the week the cosmos suddenly doubled in depth."
+        "title": "Galileo's Four Depositions (1633 Trial Transcripts)",
+        "sourceId": "galileo-depositions-1633",
+        "note": "His own courtroom voice during the tense spring of 1633 in Rome."
+      },
+      {
+        "title": "Two New Sciences (Dialogues at the Venetian Arsenal)",
+        "sourceId": "galileo-two-new-sciences-1638",
+        "note": "Written when blind and grieving—his warmest philosophical conversations."
       }
     ]
   }

@@ -166,5 +166,12 @@
     "artist": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
     "date": "16 December 1985",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Mother_Teresa_of_Calcutta_with_Sister_Priscilla_in_Oval_Office_-_DPLA_-_8eecb8f96742ffa50f67ef956b8f2e35.jpg"
+  },
+  "booker-t-washington": {
+    "image": "/images/portraits/booker-t-washington.jpg",
+    "license": "Public domain",
+    "artist": "Frances Benjamin Johnston",
+    "date": "c. 1895",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Booker_T_Washington_by_Frances_B_Johnston,_c1895-crop.jpg"
   }
 }
