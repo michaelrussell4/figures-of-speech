@@ -1,0 +1,243 @@
+{
+  "slug": "wolfgang-amadeus-mozart",
+  "name": "Wolfgang Amadeus Mozart",
+  "epithet": "The Craftsman Behind the 'Amadeus' Mask: Playful Letters, Bach Fugues, and a Quiet Faith in Death",
+  "lifespan": "1756–1791",
+  "birthYear": 1756,
+  "deathYear": 1791,
+  "eraBand": "Enlightenment & Baroque",
+  "era": "Classical Era Austria, Italy & Prague",
+  "region": "Salzburg & Vienna, Holy Roman Empire",
+  "roles": [
+    "Classical Composer & Pianist",
+    "Opera Dramatist (Figaro, Don Giovanni, Zauberflote)",
+    "Imperial Court Chamber Composer"
+  ],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "The famous Salieri poison rumor and the giggling idiot-savant stereotype from Amadeus collapse against Mozart's actual letters and Otto Jahn's archival record: he copied and studied J. S. Bach relentlessly, was buried under Emperor Joseph II's routine 1784 sanitation rules—not spiteful neglect—and wrote his father a remarkably tender letter calling death 'the key to our true felicity.'",
+  "leadThesis": "No composer has suffered more distortion from theater and Romantic legend than Wolfgang Amadeus Mozart. Pop culture pictures him either as an effortless divine vessel who scribbled perfect scores between childish giggles, a pauper dumped in a ditch because Vienna forgot him, or the murder victim of jealous rival Antonio Salieri. Turning directly to Lady Wallace's two volumes of Mozart's correspondence and Otto Jahn's documentary biography dissolves all three myths: here is a fiercely self-critical craftsman obsessed with Bach and Handel fugues, a loving and playfully homesick husband and brother, and a thoughtful Catholic-Masonic believer who faced mortality without despair.",
+  "portraitInitials": "WM",
+  "portrait": {
+    "image": "/images/portraits/wolfgang-amadeus-mozart.jpg",
+    "alt": "Posthumous oil portrait of Wolfgang Amadeus Mozart by Barbara Krafft, 1819",
+    "caption": "Wolfgang Amadeus Mozart (painted by Barbara Krafft, 1819, after family-approved likenesses)",
+    "credit": "Barbara Krafft (1819), Gesellschaft der Musikfreunde, Vienna / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"
+  },
+  "accentColor": "#7a3b2e",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "Breaking With Patronage in Salzburg for Freelance Vienna (1781)",
+      "body": "After humiliating clashes with Salzburg's Archbishop Colloredo and Count Arco—literally ending with a kick out the door—Mozart gambled on earning an independent living in Vienna through subscription concerts, teaching, and opera commissions."
+    },
+    {
+      "title": "Sunday Mornings Studying J. S. Bach and Handel at Baron van Swieten's",
+      "body": "Far from floating on effortless instinct, 1780s Mozart spent every Sunday noon immersed in manuscript fugues by J. S. Bach and Handel—reworking his entire contrapuntal language into his late quartets, Jupiter Symphony, and Requiem."
+    },
+    {
+      "title": "Emperor Joseph II's 1784 Burial Laws & Late Public Reception",
+      "body": "Vienna's St. Marx parish records reflect municipal third-class burial practice mandated under Joseph II's sanitary reforms rather than a malicious pauper's pit—and Mozart's death provoked mourning across Prague and Vienna's press."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Catholic Sacraments, Masonic Brotherhood, and Death as a True Friend",
+    "summary": "Mozart moved effortlessly between devout Austrian Catholicism and Vienna's Enlightenment Freemasonry (whose charitable, rationalist ideals inspired The Magic Flute). Rather than trivializing faith, his private letters show a man who prayed daily for his family and contemplated death every night with quiet peace.",
+    "experiences": [
+      {
+        "title": "Teenage Prayers for His Mother, Sister & Consumptive Friends",
+        "date": "July–Aug. 1770",
+        "detail": "Writing from Bologna and Rome at fourteen, Mozart peppers comic Italian banter with earnest promises to pray daily for his family's health and for sick Salzburg friends.",
+        "sourceId": "mozart-letters-vol1-1866",
+        "quote": "I wish mamma joy of her name-day, and hope that she may live for many hundred years to come and retain good health, which I always ask of God, and pray to Him for you both every day."
+      },
+      {
+        "title": "Calling Death 'This Good and Faithful Friend of Man'",
+        "date": "4 April 1787",
+        "detail": "Hearing that his father Leopold was gravely ill, thirty-one-year-old Mozart wrote his most famous personal credo—explicitly winking at the Masonic brotherhood he and Leopold shared ('you understand me').",
+        "sourceId": "mozart-letters-vol2-1866",
+        "quote": "As death (when closely considered) is the true goal of our life, I have made myself so thoroughly acquainted with this good and faithful friend of man, that not only has its image no longer anything alarming to me, but rather something most peaceful and consolatory; and I thank my heavenly Father that He has vouchsafed to grant me the happiness, and has given me the opportunity, (you understand me,) to learn that it is the key to our true felicity."
+      },
+      {
+        "title": "Service in St. Stephen's Cathedral and the Final Requiem",
+        "date": "May – Dec. 1791",
+        "detail": "Even while writing Die Zauberflote, Mozart applied earnestly to assist the aging Kapellmeister at St. Stephen's out of deep affection for sacred liturgy—and spent his last feverish hours singing the Requiem sketches with friends.",
+        "sourceId": "mozart-letters-vol2-1866"
+      }
+    ],
+    "whyItMatters": "Modern audiences hear 'Lacrimosa' as tragic melodrama or Enlightenment rebellion, missing that Mozart viewed death itself—even at thirty-one—with peaceful daily gratitude rather than terror."
+  },
+  "timeline": [
+    {
+      "date": "1756–1773",
+      "title": "Salzburg Prodigy & Italian Tours",
+      "detail": "Tours London, Paris, Vienna, and Italy with father Leopold and sister Nannerl; Pope Clement XIV awards the teenager the Order of the Golden Spur.",
+      "sourceId": "mozart-letters-vol1-1866"
+    },
+    {
+      "date": "1781–1782",
+      "title": "Quits Archbishop Colloredo & Marries Constanze Weber",
+      "detail": "Breaks from Salzburg servitude to settle in Vienna, studies Bach and Handel every Sunday at Baron van Swieten's, and marries Constanze.",
+      "sourceId": "mozart-letters-vol2-1866"
+    },
+    {
+      "date": "1786–1787",
+      "title": "Le Nozze di Figaro, Don Giovanni & Leopold's Death",
+      "detail": "Prague celebrates Figaro in quadrilles and waltzes while Vienna cabals intrigue; writes his April 4, 1787 meditation on death to his dying father.",
+      "sourceId": "mozart-letters-vol2-1866"
+    },
+    {
+      "date": "5 Dec. 1791",
+      "title": "The Magic Flute, Unfinished Requiem & Burial at St. Mark's",
+      "detail": "Dies of acute fever and dropsy at thirty-five while dictating Requiem details; a snow-and-rain storm turns mourners back en route to St. Mark's common vault.",
+      "sourceId": "mozart-jahn-life-vol3-1882"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "salieri-poisoned-mozart",
+      "claim": "Court composer Antonio Salieri murdered Mozart by slow poisoning—or confessed to it on his deathbed.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Zero medical, forensic, or contemporary documentary evidence implicates Salieri: the poison rumor grew from Mozart's swollen body ('dropsy') within days of death and was later amplified by Pushkin and Rimsky-Korsakov.",
+      "analysis": "Otto Jahn records how early Prague and Vienna dispatches noted edema/dropsy as the source of hasty poison gossip in December 1791. In fact, Salieri attended Mozart's funeral service, warmly applauded The Magic Flute in October 1791, and later tutored Mozart's son Franz Xaver.",
+      "primaryEvidence": [
+        {
+          "quote": "Mozart is—dead. He returned from Prague in a state of suffering, which gradually increased; dropsy set in, and he died in Vienna at the end of last week. The swelling of his body after death led to the suspicion of his having been poisoned.",
+          "sourceId": "mozart-jahn-life-vol3-1882",
+          "sourceLabel": "Prague Dispatch of 12 Dec. 1791 (quoted in Jahn, Vol. 3)",
+          "date": "12 Dec. 1791",
+          "originalLanguage": "de",
+          "contextNote": "Contemporary witness account showing how post-mortem swelling—not an assassin—started the rumor within seven days."
+        }
+      ]
+    },
+    {
+      "id": "effortless-idiot-savant",
+      "claim": "Mozart composed effortlessly from dictation in his head with zero study, revision, or contrapuntal toil.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Mozart possessed phenomenal auditory memory, yet his letters show rigorous weekly fugue study of J. S. Bach and Handel and exhausting all-night orchestration marathons.",
+      "analysis": "The romantic 'effortless genius' myth ignores his April 1782 letter collecting Sebastian, Emmanuel, and Friedemann Bach fugues—literally complaining how hard it was to write out tiny counterpoint notes—and his candid confession that no one else had spent as much study on composition as he had.",
+      "primaryEvidence": [
+        {
+          "quote": "I go every Sunday at twelve o'clock to Baron von Swieten, where nothing is played but Handel and Bach. I am now making a collection of the Bach fugues (Sebastian's), and also those of Emmanuel and Friedemann Bach, and likewise of Handel...",
+          "sourceId": "mozart-letters-vol2-1866",
+          "sourceLabel": "Mozart, Letter to His Father (April 1782)",
+          "date": "April 1782",
+          "originalLanguage": "de",
+          "contextNote": "Reveals deliberate archival mastery behind the apparent spontaneity of his late works."
+        }
+      ]
+    },
+    {
+      "id": "dumped-forgotten-pauper",
+      "claim": "Vienna abandoned Mozart in total obscurity and tossed him unmourned into an anonymous pauper's ditch.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Weeping mourners filed past his bier, the Wiener Zeitung praised him as 'famous throughout Europe,' and Baron van Swieten, Salieri, and Sussmayr stood at St. Stephen's—only turning back from the cemetery gate because of a violent storm.",
+      "analysis": "Constanze chose a standard third-class parish burial (without buying a private perpetuity plot) to conserve scarce cash amid debts—standard practice under Emperor Joseph II's anti-ostentation rules. Combined with a howling winter squall and St. Marx Cemetery's ten-year grave rotation, his exact plot simply went unmarked.",
+      "primaryEvidence": [
+        {
+          "quote": "A violent storm of snow and rain was raging, and the few friends who were assembled—among them Van Swieten, Salieri, Süssmayr, Kapellm. Roser, and the violoncellist Orsler—stood under umbrellas round the bier... The storm continued to rage so fiercely that the mourners decided upon turning back before they reached their destination...",
+          "sourceId": "mozart-jahn-life-vol3-1882",
+          "sourceLabel": "Otto Jahn, Life of Mozart, Vol. 3 (citing eyewitnesses)",
+          "date": "1882",
+          "originalLanguage": "de",
+          "contextNote": "Explains the famous 'empty grave' scene through winter weather and economy rather than public oblivion."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "On Death as 'The Good and Faithful Friend of Man' (1787)",
+      "date": "4 April 1787",
+      "sourceId": "mozart-letters-vol2-1866",
+      "sourceLabel": "Letters of Mozart, Vol. 2",
+      "quote": "I never lie down at night without thinking that (young as I am) I may be no more before the next morning dawns. And yet not one of all those who know me can say that I ever was morose or melancholy in my intercourse with them.",
+      "commentary": "Explains the sunlit clarity of Mozart's late music better than any critical essay."
+    },
+    {
+      "title": "Watching Prague Dance to Figaro While Exhausted (1787)",
+      "date": "15 Jan. 1787",
+      "sourceId": "mozart-letters-vol2-1866",
+      "sourceLabel": "Letters of Mozart, Vol. 2",
+      "quote": "I saw, however, with the greatest pleasure, all these people flying about with such delight to the music of my 'Figaro,' transformed into quadrilles and waltzes; for here nothing is talked of but 'Figaro,' nothing played but 'Figaro,' nothing whistled or sung but 'Figaro'...",
+      "commentary": "Catching a rare triumph in Prague in the same year he lost his father and returned to Vienna's tighter patronage."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Polyglot Kid Brother, Blunt Critic, and 'Swarms of Kisses' for Constanze",
+    "intro": "If you only know Mozart from formal concert programs or Amadeus's high-pitched laugh, his actual letters are a revelation: warm, fiercely protective of his sister Nannerl, absurdly funny about pompous soloists, tearfully tender toward his wife Constanze, and deeply thoughtful when dark news hits home.",
+    "glimpses": [
+      {
+        "title": "Fourteen-Year-Old 'Chevalier de Mozart' Teasing Nannerl in Three Languages",
+        "date": "Summer 1770",
+        "setting": "Traveling through Rome and Bologna as a newly knighted fourteen-year-old",
+        "excerpt": "I am really surprised that you can compose so charmingly. In a word, the song is beautiful. Often try something similar. Send me soon the other six minuets of Haydn. Mademoiselle, j'ai l'honneur d'être votre très-humble serviteur et frère, CHEVALIER DE MOZART.\n\nI wish mamma joy of her name-day, and hope that she may live for many hundred years to come and retain good health, which I always ask of God, and pray to Him for you both every day. I cannot do honor to the occasion except with some Loretto bells, and wax tapers, and caps, and gauze when I return. In the mean time, good-bye, mamma. I kiss your hand a thousand times, and remain, till death, your attached son... My landlady at Rome made me a present of the 'Thousand and One Nights' in Italian; it is most amusing to read.",
+        "sourceId": "mozart-letters-vol1-1866",
+        "sourceLabel": "Letters from Rome & Bologna (July 1770, Vol. 1)",
+        "whyItRevealsThem": "Fourteen years old and newly knighted by the Pope, Wolfgang writes in German, French, and Italian to praise his sister's own compositions, joke about his bad quill pen, and enjoy reading Arabian Nights before bed."
+      },
+      {
+        "title": "Skewer-Sharp Musical Gossip on an Oboist With Leaden Feet",
+        "date": "4 April 1787",
+        "setting": "Vienna apartment, reporting honestly to his father between lessons",
+        "excerpt": "If the hautboy Fischer, when we heard him in Holland, did not play better than he now does he certainly does not deserve his reputation, but this is between ourselves. I was not at that time of an age to form an opinion; I can only recollect that he pleased me, as he did every one, beyond measure. I suppose this is very natural, when we consider how completely tastes are changed.\n\nPerhaps then he plays in an old-fashioned style? Not at all! He plays, in short, like some very indifferent pupil. Young André, who learned from Fiala, plays a thousand times better. And then his concertos—of his own composition! Each ritournelle lasts a quarter of an hour; then appears the hero of the day, lifts first one leaden foot and then the other, stamping them alternately on the floor. His tone is entirely nasal, and his tenuta just like an organ tremolo. Could you have conceived such a portrait as this? Yet it is the simple truth, but a truth that I mention to you alone.",
+        "sourceId": "mozart-letters-vol2-1866",
+        "sourceLabel": "Letter to Leopold Mozart (4 April 1787, Vol. 2)",
+        "whyItRevealsThem": "Shows Mozart's razor-sharp theatrical eye for human absurdity—sketching a celebrated soloist's foot-stamping and nasal tone with novelist precision on the exact same week he wrote his profound meditation on death."
+      },
+      {
+        "title": "Contemplating Mortality Without Gloom at Thirty-One",
+        "date": "4 April 1787",
+        "setting": "Writing to Salzburg upon learning his father Leopold was dangerously ill",
+        "excerpt": "I have this moment heard tidings which distress me exceedingly, and the more so that your last letter led me to suppose you were so well; but I now hear that you are really ill. I need not say how anxiously I shall long for a better report of you to comfort me, and I do hope to receive it, though I am always prone to anticipate the worst.\n\nAs death (when closely considered) is the true goal of our life, I have made myself so thoroughly acquainted with this good and faithful friend of man, that not only has its image no longer anything alarming to me, but rather something most peaceful and consolatory; and I thank my heavenly Father that He has vouchsafed to grant me the happiness, and has given me the opportunity, (you understand me,) to learn that it is the key to our true felicity. I never lie down at night without thinking that (young as I am) I may be no more before the next morning dawns. And yet not one of all those who know me can say that I ever was morose or melancholy in my intercourse with them. I daily thank my Creator for such a happy frame of mind, and wish from my heart that every one of my fellow-creatures may participate in it.",
+        "sourceId": "mozart-letters-vol2-1866",
+        "sourceLabel": "Letter to Leopold Mozart (4 April 1787, Vol. 2)",
+        "whyItRevealsThem": "One of the finest private spiritual letters of the 18th century: explaining to his anxious, pious father why his playful humor in company wasn't shallowness—it rested on nightly acceptance of mortality."
+      },
+      {
+        "title": "'Cold as Ice' Without Constanze—and Catching Flying Kisses in Munich",
+        "date": "November 1790",
+        "setting": "On the road in Munich while Constanze recovered in Baden/Vienna",
+        "excerpt": "As I do not know whether you are in Baden or Vienna, I enclose this letter again to Madame Hofer. I am as happy as a child at the thoughts of returning to you. If people could see into my heart, I should almost feel ashamed—all there is cold, cold as ice. Were you with me, I should possibly take more pleasure in the kindness of those I meet here, but all seems to me so empty. Adieu, my love! I am ever your loving Mozart.\n\nP.S.—While writing the last page, many a tear has fallen on it. But now let us be merry. Look! Swarms of kisses are flying about—quick! catch some! I have caught three, and delicious they are... Adieu, my dearest sweetest wife! Be careful of your health, and do not go into the town on foot. Write to me how you like your new quarters. Adieu! I send you a million kisses.",
+        "sourceId": "mozart-letters-vol2-1866",
+        "sourceLabel": "Letter to Constanze Mozart (Nov. 1790, Vol. 2)",
+        "whyItRevealsThem": "Few historical figures move so quickly from real tears dropping onto stationery to playful domestic silliness—capturing Mozart's marriage in all its aching affection."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Letters of Wolfgang Amadeus Mozart, Vol. 1 (1769–1782)",
+        "sourceId": "mozart-letters-vol1-1866",
+        "note": "Start with the lively Italian and Mannheim letters to Nannerl and Leopold as teenage Mozart becomes an independent artist."
+      },
+      {
+        "title": "The Letters of Wolfgang Amadeus Mozart, Vol. 2 (1782–1791)",
+        "sourceId": "mozart-letters-vol2-1866",
+        "note": "Essential for Vienna—Bach fugue study, Prague Figaro triumph, the 1787 letter on death, and late letters to Constanze and Puchberg."
+      },
+      {
+        "title": "Otto Jahn, Life of Mozart, Vol. 3 (Vienna & the Requiem)",
+        "sourceId": "mozart-jahn-life-vol3-1882",
+        "note": "Detailed archival documentation of Mozart's last months, eyewitness Sophie Haibel's deathbed account, and St. Mark's burial records."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Neither murdered by Salieri nor an empty-headed prodigy who didn't revise: Mozart studied Bach, Handel, and Haydn systematically and lived out a thoughtful Catholic-Masonic inwardness.",
+      "His burial reflected Joseph II's routine 1784 third-class cemetery rules and a ferocious snowstorm rather than malice or total obscurity."
+    ],
+    "whatSurvivesScrutiny": [
+      "Mozart could be scathingly blunt toward rival musicians, impatient with patrons, and genuinely reckless with luxury spending, billiards, and fluctuating income—forcing humiliating begging letters to brother Mason Michael Puchberg."
+    ],
+    "closingSynthesis": "Strip away Salieri poison melodrama and movie caricatures, and you find someone far more endearing: an affectionate brother and tearful husband who faced nightly mortality with quiet gratitude while forging the most luminous music in Europe."
+  },
+  "sourceIds": [
+    "mozart-letters-vol1-1866",
+    "mozart-letters-vol2-1866",
+    "mozart-jahn-life-vol1-1882",
+    "mozart-jahn-life-vol3-1882"
+  ]
+}

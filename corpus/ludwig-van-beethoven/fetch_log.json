@@ -1,0 +1,38 @@
+{
+  "figure": "ludwig-van-beethoven",
+  "updated_at": "2026-12-12T21:50:35.230075+00:00",
+  "results": [
+    {
+      "id": "beethoven-letters-vol1-1866",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "beethoven-letters-vol1-1866.txt",
+      "bytes": 354287
+    },
+    {
+      "id": "beethoven-letters-vol2-1866",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "beethoven-letters-vol2-1866.txt",
+      "bytes": 374155
+    },
+    {
+      "id": "beethoven-kalischer-letters-vol1-1909",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "beethoven-kalischer-letters-vol1-1909.txt",
+      "bytes": 1169874
+    },
+    {
+      "id": "beethoven-thayer-life-vol1-1921",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "beethoven-thayer-life-vol1-1921.txt",
+      "bytes": 1213713
+    }
+  ]
+}

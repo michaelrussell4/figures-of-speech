@@ -1,0 +1,64 @@
+{
+  "figure": "leonardo-da-vinci",
+  "name": "Leonardo da Vinci",
+  "lifespan": "1452–1519",
+  "era": "High Renaissance Italy & France",
+  "sources": [
+    {
+      "id": "leonardo-notebooks-richter-1883",
+      "title": "The Notebooks of Leonardo da Vinci — Complete",
+      "author": "Leonardo da Vinci (ed. & trans. Jean Paul Richter)",
+      "date": "1478–1518",
+      "original_language": "it",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/5000",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/5000/pg5000.txt",
+      "fetch_strategy": "text",
+      "citation": "Leonardo da Vinci, The Notebooks of Leonardo da Vinci, compiled and edited from the original manuscripts by Jean Paul Richter (London: Sampson Low, 1883; Project Gutenberg #5000).",
+      "notes": "The classic English compilation of Leonardo's mirror-script notebooks—anatomy, optics, mechanics, fables, prophecies, letters (including the 1482 job application to Ludovico Sforza), grocery lists, and philosophy."
+    },
+    {
+      "id": "leonardo-treatise-painting-1651",
+      "title": "A Treatise on Painting",
+      "author": "Leonardo da Vinci (trans. John Francis Rigaud)",
+      "date": "1651 / 1877 ed.",
+      "original_language": "it",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/46915",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/46915/pg46915.txt",
+      "fetch_strategy": "text",
+      "citation": "Leonardo da Vinci, A Treatise on Painting, trans. John Francis Rigaud (London: George Bell & Sons, 1877; Project Gutenberg #46915).",
+      "notes": "Posthumously compiled by pupil Francesco Melzi from Leonardo's studio notes on proportion, chiaroscuro, human expression, and direct observation of nature."
+    },
+    {
+      "id": "leonardo-thoughts-art-life-1906",
+      "title": "Thoughts on Art and Life",
+      "author": "Leonardo da Vinci (ed. Lewis Einstein, trans. Maurice Baring)",
+      "date": "1906",
+      "original_language": "it",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/29904",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/29904/pg29904.txt",
+      "fetch_strategy": "text",
+      "citation": "Leonardo da Vinci, Thoughts on Art and Life, trans. Maurice Baring (Boston: Merrymount Press, 1906; Project Gutenberg #29904).",
+      "notes": "Thematic English translation grouping Leonardo's aphorisms on truth, nature, scientific observation, and artistic creation."
+    },
+    {
+      "id": "leonardo-vasari-lives-vol4-1550",
+      "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 4 (Life of Lionardo da Vinci)",
+      "author": "Giorgio Vasari (trans. Gaston du C. de Vere)",
+      "date": "1550 / 1568",
+      "original_language": "it",
+      "source_type": "contemporary_biography",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/28420",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/28420/pg28420.txt",
+      "fetch_strategy": "text",
+      "citation": "Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 4, trans. Gaston du C. de Vere (London: Macmillan / Medici Society, 1913; Project Gutenberg #28420).",
+      "notes": "Earliest major Renaissance biography preserving stories of Leonardo's Milan years, unfinished commissions, caged-bird purchases, and deathbed repentance at Amboise."
+    }
+  ]
+}

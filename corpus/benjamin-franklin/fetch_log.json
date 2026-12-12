@@ -1,0 +1,38 @@
+{
+  "figure": "benjamin-franklin",
+  "updated_at": "2026-12-12T21:50:59.838512+00:00",
+  "results": [
+    {
+      "id": "franklin-autobiography-1791",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "franklin-autobiography-1791.txt",
+      "bytes": 467432
+    },
+    {
+      "id": "franklin-poor-richard-1902",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "franklin-poor-richard-1902.txt",
+      "bytes": 215228
+    },
+    {
+      "id": "franklin-writings-vol3-1905",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "franklin-writings-vol3-1905.txt",
+      "bytes": 968220
+    },
+    {
+      "id": "franklin-writings-vol10-1907",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "franklin-writings-vol10-1907.txt",
+      "bytes": 1618391
+    }
+  ]
+}

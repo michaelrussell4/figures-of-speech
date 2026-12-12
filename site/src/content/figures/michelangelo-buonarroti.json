@@ -1,0 +1,245 @@
+{
+  "slug": "michelangelo-buonarroti",
+  "name": "Michelangelo Buonarroti",
+  "epithet": "The Sculptor Who Stood Beneath the Sistine Vault, Sent Home Every Ducat, and Turned at Last to the Cross",
+  "lifespan": "1475–1564",
+  "birthYear": 1475,
+  "deathYear": 1564,
+  "eraBand": "Renaissance & Early Modern",
+  "era": "High Renaissance Florence & Counter-Reformation Rome",
+  "region": "Caprese, Florence & Rome, Italy",
+  "roles": [
+    "Sculptor, Fresco Painter & Architect",
+    "Chief Architect of St. Peter's Basilica",
+    "Sonneteer & Savonarola Admirer"
+  ],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "No, Michelangelo did not paint the Sistine Chapel lying flat on his back—his own hilarious comic sonnet proves he stood upright with his beard angled toward heaven and paint dripping onto his face. Robert Carden's edition of his letters and John Addington Symonds's sonnets further overturn the myth of a cold stone-obsessed loner: we meet a grumpy, devoted provider who sent home every spare florin to ungrateful relatives, wept inconsolably when his servant Urbino died, and laid down earthly art for the arms of the Cross.",
+  "leadThesis": "Hollywood's famous image of Charlton Heston stretched flat on his back under the Sistine Chapel ceiling is only the smallest myth clinging to Michelangelo Buonarroti. Popular surveys often cast him either as an arrogant pagan-aesthete secretly mocking the papacy, or as a bitter recluse who loved marble better than people. Reading Robert Carden's complete chronological letters alongside John Addington Symonds's translation of his sonnets and archival biography restores the flesh-and-blood Florentine: proud, prickly, stingy with himself yet lavish to his father and brothers, timid during wars yet courageous in stone, and torn throughout old age by fierce Christian penitence.",
+  "portraitInitials": "MB",
+  "portrait": {
+    "image": "/images/portraits/michelangelo-buonarroti.jpg",
+    "alt": "Portrait of Michelangelo Buonarroti attributed to Daniele da Volterra, c. 1544",
+    "caption": "Michelangelo Buonarroti (attributed to his pupil Daniele da Volterra, c. 1544)",
+    "credit": "Attributed to Daniele da Volterra (c. 1544), Metropolitan Museum of Art / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg"
+  },
+  "accentColor": "#5b3a69",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "Medici Garden, Savonarola's Sermons & Florentine Pride (1489–1501)",
+      "body": "Discovered at thirteen in Lorenzo de' Medici's sculpture garden, Michelangelo absorbed both classical antiquity and the fiery Dominican preaching of Girolamo Savonarola—whose defense still echoes in his secret 1497 letter to brother Buonarroto."
+    },
+    {
+      "title": "Standing Upright on the Sistine Scaffolding (1508–1512)",
+      "body": "Designing his own custom bridge-like scaffolding bracketed from the chapel wall windows, the sculptor spent four grueling years looking upward while standing upright—craning his neck until paint coated his face and his eyes temporarily struggled to read downward."
+    },
+    {
+      "title": "Family Banker & Chief Architect of St. Peter's (1515–1564)",
+      "body": "While marble quarries in Carrara and the tomb of Julius II consumed decades, Michelangelo bought farms for his needy Florentine father and brothers, sheltered Rome's rebuilding of St. Peter's free of salary for the salvation of his soul, and died at eighty-eight."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Savonarola's Echo, Vittoria Colonna, and Turning From Art to the Cross",
+    "summary": "Far from a pagan humanist mocking religion behind biblical frescoes, Michelangelo kept Savonarola's sermons close to heart, shared deep theological friendship with Catholic reformer Vittoria Colonna, served St. Peter's unpaid for God's glory, and left extraordinary late sonnets confessing his fear of idolizing art above salvation.",
+    "experiences": [
+      {
+        "title": "Defending 'Your Seraphic Fra Jeronimo' [Savonarola] From Rome (1497)",
+        "date": "March 1497",
+        "detail": "At twenty-two in Alexander VI's Rome—when open sympathy for Savonarola carried mortal danger—Michelangelo mocked Roman critics in a guarded letter to his brother.",
+        "sourceId": "michelangelo-letters-carden-1913",
+        "quote": "I have received thy letter, from which I derived the greatest comfort, chiefly because it contains news of your seraphic Frate Jeronimo, who has set the whole of Rome talking. They say here that he is a vile heretic: so much so that at all costs he ought to come to Rome and prophesy a little for these people here; then they would canonise him."
+      },
+      {
+        "title": "Urbino's Peaceful Death & Hope of Paradise (1556)",
+        "date": "23 Feb. 1556",
+        "detail": "Writing at eighty to friend Giorgio Vasari after the death of his faithful 26-year servant Francesco Amadori ('Urbino'), Michelangelo found faith even inside crushing grief.",
+        "sourceId": "michelangelo-letters-carden-1913",
+        "quote": "I am grateful, because while he lived he kept me alive, and in dying he has taught me how to die; not unwillingly, but welcoming death. I had him with me for twenty-six years and I found him ever loyal and faithful... I am left with the sole hope of seeing him again in Paradise."
+      },
+      {
+        "title": "'Painting Nor Sculpture Now Can Lull to Rest My Soul'",
+        "date": "c. 1554–1560",
+        "detail": "In his famous late sonnet LXV sent to Giorgio Vasari, the old sculptor looks across the 'double death' of body and eternity and repudiates making an idol out of earthly art.",
+        "sourceId": "michelangelo-sonnets-symonds-1878",
+        "quote": "Now know I well how that fond phantasy / Which made my soul the worshipper and thrall / Of earthly art, is vain... Painting nor sculpture now can lull to rest / My soul that turns to His great love on high, / Whose arms to clasp us on the cross were spread."
+      }
+    ],
+    "whyItMatters": "Modern art books isolate David and the Sistine ceiling as pure Renaissance ego; his letters and late poetry reveal a deeply penitent Christian artist terrified that beauty itself could distract his soul from Christ."
+  },
+  "timeline": [
+    {
+      "date": "1475–1499",
+      "title": "Caprese Birth, Medici Youth & Vatican Pieta",
+      "detail": "Trains under Ghirlandaio and in Lorenzo il Magnifico's garden; flees Medici collapse, defends Savonarola quietly in 1497 letters, and carves the Pietà at twenty-four.",
+      "sourceId": "michelangelo-letters-carden-1913"
+    },
+    {
+      "date": "1501–1512",
+      "title": "Florence's David & the Sistine Chapel Vault",
+      "detail": "Carves David out of a scarred marble block and paints the Sistine ceiling standing upright on his custom scaffolding while firing off comic verse about neck pain.",
+      "sourceId": "michelangelo-symonds-life-1893"
+    },
+    {
+      "date": "1534–1547",
+      "title": "Final Settlement in Rome, Last Judgment & Vittoria Colonna",
+      "detail": "Never returns to Florence; paints The Last Judgment, exchanges devout sonnets with Vittoria Colonna, and becomes Chief Architect of St. Peter's.",
+      "sourceId": "michelangelo-sonnets-symonds-1878"
+    },
+    {
+      "date": "1556–1564",
+      "title": "Grief for Urbino, Late Penitential Sonnets & Death in Rome",
+      "detail": "Loses faithful servant Urbino in 1556, writes late religious poems to Vasari, hammers away at the Rondanini Pietà until days before dying at eighty-eight.",
+      "sourceId": "michelangelo-letters-carden-1913"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "painted-sistine-lying-on-back",
+      "claim": "Michelangelo painted the Sistine Chapel ceiling lying flat on his back atop scaffolding.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "His own sonnet to Giovanni da Pistoia proves explicitly that he stood upright while bending his head backward—straining his loins like a bent bow while paint dripped onto his upturned face.",
+      "analysis": "The movie trope of Michelangelo lying supine on boards misses basic physiology and his own anatomical eyewitness testimony: he stood on his feet ('My loins into my paunch like levers grind / My buttock like a crupper bears my weight / My feet unguided wander to and fro'), cranked his neck skyward until his nape touched his spine, and watched brush-drops rain down onto his upturned beard.",
+      "primaryEvidence": [
+        {
+          "quote": "My beard turns up to heaven; my nape falls in, Fixed on my spine: my breast-bone visibly Grows like a harp: a rich embroidery Bedews my face from brush-drops thick and thin... Crosswise I strain me like a Syrian bow...",
+          "sourceId": "michelangelo-sonnets-symonds-1878",
+          "sourceLabel": "Michelangelo, Sonnet V to Giovanni da Pistoia (trans. Symonds)",
+          "date": "c. 1509–1510",
+          "originalLanguage": "it",
+          "contextNote": "First-person anatomical description ruling out lying supine on the scaffold."
+        }
+      ]
+    },
+    {
+      "id": "cold-selfish-misanthrope-marble-only",
+      "claim": "Michelangelo was a cold misanthrope who cared only for stone and neglected family and friends.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Living in frugal squalor himself, he tirelessly paid family debts, bought his father and brothers farms and shops, and wept bitterly over losing his 26-year servant Urbino while caring for Urbino's widow and orphans.",
+      "analysis": "Michelangelo certainly had a volcanic Florentine tongue when relatives tried to exploit him—yet he followed every angry sentence with bank drafts, warning his family not to borrow elsewhere 'even if I have to sell myself into slavery to raise it.'",
+      "primaryEvidence": [
+        {
+          "quote": "I tell you these things so that you may know that I, too, have my troubles and expenses. Nevertheless, whatever sum you ask me for I will send you, even if I have to sell myself into slavery to raise it.",
+          "sourceId": "michelangelo-letters-carden-1913",
+          "sourceLabel": "Michelangelo, Letter to His Father Lodovico (c. 1497)",
+          "date": "c. 1497",
+          "originalLanguage": "it",
+          "contextNote": "Written by a twenty-two-year-old artist still living modestly in another man's house."
+        }
+      ]
+    },
+    {
+      "id": "timid-flights-wrathful-temper",
+      "claim": "Michelangelo's fierce temper and anxious panics led him to abandon Florence mid-siege in 1529 and snap harshly at assistants and kin.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Robert Carden's archive preserves this shadow honestly: despite bold defiance toward popes in art disputes, Michelangelo bolted Florence in panic during the 1529 Imperial siege and filled family letters with 'wrathful sentences.'",
+      "analysis": "Facing real political peril in Florence and Rome's 1556 Spanish approach, Michelangelo repeatedly fled first and worried later—admitting himself to his father that 'my letters are filled with wrathful sentences' under constant exile stress.",
+      "primaryEvidence": [
+        {
+          "quote": "Chief of these is his timorousness. We know how he fled from Florence during the siege, an act of desertion which would have cost him his life perhaps if he had been less of an artist and more of a soldier...",
+          "sourceId": "michelangelo-letters-carden-1913",
+          "sourceLabel": "Robert W. Carden, Preface to Michelangelo's Letters (1913)",
+          "date": "1913",
+          "originalLanguage": "en",
+          "contextNote": "Editor's candid summary backed by the Venice flight and 1556 Loreto retreat."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "On Turning From Earthly Art to the Cross (Sonnet LXV)",
+      "date": "c. 1554",
+      "sourceId": "michelangelo-sonnets-symonds-1878",
+      "sourceLabel": "Sonnets of Michael Angelo (Symonds #65)",
+      "quote": "Painting nor sculpture now can lull to rest / My soul that turns to His great love on high, / Whose arms to clasp us on the cross were spread.",
+      "commentary": "Written at seventy-nine to Giorgio Vasari—one of the most arresting renunciations in the history of Western art."
+    },
+    {
+      "title": "Offering to Sell Himself Into Slavery Before Letting His Father Borrow (1497)",
+      "date": "1497",
+      "sourceId": "michelangelo-letters-carden-1913",
+      "sourceLabel": "Michelangelo: Letters and Papers (Carden)",
+      "quote": "Do not marvel if sometimes my letters are filled with wrathful sentences, for I am kept continually in a state of agitation... Nevertheless, whatever sum you ask me for I will send you, even if I have to sell myself into slavery to raise it.",
+      "commentary": "The contradiction of Michelangelo in one breath: biting irritability paired with fierce filial sacrifice."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Cramped Scaffolding Jokes, Shirts From Home, and Grief for Urbino",
+    "intro": "Instead of an intimidating marble titan, Michelangelo's private papers give us a remarkably human Florentine: groaning in comic verse about goitres on the Sistine scaffold, gently scolding family members not to spend money on eight fine shirts for him, and breaking down in old age over his faithful servant Urbino.",
+    "glimpses": [
+      {
+        "title": "Comic Self-Portrait on the Sistine Scaffolding to Giovanni da Pistoia",
+        "date": "c. 1509–1510",
+        "setting": "Sixty-eight feet above the Sistine Chapel floor, neck locked upward",
+        "excerpt": "I've grown a goitre by dwelling in this den—\nAs cats from stagnant streams in Lombardy,\nOr in what other land they hap to be—\nWhich drives the belly close beneath the chin:\nMy beard turns up to heaven; my nape falls in,\nFixed on my spine: my breast-bone visibly\nGrows like a harp: a rich embroidery\nBedews my face from brush-drops thick and thin.\n\nMy loins into my paunch like levers grind:\nMy buttock like a crupper bears my weight;\nMy feet unguided wander to and fro;\nIn front my skin grows loose and long; behind,\nBy bending it becomes more taut and strait;\nCrosswise I strain me like a Syrian bow:\nWhence false and quaint, I know,\nMust be the fruit of squinting brain and eye;\nFor ill can aim the gun that bends awry.\nCome then, Giovanni, try\nTo succour my dead pictures and my fame;\nSince foul I fare and painting is my shame.",
+        "sourceId": "michelangelo-sonnets-symonds-1878",
+        "sourceLabel": "Sonnet V to Giovanni da Pistoia (trans. Symonds)",
+        "whyItRevealsThem": "Nothing debunks heroic Sistine kitsch faster than Michelangelo himself comparing his painting posture to a goitre-necked Lombard alley cat while dripping paint onto his beard."
+      },
+      {
+        "title": "Scolding His Father Gently While Buying Two Blocks of Marble for Himself",
+        "date": "c. 1497",
+        "setting": "Twenty-two years old in Rome, paying for spare marble out of pocket",
+        "excerpt": "If you have not this money I will send it you, although I have but little myself; but as I have already said, I will do my best to find the sum, so that you may not be obliged to borrow it from the Monte, as Buonarroto says you will have to do. Do not marvel if sometimes my letters are filled with wrathful sentences, for I am kept continually in a state of agitation by many things which cannot fail to cause anxiety to one who is absent from his own home.\n\nI was instructed by Piero de' Medici to make a statue, and I bought the piece of marble for it; but I have never set my hand to the work because he has not done by me as he promised. I am accordingly working for myself, and am carving a figure for my own pleasure. I bought a piece of marble and paid five ducats for it, but it proved to be of no use, and the money was thrown away. Then I bought another piece and paid away another five ducats, and it is on this I am now working for my own amusement. I tell you these things so that you may know that I, too, have my troubles and expenses. Nevertheless, whatever sum you ask me for I will send you, even if I have to sell myself into slavery to raise it.",
+        "sourceId": "michelangelo-letters-carden-1913",
+        "sourceLabel": "Letters to Lodovico Buonarroti (Carden, 1913)",
+        "whyItRevealsThem": "Before the Vatican Pieta made him immortal, young Buonarroti is juggling worthless spoiled marble blocks, a flaky patron, a visiting brother at an inn, and endless bills from home."
+      },
+      {
+        "title": "Tears for Urbino—'The Better Part of Me Has Gone to the Grave With Him'",
+        "date": "23 February 1556",
+        "setting": "At eighty years old in Rome, answering Giorgio Vasari's condolence letter",
+        "excerpt": "Messer Giorgio, dear friend,—I find it difficult to write, yet in answer to yours I will send you a few lines. You know that Urbino is dead, for which I owe the greatest gratitude to God, although my loss is very heavy and my sorrow infinite. I am grateful, because while he lived he kept me alive, and in dying he has taught me how to die; not unwillingly, but welcoming death.\n\nI had him with me for twenty-six years and I found him ever loyal and faithful; and now that I have made him rich and had come to regard him as the staff and refuge of my old age he has been snatched from my sight, and I am left with the sole hope of seeing him again in Paradise. God has vouchsafed a sign thereof in his most tranquil death. My living on in this treacherous world in the midst of so many vexations grieved him far more than the approach of his own end, although the better part of me has gone to the grave with him, and there remains only an endless sorrow.",
+        "sourceId": "michelangelo-letters-carden-1913",
+        "sourceLabel": "Letter to Giorgio Vasari (23 Feb. 1556, Carden)",
+        "whyItRevealsThem": "Completely melts the myth of Michelangelo as an unfeeling misanthrope: the servant who shared twenty-six years of his dusty Roman house meant more to him than fame itself."
+      },
+      {
+        "title": "Frail Bark Reaching Port—Two Late Sonnets to Vasari on Mortality",
+        "date": "c. 1554–1560",
+        "setting": "Evening reflections in Rome after putting aside chisels for the Cross",
+        "excerpt": "Now hath my life across a stormy sea\nLike a frail bark reached that wide port where all\nAre bidden, ere the final reckoning fall\nOf good and evil for eternity.\nNow know I well how that fond phantasy\nWhich made my soul the worshipper and thrall\nOf earthly art, is vain; how criminal\nIs that which all men seek unwillingly.\nThose amorous thoughts which were so lightly dressed,\nWhat are they when the double death is nigh?\nThe one I know for sure, the other dread.\nPainting nor sculpture now can lull to rest\nMy soul that turns to His great love on high,\nWhose arms to clasp us on the cross were spread.\n\n[Sonnet LXVI] The fables of the world have filched away / The time I had for thinking upon God; / His grace lies buried 'neath oblivion's sod, / Whence springs an evil crop of sins alway... Shorten half-way my road to heaven from earth! / Dear Lord, I cannot even half-way rise, / Unless Thou help me on this pilgrimage.",
+        "sourceId": "michelangelo-sonnets-symonds-1878",
+        "sourceLabel": "Sonnets LXV–LXVI to Vasari (trans. Symonds)",
+        "whyItRevealsThem": "One of history's greatest sculptors kneeling in plain Tuscan verse, dropping every pretense of artistic immortality to ask for grace like any weary pilgrim."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Michelangelo: Letters and Papers (Robert Carden Edition)",
+        "sourceId": "michelangelo-letters-carden-1913",
+        "note": "Read his unfiltered family money rows, Carrara quarry complaints, and warm late letters to Vasari and nephew Lionardo."
+      },
+      {
+        "title": "The Sonnets of Michael Angelo Buonarroti (Symonds Translation)",
+        "sourceId": "michelangelo-sonnets-symonds-1878",
+        "note": "From Sistine comic satire (#5) to Vittoria Colonna and the final Vasari prayers (#65–66)."
+      },
+      {
+        "title": "John Addington Symonds, The Life of Michelangelo Buonarroti",
+        "sourceId": "michelangelo-symonds-life-1893",
+        "note": "Deep archival chronicle incorporating Buonarroti family papers, Condivi, and Sistine plaster receipts."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "He stood upright rather than lying on his back under the Sistine ceiling—and proved it with self-deprecating anatomy jokes in verse.",
+      "Beneath a crusty Florentine bark, he bankrolled his struggling family for sixty years, protected loyal servants like Urbino, and wrestled deeply with Christian devotion."
+    ],
+    "whatSurvivesScrutiny": [
+      "He could be irascible, suspicious toward patrons and assistants, and timid enough to flee Florence and Rome when armies closed in.",
+      "His perfectionism and sprawling papal tombs left a trail of broken contracts and quarrels."
+    ],
+    "closingSynthesis": "Reading Michelangelo's letters alongside his sonnets replaces cold marble mythology with someone wonderfully thorny and deeply human: an artist who spent four years with paint dripping in his beard, paid his father's bills first, and ended life laying his chisels beneath the Cross."
+  },
+  "sourceIds": [
+    "michelangelo-letters-carden-1913",
+    "michelangelo-sonnets-symonds-1878",
+    "michelangelo-sonnets-madrigals-1900",
+    "michelangelo-symonds-life-1893"
+  ]
+}

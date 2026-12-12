@@ -1,0 +1,245 @@
+{
+  "slug": "benjamin-franklin",
+  "name": "Benjamin Franklin",
+  "epithet": "The Runaway Printer Who Tested Thunderclouds Under a Roof, Reconciled Faith With Science, and Petitioned Congress Against Slavery",
+  "lifespan": "1706–1790",
+  "birthYear": 1706,
+  "deathYear": 1790,
+  "eraBand": "Enlightenment & Baroque",
+  "era": "Colonial America, France & Early Republic",
+  "region": "Boston, Massachusetts; Philadelphia, Pennsylvania; London & Paris",
+  "roles": [
+    "Printer, Satirist & Almanack Author",
+    "Natural Philosopher (Electricity, Lightning Rod & Glass Armonica)",
+    "Founding Diplomat & Late-Life Abolition Society President"
+  ],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "Reduced to textbook cartoons of a greedy 'Poor Richard,' a reckless storm-chaser dangling from a kite, or a purely cynical secularist, Benjamin Franklin's own Autobiography and Smyth's collected Writings tell a far subtler story: Poor Richard was tongue-in-cheek persona theater, his 1752 kite stayed dry under a roof with insulated silk, his March 1790 letter to Ezra Stiles affirmed God, Providence, and immortality, and his final public act was fighting slavery.",
+  "leadThesis": "No American founder has been flattened into more contradictory folk myths than Benjamin Franklin. Some praise or dismiss him as the apostle of soulless penny-pinching, forgetting that 'Poor Richard Saunders' poked fun at his own proverbs; schoolbooks draw him standing barefoot in lightning instead of insulated indoors as his 1752 letter actually prescribed; and culture warriors cast him as an irreligious skeptic even while he emptied his pockets for revivalist George Whitefield and confessed firm faith in God and immortality five weeks before dying. Yet honest history refuses easy whitewashing too: Franklin only repudiated slave-owning late in life before presiding over the Pennsylvania Abolition Society in 1790.",
+  "portraitInitials": "BF",
+  "portrait": {
+    "image": "/images/portraits/benjamin-franklin.jpg",
+    "alt": "Pastel and oil portrait of Benjamin Franklin by Joseph Siffrein Duplessis, c. 1785",
+    "caption": "Benjamin Franklin (painted by Joseph Siffrein Duplessis, c. 1785, National Portrait Gallery)",
+    "credit": "Joseph Siffrein Duplessis (c. 1785), Smithsonian / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"
+  },
+  "accentColor": "#2e5a4c",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "From Boston Candle-Maker's Runaway to Philadelphia Civic Polymath",
+      "body": "Apprenticed at twelve to his brother James's printing press, seventeen-year-old Franklin bolted to Philadelphia with almost nothing—building a printing empire, subscription library, hospital, fire company, academy, and electrical laboratory before fifty."
+    },
+    {
+      "title": "Polymath Across Science, Music & International Diplomacy",
+      "body": "Fellow of the Royal Society for proving lightning is electrical, Franklin also charted the Gulf Stream, invented bifocals and the lightning rod, designed the glass armonica prized by Mozart and Beethoven, and negotiated France's Revolutionary alliance."
+    },
+    {
+      "title": "Evolution on Enslavement (1730s Ownership to 1790 Congressional Petition)",
+      "body": "Like many prosperous colonists, Franklin once advertised enslaved labor in his Gazette and kept household slaves—before founding black schools, freeing or parting from slavery by his London/Paris years, and leading Congress's first anti-slavery petition in 1790."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Providential Deism, George Whitefield's Sermons, and the 1790 Ezra Stiles Creed",
+    "summary": "Though Franklin broke early from Boston Calvinist orthodoxy and never pretended to dogmatic Trinitarianism, he was no scoffing atheist: he thanked Providence throughout his Autobiography, printed sermons while treasuring lifelong friendship with evangelist George Whitefield, and left a crystal-clear creed five weeks before dying.",
+    "experiences": [
+      {
+        "title": "Attribution of His Life's Happiness to Divine Providence",
+        "date": "1771",
+        "detail": "Opening his Autobiography to his son William at sixty-five, Franklin explicitly disavows self-made arrogance by thanking Providence for guiding both prosperity and affliction.",
+        "sourceId": "franklin-autobiography-1791",
+        "quote": "And now I speak of thanking God, I desire with all humility to acknowledge that I owe the mentioned happiness of my past life to His kind providence, which lead me to the means I used and gave them success... the complexion of my future fortune being known to Him only in whose power it is to bless to us even our afflictions."
+      },
+      {
+        "title": "Friendship With Revivalist George Whitefield & Interfaith Philadelphia Hall",
+        "date": "1739–1740s",
+        "detail": "Even when disputing Whitefield's Savannah orphanage plan, Franklin respected his sincerity deeply, helped fund an open pulpit for every faith in Philadelphia, and laughed at himself emptying gold coins into Whitefield's dish.",
+        "sourceId": "franklin-autobiography-1791",
+        "quote": "Both house and ground were vested in trustees, expressly for the use of any preacher of any religious persuasion who might desire to say something to the people at Philadelphia... so that even if the Mufti of Constantinople were to send a missionary to preach Mohammedanism to us, he would find a pulpit at his service."
+      },
+      {
+        "title": "His Explicit Religious Creed to Yale President Ezra Stiles (1790)",
+        "date": "9 March 1790",
+        "detail": "Five weeks before his death at eighty-four, asked directly by Yale President Ezra Stiles what he believed about God and Jesus of Nazareth, Franklin wrote one of the clearest personal statements of faith in American history.",
+        "sourceId": "franklin-writings-vol10-1907",
+        "quote": "Here is my Creed. I believe in one God, Creator of the Universe. That he governs it by his Providence. That he ought to be worshipped. That the most acceptable Service we render to him is doing good to his other Children. That the soul of Man is immortal, and will be treated with Justice in another Life respecting its Conduct in this... As to Jesus of Nazareth... I think the System of Morals and his Religion, as he left them to us, the best the World ever saw or is likely to see; but I apprehend it has received various corrupting Changes, and I have, with most of the present Dissenters in England, some Doubts as to his Divinity; tho' it is a question I do not dogmatize upon... when I expect soon an Opportunity of knowing the Truth with less Trouble."
+      }
+    ],
+    "whyItMatters": "Neither secularists who paint Franklin as an anti-religious materialist nor apologists who turn him into an evangelical orthodox believer fit his actual March 1790 confession: he held sincere, calm faith in Providence, prayerful worship, immortality, and Christ's ethics."
+  },
+  "timeline": [
+    {
+      "date": "1706–1723",
+      "title": "Boston Tallow Chandler's Son & Runaway Apprentice",
+      "detail": "Prints Silence Dogood essays secretly under his brother's shop door before sailing alone at seventeen to walk Market Street with three puffy rolls.",
+      "sourceId": "franklin-autobiography-1791"
+    },
+    {
+      "date": "1732–1758",
+      "title": "Poor Richard's Almanack, The Junto & Whitefield Awakening",
+      "detail": "Turns a witty fictional astrologer into colonial America's bestseller while organizing Philadelphia's library, hospital, and Pennsylvania Academy.",
+      "sourceId": "franklin-poor-richard-1902"
+    },
+    {
+      "date": "1752",
+      "title": "Electrical Experiments & the Insulated Kite Letter to Collinson",
+      "detail": "Describes drawing electric charge cleanly from thunderclouds via a silk kite, insulated dry silk ribbon, and key—earning international scientific fame.",
+      "sourceId": "franklin-writings-vol3-1905"
+    },
+    {
+      "date": "1776–1790",
+      "title": "French Alliance, Constitution, Ezra Stiles Creed & Abolition Petition",
+      "detail": "Secures French backing for independence, signs the Constitution, sends his creed to Ezra Stiles in March 1790, and signs his final public act opposing slavery weeks before dying.",
+      "sourceId": "franklin-writings-vol10-1907"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "kite-in-storm-got-struck-by-lightning",
+      "claim": "Franklin foolishly flew a kite into lightning outdoors and got struck by a bolt to 'discover' electricity.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "His October 19, 1752 letter to Peter Collinson explicitly specifies standing undercover inside a door or window holding a dry insulating silk ribbon—drawing ambient electric sparks from clouds onto a Leyden key, not inviting a lethal lightning strike.",
+      "analysis": "Because people confuse drawing static potential from storm clouds with absorbing a direct lightning bolt, cartoon illustrations make Franklin look suicidal. In reality he meticulously insulated the handler—explicitly warning that 'the silk ribbon may not be wet' and keeping the hemp twine clear of the doorframe.",
+      "primaryEvidence": [
+        {
+          "quote": "To the end of the twine, next the hand, is to be tied a silk ribbon, and where the silk and twine join, a key may be fastened. This kite is to be raised when a thunder-gust appears to be coming on, and the person who holds the string must stand within a door or window, or under some cover, so that the silk ribbon may not be wet; and care must be taken that the twine does not touch the frame of the door or window.",
+          "sourceId": "franklin-writings-vol3-1905",
+          "sourceLabel": "Franklin, Letter to Peter Collinson (19 Oct. 1752)",
+          "date": "19 Oct. 1752",
+          "originalLanguage": "en",
+          "contextNote": "Proves careful experimental insulation rules, not reckless storm-chasing."
+        }
+      ]
+    },
+    {
+      "id": "humorless-penny-pinching-capitalist",
+      "claim": "Franklin was an earnest, humorless preacher of cold penny-pinching selfishness in Poor Richard's Almanack.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Poor Richard was a comic fictional persona ('R. Saunders') whose prefaces spoofed almanac pedantry—and Father Abraham's audience at the end of 'The Way to Wealth' famously applauds every thrift proverb and then immediately buys extravagances anyway!",
+      "analysis": "Reading Poor Richard stripped of its comedic framing turns an arch satirist into Max Weber's cardboard capitalist. Even in real life, Franklin refused patents on his Franklin stove and lightning rod so neighbors could copy them freely.",
+      "primaryEvidence": [
+        {
+          "quote": "...tho' I have been, if I may say it without vanity, an eminent author of Almanacks annually now a full quarter of a century, my brother authors in the same way, for what reason I know not, have ever been very sparing in their applauses... so that did not my writings produce me some solid pudding, the great deficiency of praise would have quite discouraged me.",
+          "sourceId": "franklin-poor-richard-1902",
+          "sourceLabel": "Franklin, 'The Way to Wealth' Preface (1758)",
+          "date": "1758",
+          "originalLanguage": "en",
+          "contextNote": "Dry self-mocking wit framing the entire proverb anthology."
+        }
+      ]
+    },
+    {
+      "id": "flawed-evolution-on-slavery",
+      "claim": "Franklin only gradually confronted his own early complicity in slavery before becoming one of the early Republic's loudest abolitionists.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Historical records substantiate both halves: he profited from slave advertisements and personal bondage early in mid-century before changing course, serving as President of the Pennsylvania Abolition Society, petitioning Congress in 1790, and skewering pro-slavery arguments under 'Sidi Mehemet Ibrahim' weeks before dying.",
+      "analysis": "His very last published essay—written twenty-four days before his death on April 17, 1790—satirized pro-slavery congressional speeches word for word by putting identical religious-and-economic excuses into the mouth of an Algerian corsair defending enslaving white Christians.",
+      "primaryEvidence": [
+        {
+          "quote": "Dr. Franklin's name, as President of the Abolition Society, was signed to the memorial presented to the House of Representatives of the United States... praying them to exert the full extent of power vested in them by the Constitution, in discouraging the traffic of the human species. This was his last public act.",
+          "sourceId": "franklin-writings-vol10-1907",
+          "sourceLabel": "A. H. Smyth / Franklin, 'On the Slave-Trade' (March 1790, Vol. 10)",
+          "date": "23 March 1790",
+          "originalLanguage": "en",
+          "contextNote": "Documents his final public campaign alongside the satirical Sidi Mehemet Ibrahim response."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "His Rule Against Dogmatic Contradiction ('Humility', 1784)",
+      "date": "1784",
+      "sourceId": "franklin-autobiography-1791",
+      "sourceLabel": "Autobiography of Benjamin Franklin",
+      "quote": "I even forbid myself, agreeably to the old laws of our Junto, the use of every word or expression in the language that imported a fix'd opinion, such as certainly, undoubtedly, etc., and I adopted, instead of them, I conceive, I apprehend, or I imagine a thing to be so or so...",
+      "commentary": "The conversational discipline that made a printer from Boston welcome in London coffeehouses and Versailles salons alike."
+    },
+    {
+      "title": "Facing Mortality Calmly Before Yale's President (9 March 1790)",
+      "date": "9 March 1790",
+      "sourceId": "franklin-writings-vol10-1907",
+      "sourceLabel": "Writings of Benjamin Franklin, Vol. 10",
+      "quote": "I shall only add, respecting myself, that, having experienced the Goodness of that Being in conducting me prosperously thro' a long life, I have no doubt of its Continuance in the next, though without the smallest Conceit of meriting such Goodness.",
+      "commentary": "Written thirty-nine days before his death—humble, gracious, and completely without pomp."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Three Puffy Rolls Down Market Street, George Whitefield's Dish, and Thirteen Fractious Virtues",
+    "intro": "Few historical titans write about themselves with as much wicked charm and self-awareness as Benjamin Franklin. Before diplomacy or lightning rods, we see a starving runaway teenager carrying loaves under both arms under his future wife's amused eyes, losing an internal bet against his own thrift inside a revival meeting, and admitting how hilariously bad he stayed at keeping his desk tidy.",
+    "glimpses": [
+      {
+        "title": "Munching Three Giant Rolls Down Market Street While His Future Wife Laughs",
+        "date": "October 1723",
+        "setting": "Seventeen-year-old runaway stepping off a riverboat in Philadelphia for the first time",
+        "excerpt": "So not considering or knowing the difference of money, and the greater cheapness nor the names of his bread, I bade him give me three-penny worth of any sort. He gave me, accordingly, three great puffy rolls. I was surpris'd at the quantity, but took it, and, having no room in my pockets, walk'd off with a roll under each arm, and eating the other. Thus I went up Market-street as far as Fourth-street, passing by the door of Mr. Read, my future wife's father; when she, standing at the door, saw me, and thought I made, as I certainly did, a most awkward, ridiculous appearance.\n\nThen I turned and went down Chestnut-street and part of Walnut-street, eating my roll all the way, and, coming round, found myself again at Market-street wharf, near the boat I came in, to which I went for a draught of the river water; and, being filled with one of my rolls, gave the other two to a woman and her child that came down the river in the boat with us, and were waiting to go farther... I sat down among them [in the Quaker meeting-house], and, after looking round awhile and hearing nothing said, being very drowsy thro' labour and want of rest the preceding night, I fell fast asleep, and continu'd so till the meeting broke up, when one was kind enough to rouse me. This was, therefore, the first house I was in, or slept in, in Philadelphia.",
+        "sourceId": "franklin-autobiography-1791",
+        "sourceLabel": "Autobiography (Chapter III)",
+        "whyItRevealsThem": "No stiff bronze statue survives this scene: dusty, hungry, hugging loaves under his armpits under Deborah Read's amused stare, sharing the extras with fellow boat passengers, and promptly falling asleep in a quiet Quaker meeting."
+      },
+      {
+        "title": "Why the Virtues Chart Nearly Defeated Him on 'Order' & 'Humility'",
+        "date": "c. 1730s / 1784",
+        "setting": "Reflecting honestly in Passy, France, on his boyhood moral ledger book",
+        "excerpt": "My scheme of Order gave me the most trouble; and I found that, tho' it might be practicable where a man's business was such as to leave him the disposition of his time, that of a journeyman printer, for instance, it was not possible to be exactly observed by a master, who must mix with the world, and often receive people of business at their own hours. Order, too, with regard to places for things, papers, etc., I found extreamly difficult to acquire. I had not been early accustomed to it, and, having an exceeding good memory, I was not so sensible of the inconvenience attending want of method.\n\n[Adding Virtue #13] I cannot boast of much success in acquiring the reality of this virtue, but I had a good deal with regard to the appearance of it. I made it a rule to forbear all direct contradiction to the sentiments of others, and all positive assertion of my own... When another asserted something that I thought an error, I deny'd myself the pleasure of contradicting him abruptly... I soon found the advantage of this change in my manner; the conversations I engag'd in went on more pleasantly... and I more easily prevail'd with others to give up their mistakes and join with me when I happened to be in the right.",
+        "sourceId": "franklin-autobiography-1791",
+        "sourceLabel": "Autobiography (Part II, The Thirteen Virtues)",
+        "whyItRevealsThem": "Usually misread as smug self-help propaganda—when in truth Franklin laughs right at himself for nearly quitting 'Order' and ruefully confesses he only mastered the appearance of 'Humility'!"
+      },
+      {
+        "title": "Resolved Not to Donate a Penny—Then Emptying Gold and Silver for George Whitefield",
+        "date": "1739",
+        "setting": "Crowded open-air sermon in Philadelphia",
+        "excerpt": "I did not disapprove of the design [for a Georgia Orphan House], but, as Georgia was then destitute of materials and workmen, and it was proposed to send them from Philadelphia at a great expense, I thought it would have been better to have built the house here, and brought the children to it. This I advis'd; but he was resolute in his first project, rejected my counsel, and I therefore refus'd to contribute. I happened soon after to attend one of his sermons, in the course of which I perceived he intended to finish with a collection, and I silently resolved he should get nothing from me.\n\nI had in my pocket a handful of copper money, three or four silver dollars, and five pistoles in gold. As he proceeded I began to soften, and concluded to give the coppers. Another stroke of his oratory made me asham'd of that, and determin'd me to give the silver; and he finish'd so admirably, that I empty'd my pocket wholly into the collector's dish, gold and all. At this sermon there was also one of our club, who, being of my sentiments respecting the building in Georgia, and suspecting a collection might be intended, had, by precaution, emptied his pockets before he came from home. Towards the conclusion of the discourse, however, he felt a strong desire to give, and apply'd to a neighbour who stood near him, to borrow some money for the purpose. His answer was, 'At any other time, Friend Hopkinson, I would lend to thee freely; but not now, for thee seems to be out of thy right senses.'",
+        "sourceId": "franklin-autobiography-1791",
+        "sourceLabel": "Autobiography (On George Whitefield)",
+        "whyItRevealsThem": "Warm, funny, and telling: even when disagreeing with Whitefield on logistics, Franklin delighted in watching his own cold prudence melt penny by penny until every gold piece hit the plate."
+      },
+      {
+        "title": "A Dying Old Man Answering Ezra Stiles—and Tweaking a Slow Portrait Painter",
+        "date": "9 March 1790 & c. 1789",
+        "setting": "House in Philadelphia during his eighty-fifth year, sick yet still sparkling",
+        "excerpt": "The Honour you propose doing me by placing mine in the same Room with his, is much too great for my Deserts... You have an excellent Artist lately arrived. If he will undertake to make one for you, I shall cheerfully pay the Expence; but he must not delay setting about it, or I may slip thro' his fingers, for I am now in my eighty-fifth year, and very infirm...\n\n[And to a dilatory miniaturist, Jeremiah Meyer, who kept his picture five years:] Dr. Franklin presents his compliments to Mr. Meyer, and prays him not to detain any longer the Picture from which he was to make a miniature but return it by the Bearer. Hopes Mr. Meyer will not think him impatient as he has waited full five years and seen many of his Acquaintance tho' applying later, serv'd before him. Wishes Mr. Meyer not to give himself the Trouble of making any more Apologies or to feel the least Pain on Acct. of his disappointing Dr. Franklin who assures him, he never was disappointed by him but once, not having for several Years past since he has known the Character of his Veracity, had the smallest dependance upon it.",
+        "sourceId": "franklin-writings-vol10-1907",
+        "sourceLabel": "Writings of Benjamin Franklin, Vol. 10 (Preface & To Ezra Stiles)",
+        "whyItRevealsThem": "At eighty-four and bedridden, Franklin hadn't lost an ounce of comic timing—joking that he might 'slip thro' his fingers' before a painter arrived while still capable of devastating dry irony."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Autobiography of Benjamin Franklin (Complete Text)",
+        "sourceId": "franklin-autobiography-1791",
+        "note": "Read from his Boston apprenticeship through the Market Street rolls, Junto, Thirteen Virtues, and George Whitefield."
+      },
+      {
+        "title": "Poor Richard's Almanack & The Way to Wealth",
+        "sourceId": "franklin-poor-richard-1902",
+        "note": "Notice the comedic framing around 'Richard Saunders' and Father Abraham's spendthrift crowd."
+      },
+      {
+        "title": "Writings of Benjamin Franklin, Vol. 10 (1789–1790 Final Letters)",
+        "sourceId": "franklin-writings-vol10-1907",
+        "note": "See his last months firsthand: the Ezra Stiles creed letter, Noah Webster correspondence, and the 1790 anti-slavery memorial."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Far from a reckless lightning fool, greedy penny-pincher, or irreligious scoffer, Franklin prescribed careful insulation in 1752, refused patents, laughed at his own messy desk, and affirmed Providence, worship, and immortality to the end.",
+      "His prose sparkles with self-mockery and warm affection across friendships spanning Quaker pacifists, evangelical preachers, French aristocrats, and fellow scientists."
+    ],
+    "whatSurvivesScrutiny": [
+      "Franklin bought, held, and advertised enslaved people during much of his Philadelphia business career before converting late in life into an abolition leader.",
+      "His famous detachment—treating friendships pragmatically and staying years in Europe away from his wife Deborah—left real personal wounds behind his cheerful charm."
+    ],
+    "closingSynthesis": "Read without textbook tinsel, Benjamin Franklin is neither a plaster saint nor an Enlightenment cynic—he was an endlessly curious, imperfect, funny, and remarkably open-eyed human being who kept learning and correcting himself all the way to his eighty-fifth year."
+  },
+  "sourceIds": [
+    "franklin-autobiography-1791",
+    "franklin-poor-richard-1902",
+    "franklin-writings-vol3-1905",
+    "franklin-writings-vol10-1907"
+  ]
+}

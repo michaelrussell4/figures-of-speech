@@ -1,0 +1,38 @@
+{
+  "figure": "wolfgang-amadeus-mozart",
+  "updated_at": "2026-12-12T21:50:26.571037+00:00",
+  "results": [
+    {
+      "id": "mozart-letters-vol1-1866",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "mozart-letters-vol1-1866.txt",
+      "bytes": 508939
+    },
+    {
+      "id": "mozart-letters-vol2-1866",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "mozart-letters-vol2-1866.txt",
+      "bytes": 554619
+    },
+    {
+      "id": "mozart-jahn-life-vol1-1882",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "mozart-jahn-life-vol1-1882.txt",
+      "bytes": 1040739
+    },
+    {
+      "id": "mozart-jahn-life-vol3-1882",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "mozart-jahn-life-vol3-1882.txt",
+      "bytes": 1007522
+    }
+  ]
+}

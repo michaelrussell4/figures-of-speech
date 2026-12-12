@@ -1,0 +1,38 @@
+{
+  "figure": "leonardo-da-vinci",
+  "updated_at": "2026-12-12T21:50:38.653410+00:00",
+  "results": [
+    {
+      "id": "leonardo-notebooks-richter-1883",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leonardo-notebooks-richter-1883.txt",
+      "bytes": 1433832
+    },
+    {
+      "id": "leonardo-treatise-painting-1651",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leonardo-treatise-painting-1651.txt",
+      "bytes": 448980
+    },
+    {
+      "id": "leonardo-thoughts-art-life-1906",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leonardo-thoughts-art-life-1906.txt",
+      "bytes": 293831
+    },
+    {
+      "id": "leonardo-vasari-lives-vol4-1550",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leonardo-vasari-lives-vol4-1550.txt",
+      "bytes": 579594
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "figure": "michelangelo-buonarroti",
+  "name": "Michelangelo Buonarroti",
+  "lifespan": "1475–1564",
+  "era": "High Renaissance Florence & Rome",
+  "sources": [
+    {
+      "id": "michelangelo-letters-carden-1913",
+      "title": "Michelangelo: A Record of His Life as Told in His Own Letters and Papers",
+      "author": "Michelangelo Buonarroti (trans. & ed. Robert W. Carden)",
+      "date": "1496–1564",
+      "original_language": "it",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/michelangeloreco1913mich",
+      "metadata_url": "https://archive.org/metadata/michelangeloreco1913mich",
+      "fetch_strategy": "ia_text",
+      "citation": "Michelangelo Buonarroti, Michelangelo: A Record of His Life as Told in His Own Letters and Papers, trans. Robert W. Carden (Boston: Houghton Mifflin, 1913; Internet Archive).",
+      "notes": "Annotated chronological collection of Michelangelo's surviving family letters, papal contract disputes, workshop crises, and late correspondence on Urbino's death and St. Peter's."
+    },
+    {
+      "id": "michelangelo-sonnets-symonds-1878",
+      "title": "The Sonnets of Michael Angelo Buonarroti and Tommaso Campanella",
+      "author": "Michelangelo Buonarroti (trans. John Addington Symonds)",
+      "date": "1878",
+      "original_language": "it",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/10314",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/10314/pg10314.txt",
+      "fetch_strategy": "text",
+      "citation": "Michelangelo Buonarroti, The Sonnets of Michael Angelo Buonarroti and Tommaso Campanella, trans. John Addington Symonds (London: Smith, Elder & Co., 1878; Project Gutenberg #10314).",
+      "notes": "Complete English verse translation of Michelangelo's sonnets to Vittoria Colonna, Tommaso de' Cavalieri, and late penitential poems turning from sculpture and painting to the Cross."
+    },
+    {
+      "id": "michelangelo-sonnets-madrigals-1900",
+      "title": "Sonnets and Madrigals of Michelangelo Buonarroti",
+      "author": "Michelangelo Buonarroti (trans. William Wells Newell)",
+      "date": "1900",
+      "original_language": "it",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/73109",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/73109/pg73109.txt",
+      "fetch_strategy": "text",
+      "citation": "Michelangelo Buonarroti, Sonnets and Madrigals of Michelangelo Buonarroti, trans. William Wells Newell (Boston: Houghton, Mifflin & Co., 1900; Project Gutenberg #73109).",
+      "notes": "Parallel verse translation with notes on Michelangelo's Florentine idiom, Neoplatonism, and religious poetry."
+    },
+    {
+      "id": "michelangelo-symonds-life-1893",
+      "title": "The Life of Michelangelo Buonarroti (Based on Studies in the Archives of the Buonarroti Family)",
+      "author": "John Addington Symonds",
+      "date": "1893",
+      "original_language": "en",
+      "source_type": "contemporary_biography",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/11242",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/11242/pg11242.txt",
+      "fetch_strategy": "text",
+      "citation": "John Addington Symonds, The Life of Michelangelo Buonarroti, Based on Studies in the Archives of the Buonarroti Family at Florence (London: John C. Nimmo, 1893; Project Gutenberg #11242).",
+      "notes": "Archival study quoting Condivi, Vasari, Sistine Chapel scaffolding accounts, and Michelangelo's comic poem to Giovanni da Pistoia in full."
+    }
+  ]
+}

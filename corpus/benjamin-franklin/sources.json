@@ -1,0 +1,64 @@
+{
+  "figure": "benjamin-franklin",
+  "name": "Benjamin Franklin",
+  "lifespan": "1706–1790",
+  "era": "Colonial America & Age of Enlightenment",
+  "sources": [
+    {
+      "id": "franklin-autobiography-1791",
+      "title": "Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "date": "1771–1790",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/20203",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/20203/pg20203.txt",
+      "fetch_strategy": "text",
+      "citation": "Benjamin Franklin, Autobiography of Benjamin Franklin (written 1771–1790; ed. Frank Woodworth Pine, 1916; Project Gutenberg #20203).",
+      "notes": "Franklin's candid memoir from his Boston printer apprenticeship and Market Street arrival in Philadelphia to his thirteen virtues, civic institutions, and friendship with George Whitefield."
+    },
+    {
+      "id": "franklin-poor-richard-1902",
+      "title": "Poor Richard's Almanack",
+      "author": "Benjamin Franklin (ed. Benjamin E. Smith)",
+      "date": "1733–1758 / 1902 ed.",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/poorrichardsalma00fran_0",
+      "metadata_url": "https://archive.org/metadata/poorrichardsalma00fran_0",
+      "fetch_strategy": "ia_text",
+      "citation": "Benjamin Franklin, Poor Richard's Almanack, ed. Benjamin E. Smith (New York: The Century Co., 1902; Internet Archive).",
+      "notes": "Collects Franklin's pseudonymous proverbs, satirical prefaces, and The Way to Wealth—frequently misread as humorless capitalism without their persona irony."
+    },
+    {
+      "id": "franklin-writings-vol3-1905",
+      "title": "The Writings of Benjamin Franklin, Vol. 3 (1750–1759: Electrical Experiments, Lightning Kite & Colonial Letters)",
+      "author": "Benjamin Franklin (ed. Albert Henry Smyth)",
+      "date": "1750–1759",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/writingsofbenjam03franuoft",
+      "metadata_url": "https://archive.org/metadata/writingsofbenjam03franuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Benjamin Franklin, The Writings of Benjamin Franklin, Vol. 3 (1750–1759), ed. Albert Henry Smyth (New York: Macmillan, 1905; Internet Archive).",
+      "notes": "Crucial scientific correspondence including Franklin's October 19, 1752 letter to Peter Collinson describing the electrical kite apparatus and insulation precautions."
+    },
+    {
+      "id": "franklin-writings-vol10-1907",
+      "title": "The Writings of Benjamin Franklin, Vol. 10 (1789–1790: Ezra Stiles Creed Letter & Anti-Slavery Writings)",
+      "author": "Benjamin Franklin (ed. Albert Henry Smyth)",
+      "date": "1789–1790",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/writingsofbenjam10franuoft",
+      "metadata_url": "https://archive.org/metadata/writingsofbenjam10franuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Benjamin Franklin, The Writings of Benjamin Franklin, Vol. 10 (1789–1790), ed. Albert Henry Smyth (New York: Macmillan, 1907; Internet Archive).",
+      "notes": "Late-life correspondence containing Franklin's March 9, 1790 creed letter to Ezra Stiles, his 1790 Congressional anti-slavery memorial, and his final Sidi Mehemet Ibrahim satire."
+    }
+  ]
+}

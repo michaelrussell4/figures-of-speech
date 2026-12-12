@@ -1,0 +1,63 @@
+{
+  "figure": "srinivasa-ramanujan",
+  "name": "Srinivasa Ramanujan",
+  "lifespan": "1887–1920",
+  "era": "British India & Edwardian Cambridge",
+  "sources": [
+    {
+      "id": "ramanujan-collected-papers-1927",
+      "title": "Collected Papers of Srinivasa Ramanujan (with Biographical Notices by P. V. Seshu Aiyar, R. Ramachandra Rao & G. H. Hardy)",
+      "author": "Srinivasa Ramanujan (ed. G. H. Hardy, P. V. Seshu Aiyar & B. M. Wilson)",
+      "date": "1927",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/pli.kerala.rare.28155",
+      "metadata_url": "https://archive.org/metadata/pli.kerala.rare.28155",
+      "fetch_strategy": "ia_text",
+      "citation": "Srinivasa Ramanujan, Collected Papers of Srinivasa Ramanujan, ed. G. H. Hardy, P. V. Seshu Aiyar, and B. M. Wilson (Cambridge: Cambridge University Press, 1927; Internet Archive).",
+      "notes": "Foundational 1927 collected edition opening with firsthand Indian biographical recollections by Seshu Aiyar and R. Ramachandra Rao, G. H. Hardy's 1921 Royal Society / London Mathematical Society obituary (including the 1729 taxicab conversation), Ramanujan's 1913 letters from Madras to Cambridge, and 37 published papers."
+    },
+    {
+      "id": "ramanujan-hardy-combinatory-1918",
+      "title": "Asymptotic Formulae in Combinatory Analysis",
+      "author": "G. H. Hardy & Srinivasa Ramanujan",
+      "date": "1918",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/hardy-ramanujan-1918-asymptotic-formulaae-in-combinatory-analysis",
+      "metadata_url": "https://archive.org/metadata/hardy-ramanujan-1918-asymptotic-formulaae-in-combinatory-analysis",
+      "fetch_strategy": "ia_text",
+      "citation": "G. H. Hardy and S. Ramanujan, 'Asymptotic Formulae in Combinatory Analysis,' Proceedings of the London Mathematical Society, ser. 2, vol. 17 (1918), pp. 75–115 (Internet Archive).",
+      "notes": "Landmark joint memoir inventing the Hardy-Ramanujan circle method to derive the asymptotic partition formula p(n)—vividly illustrating the fusion of Ramanujan's insight and Hardy's analytic machinery."
+    },
+    {
+      "id": "ramanujan-modular-functions-1918",
+      "title": "On the Coefficients in the Expansions of Certain Modular Functions",
+      "author": "Srinivasa Ramanujan & G. H. Hardy",
+      "date": "1918",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/philtrans03465196",
+      "metadata_url": "https://archive.org/metadata/philtrans03465196",
+      "fetch_strategy": "ia_text",
+      "citation": "G. H. Hardy and S. Ramanujan, 'On the Coefficients in the Expansions of Certain Modular Functions,' Proceedings of the Royal Society of London, Series A, vol. 95 (1918–1919), pp. 144–155 (Internet Archive).",
+      "notes": "Royal Society paper written during Ramanujan's wartime English residence and illness, presented in London the year he was elected FRS."
+    },
+    {
+      "id": "ramanujan-trinity-notebooks-archival",
+      "title": "Ramanujan's Notebooks (1903–1914) and the 'Lost Notebook' (1919–1920)",
+      "author": "Srinivasa Ramanujan (Wren Library, Trinity College, Cambridge)",
+      "date": "1903–1920",
+      "original_language": "en",
+      "source_type": "archival_catalog",
+      "access_status": "reference_only",
+      "origin_url": "https://www.trin.cam.ac.uk/library/wren-digital-library/",
+      "fetch_strategy": "archival_reference",
+      "citation": "Trinity College Library, Cambridge (Add.MS.a.94 / Wren Digital Library), Notebooks of Srinivasa Ramanujan and Loose Sheets ('Lost Notebook', 1919–1920).",
+      "notes": "Original holographic notebooks and mock-theta-function loose sheets preserved at Trinity College, Cambridge, showing over 3,000 results recorded concisely without printed commentary."
+    }
+  ]
+}

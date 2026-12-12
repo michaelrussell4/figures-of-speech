@@ -173,5 +173,47 @@
     "artist": "Frances Benjamin Johnston",
     "date": "c. 1895",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Booker_T_Washington_by_Frances_B_Johnston,_c1895-crop.jpg"
+  },
+  "leonardo-da-vinci": {
+    "image": "/images/portraits/leonardo-da-vinci.png",
+    "license": "Public domain",
+    "artist": "Attributed to Francesco Melzi",
+    "date": "c. 1515–1518",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png"
+  },
+  "michelangelo-buonarroti": {
+    "image": "/images/portraits/michelangelo-buonarroti.jpg",
+    "license": "Public domain",
+    "artist": "Attributed to Daniele da Volterra",
+    "date": "c. 1544",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg"
+  },
+  "benjamin-franklin": {
+    "image": "/images/portraits/benjamin-franklin.jpg",
+    "license": "Public domain",
+    "artist": "Joseph Siffrein Duplessis",
+    "date": "c. 1785",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"
+  },
+  "wolfgang-amadeus-mozart": {
+    "image": "/images/portraits/wolfgang-amadeus-mozart.jpg",
+    "license": "Public domain",
+    "artist": "Barbara Krafft",
+    "date": "1819",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"
+  },
+  "ludwig-van-beethoven": {
+    "image": "/images/portraits/ludwig-van-beethoven.jpg",
+    "license": "Public domain",
+    "artist": "Joseph Karl Stieler",
+    "date": "1820",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg"
+  },
+  "srinivasa-ramanujan": {
+    "image": "/images/portraits/srinivasa-ramanujan.jpg",
+    "license": "Public domain",
+    "artist": "Unknown photographer (Cambridge passport photograph)",
+    "date": "c. 1919",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_1.jpg"
   }
 }

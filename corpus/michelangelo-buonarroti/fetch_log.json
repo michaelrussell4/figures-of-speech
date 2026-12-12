@@ -1,0 +1,38 @@
+{
+  "figure": "michelangelo-buonarroti",
+  "updated_at": "2026-12-12T21:50:49.617277+00:00",
+  "results": [
+    {
+      "id": "michelangelo-letters-carden-1913",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "michelangelo-letters-carden-1913.txt",
+      "bytes": 613818
+    },
+    {
+      "id": "michelangelo-sonnets-symonds-1878",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "michelangelo-sonnets-symonds-1878.txt",
+      "bytes": 212712
+    },
+    {
+      "id": "michelangelo-sonnets-madrigals-1900",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "michelangelo-sonnets-madrigals-1900.txt",
+      "bytes": 170192
+    },
+    {
+      "id": "michelangelo-symonds-life-1893",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "michelangelo-symonds-life-1893.txt",
+      "bytes": 1122245
+    }
+  ]
+}

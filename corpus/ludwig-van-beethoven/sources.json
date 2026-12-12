@@ -1,0 +1,64 @@
+{
+  "figure": "ludwig-van-beethoven",
+  "name": "Ludwig van Beethoven",
+  "lifespan": "1770–1827",
+  "era": "Classical-to-Romantic Vienna",
+  "sources": [
+    {
+      "id": "beethoven-letters-vol1-1866",
+      "title": "Beethoven's Letters (1790–1826), Vol. 1 (including Heiligenstadt Testament & Immortal Beloved Letter)",
+      "author": "Ludwig van Beethoven (ed. Ludwig Nohl, trans. Lady Grace Wallace)",
+      "date": "1790–1822",
+      "original_language": "de",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/13065",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/13065/pg13065.txt",
+      "fetch_strategy": "text",
+      "citation": "Ludwig van Beethoven, Beethoven's Letters (1790–1826), Vol. 1, trans. Lady Wallace (Boston: Oliver Ditson & Co., 1866; Project Gutenberg #13065).",
+      "notes": "Includes the confiding 1801 letters to Franz Wegeler and Karl Amenda on encroaching deafness, the 1802 Heiligenstadt Testament to Carl and Johann, and the passionate undated letter ('My angel, my all, my very self')."
+    },
+    {
+      "id": "beethoven-letters-vol2-1866",
+      "title": "Beethoven's Letters (1790–1826), Vol. 2",
+      "author": "Ludwig van Beethoven (ed. Ludwig Nohl, trans. Lady Grace Wallace)",
+      "date": "1822–1827",
+      "original_language": "de",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/13272",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/13272/pg13272.txt",
+      "fetch_strategy": "text",
+      "citation": "Ludwig van Beethoven, Beethoven's Letters (1790–1826), Vol. 2, trans. Lady Wallace (Boston: Oliver Ditson & Co., 1866; Project Gutenberg #13272).",
+      "notes": "Late correspondence spanning the Missa Solemnis, Ninth Symphony, late quartets, guardianship anxiety over nephew Karl, puns, and final illness."
+    },
+    {
+      "id": "beethoven-kalischer-letters-vol1-1909",
+      "title": "Beethoven's Letters: A Critical Edition with Explanatory Notes, Vol. 1",
+      "author": "Ludwig van Beethoven (ed. A. C. Kalischer, trans. J. S. Shedlock)",
+      "date": "1909",
+      "original_language": "de",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/beethovensletter01beet",
+      "metadata_url": "https://archive.org/metadata/beethovensletter01beet",
+      "fetch_strategy": "ia_text",
+      "citation": "Ludwig van Beethoven, Beethoven's Letters: A Critical Edition with Explanatory Notes, Vol. 1, ed. A. C. Kalischer, trans. J. S. Shedlock (London: J. M. Dent & Co., 1909; Internet Archive).",
+      "notes": "Expansive annotated correspondence illuminating Beethoven's humor, publishers' negotiations, friendships, and Vienna daily life."
+    },
+    {
+      "id": "beethoven-thayer-life-vol1-1921",
+      "title": "The Life of Ludwig van Beethoven, Vol. 1 (Primary Witness Accounts, Bonn & Early Vienna)",
+      "author": "Alexander Wheelock Thayer (ed. Henry Edward Krehbiel)",
+      "date": "1921",
+      "original_language": "en",
+      "source_type": "contemporary_biography",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/lifeofludwigvanb01thay",
+      "metadata_url": "https://archive.org/metadata/lifeofludwigvanb01thay",
+      "fetch_strategy": "ia_text",
+      "citation": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, Vol. 1, ed. Henry Edward Krehbiel (New York: The Beethoven Association, 1921; Internet Archive).",
+      "notes": "Landmark documentary biography assembling archival records, Ries and Wegeler's eyewitness recollections, and early Bonn/Vienna testimony."
+    }
+  ]
+}

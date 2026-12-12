@@ -1,0 +1,35 @@
+{
+  "figure": "srinivasa-ramanujan",
+  "updated_at": "2026-12-12T21:50:22.486265+00:00",
+  "results": [
+    {
+      "id": "ramanujan-collected-papers-1927",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "ramanujan-collected-papers-1927.txt",
+      "bytes": 527311
+    },
+    {
+      "id": "ramanujan-hardy-combinatory-1918",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "ramanujan-hardy-combinatory-1918.txt",
+      "bytes": 66095
+    },
+    {
+      "id": "ramanujan-modular-functions-1918",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "ramanujan-modular-functions-1918.txt",
+      "bytes": 23645
+    },
+    {
+      "id": "ramanujan-trinity-notebooks-archival",
+      "status": "archival_reference",
+      "raw_file": "ramanujan-trinity-notebooks-archival.json"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "figure": "wolfgang-amadeus-mozart",
+  "name": "Wolfgang Amadeus Mozart",
+  "lifespan": "1756–1791",
+  "era": "Classical Era Europe",
+  "sources": [
+    {
+      "id": "mozart-letters-vol1-1866",
+      "title": "The Letters of Wolfgang Amadeus Mozart (1769–1791), Vol. 1",
+      "author": "Wolfgang Amadeus Mozart (ed. Ludwig Nohl, trans. Lady Grace Wallace)",
+      "date": "1769–1782",
+      "original_language": "de",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/5307",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/5307/pg5307.txt",
+      "fetch_strategy": "text",
+      "citation": "Wolfgang Amadeus Mozart, The Letters of Wolfgang Amadeus Mozart (1769–1791), Vol. 1, trans. Lady Wallace (New York: Hurd and Houghton, 1866; Project Gutenberg #5307).",
+      "notes": "First volume of Mozart's intimate correspondence with his father Leopold, sister Nannerl, and wife Constanze across Italy, Paris, Mannheim, and early Vienna."
+    },
+    {
+      "id": "mozart-letters-vol2-1866",
+      "title": "The Letters of Wolfgang Amadeus Mozart (1769–1791), Vol. 2",
+      "author": "Wolfgang Amadeus Mozart (ed. Ludwig Nohl, trans. Lady Grace Wallace)",
+      "date": "1782–1791",
+      "original_language": "de",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/lettersofwolfgan02moza",
+      "metadata_url": "https://archive.org/metadata/lettersofwolfgan02moza",
+      "fetch_strategy": "ia_text",
+      "citation": "Wolfgang Amadeus Mozart, The Letters of Wolfgang Amadeus Mozart (1769–1791), Vol. 2, trans. Lady Wallace (New York: Hurd and Houghton, 1866; Internet Archive).",
+      "notes": "Contains the mature Vienna correspondence, including the April 4, 1787 letter on death to his dying father Leopold, urgent borrowing letters to Michael Puchberg, and affectionate letters to Constanze from Prague, Frankfurt, and Baden."
+    },
+    {
+      "id": "mozart-jahn-life-vol1-1882",
+      "title": "Life of Mozart, Vol. 1 (Early Travels & Documentary Witnesses)",
+      "author": "Otto Jahn (trans. Pauline D. Townsend)",
+      "date": "1882",
+      "original_language": "de",
+      "source_type": "contemporary_biography",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/43411",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/43411/pg43411.txt",
+      "fetch_strategy": "text",
+      "citation": "Otto Jahn, Life of Mozart, Vol. 1, trans. Pauline D. Townsend (London: Novello, Ewer & Co., 1882; Project Gutenberg #43411).",
+      "notes": "Standard 19th-century archival biography drawing on Nannerl's reminiscences, Leopold's travel diaries, and Salzburg court records."
+    },
+    {
+      "id": "mozart-jahn-life-vol3-1882",
+      "title": "Life of Mozart, Vol. 3 (Late Vienna Years, Requiem & Death Records)",
+      "author": "Otto Jahn (trans. Pauline D. Townsend)",
+      "date": "1882",
+      "original_language": "de",
+      "source_type": "contemporary_biography",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/43413",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/43413/pg43413.txt",
+      "fetch_strategy": "text",
+      "citation": "Otto Jahn, Life of Mozart, Vol. 3, trans. Pauline D. Townsend (London: Novello, Ewer & Co., 1882; Project Gutenberg #43413).",
+      "notes": "Covers Vienna masterworks, Freemasonry, The Magic Flute, the Requiem commission, contemporary witnesses Sophie Haibel and Benedikt Schack, and Vienna parish burial records."
+    }
+  ]
+}
