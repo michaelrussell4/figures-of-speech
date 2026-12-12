@@ -1,0 +1,92 @@
+{
+  "figure": "isaac-newton",
+  "name": "Isaac Newton",
+  "lifespan": "1643–1727",
+  "era": "Restoration England & Early Enlightenment",
+  "sources": [
+    {
+      "id": "newton-principia-1687",
+      "title": "The Mathematical Principles of Natural Philosophy (Principia)",
+      "author": "Isaac Newton (trans. Andrew Motte)",
+      "date": "1687 (English ed.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/28233",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/28233/pg28233.txt",
+      "citation": "Newton, Isaac. The Mathematical Principles of Natural Philosophy. Translated by Andrew Motte. Project Gutenberg #28233.",
+      "notes": "Includes Newton's celebrated General Scholium declaring that 'this most beautiful system of the sun, planets, and comets, could only proceed from the counsel and dominion of an intelligent and powerful Being.'"
+    },
+    {
+      "id": "newton-opticks-1704",
+      "title": "Opticks: or, A Treatise of the Reflections, Refractions, Inflections and Colours of Light",
+      "author": "Isaac Newton",
+      "date": "1704 (4th ed.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/33504",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/33504/pg33504.txt",
+      "citation": "Newton, Isaac. Opticks. 4th ed. London, 1730. Project Gutenberg #33504.",
+      "notes": "Contains Queries 28 and 31 explicitly integrating experimental natural philosophy, atomism, divine providence, and moral philosophy."
+    },
+    {
+      "id": "newton-prophecies-daniel-1733",
+      "title": "Observations upon the Prophecies of Daniel, and the Apocalypse of St. John (1733)",
+      "author": "Isaac Newton",
+      "date": "1733",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/16878",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/16878/pg16878.txt",
+      "citation": "Newton, Isaac. Observations upon the Prophecies of Daniel, and the Apocalypse of St. John. London, 1733. Project Gutenberg #16878.",
+      "notes": "Posthumously published biblical-prophecy treatise demonstrating Newton's lifelong devotion to apocalyptic chronology and scriptural interpretation."
+    },
+    {
+      "id": "newton-project-them00001",
+      "title": "The Newton Project — Theological Manuscript (THEM00001: Tuba Quarta)",
+      "author": "Isaac Newton (ed. The Newton Project, Oxford)",
+      "date": "c. 1670s",
+      "original_language": "la",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00001",
+      "fetch_strategy": "html",
+      "fetch_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00001",
+      "citation": "Newton, Isaac. 'Theological Manuscript THEM00001.' The Newton Project, University of Oxford.",
+      "notes": "Normalized scholarly transcription of Newton's private anti-Trinitarian and early church-history manuscripts, kept secret during his lifetime to preserve his Cambridge fellowship."
+    },
+    {
+      "id": "newton-project-alchemical-catalog",
+      "title": "The Newton Project — Alchemical Manuscripts Index",
+      "author": "The Newton Project (Oxford / Indiana Chymistry of Isaac Newton)",
+      "date": "c. 1669–1696",
+      "original_language": "en",
+      "source_type": "archival_catalog",
+      "access_status": "full_text",
+      "origin_url": "https://www.newtonproject.ox.ac.uk/texts/newtons-works/alchemical",
+      "fetch_strategy": "html",
+      "fetch_url": "https://www.newtonproject.ox.ac.uk/texts/newtons-works/alchemical",
+      "citation": "The Newton Project. 'Alchemical Works.' University of Oxford.",
+      "notes": "Catalog of Newton's ~1 million words of chymical/alchemical notebooks ('vegetation of metals', Hermetic symbolism, and laboratory experiments)."
+    },
+    {
+      "id": "newton-project-mint-catalog",
+      "title": "The Newton Project — Royal Mint Papers Index (1696–1727)",
+      "author": "The Newton Project (University of Oxford)",
+      "date": "1696–1727",
+      "original_language": "en",
+      "source_type": "archival_catalog",
+      "access_status": "full_text",
+      "origin_url": "https://www.newtonproject.ox.ac.uk/texts/newtons-works/mint",
+      "fetch_strategy": "html",
+      "fetch_url": "https://www.newtonproject.ox.ac.uk/texts/newtons-works/mint",
+      "citation": "The Newton Project. 'Mint Papers.' University of Oxford.",
+      "notes": "Index of Newton's official depositions, informant networks, and prosecutions as Warden and Master of the Royal Mint (including the pursuit of counterfeiter William Chaloner)."
+    }
+  ]
+}

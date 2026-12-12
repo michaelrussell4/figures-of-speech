@@ -1,0 +1,180 @@
+{
+  "slug": "galileo-galilei",
+  "name": "Galileo Galilei",
+  "epithet": "Beyond the 'Science vs. Religion' Cartoon",
+  "lifespan": "1564–1642",
+  "era": "Counter-Reformation Rome & Early Modern Physics",
+  "region": "Pisa / Padua / Florence / Rome",
+  "roles": ["Mathematician & Astronomer", "Philosopher to the Grand Duke of Tuscany"],
+  "editorialStance": "Reappraisal: Nuanced Institutional Collision",
+  "summary": "Reading Galileo's 1615 Letter to the Grand Duchess Christina alongside Cardinal Bellarmine's letters and the 1633 Inquisition transcripts dissolves the simplistic 'Science vs. Faith' myth—revealing a devout Catholic scientist caught between unproven stellar parallax, wounded papal pride, and real institutional censorship.",
+  "leadThesis": "Popular summaries turn the Galileo affair into a morality play where a lone secular rationalist is tortured in a dungeon by anti-science clerics. The primary Vatican and Florentine trial documents tell a far richer story: Galileo was a lifelong Catholic whose daughters were cloistered nuns; Cardinal Bellarmine openly wrote that if heliocentrism were ever physically demonstrated, theologians would have to reinterpret Scripture cautiously; Galileo's own decisive proof (the tides) was physically wrong; and while he was never physically tortured, the Holy Office's 1633 condemnation and house arrest remain a textbook case of genuine institutional overreach.",
+  "portraitInitials": "GG",
+  "accentColor": "#3A5A6A",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "A Crisis Inside Catholic Hermeneutics, Not Atheism vs. Faith",
+      "body": "Galileo did not challenge Christianity; in 1615 he appealed directly to St. Augustine and Cardinal Cesare Baronio ('the intention of the Holy Ghost is to teach us how one goes to heaven, not how heaven goes'). Post-Reformation Rome, however, was acutely sensitive to private individuals reinterpreting Scripture after the Council of Trent."
+    },
+    {
+      "title": "Why Scientific Consensus Was Not Yet Settled in 1616",
+      "body": "The telescope showed phases of Venus and moons of Jupiter (refuting strict Ptolemaic geocentrism), yet Tycho Brahe's geo-heliocentric system explained those exact observations without a moving Earth. Without detectable stellar parallax (not observed until 1838), astronomers had valid empirical objections to Copernicanism—and Galileo's own favorite proof from ocean tides was wrong."
+    },
+    {
+      "title": "Papal Politics & Pope Urban VIII",
+      "body": "In 1623 Galileo's friend Cardinal Maffeo Barberini became Pope Urban VIII and initially encouraged Galileo to write about Copernicanism hypothetically. When Galileo placed the Pope's favorite philosophical argument in the mouth of the bumbling character 'Simplicio' in the 1632 Dialogue, personal betrayal fused with inquisitorial suspicion."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Catholic Devotion, Augustine, and the 'Two Books'",
+    "summary": "Far from viewing science as a weapon against religion, Galileo saw astronomical discovery as reading God's 'Book of Nature' alongside Scripture—and accepted his final penance in dialogue with his cloistered daughter, Sister Maria Celeste.",
+    "experiences": [
+      {
+        "title": "Citing St. Augustine in the Letter to Grand Duchess Christina (1615)",
+        "date": "1615",
+        "detail": "Galileo anchored his entire defense of Copernican astronomy in Patristic theology, warning that binding Christian faith to falsifiable astronomical claims exposes the Church to ridicule.",
+        "sourceId": "galileo-letter-christina-1615",
+        "quote": "the intention of the Holy Ghost is to teach us how one goes to heaven, not how heaven goes."
+      },
+      {
+        "title": "Thanksgiving for the Moons of Jupiter & Cloistered Daughter Maria Celeste",
+        "date": "1610–1634",
+        "detail": "Upon discovering Jupiter's moons in 1610, Galileo gave 'infinite thanks to God' for making him the first observer of hidden marvels; during his 1633 trial, his daughter Sister Maria Celeste (a Poor Clare nun at San Matteo) secretly recited his weekly penitential psalms alongside him.",
+        "sourceId": "galileo-sidereal-messenger-1610"
+      }
+    ],
+    "whyItMatters": "Casting Galileo as an anti-religious rebel falsifies his own words. Recognizing his sincere Catholic conviction makes the tragedy of 1633 sharper—not a clash of science against religion, but an institutional failure to heed a faithful scientist's warning drawn from St. Augustine."
+  },
+  "timeline": [
+    {
+      "date": "March 1610",
+      "title": "Sidereus Nuncius (The Sidereal Messenger)",
+      "detail": "Galileo publishes telescopic discoveries of lunar craters, stars, and four moons orbiting Jupiter, winning praise from Jesuit astronomers in Rome.",
+      "sourceId": "galileo-sidereal-messenger-1610"
+    },
+    {
+      "date": "April 12, 1615",
+      "title": "Cardinal Bellarmine's Letter to Foscarini",
+      "detail": "Bellarmine urges speaking hypothetically ('ex suppositione') unless true physical proof exists, in which case Scripture must be re-examined carefully.",
+      "sourceId": "galileo-bellarmine-letter-1615"
+    },
+    {
+      "date": "1615",
+      "title": "Letter to the Grand Duchess Christina",
+      "detail": "Galileo circulates his theological defense distinguishing salvation from natural philosophy.",
+      "sourceId": "galileo-letter-christina-1615"
+    },
+    {
+      "date": "February–May 1616",
+      "title": "Index Decree & Bellarmine's Certificate",
+      "detail": "Copernicanism is restricted; an unsigned February 26 minute enters the Inquisition file while Bellarmine hands Galileo a signed certificate stating he received no abjuration or penance.",
+      "sourceId": "galileo-bellarmine-certificate-1616"
+    },
+    {
+      "date": "April–June 1633",
+      "title": "Inquisition Trial, Sentence & Abjuration",
+      "detail": "Following publication of the 1632 Dialogue, Galileo is interrogated, threatened verbally with torture, kneels to abjure on June 22, and is sentenced to house arrest.",
+      "sourceId": "galileo-abjuration-1633"
+    },
+    {
+      "date": "1638",
+      "title": "Two New Sciences Published Under House Arrest",
+      "detail": "At Arcetri, Galileo completes his masterwork on kinematics and strength of materials, smuggled to Leiden for printing.",
+      "sourceId": "galileo-two-new-sciences-1638"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "dungeon-and-torture",
+      "claim": "The Catholic Church threw Galileo into a dark dungeon, tortured him on the rack, and burned him or blinded him for science.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Vatican trial records show Galileo stayed in comfortable rooms and Tuscan embassy palaces, was never physically tortured, and lived until 77 at his Arcetri villa.",
+      "analysis": "Antonio Favaro's 1907 publication of the Vatican Secret Archives dossier settles this beyond dispute. Under 1633 procedure, the Inquisition used 'territio verbalis' (a formal warning of rigor if he did not confess his true intent), never applying physical torture to the 69-year-old mathematician, and commuted his imprisonment immediately to villa house arrest in Siena and Arcetri.",
+      "primaryEvidence": [
+        {
+          "quote": "I, Galileo, son of the late Vincenzo Galilei, Florentine, aged seventy years, arraigned personally before this tribunal, and kneeling before you... swear that I have always believed, do believe, and by God's help will in the future believe, all that is held, preached, and taught by the Holy Catholic and Apostolic Church.",
+          "sourceId": "galileo-abjuration-1633",
+          "sourceLabel": "Abjuration of Galileo (June 22, 1633)",
+          "date": "1633-06-22",
+          "originalLanguage": "la",
+          "contextNote": "His punishment was formal house arrest and reciting seven penitential psalms weekly—humiliating censorship, not dungeon torture or execution."
+        }
+      ]
+    },
+    {
+      "id": "blind-anti-science-dogmatism",
+      "claim": "Church authorities refused even to look through a telescope and rejected heliocentrism out of pure ignorance of science.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Jesuit astronomers confirmed Galileo's telescopic discoveries in 1611, and Bellarmine explicitly conceded that a genuine physical demonstration would require reinterpreting Scripture.",
+      "analysis": "When Galileo visited Rome in 1611, Jesuit mathematicians at the Collegio Romano verified his lunar mountains and Jupiter's moons and feasted him. The theological impasse in 1615–1616 turned on whether Galileo had an airtight physical proof of Earth's motion—which Bellarmine doubted—coupled with an ecclesiastical refusal to let lay mathematicians dictate biblical exegesis.",
+      "primaryEvidence": [
+        {
+          "quote": "If there were a true demonstration that the sun is at the center of the world and the earth in the third heaven... then one would have to proceed with great circumspection in explaining Scriptures that appear contrary.",
+          "sourceId": "galileo-bellarmine-letter-1615",
+          "sourceLabel": "Cardinal Bellarmine to Paolo Antonio Foscarini (1615)",
+          "date": "1615-04-12",
+          "originalLanguage": "it",
+          "contextNote": "Bellarmine's epistemic condition directly refutes the caricature that Rome claimed evidence could never matter."
+        }
+      ]
+    },
+    {
+      "id": "e-ppur-si-muove",
+      "claim": "Immediately after kneeling to recant in 1633, Galileo muttered 'Eppur si muove' ('And yet it moves').",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "No contemporaneous 1633 witness or Vatican record mentions the phrase; it first appears in print more than a century later (1757).",
+      "analysis": "While the line captures Galileo's genuine private conviction, muttering heresy inside the Dominican convent of Santa Maria sopra Minerva immediately after signing an abjuration under threat of relapse would have been suicidal—and zero 17th-century letters or trial minutes record it.",
+      "primaryEvidence": [
+        {
+          "quote": "I, Galileo Galilei, have abjured as above with my own hand.",
+          "sourceId": "galileo-abjuration-1633",
+          "sourceLabel": "Recantation Transcript (1633)",
+          "date": "1633-06-22",
+          "originalLanguage": "it",
+          "contextNote": "Galileo actually negotiated the removal of two harsher clauses accusing him of not being a good Catholic before signing."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "On Science & Scripture (1615)",
+      "date": "1615",
+      "sourceId": "galileo-letter-christina-1615",
+      "sourceLabel": "Letter to the Grand Duchess Christina",
+      "quote": "We must also take heed, in handling the doctrine of Moses, that we altogether avoid saying positively and confidently anything which contradicts manifest experiences and the reasoning of philosophy.",
+      "commentary": "Galileo quoting St. Augustine to urge humility on both theologians and natural philosophers."
+    },
+    {
+      "title": "Two New Sciences Completed in Exile (1638)",
+      "date": "1638",
+      "sourceId": "galileo-two-new-sciences-1638",
+      "sourceLabel": "Dialogues Concerning Two New Sciences",
+      "quote": "Now, gentlemen, you will observe with pleasure that the ball swings to the point G in the horizontal...",
+      "commentary": "Proof that the 1633 trial silenced his Copernican polemic without ending his foundational work in experimental physics."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Galileo was never tortured, chained in a dungeon, or burned; he lived under villa house arrest where he wrote Two New Sciences.",
+      "Jesuit astronomers confirmed his telescope sightings, and Bellarmine acknowledged that true physical proof would require re-reading Scripture."
+    ],
+    "whatSurvivesScrutiny": [
+      "The 1633 Inquisition trial used an unsigned, disputed 1616 file entry to coerce a 69-year-old scientist into kneeling and abjuring a physical truth, banning his Dialogue across Catholic Europe.",
+      "Galileo's own polemical arrogance—mocking Urban VIII through 'Simplicio' and insisting on a flawed tidal proof—needlessly escalated a delicate theological negotiation."
+    ],
+    "closingSynthesis": "The real Galileo affair is far more instructive than the cartoon: a faithful Catholic genius pushing ahead of his era's empirical proofs collides with an anxious institution that wins short-term obedience at the cost of a centuries-long wound."
+  },
+  "sourceIds": [
+    "galileo-letter-christina-1615",
+    "galileo-bellarmine-letter-1615",
+    "galileo-bellarmine-certificate-1616",
+    "galileo-indictment-1633",
+    "galileo-abjuration-1633",
+    "galileo-depositions-1633",
+    "galileo-sidereal-messenger-1610",
+    "galileo-two-new-sciences-1638",
+    "galileo-inquisition-processo-it"
+  ]
+}

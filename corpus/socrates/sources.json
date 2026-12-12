@@ -1,0 +1,92 @@
+{
+  "figure": "socrates",
+  "name": "Socrates",
+  "lifespan": "470–399 BCE",
+  "era": "Classical Athens / Post-Peloponnesian Democracy",
+  "sources": [
+    {
+      "id": "socrates-plato-apology",
+      "title": "Apology (Defense Speech of Socrates)",
+      "author": "Plato (trans. Benjamin Jowett)",
+      "date": "c. 399 BCE",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/1656",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/1656/pg1656.txt",
+      "citation": "Plato. Apology. Translated by Benjamin Jowett. Project Gutenberg #1656.",
+      "notes": "Eyewitness literary reconstruction of Socrates's 399 BCE trial defense, citing the Delphic Oracle, Aristophanes's Clouds, his divine inner voice (daimonion), and refusal to abandon philosophy."
+    },
+    {
+      "id": "socrates-plato-crito",
+      "title": "Crito",
+      "author": "Plato (trans. Benjamin Jowett)",
+      "date": "c. 399 BCE",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/1657",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/1657/pg1657.txt",
+      "citation": "Plato. Crito. Translated by Benjamin Jowett. Project Gutenberg #1657.",
+      "notes": "Prison dialogue explaining why Socrates refused his friends' escape plan out of reverence for Athenian law and civic justice."
+    },
+    {
+      "id": "socrates-plato-phaedo",
+      "title": "Phaedo",
+      "author": "Plato (trans. Benjamin Jowett)",
+      "date": "c. 399 BCE",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/1658",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/1658/pg1658.txt",
+      "citation": "Plato. Phaedo. Translated by Benjamin Jowett. Project Gutenberg #1658.",
+      "notes": "Account of Socrates's final hours in prison—combining arguments on the immortality of the soul, Orphic/Pythagorean echoes, and his famous last words on a cock to Asclepius."
+    },
+    {
+      "id": "socrates-xenophon-memorabilia",
+      "title": "Memorabilia (Recollections of Socrates)",
+      "author": "Xenophon (trans. H. G. Dakyns)",
+      "date": "c. 371 BCE",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/1177",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+      "citation": "Xenophon. Memorabilia. Translated by H. G. Dakyns. Project Gutenberg #1177.",
+      "notes": "Independent contemporaneous testimony from Athenian soldier-historian Xenophon defending Socrates's traditional piety, divination, self-mastery, and civic loyalty."
+    },
+    {
+      "id": "socrates-xenophon-apology",
+      "title": "Apology of Socrates (Xenophon)",
+      "author": "Xenophon (trans. H. G. Dakyns)",
+      "date": "c. 390s BCE",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/1171",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/1171/pg1171.txt",
+      "citation": "Xenophon. The Apology of Socrates. Translated by H. G. Dakyns. Project Gutenberg #1171.",
+      "notes": "Xenophon's complementary trial narrative emphasizing Socrates's refusal to grovel before the jury and his daimonion's approval of dying before senility."
+    },
+    {
+      "id": "socrates-aristophanes-clouds",
+      "title": "The Clouds (423 BCE Comedic Caricature)",
+      "author": "Aristophanes",
+      "date": "423 BCE",
+      "original_language": "en",
+      "source_type": "critical_polemic",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/2562",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/2562/pg2562.txt",
+      "citation": "Aristophanes. The Clouds. 423 BCE. Project Gutenberg #2562.",
+      "notes": "Contemporaneous Athenian comedy portraying Socrates in a basket studying clouds and teaching dishonest rhetoric—explicitly blamed by Socrates at his 399 BCE trial as his earliest 'accuser.'"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "brigham-young",
+  "name": "Brigham Young",
+  "epithet": "Pioneer Colonizer, Blunt Orator, and Territorial Governor",
+  "lifespan": "1801–1877",
+  "era": "Great Basin Colonization & Antebellum/Reconstruction American West",
+  "region": "Vermont / Ohio / Nauvoo / Utah Territory",
+  "roles": ["Second President, Church of Jesus Christ of Latter-day Saints", "Governor of Utah Territory"],
+  "editorialStance": "Reappraisal: Frontier Rhetoric vs. Record",
+  "summary": "Reading Brigham Young's unedited shorthand sermons in the Journal of Discourses alongside his territorial records reveals a shrewd, spiritually grounded frontier builder whose hyperbolic 19th-century pulpit rhetoric is routinely weaponized out of context—while still confronting genuine tragedies and territorial policies honestly.",
+  "leadThesis": "Brigham Young rarely survives modern commentary intact: enemies splice his sharpest 1850s Reformation-era rhetorical hyperbole into cartoon villainy, while sentimental summaries smooth down one of the most forceful, earthy, plain-spoken figures in American history. Across hundreds of thousands of stenographic words in our corpus (Journal of Discourses Vols. 1–2 and Discourses of Brigham Young), we encounter a frontier carpenter-governor who saw spiritual revelation inside irrigation canals, theaters, schools, and coexistence with Native nations ('feed them, not fight them')—yet whose blunt speech, plural marriage leadership, and 1850s territorial tensions created real, lasting controversies.",
+  "portraitInitials": "BY",
+  "accentColor": "#7A5230",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "1847–1877: Building 350+ Settlements in an Arid Desert",
+      "body": "Leading thousands of impoverished religious refugees across the Great Plains after Joseph Smith's murder, Young directed an extraordinary network of cooperative irrigation, agriculture, printing, education (founding what became the University of Utah and BYU), and civic planning across the Great Basin."
+    },
+    {
+      "title": "Pitman Shorthand & Unfiltered Frontier Sermons",
+      "body": "Unlike polished modern speeches, the Journal of Discourses captured Young speaking extemporaneously from the Salt Lake Tabernacle pulpit—using vivid 19th-century exaggeration, folksy jokes, scolding humor, and prophetic urgency that often shock readers unfamiliar with frontier revival cadence."
+    },
+    {
+      "title": "The 1857–1858 Utah War & Wartime Siege Mentality",
+      "body": "When President James Buchanan dispatched 2,500 U.S. Army troops toward Utah in 1857 without formal notice, Utah settlers remembered Missouri's 1838 Extermination Order and Haun's Mill—triggering wartime panic, martial rhetoric, and the horrific September 1857 Mountain Meadows Massacre by local southern Utah militia."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Temporal Salvation: Revelation in Canals, Farms & the Theater",
+    "summary": "Young rejected any wall between sacred worship and daily frontier labor. To him, building a ditch, teaching a schoolroom, staging a play, or planting wheat was spiritual revelation in action.",
+    "experiences": [
+      {
+        "title": "All Truth—Theological, Scientific, or Artistic—as Revelation",
+        "date": "1850s–1870s",
+        "detail": "In his Discourses, Young repeatedly rejected dividing secular knowledge from spiritual inspiration, insisting every true discovery in science, craft, and art comes from God.",
+        "sourceId": "young-discourses-1925",
+        "quote": "Instead of considering that there is nothing known and understood, only as we know and understand things naturally, I take the other side of the question, and believe positively that there is nothing known except by the revelation of the Lord Jesus Christ, whether in theology, science, or art."
+      },
+      {
+        "title": "Forgiveness & Peace Toward Enemies (Discourses)",
+        "date": "1850s–1870s",
+        "detail": "Alongside his famously fiery rebukes of corrupt federal appointees or apostate mobs, Young's surviving sermons repeatedly return to personal peace and feeding even those who persecuted his community.",
+        "sourceId": "young-discourses-1925",
+        "quote": "I feel happy; I feel at peace with all the inhabitants of the earth; I love my friends, and as for my enemies, I pray for them daily; and if they do not believe I would do them good, let them call at my house, when they are hungry, and I will feed them..."
+      }
+    ],
+    "whyItMatters": "Viewing Young solely as a political boss ignores the deeply earnest frontier spirituality that kept thousands of diverse converts digging desert ditches together—and explains why his followers trusted his practical leadership as prophetic."
+  },
+  "timeline": [
+    {
+      "date": "June 1, 1801",
+      "title": "Born in Whitingham, Vermont",
+      "detail": "Raised on poor New York farms; works as a skilled carpenter, glazier, and painter before converting in 1832.",
+      "sourceId": "young-discourses-1925"
+    },
+    {
+      "date": "1846–1847",
+      "title": "Exodus from Nauvoo & Arrival in Salt Lake Valley",
+      "detail": "Organizes the Winter Quarters refuge and leads the pioneer vanguard into the Great Salt Lake Valley in July 1847.",
+      "sourceId": "young-journal-of-discourses-vol2"
+    },
+    {
+      "date": "1850–1857",
+      "title": "First Governor of Utah Territory",
+      "detail": "Appointed by President Millard Fillmore; oversees cooperative settlements, early schools, and the Salt Lake Tabernacle.",
+      "sourceId": "young-jod-vol1-1854"
+    },
+    {
+      "date": "September 1857",
+      "title": "Utah War Crisis & Mountain Meadows Tragedy",
+      "detail": "Amid federal troop advance, Young sends a September 10 letter to Isaac Haight urging local militia not to meddle with the Fancher-Baker wagon train—arriving days after local leaders perpetrated the Mountain Meadows Massacre on Sept 11.",
+      "sourceId": "young-utah-territorial-archive"
+    },
+    {
+      "date": "1862–1877",
+      "title": "Salt Lake Theatre, Transcontinental Railroad & St. George Temple",
+      "detail": "Opens the Salt Lake Theatre to nurture pioneer arts, helps bring rail and telegraph links to Utah, and dies August 29, 1877.",
+      "sourceId": "young-discourses-1925"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "mountain-meadows-order",
+      "claim": "Brigham Young directly ordered the 1857 Mountain Meadows Massacre.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Primary archival records in the Brigham Young Office Files show Young's September 10, 1857 reply explicitly ordered Cedar City leaders to let the emigrant train pass peacefully—arriving too late by horseback.",
+      "analysis": "Archival historians (including Ronald Walker, Richard Turley, and Glen Leonard) verified the express rider's timeline between Salt Lake City and Cedar City. When Isaac Haight sent James Haslam north to ask Young what to do, Young wrote back immediately on September 10 instructing him to leave the emigrants unmolested. Tragedy struck because local militia leaders acted on September 11 before Haslam rode back—though historians also note Young's intense 1857 wartime rhetoric helped inflame local paranoia.",
+      "primaryEvidence": [
+        {
+          "quote": "Brigham Young Office Files (CR 1234 1), including the September 10, 1857 dispatch to Isaac Haight instructing local authorities to let the emigrant train pass in peace.",
+          "sourceId": "young-utah-territorial-archive",
+          "sourceLabel": "Brigham Young Office Files (Archival Pointer)",
+          "date": "1857-09-10",
+          "originalLanguage": "en",
+          "contextNote": "Primary manuscript dispatch disproving the claim of a direct gubernatorial assassination order, while still acknowledging wartime tension."
+        }
+      ]
+    },
+    {
+      "id": "anti-intellectual-theocrat",
+      "claim": "Young ran a joyless, anti-intellectual desert dictatorship hostile to arts, science, and education.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Young's verbatim sermons champion schools, astronomy, geology, music, and building the Salt Lake Theatre so young people could enjoy wholesome culture on the frontier.",
+      "analysis": "While Young could be fierce against outside federal speculators or lazy officials, his Tabernacle sermons consistently urged Saints to build universities, learn languages and sciences, and enjoy music, dance, and drama.",
+      "primaryEvidence": [
+        {
+          "quote": "Theater, is there evil in... built to attract the young, to provide amusement for the boys and girls, stage can be made to aid the pulpit...",
+          "sourceId": "young-discourses-1925",
+          "sourceLabel": "Discourses of Brigham Young (Topical Index & Sermons)",
+          "date": "1862–1877",
+          "originalLanguage": "en",
+          "contextNote": "Young built one of the finest theaters west of the Mississippi when Salt Lake was still a frontier mud-brick town."
+        }
+      ]
+    },
+    {
+      "id": "racial-and-frontier-rhetoric",
+      "claim": "Young's harsh 1850s rhetoric on race, 'blood atonement,' and Native policy reflects genuine historical faults.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Unlike false massacre claims, Young's 1852 introduction of priesthood/temple racial restrictions and his stark 1850s 'blood atonement' pulpit metaphors are directly documented in primary records.",
+      "analysis": "Honesty requires printing the whole record: while Young advocated feeding rather than exterminating Native tribes ('cheaper to feed them than fight them'), territorial skirmishes occurred during settlement expansion; his 1852 territorial speech established Black priesthood restrictions that persisted for over a century; and his vivid 1856–57 'blood atonement' sermons—even where intended rhetorically rather than legally—cast a long, dark shadow.",
+      "primaryEvidence": [
+        {
+          "quote": "Journal of Discourses, Vols. 1 & 2 (1854–1855) — unedited Pitman-shorthand transcriptions preserving both his compassionate frontier pragmatism and his raw, unvarnished 1850s rhetoric.",
+          "sourceId": "young-journal-of-discourses-vol2",
+          "sourceLabel": "Journal of Discourses, Vol. 2 (1855)",
+          "date": "1855",
+          "originalLanguage": "en",
+          "contextNote": "Reading the unedited shorthand sermons avoids both cherry-picked hate clips and sanitized devotional edits."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "On Truth Across Theology, Science & Art",
+      "date": "1850s–1870s",
+      "sourceId": "young-discourses-1925",
+      "sourceLabel": "Discourses of Brigham Young",
+      "quote": "...believe positively that there is nothing known except by the revelation of the Lord Jesus Christ, whether in theology, science, or art.",
+      "commentary": "Captures Young's signature refusal to divide sacred faith from practical, scientific, and artistic work."
+    },
+    {
+      "title": "On Feeding Enemies",
+      "date": "1850s–1870s",
+      "sourceId": "young-discourses-1925",
+      "sourceLabel": "Discourses of Brigham Young",
+      "quote": "I love my friends, and as for my enemies, I pray for them daily; and if they do not believe I would do them good, let them call at my house, when they are hungry, and I will feed them...",
+      "commentary": "A side of Young rarely quoted by polemicists who only know his 1857 wartime warnings."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Primary dispatch records show Young explicitly ordered Cedar City leaders not to harm the 1857 Fancher-Baker emigrant train.",
+      "He actively championed frontier schools, sciences, music, and theater alongside cooperative desert colonization."
+    ],
+    "whatSurvivesScrutiny": [
+      "His 1852 racial priesthood restriction, 1850s 'blood atonement' pulpit hyperbole, and uncompromising territorial centralism are genuine parts of the primary record.",
+      "His unedited Journal of Discourses sermons reveal a blunt, forceful, sometimes abrasive 19th-century leader."
+    ],
+    "closingSynthesis": "Brigham Young was too big, blunt, and consequential to fit into either a halo or a wanted poster: a master frontier organizer whose faith built cities in the desert while his unguarded words and era's prejudices left real scars."
+  },
+  "sourceIds": [
+    "young-journal-of-discourses-vol2",
+    "young-discourses-1925",
+    "young-jod-vol1-1854",
+    "young-utah-territorial-archive"
+  ]
+}

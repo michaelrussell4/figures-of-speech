@@ -1,0 +1,62 @@
+{
+  "figure": "gottfried-wilhelm-leibniz",
+  "name": "Gottfried Wilhelm Leibniz",
+  "lifespan": "1646–1716",
+  "era": "Early Enlightenment / Hanover & Republic of Letters",
+  "sources": [
+    {
+      "id": "leibniz-theodicy-1710",
+      "title": "Theodicy: Essays on the Goodness of God, the Freedom of Man, and the Origin of Evil (1710)",
+      "author": "Gottfried Wilhelm Leibniz",
+      "date": "1710",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/17147",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/17147/pg17147.txt",
+      "citation": "Leibniz, Gottfried Wilhelm. Theodicy: Essays on the Goodness of God, the Freedom of Man, and the Origin of Evil. 1710. Project Gutenberg #17147.",
+      "notes": "Leibniz's only full philosophical book published in his lifetime—essential for seeing what 'best of all possible worlds' actually argued versus Voltaire's Candide parody."
+    },
+    {
+      "id": "leibniz-monadology-1714",
+      "title": "The Monadology and Other Philosophical Writings",
+      "author": "Gottfried Wilhelm Leibniz (trans. Robert Latta)",
+      "date": "1714 (1898 trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/39441",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/39441/pg39441.txt",
+      "citation": "Leibniz, Gottfried Wilhelm. The Monadology and Other Philosophical Writings. Translated by Robert Latta. Oxford: Clarendon Press, 1898. Project Gutenberg #39441.",
+      "notes": "Master synthesis of Leibniz's metaphysics of simple substances ('monads'), pre-established harmony, and the 'City of God.'"
+    },
+    {
+      "id": "leibniz-philosophical-works-1890",
+      "title": "The Philosophical Works of Leibnitz (Duncan 1890)",
+      "author": "Gottfried Wilhelm Leibniz (trans. George Martin Duncan)",
+      "date": "1890",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/philosophicalwor00leibuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Leibniz, Gottfried Wilhelm. The Philosophical Works of Leibnitz. Translated by George Martin Duncan. New Haven: Tuttle, Morehouse & Taylor, 1890. Internet Archive (philosophicalwor00leibuoft).",
+      "notes": "Includes Leibniz's Discourse on Metaphysics, New System of Nature, correspondence with Arnauld, and essays on innate ideas and universal harmony."
+    },
+    {
+      "id": "leibniz-clarke-correspondence-1717",
+      "title": "A Collection of Papers Which Passed Between the Late Learned Mr. Leibnitz and Dr. Clarke (1717)",
+      "author": "Gottfried Wilhelm Leibniz & Samuel Clarke",
+      "date": "1717",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/b30520022",
+      "fetch_strategy": "ia_text",
+      "citation": "Leibniz, Gottfried Wilhelm, and Samuel Clarke. A Collection of Papers, Which Passed between the Late Learned Mr. Leibnitz, and Dr. Clarke, in the Years 1715 and 1716. London: James Knapton, 1717. Internet Archive (b30520022).",
+      "notes": "Original 1717 print edition of the celebrated 1715–1716 debate (with Newton silently advising Clarke) over God's 'clockwork' intervention, absolute vs. relational space, and sufficient reason."
+    }
+  ]
+}

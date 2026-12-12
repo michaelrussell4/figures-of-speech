@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.nobelprize.org/prizes/peace/1979/teresa/biographical/
 citation: The Nobel Foundation. 'Mother Teresa — Biographical.' NobelPrize.org.
 notes: Official Nobel biography summarizing her early life in Skopje, Loreto teaching years, 1948 Calcutta mission founding, and early institutions.
-fetched_at: '2026-12-12T14:26:12.686179+00:00'
+fetched_at: '2026-12-12T15:52:49.496388+00:00'
 sha256: 7bb0d9f5fb2cbac3147425b645de11e42afd98a3ef680326b237c7932ed51450
 word_count: 565
 ---

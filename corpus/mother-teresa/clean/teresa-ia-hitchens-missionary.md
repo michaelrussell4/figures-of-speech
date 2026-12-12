@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://archive.org/details/missionarypositi00chri
 citation: 'Hitchens, Christopher. The Missionary Position: Mother Teresa in Theory and Practice. London: Verso, 1995. Internet Archive (missionarypositi00chri).'
 notes: Foundational polemical critique following the 1994 Channel 4 documentary 'Hell's Angel'; metadata catalogued via IA Metadata API.
-fetched_at: '2026-12-12T14:26:13.028834+00:00'
+fetched_at: '2026-12-12T15:52:49.602365+00:00'
 sha256: a609572c0a32a41f3788271af934f00bf61ad5fe4a5b2b879e796937e0cf978e
 word_count: 274
 ---

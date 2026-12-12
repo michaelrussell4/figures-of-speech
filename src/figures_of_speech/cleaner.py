@@ -90,10 +90,57 @@ def _decode_html_bytes(raw_bytes: bytes) -> str:
     return text
 
 
+def _clean_jsp_next_data(soup: BeautifulSoup, source: dict[str, Any]) -> str | None:
+    """Extract clean historical intro, source notes, and manuscript transcript from JSP __NEXT_DATA__."""
+    nd = soup.find("script", id="__NEXT_DATA__")
+    if not nd or not nd.string:
+        return None
+    try:
+        data = json.loads(nd.string)
+    except Exception:
+        return None
+    summary = data.get("props", {}).get("pageProps", {}).get("summary")
+    if not isinstance(summary, dict):
+        return None
+
+    sections: list[str] = [f"# {summary.get('cleanEditorialTitle') or source['title']}"]
+    if summary.get("date"):
+        sections.append(f"**Document Date:** {summary['date']}")
+
+    for key, heading in [
+        ("historicalIntro", "Historical Introduction (The Joseph Smith Papers)"),
+        ("sourceNotes", "Source Note"),
+    ]:
+        val = summary.get(key)
+        if val:
+            sub = BeautifulSoup(str(val), "html.parser")
+            for bad in sub.select("aside.popup-wrapper, .popup-wrapper"):
+                bad.decompose()
+            md = _html_node_to_markdown(sub)
+            if md:
+                sections.extend([f"## {heading}", md])
+
+    clear_html = summary.get("clearText") or summary.get("expandedText")
+    if clear_html:
+        sub = BeautifulSoup(str(clear_html), "html.parser")
+        for bad in sub.select("aside.popup-wrapper, .popup-wrapper, .footnote, .editorial-note"):
+            bad.decompose()
+        md = _html_node_to_markdown(sub)
+        if md:
+            sections.extend(["## Manuscript Transcript", md])
+
+    return _normalize_whitespace("\n\n".join(sections))
+
+
 def _clean_html(raw_bytes: bytes, source: dict[str, Any]) -> str:
     html = _decode_html_bytes(raw_bytes)
     soup = BeautifulSoup(html, "html.parser")
     sid = source["id"]
+
+    if "josephsmithpapers.org" in source.get("origin_url", ""):
+        jsp_md = _clean_jsp_next_data(soup, source)
+        if jsp_md:
+            return jsp_md
 
     # Targeted selectors for known high-value domains
     container: Tag | None = None
@@ -103,6 +150,23 @@ def _clean_html(raw_bytes: bytes, source: dict[str, Any]) -> str:
         container = soup.select_one(".documento") or soup.select_one("#corpo") or soup.select_one(".text") or soup.select_one("main")
     elif "avalon" in sid:
         container = soup.select_one(".text-properties") or soup.select_one("body")
+    elif "newtonproject.ox.ac.uk" in source.get("origin_url", ""):
+        container = (
+            soup.select_one("#tei")
+            or soup.select_one("#text_container")
+            or soup.select_one("#main_body")
+            or soup.select_one("#content")
+            or soup.select_one("main")
+        )
+    elif "famous-trials.com" in source.get("origin_url", ""):
+        container = (
+            soup.select_one("div.com-content-article__body")
+            or soup.select_one("div.item-page")
+            or soup.select_one("article")
+            or soup.select_one("main")
+        )
+    elif "fordham.edu" in source.get("origin_url", ""):
+        container = soup.select_one("body")
     elif "cervantes" in sid or "upenn" in sid:
         container = soup.select_one("main") or soup.select_one("#contenido") or soup.select_one("body")
     else:
@@ -228,6 +292,40 @@ def _clean_json_dossier(raw_bytes: bytes, source: dict[str, Any]) -> str:
     strategy = source.get("fetch_strategy")
     lines: list[str] = [f"# {source['title']}", ""]
 
+    if strategy == "jsp_multipage":
+        data = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+        pages = data.get("pages", [])
+        if not pages:
+            return source["title"]
+        first_sm = pages[0].get("summary", {})
+        sections: list[str] = [f"# {first_sm.get('cleanEditorialTitle') or source['title']}"]
+        if first_sm.get("date"):
+            sections.append(f"**Document Date:** {first_sm['date']}")
+        for key, heading in [
+            ("historicalIntro", "Historical Introduction (The Joseph Smith Papers)"),
+            ("sourceNotes", "Source Note"),
+        ]:
+            val = first_sm.get(key)
+            if val:
+                sub = BeautifulSoup(str(val), "html.parser")
+                for bad in sub.select("aside.popup-wrapper, .popup-wrapper"):
+                    bad.decompose()
+                md = _html_node_to_markdown(sub)
+                if md:
+                    sections.extend([f"## {heading}", md])
+        sections.append("## Full Manuscript Transcript")
+        for pg in pages:
+            sm = pg.get("summary", {})
+            clear_html = sm.get("clearText") or sm.get("expandedText")
+            if clear_html:
+                sub = BeautifulSoup(str(clear_html), "html.parser")
+                for bad in sub.select("aside.popup-wrapper, .popup-wrapper, .footnote, .editorial-note"):
+                    bad.decompose()
+                md = _html_node_to_markdown(sub)
+                if md:
+                    sections.append(f"### Manuscript Page {pg.get('page')}\n\n{md}")
+        return _normalize_whitespace("\n\n".join(sections))
+
     if strategy == "ia_meta":
         md = data.get("metadata", {})
         lines.append("## Bibliographic Record (Internet Archive Metadata API)")
@@ -342,6 +440,16 @@ def _clean_json_dossier(raw_bytes: bytes, source: dict[str, Any]) -> str:
     return _normalize_whitespace(json.dumps(data, indent=2, ensure_ascii=False))
 
 
+def _expected_raw_ext(strategy: str) -> str:
+    if strategy == "html":
+        return ".html"
+    if strategy in {"text", "ia_text"}:
+        return ".txt"
+    if strategy == "pmc_xml":
+        return ".xml"
+    return ".json"
+
+
 def _clean_source(reg: FigureRegistry, source: dict[str, Any]) -> dict[str, Any] | None:
     sid = source["id"]
     strategy = source.get("fetch_strategy", "text")
@@ -349,8 +457,10 @@ def _clean_source(reg: FigureRegistry, source: dict[str, Any]) -> dict[str, Any]
     clean_dir = reg.directory / "clean"
     clean_dir.mkdir(parents=True, exist_ok=True)
 
-    candidates = list(raw_dir.glob(f"{sid}.*"))
-    raw_file = next((p for p in candidates if not p.name.endswith(".meta.json")), None)
+    raw_file = raw_dir / f"{sid}{_expected_raw_ext(strategy)}"
+    if not raw_file.exists():
+        candidates = list(raw_dir.glob(f"{sid}.*"))
+        raw_file = next((p for p in candidates if not p.name.endswith(".meta.json")), None)
     if raw_file is None or not raw_file.exists():
         print(f"[WARN] Missing raw file for {reg.figure}/{sid}; skipping clean")
         return None

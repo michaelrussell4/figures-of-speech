@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.loc.gov/item/24028074/
 citation: 'Columbus, Christopher. The Letter of Columbus on the Discovery of America: A Facsimile of the Pictorial Edition, with a New and Literal Translation. New York: Lenox Library, 1892. Library of Congress (24028074).'
 notes: Facsimile edition and literal English translation of Columbus's 1493 printed announcement letter.
-fetched_at: '2026-12-12T14:26:11.115630+00:00'
+fetched_at: '2026-12-12T15:52:46.345484+00:00'
 sha256: 3a29cdf49bcbb6f1bf91eb2c70919ae1e611a3fc8bfe3be9643e1b1193bd2202
 word_count: 18759
 ---

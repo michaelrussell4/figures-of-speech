@@ -1,0 +1,35 @@
+{
+  "figure": "napoleon-hill",
+  "updated_at": "2026-12-12T15:48:34.715183+00:00",
+  "results": [
+    {
+      "id": "hill-law-of-success-1928",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "hill-law-of-success-1928.txt",
+      "bytes": 1727340
+    },
+    {
+      "id": "hill-carnegie-autobiography-1920",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "hill-carnegie-autobiography-1920.txt",
+      "bytes": 703056
+    },
+    {
+      "id": "hill-think-and-grow-rich-meta",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "application/json",
+      "raw_file": "hill-think-and-grow-rich-meta.json",
+      "bytes": 12422
+    },
+    {
+      "id": "hill-chronicling-america-archival",
+      "status": "archival_reference",
+      "raw_file": "hill-chronicling-america-archival.json"
+    }
+  ]
+}

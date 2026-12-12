@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.nobelprize.org/prizes/peace/1979/teresa/lecture/
 citation: Mother Teresa. 'Nobel Lecture.' NobelPrize.org, December 11, 1979, Oslo, Norway.
 notes: Full official transcript of her Nobel Lecture outlining her theology of the poor, Kalighat (Nirmal Hriday), Natural Family Planning, and her uncompromising anti-abortion stance.
-fetched_at: '2026-12-12T14:26:12.451062+00:00'
+fetched_at: '2026-12-12T15:52:49.426609+00:00'
 sha256: f4c8e8274920c788c9ef026e3aad66a456ef3ae6326e2477452cd11764f8f9ec
 word_count: 4150
 ---

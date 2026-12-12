@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://avalon.law.yale.edu/15th_century/colum.asp
 citation: 'Ferdinand and Isabella. ''Privileges and Prerogatives Granted by Their Catholic Majesties to Christopher Columbus: 1492.'' The Avalon Project, Yale Law School.'
 notes: Royal grant of hereditary titles (Admiral, Viceroy, Governor) and revenue rights signed at Granada shortly after the Capitulaciones de Santa Fe.
-fetched_at: '2026-12-12T14:26:11.998175+00:00'
+fetched_at: '2026-12-12T15:52:46.583182+00:00'
 sha256: 6c06b6339ec88bc901e112cab50b0334bf707f3585cd19b8590675dba95494b9
 word_count: 986
 ---

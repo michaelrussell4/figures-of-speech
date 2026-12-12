@@ -23,6 +23,20 @@ const figures = defineCollection({
         body: z.string(),
       })
     ),
+    spiritualDimension: z.object({
+      heading: z.string(),
+      summary: z.string(),
+      experiences: z.array(
+        z.object({
+          title: z.string(),
+          date: z.string(),
+          detail: z.string(),
+          sourceId: z.string().optional(),
+          quote: z.string().optional(),
+        })
+      ),
+      whyItMatters: z.string(),
+    }),
     timeline: z.array(
       z.object({
         date: z.string(),

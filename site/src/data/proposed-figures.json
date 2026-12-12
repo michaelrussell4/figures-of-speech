@@ -2,105 +2,90 @@
   "nextFive": [
     {
       "rank": 1,
-      "slug": "galileo-galilei",
-      "name": "Galileo Galilei",
-      "lifespan": "1564–1642",
-      "era": "Early 17th-Century Italy & Counter-Reformation Rome",
-      "tone": "Nuanced Reappraisal",
-      "headline": "Beyond the 'Science vs. Religion' Cartoon",
-      "caricature": "Reduced to either a secular martyr tortured in a dungeon for proving Heliocentrism, or a reckless egotist who picked a needless fight with friendly clerics.",
-      "primaryAngle": "Reading the actual 1615 Bellarmine letter, 1616 Holy Office minutes, 1632 Dialogue, and 1633 trial dossier reveals a complex collision of stellar parallax physics, shifting Roman court politics under Pope Urban VIII, and scriptural hermeneutics—with no physical torture, yet genuine institutional censorship.",
+      "slug": "joan-of-arc",
+      "name": "Joan of Arc",
+      "lifespan": "c. 1412–1431",
+      "era": "Hundred Years' War / Late Medieval France",
+      "tone": "Mystical & Legal Trial Record",
+      "headline": "Reading the Complete 1431 Rouen Trial Transcripts Word-for-Word",
+      "caricature": "Reduced to either a patriotic mascot or a hallucinating teenage zealot.",
+      "primaryAngle": "Almost uniquely for a medieval peasant, every word Joan spoke under relentless theological cross-examination survives verbatim in the 1431 condemnation and 1456 nullification transcripts—revealing astonishing courtroom poise, humor, and unshakeable fidelity to her 'voices.'",
       "corpusTargets": [
-        "1615 Letter to the Grand Duchess Christina (public domain translation)",
-        "Cardinal Robert Bellarmine's 1615 Letter to Paolo Antonio Foscarini",
-        "1616 & 1633 Vatican Secret Archives Trial Transcripts (Favaro Edizione Nazionale)"
+        "1431 Condemnation Trial Transcript (Quicherat / W. P. Barrett translation)",
+        "1456 Nullification / Rehabilitation Witness Depositions",
+        "Joan's 1429 Letter to the King of England"
       ]
     },
     {
       "rank": 2,
-      "slug": "joseph-smith",
-      "name": "Joseph Smith",
-      "lifespan": "1805–1844",
-      "era": "Second Great Awakening & Antebellum American Frontier",
-      "tone": "Complex Primary Record",
-      "headline": "Beyond the 'Frontier Con Man' Shorthand",
-      "caricature": "Dismissed in hostile polemics as a simple money-digging fraudster, or flattened in devotional summaries that omit the legal, economic, and political friction of Ohio, Missouri, and Nauvoo.",
-      "primaryAngle": "Thanks to the open-access Joseph Smith Papers, almost his entire primary archive—journals, letters, revelations, financial ledgers, and court records—is digitized and verifiable. Testing hostile slogans against the sheer scale of his theological synthesis, community-building, and 1830s–1844 primary correspondence shows why simplistic labels fail, while still facing plural marriage, the Kirtland Safety Society, and the Nauvoo Expositor head-on.",
+      "slug": "blaise-pascal",
+      "name": "Blaise Pascal",
+      "lifespan": "1623–1662",
+      "era": "17th-Century France & Jansenist Controversy",
+      "tone": "Nuanced Reappraisal",
+      "headline": "Beyond 'Pascal's Wager': The Night of Fire & The Mechanical Genius",
+      "caricature": "Remembered in philosophy intros for a single probability-table bet, erasing his hydrostatic breakthroughs and mystical 'Memorial.'",
+      "primaryAngle": "Reading the Pensées alongside the sewn-in parchment 'Memorial' discovered in his coat lining after death ('FIRE. God of Abraham, God of Isaac, God of Jacob, not of the philosophers and scholars') reconnects the probability pioneer to his profound mystical awakening.",
       "corpusTargets": [
-        "The Joseph Smith Papers (publicly accessible Journals, Documents, and Histories series)",
-        "1826 Bainbridge / South Bainbridge court & early Palmyra/Harmony contemporary affidavits",
-        "1844 Nauvoo City Council minutes & Carthage correspondence"
+        "Pensées (W. F. Trotter translation + 1654 Memorial)",
+        "Provincial Letters (Lettres provinciales)",
+        "Treatise on the Equilibrium of Liquids"
       ]
     },
     {
       "rank": 3,
-      "slug": "napoleon-hill",
-      "name": "Napoleon Hill",
-      "lifespan": "1883–1970",
-      "era": "Gilded Age Mythmaking & 20th-Century Self-Help",
-      "tone": "Unvarnished Critical Dossier",
-      "headline": "When the Primary Record Dismantles the Legend",
-      "caricature": "Celebrated by millions as the modest journalist personally commissioned by Andrew Carnegie to codify the timeless laws of wealth in Think and Grow Rich.",
-      "primaryAngle": "Not every figure profiled here gets a gentler verdict. Putting Hill's own autobiographical claims side by side with Carnegie archival records (no meeting is documented), early 1900s Virginia/Alabama/Illinois court filings, lumber-fraud and securities-scheme newspaper reports, and Hill's vanished 'Betsy Ross/George Washington' schools demonstrates how primary-source scrutiny works in reverse—dismantling a fabricated self-help origin myth.",
+      "slug": "hildegard-of-bingen",
+      "name": "Hildegard of Bingen",
+      "lifespan": "1098–1179",
+      "era": "High Medieval Rhineland",
+      "tone": "Mystical & Polymath Portrait",
+      "headline": "Visionary Abbess, Naturalist, Composer & Scourge of Popes",
+      "caricature": "Pigeonholed as a dreamy New-Age chant composer or dismissed under modern medical migraine retro-diagnoses.",
+      "primaryAngle": "Her surviving letters to popes, emperors, and Bernard of Clairvaux alongside Scivias and Physica reveal a fearless medieval visionary who challenged Frederick Barbarossa and local bishops alike.",
       "corpusTargets": [
-        "Library of Congress Chronicling America newspapers (1908–1928 legal & business notices)",
-        "Andrew Carnegie Papers (Library of Congress / Columbia) cross-reference",
-        "1928 Law of Success & 1937 Think and Grow Rich primary text claims"
+        "Scivias ('Know the Ways') English translation / Latin critical text",
+        "Hildegard's Epistolarium (Letters to Popes & Emperors)",
+        "Physica & Causae et Curae medical treatises"
       ]
     },
     {
       "rank": 4,
-      "slug": "johann-sebastian-bach",
-      "name": "Johann Sebastian Bach",
-      "lifespan": "1685–1750",
-      "era": "German Baroque / Lutheran Municipal & Court Music",
-      "tone": "Humanizing Portrait",
-      "headline": "The Stubborn Craftsman Behind the Marble Bust",
-      "caricature": "Pigeonholed as either a serene church-organist 'fifth evangelist' floating above earthly squabbles, or a dry academic contrapuntist.",
-      "primaryAngle": "Bach's surviving municipal and court paper trail paints a fiercely human, prickly, fiercely protective craftsman: the 1705 Arnstadt consistory minutes over drawing his sword on a student bassoonist ('Geyersbach'), his 1717 month-long arrest in Weimar for insisting on leaving Duke Wilhelm Ernst's employ, and his blisteringly blunt 1730 Entwurf memorandum to the Leipzig Town Council demanding decent singers and pay.",
+      "slug": "marcus-aurelius",
+      "name": "Marcus Aurelius",
+      "lifespan": "121–180 CE",
+      "era": "Antonine Roman Empire",
+      "tone": "Complex Primary Record",
+      "headline": "Stoic Self-Help Saint vs. Frontier Emperor & Christian Persecutions",
+      "caricature": "Packaged into Instagram hustle quotes while omitting his Stoic theology of cosmic Providence and the 177 CE Lyon persecutions.",
+      "primaryAngle": "Comparing his private Greek Meditations ('To Himself') with Roman legal rescripts, Fronto's letters, and Eusebius's account of the Martyrs of Lyons restores both his genuine piety and the tragic weight of imperial rule.",
       "corpusTargets": [
-        "1705–1706 Arnstadt Consistory Minutes (Bach-Dokumente Vol. II)",
-        "1730 Entwurf einer wohlbestallten Kirchenmusik (Leipzig Memorandum)",
-        "1754 Nekrolog by C.P.E. Bach & J.F. Agricola + Bach's 1730 Erdmann letter"
+        "Meditations (George Long / Casaubon public-domain translation)",
+        "Correspondence with Marcus Cornelius Fronto",
+        "Eusebius, Ecclesiastical History Book V (177 CE Lyons Letter)"
       ]
     },
     {
       "rank": 5,
-      "slug": "isaac-newton",
-      "name": "Isaac Newton",
-      "lifespan": "1643–1727",
-      "era": "Restoration England & Scientific Revolution",
+      "slug": "thomas-more",
+      "name": "Thomas More",
+      "lifespan": "1478–1535",
+      "era": "Tudor England & English Reformation",
       "tone": "Complex Primary Record",
-      "headline": "Alchemist, Apocalypticist, and Ruthless Warden",
-      "caricature": "Sanitized in textbooks into a purely rational, secular clockwork physicist hit by a falling apple.",
-      "primaryAngle": "Newton spent more words on alchemy and biblical prophecy than on calculus and optics combined—and as Master/Warden of the Royal Mint he personally interrogated counterfeiters and sent them to Tyburn, while ghost-writing anonymous Royal Society reports (Commercium Epistolicum) to crush Leibniz in the calculus priority dispute.",
+      "headline": "Between 'Man for All Seasons' and Tudor Heresy Trials",
+      "caricature": "Either idolized as a proto-liberal champion of free conscience, or vilified as a fanatical inquisitor burning Protestants.",
+      "primaryAngle": "Reading Utopia (1516), A Dialogue of Comfort Against Tribulation (written in the Tower of London), and his 1535 Westminster Hall trial records shows both his extraordinary conscientious courage against Henry VIII and his sincere 16th-century defense of anti-heresy statutes.",
       "corpusTargets": [
-        "The Newton Project (Oxford/Sussex) digitized theological & alchemical manuscripts",
-        "Royal Society Commercium Epistolicum (1712) & Leibniz correspondence",
-        "Royal Mint depositions & Treasury correspondence (1696–1700)"
+        "Utopia (1516, Ralph Robinson / Gilbert Burnet translation)",
+        "A Dialogue of Comfort Against Tribulation (1534 Tower manuscript)",
+        "William Roper's 1556 Life of Sir Thomas More & 1535 Trial Indictment"
       ]
     }
   ],
   "honorableMentions": [
     {
-      "name": "Brigham Young",
-      "era": "1801–1877",
-      "note": "Rich territorial governance records, Journal of Discourses debates, and Mountain Meadows archival investigations—ideal for separating frontier rhetoric from territorial reality."
-    },
-    {
-      "name": "Gottfried Wilhelm Leibniz",
-      "era": "1646–1716",
-      "note": "Natural companion dossier to Newton: universal polymath, binary arithmetic pioneer, and victim of Voltaire's Candide caricature ('best of all possible worlds')."
-    },
-    {
-      "name": "Socrates",
-      "era": "470–399 BCE",
-      "note": "Testing the 'Socratic problem' across three competing primary witnesses: Plato's Apology, Xenophon's Memorabilia, and Aristophanes's Clouds."
-    },
-    {
-      "name": "Oscar Wilde",
-      "era": "1854–1900",
-      "note": "Comparing the witty dandy persona against the devastating 1895 Queensberry libel trial transcripts and De Profundis prison manuscript."
+      "name": "Completed Wave 1 & 2 (12 Live Dossiers)",
+      "era": "Published Now",
+      "note": "Christopher Columbus, Mother Teresa, Johnny Appleseed, Galileo Galilei, Joseph Smith, Napoleon Hill, Johann Sebastian Bach, Isaac Newton, Brigham Young, Gottfried Wilhelm Leibniz, Socrates, and Oscar Wilde are all live in the main directory."
     }
   ]
 }

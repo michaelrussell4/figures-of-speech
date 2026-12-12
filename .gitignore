@@ -9,8 +9,9 @@ wheels/
 # Virtual environments
 .venv
 
-# Generated local search index DB
+# Generated local search index DB and reproducible raw downloads
 corpus/search.db
+corpus/*/raw/
 
 # Node / Astro static site
 site/node_modules/

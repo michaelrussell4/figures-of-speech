@@ -1,0 +1,38 @@
+{
+  "figure": "johnny-appleseed",
+  "updated_at": "2026-12-12T15:48:27.772352+00:00",
+  "results": [
+    {
+      "id": "appleseed-haley-1871",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "appleseed-haley-1871.txt",
+      "bytes": 36077
+    },
+    {
+      "id": "appleseed-knew-him-1922",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "appleseed-knew-him-1922.txt",
+      "bytes": 25513
+    },
+    {
+      "id": "appleseed-howe-ohio-1848",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "appleseed-howe-ohio-1848.txt",
+      "bytes": 2626008
+    },
+    {
+      "id": "appleseed-swedenborg-heaven-hell",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "appleseed-swedenborg-heaven-hell.txt",
+      "bytes": 968857
+    }
+  ]
+}

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.nobelprize.org/prizes/peace/1979/teresa/acceptance-speech/
 citation: Mother Teresa. 'Acceptance Speech.' NobelPrize.org, December 10, 1979, Oslo, Norway.
 notes: Verbatim official transcript of Mother Teresa's acceptance remarks in Oslo, including her request to cancel the Nobel banquet and redirect funds to the poor.
-fetched_at: '2026-12-12T14:26:12.329670+00:00'
+fetched_at: '2026-12-12T15:52:49.370136+00:00'
 sha256: d9f1a548ec079b652a2e4b3e42b4aec55ad0552c32ecb7a2d8fab6157cac7a40
 word_count: 2151
 ---

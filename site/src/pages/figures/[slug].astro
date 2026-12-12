@@ -70,11 +70,12 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
         <div class="eyebrow" style="margin-bottom: 0.65rem;">On This Page</div>
         <ul class="toc-list">
           <li><a href="#context">1. Historical Context</a></li>
-          <li><a href="#claims">2. Claims vs. Primary Record</a></li>
-          <li><a href="#timeline">3. Chronology</a></li>
-          <li><a href="#own-words">4. In Their Own Words</a></li>
-          <li><a href="#reckoning">5. Honest Reckoning</a></li>
-          <li><a href="#sources">6. Source Corpus ({sources.length})</a></li>
+          <li><a href="#spiritual">2. Inner Life & Spiritual World</a></li>
+          <li><a href="#claims">3. Claims vs. Primary Record</a></li>
+          <li><a href="#timeline">4. Chronology</a></li>
+          <li><a href="#own-words">5. In Their Own Words</a></li>
+          <li><a href="#reckoning">6. Honest Reckoning</a></li>
+          <li><a href="#sources">7. Source Corpus ({sources.length})</a></li>
         </ul>
         <hr class="divider" style="margin: 1rem 0;" />
         <a class="btn btn-secondary" style="width: 100%; font-size: 0.84rem;" href={withBase(`/corpus/?figure=${figure.slug}`)}>
@@ -99,9 +100,57 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
         </div>
       </section>
 
+      <section id="spiritual" class="dossier-section">
+        <div class="eyebrow">Mystical, Religious & Interior Context</div>
+        <h2>2. {figure.spiritualDimension.heading}</h2>
+        <p style="color: var(--ink-muted); font-size: 1.04rem; margin-bottom: 1.25rem;">
+          {figure.spiritualDimension.summary}
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 1.1rem;">
+          {
+            figure.spiritualDimension.experiences.map((exp) => (
+              <article class="card" style="border-left: 3px solid var(--brass);">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.35rem;">
+                  <h3 style="font-size: 1.22rem; margin: 0;">{exp.title}</h3>
+                  <span class="mono" style="font-size: 0.78rem; color: var(--brass);">{exp.date}</span>
+                </div>
+                <p style="margin: 0.45rem 0 0.75rem; color: var(--ink-muted); font-size: 0.96rem;">{exp.detail}</p>
+                {
+                  exp.quote && (
+                    <figure class="primary-quote" style="margin: 0.65rem 0 0; border-left-color: var(--brass);">
+                      <blockquote>"{exp.quote}"</blockquote>
+                      {
+                        exp.sourceId && (
+                          <figcaption>
+                            Primary record: <a href={withBase(`/corpus/${exp.sourceId}/`)}>{exp.sourceId} →</a>
+                          </figcaption>
+                        )
+                      }
+                    </figure>
+                  )
+                }
+                {
+                  !exp.quote && exp.sourceId && (
+                    <a class="ui" style="font-size: 0.84rem; font-weight: 600;" href={withBase(`/corpus/${exp.sourceId}/`)}>
+                      Primary record: {exp.sourceId} →
+                    </a>
+                  )
+                }
+              </article>
+            ))
+          }
+        </div>
+
+        <div class="panel" style="margin-top: 1.25rem; border-left: 3px solid var(--brass);">
+          <div class="eyebrow" style="margin-bottom: 0.3rem;">Why Omitting This Distorts History</div>
+          <p style="margin: 0; font-size: 0.98rem;">{figure.spiritualDimension.whyItMatters}</p>
+        </div>
+      </section>
+
       <section id="claims" class="dossier-section">
         <div class="eyebrow">Primary-Source Audit</div>
-        <h2>2. Modern Claims vs. the Primary Record</h2>
+        <h2>3. Modern Claims vs. the Primary Record</h2>
         <p style="color: var(--ink-muted); margin-bottom: 1rem;">
           Filter the claims below by archival verdict. Every finding links directly to the cleaned primary document in our corpus.
         </p>
@@ -151,7 +200,7 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
 
       <section id="timeline" class="dossier-section">
         <div class="eyebrow">Documentary Sequence</div>
-        <h2>3. Primary-Source Chronology</h2>
+        <h2>4. Primary-Source Chronology</h2>
         <ol class="timeline-list">
           {
             figure.timeline.map((step) => (
@@ -176,7 +225,7 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
 
       <section id="own-words" class="dossier-section">
         <div class="eyebrow">Direct Primary Excerpts</div>
-        <h2>4. In Their Own Words</h2>
+        <h2>5. In Their Own Words</h2>
         <div style="display: flex; flex-direction: column; gap: 1.1rem;">
           {
             figure.ownWords.map((ex) => (
@@ -200,7 +249,7 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
 
       <section id="reckoning" class="dossier-section">
         <div class="eyebrow">Balanced Synthesis</div>
-        <h2>5. Honest Reckoning</h2>
+        <h2>6. Honest Reckoning</h2>
         <div class="grid-2" style="margin-top: 1rem;">
           <div class="card">
             <h3 style="font-size: 1.22rem; color: var(--verdict-myth-ink); margin-bottom: 0.75rem;">
@@ -227,7 +276,7 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
 
       <section id="sources" class="dossier-section">
         <div class="eyebrow">Verified Repository</div>
-        <h2>6. Archival & Primary Source Corpus ({sources.length})</h2>
+        <h2>7. Archival & Primary Source Corpus ({sources.length})</h2>
         <div style="display: flex; flex-direction: column; gap: 0.85rem; margin-top: 1rem;">
           {
             sources.map((src) => (

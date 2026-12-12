@@ -1,0 +1,78 @@
+{
+  "figure": "galileo-galilei",
+  "updated_at": "2026-12-12T15:53:21.925464+00:00",
+  "results": [
+    {
+      "id": "galileo-letter-christina-1615",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html",
+      "raw_file": "galileo-letter-christina-1615.html",
+      "bytes": 72813
+    },
+    {
+      "id": "galileo-bellarmine-letter-1615",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "galileo-bellarmine-letter-1615.html",
+      "bytes": 18123
+    },
+    {
+      "id": "galileo-bellarmine-certificate-1616",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "galileo-bellarmine-certificate-1616.html",
+      "bytes": 16147
+    },
+    {
+      "id": "galileo-indictment-1633",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "galileo-indictment-1633.html",
+      "bytes": 25796
+    },
+    {
+      "id": "galileo-abjuration-1633",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "galileo-abjuration-1633.html",
+      "bytes": 18107
+    },
+    {
+      "id": "galileo-depositions-1633",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "galileo-depositions-1633.html",
+      "bytes": 39357
+    },
+    {
+      "id": "galileo-sidereal-messenger-1610",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "galileo-sidereal-messenger-1610.txt",
+      "bytes": 185373
+    },
+    {
+      "id": "galileo-two-new-sciences-1638",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "galileo-two-new-sciences-1638.txt",
+      "bytes": 735430
+    },
+    {
+      "id": "galileo-inquisition-processo-it",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "galileo-inquisition-processo-it.txt",
+      "bytes": 450073
+    }
+  ]
+}

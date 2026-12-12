@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13775317/
 citation: 'Open-access peer-reviewed review documenting India''s Narcotic Drugs and Psychotropic Substances (NDPS) Act of 1985 and historic morphine access barriers. PubMed Central PMCID: PMC13775317.'
 notes: Open-access peer-reviewed policy review providing primary regulatory evidence on India's 1985 NDPS Act and severe historical restrictions on oral morphine availability.
-fetched_at: '2026-12-12T14:26:12.976202+00:00'
+fetched_at: '2026-12-12T15:52:49.582639+00:00'
 sha256: 207b5d7c51ac1b39ee98f9a1f983a226f7acb9e0011460b3f0b0e71f2c55ebe5
 word_count: 8839
 ---

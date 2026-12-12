@@ -1,84 +1,64 @@
 {
   "figure": "christopher-columbus",
-  "updated_at": "2026-12-12T14:18:34.026815+00:00",
+  "updated_at": "2026-12-12T15:47:54.002189+00:00",
   "results": [
     {
       "id": "columbus-relaciones-cartas-1892",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
+      "status": "cached",
       "raw_file": "columbus-relaciones-cartas-1892.txt",
       "bytes": 805494
     },
     {
       "id": "columbus-northmen-columbus-cabot-1906",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
+      "status": "cached",
       "raw_file": "columbus-northmen-columbus-cabot-1906.txt",
       "bytes": 983468
     },
     {
       "id": "columbus-loc-personal-narrative-1827",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain",
+      "status": "cached",
       "raw_file": "columbus-loc-personal-narrative-1827.txt",
       "bytes": 397930
     },
     {
       "id": "columbus-loc-discovery-letter-1892",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain",
+      "status": "cached",
       "raw_file": "columbus-loc-discovery-letter-1892.txt",
       "bytes": 117744
     },
     {
       "id": "columbus-loc-four-voyages-1892",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain",
+      "status": "cached",
       "raw_file": "columbus-loc-four-voyages-1892.txt",
       "bytes": 619047
     },
     {
       "id": "columbus-avalon-privileges-1492",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/html",
+      "status": "cached",
       "raw_file": "columbus-avalon-privileges-1492.html",
       "bytes": 11190
     },
     {
       "id": "columbus-avalon-tordesillas-1494",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/html",
+      "status": "cached",
       "raw_file": "columbus-avalon-tordesillas-1494.html",
       "bytes": 30511
     },
     {
       "id": "columbus-lascasas-brief-account-1552",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
+      "status": "cached",
       "raw_file": "columbus-lascasas-brief-account-1552.txt",
       "bytes": 207255
     },
     {
       "id": "columbus-cervantes-portal",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/html; charset=UTF-8",
+      "status": "cached",
       "raw_file": "columbus-cervantes-portal.html",
       "bytes": 27835
     },
     {
       "id": "columbus-upenn-raccolta-index",
-      "status": "fetched",
-      "http_status": 200,
-      "content_type": "text/html; charset=utf-8",
+      "status": "cached",
       "raw_file": "columbus-upenn-raccolta-index.html",
       "bytes": 5169
     },

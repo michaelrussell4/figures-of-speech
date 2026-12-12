@@ -1,0 +1,194 @@
+{
+  "slug": "joseph-smith",
+  "name": "Joseph Smith",
+  "epithet": "Beyond the 'Frontier Con Man' Shorthand — Reading the Papers Directly",
+  "lifespan": "1805–1844",
+  "era": "Second Great Awakening & Antebellum American Frontier",
+  "region": "Vermont / Western New York / Ohio / Missouri / Illinois",
+  "roles": ["Founder, Church of Jesus Christ of Latter-day Saints", "Mayor of Nauvoo", "Presidential Candidate (1844)"],
+  "editorialStance": "Reappraisal: Complex Documentary Record",
+  "summary": "Hostile internet summaries reduce Joseph Smith to a simple 19th-century con man by cherry-picking early treasure-digging rumors while ignoring thousands of pages in The Joseph Smith Papers—texts revealing genuine spiritual intensity, lifelong personal sacrifice, and sophisticated community and theological vision.",
+  "leadThesis": "Because Joseph Smith sits at the center of fierce religious polemics, popular commentary often borrows disproportionate hostile talking points without ever reading his own manuscripts. Thanks to The Joseph Smith Papers, scholars and skeptics alike now have open access to his 1832 handwritten autobiography, his 1839 Liberty Jail letters, his 1842 Wentworth Letter, and contemporary witness affidavits. Read honestly and in context, the 'cheap frontier grifter' caricature collapses under the sheer weight of his theological originality, physical endurance through beatings and imprisonments, and steadfast refusal to recant even facing death at Carthage—while still allowing calm, primary-source examination of genuine historical tensions in Kirtland, Missouri, and Nauvoo.",
+  "portraitInitials": "JS",
+  "accentColor": "#2C4251",
+  "readTimeMinutes": 12,
+  "historicalContext": [
+    {
+      "title": "The Burned-Over District & Second Great Awakening",
+      "body": "Growing up in Palmyra, New York during intense Methodists-vs.-Presbyterians-vs.-Baptists revivals, young Joseph lived inside a religious culture saturated with expectations of direct divine communication, biblical literalism, and 'ancient treasure' folklore. Early 1820s folk-magic beliefs (divining rods, seer stones) coexisted alongside sincere Christian longing across rural New England and New York."
+    },
+    {
+      "title": "Why the 'Simple Con Man' Hypothesis Struggles Against the Record",
+      "body": "Con men typically chase quick cash and flee when pressure mounts. Between 1829 and 1844, Smith produced a 500+ page scripture in roughly sixty working days with no formal education, built cities from Ohio swamps and Illinois marshes, endured tar-and-featherings, five months in freezing Liberty Jail, dozens of vexatious lawsuits, and walked knowingly into Carthage Jail saying he was going 'like a lamb to the slaughter.'"
+    },
+    {
+      "title": "Real Frontier Friction: Banking, Missouri & Nauvoo Politics",
+      "body": "An objective portrait neither demonizes Smith nor whitewashes real crises. The 1837 Kirtland Safety Society bank collapse amid a nationwide panic devastated believers and fueled internal schism; in 1838 Missouri militia violence culminated in Governor Boggs's 'Extermination Order'; and in 1844 Nauvoo, plural marriage secrecy and the City Council's legal destruction of the opposition Nauvoo Expositor press ignited the crisis leading to his murder."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Visionary Mysticism, Liberty Jail Lament, and Eternal Progression",
+    "summary": "Whatever a reader concludes about Joseph Smith's prophetic claims, the primary manuscripts leave no doubt that his inner world was governed by intense visionary spirituality, biblical awe, and personal encounters with the divine.",
+    "experiences": [
+      {
+        "title": "The 1832 Holograph First Vision Account",
+        "date": "1832",
+        "detail": "Written in Joseph Smith's own hand years before later public editions, this earliest surviving account emphasizes youthful anguish over sin, earnest prayer after failing to find the true gospel among rival churches, and a personal vision of the Lord forgiving his sins.",
+        "sourceId": "smith-jsp-first-vision-1832",
+        "quote": "A History of the life of Joseph Smith Jr. an account of his marvilous experience... behold I am the Lord of glory I was crucifyed for the world that all those who believe on my name may have Eternal life..."
+      },
+      {
+        "title": "Prayer from the Floor of Liberty Jail (March 20, 1839)",
+        "date": "1839-03-20",
+        "detail": "Imprisoned for four winter months in a stone basement in Clay County, Missouri while his family and community were driven out in dead winter, Smith poured out a raw Job-like cry to God followed by some of the gentlest reflections on leadership in American religious literature.",
+        "sourceId": "smith-jsp-liberty-jail-1839",
+        "quote": "O God where art thou and where is the pavilion that covereth thy hiding place how long shall thy hand be stayed and thine eye yea thy pure eye behold from the etearnal heavens the rongs of thy people and of thy servants"
+      },
+      {
+        "title": "The King Follett Discourse (April 7, 1844)",
+        "date": "1844-04-07",
+        "detail": "Delivered outdoors to thousands in Nauvoo eleven weeks before his assassination, Smith articulated his boldest vision of God's nature, eternal human intelligence, and the continuity of family love beyond death.",
+        "sourceId": "smith-jsp-king-follett-1844",
+        "quote": "...necessary to understand something of God himself in the beginning."
+      }
+    ],
+    "whyItMatters": "Reductionist accounts that treat Joseph Smith as a cynical manipulator cannot explain the private handwriting of 1832 or the unpolished grief and spiritual tenderness of the 1839 Liberty Jail letter—documents written when nobody was looking or when everything earthly seemed lost."
+  },
+  "timeline": [
+    {
+      "date": "December 23, 1805",
+      "title": "Born in Sharon, Vermont",
+      "detail": "Born into a devout, financially struggling New England farm family later displaced by crop failures to Palmyra, New York.",
+      "sourceId": "smith-lucy-mack-memoir-1853"
+    },
+    {
+      "date": "1820 & 1823",
+      "title": "Sacred Grove Vision & Moroni Visits",
+      "detail": "Recounted in his 1832 holograph and 1838 canonical history as the spiritual turning point of his youth.",
+      "sourceId": "smith-jsp-history-1838"
+    },
+    {
+      "date": "June 1829 – March 1830",
+      "title": "Translation & Publication of the Book of Mormon",
+      "detail": "Dictates the text primarily with Oliver Cowdery; Three Witnesses and Eight Witnesses sign formal testimonies printed in the 1830 Palmyra edition.",
+      "sourceId": "smith-book-of-mormon-1830"
+    },
+    {
+      "date": "1831–1838",
+      "title": "Kirtland Temple, Bank Crisis & Missouri Conflict",
+      "detail": "Organizes the Church, builds the Kirtland Temple (1836), suffers severe backlash after the 1837 Safety Society failure, and relocates to Missouri amid escalating vigilante conflict.",
+      "sourceId": "smith-history-church-vol1-1902"
+    },
+    {
+      "date": "March 20, 1839",
+      "title": "Liberty Jail Epistle",
+      "detail": "Writes his landmark prison letter to the scattered Saints before escaping/being allowed flight to Illinois.",
+      "sourceId": "smith-jsp-liberty-jail-1839"
+    },
+    {
+      "date": "March 1, 1842",
+      "title": "The Wentworth Letter & Articles of Faith",
+      "detail": "Publishes an accessible public summary of Latter-day Saint history and thirteen foundational beliefs.",
+      "sourceId": "smith-jsp-wentworth-1842"
+    },
+    {
+      "date": "June 10–27, 1844",
+      "title": "Nauvoo Expositor Abatement & Assassination at Carthage",
+      "detail": "Following the Nauvoo City Council's order to abate the Expositor press as a public nuisance, Joseph and Hyrum Smith surrender to Illinois authorities and are murdered by a mob at Carthage Jail.",
+      "sourceId": "smith-jsp-nauvoo-council-1844"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "simple-con-man-hypothesis",
+      "claim": "Joseph Smith was an obvious frontier con man who invented a religion for easy money and personal gain.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "The 'con man' label ignores the documentary scale of his writings, the steadfastness of multiple independent witnesses, and the fact that his ministry brought him lifelong poverty, mobs, imprisonment, and assassination.",
+      "analysis": "Critics routinely extrapolate from an 1826 misdemeanor/disorderly-person hearing in Bainbridge (where he had been hired to help look for a supposed Spanish silver mine) to claim his entire prophetic career was a hoax. Yet compared against genuine career confidence men (such as Napoleon Hill), the mismatch is striking: Smith did not enrich himself and skip town; he gave away property, stayed with persecuted communities through Kirtland and Missouri, composed dense theological texts under extreme hardship, and surrendered himself to face enemies at Carthage. Moreover, none of the Three Witnesses ever retracted their signed 1830 testimony—even after bitter personal fallouts with Smith.",
+      "primaryEvidence": [
+        {
+          "quote": "suffice it to say I was mearly instructtid in reading writing and the ground rules of Arithmatic which constituted my whole literary acquirements.",
+          "sourceId": "smith-jsp-first-vision-1832",
+          "sourceLabel": "1832 Holograph History (The Joseph Smith Papers)",
+          "date": "1832",
+          "originalLanguage": "en",
+          "contextNote": "Written privately, confirming his minimal formal schooling—making the scope and speed of his 1829–1844 output a serious historical puzzle for simple 'fraud' theories."
+        }
+      ]
+    },
+    {
+      "id": "evolving-first-vision-accounts",
+      "claim": "Differences between the 1832 and 1838 First Vision accounts prove Joseph Smith fabricated the entire story later in life.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "All surviving accounts agree on the core event—a teenage prayer in the woods followed by a divine appearance and forgiveness—while reflecting different audiences, scribes, and literary purposes.",
+      "analysis": "Historians routinely expect personal memoirs written in different decades for different audiences to emphasize different details. The 1832 private journal highlights personal forgiveness ('thy sins are forgiven thee') and mentions 'the Lord,' whereas the 1838 public history prepared for institutional publication highlights the sectarian church question and explicitly distinguishes two personages. Treating natural variations in emphasis as proof of fabrication applies a standard few historical memoirs—from Paul's Damascus accounts in Acts to Augustine's Confessions—would survive.",
+      "primaryEvidence": [
+        {
+          "quote": "I saw a pillar of light exactly over my head, above the brightness of the sun, which descended gradually until it fell upon me... When the light rested upon me, I saw two personages, whose brightness and glory defy all description...",
+          "sourceId": "smith-lucy-mack-memoir-1853",
+          "sourceLabel": "1838 Account (preserved in Lucy Mack Smith's 1853 Memoir)",
+          "date": "1838 / 1853",
+          "originalLanguage": "en",
+          "contextNote": "Alongside the 1832 holograph, both early narratives consistently anchor Smith's ministry in an adolescent theophany in Palmyra."
+        }
+      ]
+    },
+    {
+      "id": "nauvoo-expositor-and-plural-marriage",
+      "claim": "Joseph Smith destroyed the Nauvoo Expositor simply to hide wrongdoing as a lawless dictator.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "The City Council's order to abate the Expositor press was a real, fatal political blunder—yet the minutes show Smith and the council deliberated over 18th-century Blackstone nuisance law under siege conditions, not arbitrary whim.",
+      "analysis": "An honest portrait acknowledges both sides cleanly: in June 1844, former insiders published one issue of the Nauvoo Expositor exposing Smith's secret practice of plural marriage and calling for repeal of the Nauvoo Charter. Fearing another Missouri-style vigilante extermination wave, Mayor Smith and the City Council spent hours debating William Blackstone's Commentaries on 'public nuisances' before ordering the marshal to destroy the press. While contemporary Illinois law arguably permitted abating libelous nuisances only after trial—and outside editors saw it as an attack on press freedom—reading the Council minutes shows legalistic deliberation rather than lawless tyranny.",
+      "primaryEvidence": [
+        {
+          "quote": "We claim the privilege of worshipping Almighty God according to the dictates of our own conscience, and allow all men the same privilege, let them worship how, where, or what they may.",
+          "sourceId": "smith-jsp-wentworth-1842",
+          "sourceLabel": "The Wentworth Letter / Articles of Faith (1842)",
+          "date": "1842-03-01",
+          "originalLanguage": "en",
+          "contextNote": "Contrast his sincere 1842 pluralist credo with the tragic 1844 siege panic in Nauvoo—showing a leader under existential threat rather than an ideological censor."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "The Wentworth Letter on Persecution & Conscience (1842)",
+      "date": "1842-03-01",
+      "sourceId": "smith-jsp-wentworth-1842",
+      "sourceLabel": "The Wentworth Letter (The Joseph Smith Papers)",
+      "quote": "We claim the privilege of worshipping Almighty God according to the dictates of our own conscience, and allow all men the same privilege, let them worship how, where, or what they may.",
+      "commentary": "Published in 1842 as his concise statement of faith to the wider American press."
+    },
+    {
+      "title": "Human Anguish in Liberty Jail (1839)",
+      "date": "1839-03-20",
+      "sourceId": "smith-jsp-liberty-jail-1839",
+      "sourceLabel": "Letter to the Church & Edward Partridge (The Joseph Smith Papers)",
+      "quote": "...those who have not been inclosed in the walls of a prison without cause or provication can have but a little ideah how sweet the voice of a friend is one token of friendship from any sorce whatever awakens and calls into action every sympathetic feeling...",
+      "commentary": "Written in cramped spelling from a cold Missouri jail cell—the unfiltered human voice behind the prophetic office."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "The 'simple frontier con man' label collapses when tested against his 1832 private writings, his sustained theological output, the non-retracting Book of Mormon witnesses, and his willingness to suffer poverty, imprisonment, and martyrdom.",
+      "Variations between his 1832 and 1838 First Vision accounts reflect normal audience and purpose shifts, not proof of late fabrication."
+    ],
+    "whatSurvivesScrutiny": [
+      "His early 1820s involvement in folk treasure-seeking, the 1837 Kirtland Safety Society collapse, secret plural marriage, and the 1844 destruction of the Nauvoo Expositor press were real sources of deep internal and external conflict.",
+      "Evaluating him fairly requires holding both his extraordinary spiritual sincerity and his turbulent frontier missteps in the same frame."
+    ],
+    "closingSynthesis": "Whether approached by believers or critical historians, Joseph Smith emerges from his own Papers as one of the most consequential and misunderstood figures of 19th-century America—far too complex, resilient, and spiritually earnest to be dismissed with a one-line insult."
+  },
+  "sourceIds": [
+    "smith-jsp-first-vision-1832",
+    "smith-jsp-history-1838",
+    "smith-jsp-liberty-jail-1839",
+    "smith-jsp-wentworth-1842",
+    "smith-jsp-king-follett-1844",
+    "smith-jsp-nauvoo-council-1844",
+    "smith-lucy-mack-memoir-1853",
+    "smith-history-church-vol1-1902",
+    "smith-book-of-mormon-1830"
+  ]
+}

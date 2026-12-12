@@ -6,30 +6,55 @@ import { getManifest } from '../../lib/corpus';
 
 const figures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const manifest = getManifest();
+const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
 ---
 
 <BaseLayout
   title="Profiled Figures — Figures of Speech"
-  description="Directory of historical figures examined through primary-source dossiers."
+  description="Directory of all twelve historical figures examined through primary-source dossiers and spiritual contexts."
 >
   <section class="section">
     <div class="container">
-      <div class="eyebrow">Directory</div>
+      <div class="eyebrow">Directory ({figures.length} Live Dossiers)</div>
       <h1 style="font-size: 2.5rem; margin-bottom: 0.65rem;">Profiled Historical Figures</h1>
-      <p style="color: var(--ink-muted); max-width: 65ch; margin-bottom: 2rem;">
-        Every profile below pairs an anti-presentist historical framing with primary-source claim audits, full source
-        inventories, and honest reckoning of both misplaced smears and documented faults.
+      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1.5rem;">
+        Every profile pairs anti-presentist context and inner spiritual life with primary-source claim audits,
+        full corpus inventories, and honest reckoning—whether the evidence vindicates or convicts.
       </p>
 
-      <div class="grid-2">
+      <div class="card" style="padding: 1rem 1.25rem; margin-bottom: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between;">
+        <input
+          id="fig-filter-input"
+          type="search"
+          placeholder="Filter figures by name, era, or theme..."
+          style="flex: 1 1 240px; padding: 0.55rem 0.85rem; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg); color: var(--ink); font-family: var(--font-ui);"
+        />
+        <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
+          <button class="filter-chip active" type="button" data-stance="all">All ({figures.length})</button>
+          {
+            stances.map((st) => (
+              <button class="filter-chip" type="button" data-stance={st}>
+                {st.split(':')[0]}
+              </button>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="grid-2" id="figures-dir-grid">
         {
           figures.map(({ data }) => {
             const figMeta = manifest.figures.find((f) => f.figure === data.slug);
             return (
-              <article class="card" style="display: flex; flex-direction: column; gap: 0.85rem;">
+              <article
+                class="card fig-dir-card"
+                data-stance={data.editorialStance}
+                data-hay={`${data.name} ${data.era} ${data.region} ${data.epithet} ${data.summary}`.toLowerCase()}
+                style="display: flex; flex-direction: column; gap: 0.85rem;"
+              >
                 <div style="display: flex; align-items: center; gap: 0.9rem;">
                   <span
-                    style={`width:3rem;height:3rem;border-radius:10px;background:${data.accentColor};color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.2rem;font-weight:700;`}
+                    style={`width:3rem;height:3rem;border-radius:10px;background:${data.accentColor};color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.2rem;font-weight:700;flex-shrink:0;`}
                   >
                     {data.portraitInitials}
                   </span>
@@ -37,13 +62,15 @@ const manifest = getManifest();
                     <div class="mono" style="font-size: 0.78rem; color: var(--ink-muted);">
                       {data.lifespan} · {data.region}
                     </div>
-                    <h2 style="font-size: 1.6rem; margin: 0;">{data.name}</h2>
+                    <h2 style="font-size: 1.55rem; margin: 0;">{data.name}</h2>
                   </div>
                 </div>
                 <p style="font-style: italic; margin: 0;">{data.epithet}</p>
-                <p style="color: var(--ink-muted); margin: 0;">{data.summary}</p>
+                <p style="color: var(--ink-muted); margin: 0; font-size: 0.96rem;">{data.summary}</p>
                 <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
-                  <span class="pill pill-accent">{data.editorialStance}</span>
+                  <span class={data.editorialStance.startsWith('Critical') ? 'verdict-badge verdict-distorted' : 'pill pill-accent'}>
+                    {data.editorialStance}
+                  </span>
                   <span class="pill">{figMeta?.source_count ?? data.sourceIds.length} Sources</span>
                   <span class="pill">{(figMeta?.total_words ?? 0).toLocaleString()} Words</span>
                   <span class="pill">{data.readTimeMinutes} min read</span>
@@ -60,14 +87,62 @@ const manifest = getManifest();
 
       <div class="panel" style="margin-top: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
         <div>
-          <div class="eyebrow">Coming Next</div>
-          <h2 style="font-size: 1.4rem; margin-bottom: 0.25rem;">Five Proposed Next Figures</h2>
+          <div class="eyebrow">Wave 3 Shortlist</div>
+          <h2 style="font-size: 1.4rem; margin-bottom: 0.25rem;">Next Candidates in Research Queue</h2>
           <p style="color: var(--ink-muted); margin: 0;">
-            Galileo Galilei, Joseph Smith, Napoleon Hill (skeptical takedown), Johann Sebastian Bach, and Isaac Newton.
+            Joan of Arc, Blaise Pascal, Hildegard of Bingen, Marcus Aurelius, and Thomas More.
           </p>
         </div>
-        <a class="btn btn-secondary" href={withBase('/queue/')}>Explore Next Five →</a>
+        <a class="btn btn-secondary" href={withBase('/queue/')}>View Queue →</a>
       </div>
     </div>
   </section>
 </BaseLayout>
+
+<script is:inline>
+  (() => {
+    const input = document.getElementById('fig-filter-input');
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.fig-dir-card');
+    let activeStance = 'all';
+
+    function apply() {
+      const q = (input?.value || '').trim().toLowerCase();
+      cards.forEach((card) => {
+        const okStance = activeStance === 'all' || card.getAttribute('data-stance') === activeStance;
+        const okQ = !q || (card.getAttribute('data-hay') || '').includes(q);
+        card.style.display = okStance && okQ ? 'flex' : 'none';
+      });
+    }
+
+    input?.addEventListener('input', apply);
+    chips.forEach((c) => {
+      c.addEventListener('click', () => {
+        activeStance = c.getAttribute('data-stance') || 'all';
+        chips.forEach((b) => b.classList.remove('active'));
+        c.classList.add('active');
+        apply();
+      });
+    });
+  })();
+</script>
+
+<style>
+  .filter-chip {
+    font-family: var(--font-ui);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.38rem 0.72rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink-muted);
+    cursor: pointer;
+  }
+  .filter-chip.active,
+  .filter-chip:hover {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+</style>

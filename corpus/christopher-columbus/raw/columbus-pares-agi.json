@@ -1,8 +1,0 @@
-{
-  "id": "columbus-pares-agi",
-  "strategy": "archival_reference",
-  "fetched_at": "2026-12-12T14:18:34.018332+00:00",
-  "status": "archival_reference",
-  "origin_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/find?idAut=118571&archivo=10&tipoAsocAut=1&nomAut=Descripciones&idN=15",
-  "notes": "Spanish state archival repository containing digitized Patronato records, royal decrees, and lawsuit documents. Automated scraping returns HTTP 429 rate-limiting; preserved as a verified archival pointer for direct browser/researcher inspection."
-}

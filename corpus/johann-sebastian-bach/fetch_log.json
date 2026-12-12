@@ -1,0 +1,30 @@
+{
+  "figure": "johann-sebastian-bach",
+  "updated_at": "2026-12-12T15:48:16.088014+00:00",
+  "results": [
+    {
+      "id": "bach-forkel-biography-1802",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "bach-forkel-biography-1802.txt",
+      "bytes": 514071
+    },
+    {
+      "id": "bach-spitta-vol1-1899",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "bach-spitta-vol1-1899.txt",
+      "bytes": 1745982
+    },
+    {
+      "id": "bach-spitta-vol3-1899",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "bach-spitta-vol3-1899.txt",
+      "bytes": 991673
+    }
+  ]
+}

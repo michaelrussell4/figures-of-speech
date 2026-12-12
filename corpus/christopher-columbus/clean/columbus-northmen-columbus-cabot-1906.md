@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/18571
 citation: 'Olson, Julius E., and Edward Gaylord Bourne, eds. The Northmen, Columbus and Cabot, 985–1503. Original Narratives of Early American History. New York: Charles Scribner''s Sons, 1906. Project Gutenberg #18571.'
 notes: Standard scholarly English edition containing Markham's translation of Las Casas's First Voyage Journal abstract, Santángel Letter, Dr. Chanca's Second Voyage letter, Third Voyage narrative, and Fourth Voyage Lettera Rarissima.
-fetched_at: '2026-12-12T14:26:10.954861+00:00'
+fetched_at: '2026-12-12T15:52:46.310067+00:00'
 sha256: b5f36f84206c578665db59bdf67362974d8a7849f631a1087a9f26d1c5e0bb48
 word_count: 166349
 ---

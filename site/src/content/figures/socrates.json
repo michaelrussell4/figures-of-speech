@@ -1,0 +1,154 @@
+{
+  "slug": "socrates",
+  "name": "Socrates",
+  "epithet": "The 'Atheist Gadfly' Who Obeyed an Oracle and an Inner Divine Sign",
+  "lifespan": "470–399 BCE",
+  "era": "Classical Athens / Post-Peloponnesian Democracy",
+  "region": "Athens, Greece",
+  "roles": ["Athenian Citizen & Hoplite Veteran", "Philosopher"],
+  "editorialStance": "Reappraisal: Three Competing Witnesses",
+  "summary": "Socrates wrote nothing himself, leaving us to triangulate three competing contemporaries: Plato, Xenophon, and Aristophanes's biting comedy The Clouds. Restoring his genuine religious obedience to the Delphic Oracle and his inner divine sign (daimonion) overturns the cliché that he was simply a secular skeptic.",
+  "leadThesis": "In 399 BCE an Athenian jury condemned seventy-year-old Socrates to drink hemlock for 'not believing in the gods of the state, introducing new divinities, and corrupting the youth.' Modern retellings often turn him into either a modern secular free-thinker or a caricature straight out of Aristophanes's 423 BCE comedy The Clouds. Reading Plato's Apology, Crito, and Phaedo alongside Xenophon's Memorabilia reveals the real paradox: Socrates walked Athens's marketplace cross-examining citizens not out of skepticism, but out of pious obedience to Apollo's Delphic Oracle and his mysterious lifelong inner voice—his daimonion.",
+  "portraitInitials": "SO",
+  "accentColor": "#5C4742",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Traumatized Athens in 399 BCE",
+      "body": "Just five years before Socrates's trial, Athens had lost the devastating Peloponnesian War to Sparta and suffered the bloody tyranny of the Thirty Tyrants—whose ringleader Critias and infamous general Alcibiades had both associated with Socrates in their youth. Though an amnesty barred direct political charges, grief and resentment boiled underneath."
+    },
+    {
+      "title": "The Socratic Problem: Plato vs. Xenophon vs. Aristophanes",
+      "body": "Because Socrates left zero writings, historians triangulate three primary witnesses: Aristophanes's 423 BCE slapstick satire (The Clouds), Xenophon's sober military-man recollections (Memorabilia), and Plato's dramatic dialogues (Apology, Crito, Phaedo)."
+    },
+    {
+      "title": "Civic Courage Under Oligarchy & Democracy Alike",
+      "body": "Primary sources record Socrates refusing illegal orders from both sides: he stood alone in the Assembly opposing an unlawful mass trial of Athenian generals, and risked execution by refusing the Thirty Tyrants' order to arrest Leon of Salamis."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "The Delphic Oracle and Socrates's Inner Divine Sign (Daimonion)",
+    "summary": "Secular portraits quietly sideline Socrates's mysticism as ironic figure of speech. Yet both Plato and Xenophon independently testify that Socrates genuinely guided his life by divination, prophetic dreams, the Delphic Oracle, and an interior divine voice that warned him whenever he was about to act wrongly.",
+    "experiences": [
+      {
+        "title": "The Daimonion: An Internal Voice Since Childhood",
+        "date": "c. 460–399 BCE",
+        "detail": "In Plato's Apology and Xenophon's Apology, Socrates openly tells the jury that a divine sign or voice (his daimonion) frequently checked him—even in small matters—yet fell completely silent on the morning of his trial and death sentence, convincing him death was good.",
+        "sourceId": "socrates-plato-apology",
+        "quote": "...wherefore the oracle gave no sign. For which reason, also, I am not angry with my condemners, or with my accusers..."
+      },
+      {
+        "title": "Apollo's Command via the Delphic Oracle",
+        "date": "c. 430s BCE",
+        "detail": "After Socrates's friend Chaerephon asked the Oracle at Delphi if anyone was wiser than Socrates and received 'No,' Socrates treated questioning puffed-up politicians, poets, and artisans as a literal sacred duty assigned by the god Apollo—accepting poverty in service of the god.",
+        "sourceId": "socrates-plato-apology"
+      },
+      {
+        "title": "Xenophon on Socrates's Traditional Piety & Divination",
+        "date": "c. 371 BCE",
+        "detail": "Soldier-historian Xenophon opened Memorabilia by expressing astonishment that Athenians convicted Socrates of impiety, testifying that Socrates sacrificed openly at public altars and trusted genuine divine signs.",
+        "sourceId": "socrates-xenophon-memorabilia"
+      }
+    ],
+    "whyItMatters": "Erasing Socrates's daimonion and religious mission turns his willingness to die rather than stop philosophizing into stubborn ego; restoring them reveals a deeply devout seeker who believed abandoning philosophy meant disobeying God."
+  },
+  "timeline": [
+    {
+      "date": "432–422 BCE",
+      "title": "Hoplites Service at Potidaea, Delium & Amphipolis",
+      "detail": "Fights bravely as an Athenian infantryman; Plato records him standing motionless in deep contemplation for twenty-four hours in camp at Potidaea.",
+      "sourceId": "socrates-plato-apology"
+    },
+    {
+      "date": "423 BCE",
+      "title": "Aristophanes Stages The Clouds",
+      "detail": "Caricatures Socrates suspended in a basket worshiping Clouds and teaching young men how to beat their fathers—an image Socrates blames decades later for poisoning public opinion.",
+      "sourceId": "socrates-aristophanes-clouds"
+    },
+    {
+      "date": "406–404 BCE",
+      "title": "Defying Both the Assembly & the Thirty Tyrants",
+      "detail": "Refuses illegal collective execution of naval commanders and ignores the Thirty Tyrants' arrest order against Leon of Salamis.",
+      "sourceId": "socrates-plato-apology"
+    },
+    {
+      "date": "399 BCE",
+      "title": "Trial, Prison Refusal & Execution by Hemlock",
+      "detail": "Convicted 280–220 by an Athenian jury, refuses Crito's escape offer out of civic duty, discusses the soul's immortality in Phaedo, and drinks hemlock calmly.",
+      "sourceId": "socrates-plato-phaedo"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "irreligious-sophist-caricature",
+      "claim": "Socrates was an irreligious sophist who rejected the gods and taught youths clever tricks to make weaker arguments defeat stronger ones.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "That charge came straight out of Aristophanes's 423 BCE slapstick comedy The Clouds—confusing Socrates with paid Sophists, whereas both Plato and Xenophon show he despised charging fees and revered the gods.",
+      "analysis": "In Plato's Apology, Socrates explicitly tells the jury his hardest opponents aren't Meletus or Anytus, but the old comic caricature planted in citizens' minds when they were boys watching Aristophanes's Clouds—portraying him dangling in a basket studying air and denying Zeus.",
+      "primaryEvidence": [
+        {
+          "quote": "Come then, ye highly honoured Clouds, for a display to this man. Whether ye are sitting upon the sacred snow-covered summits of Olympus...",
+          "sourceId": "socrates-aristophanes-clouds",
+          "sourceLabel": "Aristophanes, The Clouds (423 BCE)",
+          "date": "423 BCE",
+          "originalLanguage": "grc",
+          "contextNote": "A brilliant comic lampoon that deliberately conflated Socrates with natural philosophers and mercenary Sophists."
+        }
+      ]
+    },
+    {
+      "id": "political-subtext-of-trial",
+      "claim": "Socrates was executed purely over abstract religious heresy with no political context.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Because the 403 BCE democratic amnesty barred prosecuting old political ties, Socrates's associations with traitors like Critias and Alcibiades—and his public critiques of lottery-based democracy—fueled the 'corrupting the youth' charge.",
+      "analysis": "Xenophon's Memorabilia confronts this directly: critics blamed Socrates because Critias (cruelest of the Thirty Tyrants) and Alcibiades had briefly followed him, even though both men broke with Socrates once their ambitions diverged from his moral discipline.",
+      "primaryEvidence": [
+        {
+          "quote": "For the speech breathes throughout a spirit of defiance, 'ut non supplex aut reus sed magister aut dominus videretur esse judicum'...",
+          "sourceId": "socrates-plato-apology",
+          "sourceLabel": "Plato, Apology (Jowett Introduction & Text)",
+          "date": "c. 399 BCE",
+          "originalLanguage": "grc",
+          "contextNote": "Instead of groveling for mercy, Socrates proposed free meals at the Prytaneum—provoking a larger majority vote for death than for guilt."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Trusting the Silence of His Divine Sign (399 BCE)",
+      "date": "399 BCE",
+      "sourceId": "socrates-plato-apology",
+      "sourceLabel": "Plato, Apology",
+      "quote": "...wherefore the oracle gave no sign. For which reason, also, I am not angry with my condemners, or with my accusers; they have done me no harm, although they did not mean to do me any good...",
+      "commentary": "Socrates interpreting his inner daimonion's silence at trial as proof that dying now is right."
+    },
+    {
+      "title": "Civic Law Over Escape (Crito)",
+      "date": "399 BCE",
+      "sourceId": "socrates-plato-crito",
+      "sourceLabel": "Plato, Crito",
+      "quote": "Think not of life and children first, and of justice afterwards, but of justice first...",
+      "commentary": "Explaining to his wealthy friend Crito why he refuses to bribe his way out of prison."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Aristophanes's Clouds and modern secular summaries alike erase Socrates's earnest piety, poverty, and lifelong devotion to Apollo's oracle and his inner daimonion.",
+      "He did not charge fees or teach courtroom trickery like the Sophists."
+    ],
+    "whatSurvivesScrutiny": [
+      "His uncompromising public cross-examinations humiliated prominent Athenian democrats, and his past proximity to oligarchs like Critias and Alcibiades created genuine civic fear in 399 BCE.",
+      "By refusing to flatter the jury or accept exile, he deliberately forced Athens to either tolerate his gadfly mission or kill him."
+    ],
+    "closingSynthesis": "Triangulating Plato, Xenophon, and Aristophanes restores the full, uncanny Socrates: not a dry logic-chopper or sitcom sophist, but a battle-hardened Athenian mystic who died believing the unexamined life isn't worth living."
+  },
+  "sourceIds": [
+    "socrates-plato-apology",
+    "socrates-plato-crito",
+    "socrates-plato-phaedo",
+    "socrates-xenophon-memorabilia",
+    "socrates-xenophon-apology",
+    "socrates-aristophanes-clouds"
+  ]
+}

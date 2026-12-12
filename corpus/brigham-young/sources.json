@@ -1,0 +1,60 @@
+{
+  "figure": "brigham-young",
+  "name": "Brigham Young",
+  "lifespan": "1801–1877",
+  "era": "Great Basin Colonization & 19th-Century American West",
+  "sources": [
+    {
+      "id": "young-journal-of-discourses-vol2",
+      "title": "Journal of Discourses, Vol. 2 (1855) — Verbatim Tabernacle Sermons",
+      "author": "Brigham Young, Heber C. Kimball, Orson Pratt, et al. (reported by G. D. Watt)",
+      "date": "1855",
+      "original_language": "en",
+      "source_type": "speech_transcript",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/journaldiscours02youngoog",
+      "fetch_strategy": "ia_text",
+      "citation": "Watt, G. D., ed. Journal of Discourses, Vol. 2. Liverpool: F. D. Richards, 1855. Internet Archive (journaldiscours02youngoog).",
+      "notes": "Unedited Pitman-shorthand transcriptions of Young's raw, colloquial Great Salt Lake sermons—capturing his spiritual pragmatism, frontier humor, and fiery rhetoric side by side."
+    },
+    {
+      "id": "young-discourses-1925",
+      "title": "Discourses of Brigham Young (1925 Compilation)",
+      "author": "Brigham Young (selected by John A. Widtsoe)",
+      "date": "1925 (compiling 1848–1877 sermons)",
+      "original_language": "en",
+      "source_type": "speech_transcript",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/discoursesofbrig028407mbp",
+      "fetch_strategy": "ia_text",
+      "citation": "Young, Brigham. Discourses of Brigham Young. Selected and arranged by John A. Widtsoe. Salt Lake City: Deseret Book, 1925. Internet Archive (discoursesofbrig028407mbp).",
+      "notes": "Topical primary-source anthology drawn from the Journal of Discourses covering revelation, temporal salvation, education, Native American diplomacy ('feed them, not fight them'), and territorial governance."
+    },
+    {
+      "id": "young-jod-vol1-1854",
+      "title": "Journal of Discourses, Vol. 1 (1854)",
+      "author": "Brigham Young, Parley P. Pratt, Orson Hyde, et al.",
+      "date": "1854",
+      "original_language": "en",
+      "source_type": "speech_transcript",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/gtu_32400003383456",
+      "fetch_strategy": "ia_text",
+      "citation": "Watt, G. D., ed. Journal of Discourses, Vol. 1. Liverpool: F. D. Richards, 1854. Internet Archive (gtu_32400003383456).",
+      "notes": "Opening volume of the 26-volume stenographic record of Utah territorial sermons and early 1850s theology."
+    },
+    {
+      "id": "young-utah-territorial-archive",
+      "title": "Brigham Young Office Files & Utah Expedition Territorial Correspondence (1850–1877)",
+      "author": "Church History Library / U.S. Territorial Records",
+      "date": "1850–1877",
+      "original_language": "en",
+      "source_type": "archival_reference",
+      "access_status": "archival_reference",
+      "origin_url": "https://catalog.churchofjesuschrist.org/",
+      "fetch_strategy": "archival_reference",
+      "citation": "Brigham Young Office Files (CR 1234 1), Church History Library, Salt Lake City; including September 10, 1857 dispatch to Isaac Haight regarding the Mountain Meadows train and 1857–1858 Utah Expedition correspondence.",
+      "notes": "Primary administrative correspondence documenting Young's territorial governorship, Indian policy, Utah War negotiations with Thomas L. Kane and Alfred Cumming, and late-arriving September 1857 Mountain Meadows letters."
+    }
+  ]
+}

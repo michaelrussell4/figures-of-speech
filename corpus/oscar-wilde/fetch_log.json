@@ -1,0 +1,46 @@
+{
+  "figure": "oscar-wilde",
+  "updated_at": "2026-12-12T15:48:35.405921+00:00",
+  "results": [
+    {
+      "id": "wilde-de-profundis-1897",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "wilde-de-profundis-1897.txt",
+      "bytes": 115749
+    },
+    {
+      "id": "wilde-reading-gaol-1898",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "wilde-reading-gaol-1898.txt",
+      "bytes": 84955
+    },
+    {
+      "id": "wilde-soul-of-man-1891",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "wilde-soul-of-man-1891.txt",
+      "bytes": 103483
+    },
+    {
+      "id": "wilde-intentions-1891",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "wilde-intentions-1891.txt",
+      "bytes": 361121
+    },
+    {
+      "id": "wilde-trial-shorthand-1906",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "wilde-trial-shorthand-1906.txt",
+      "bytes": 270542
+    }
+  ]
+}

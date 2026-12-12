@@ -1,22 +1,38 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { withBase } from '../lib/urls';
 import proposedData from '../data/proposed-figures.json';
+
+const liveFigures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 ---
 
 <BaseLayout
-  title="Next Five Figures — Figures of Speech"
-  description="Five candidate historical figures selected for future primary-source dossiers, ranging from anti-presentist reappraisals to skeptical dismantlings."
+  title="Research Queue & Roadmap — Figures of Speech"
+  description="All twelve published dossiers plus the Wave 3 research queue of historical figures."
 >
   <section class="section">
     <div class="container">
-      <div class="eyebrow">Editorial Prospectus</div>
-      <h1 style="font-size: 2.5rem; margin-bottom: 0.7rem;">Next Five Figures to Investigate</h1>
-      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 2.25rem;">
-        <em>Figures of Speech</em> is not an apologetics factory. Some subjects are unfairly flattened by modern slogans;
-        others—like Napoleon Hill—fare far <em>worse</em> once you inspect contemporary newspapers and court filings.
-        Below are the next five candidates prioritized by primary-source richness and historical payoff.
+      <div class="eyebrow">Editorial Prospectus · Wave 3</div>
+      <h1 style="font-size: 2.5rem; margin-bottom: 0.7rem;">Next Five Figures in the Queue</h1>
+      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 2rem;">
+        Waves 1 and 2—all <strong>12 initial figures</strong>, from Columbus and Mother Teresa to Johnny Appleseed,
+        Joseph Smith, Napoleon Hill, Bach, Newton, Brigham Young, Leibniz, Socrates, Galileo, and Oscar Wilde—are now
+        live. Below are the next five candidates selected for Wave 3 primary-source scraping.
       </p>
+
+      <div class="panel" style="margin-bottom: 2.25rem;">
+        <div class="eyebrow" style="margin-bottom: 0.5rem;">Completed Waves 1 & 2 ({liveFigures.length} Published Dossiers)</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          {
+            liveFigures.map(({ data }) => (
+              <a class="pill pill-accent" style="text-decoration: none;" href={withBase(`/figures/${data.slug}/`)}>
+                {data.name} →
+              </a>
+            ))
+          }
+        </div>
+      </div>
 
       <div style="display: flex; flex-direction: column; gap: 1.5rem;">
         {
@@ -28,9 +44,7 @@ import proposedData from '../data/proposed-figures.json';
                   <h2 style="font-size: 1.75rem; margin: 0;">{fig.name}</h2>
                   <span class="mono" style="font-size: 0.85rem; color: var(--ink-muted);">{fig.lifespan}</span>
                 </div>
-                <span class={fig.tone.includes('Critical') ? 'verdict-badge verdict-distorted' : 'pill pill-accent'}>
-                  {fig.tone}
-                </span>
+                <span class="pill pill-accent">{fig.tone}</span>
               </div>
 
               <div class="ui" style="font-size: 0.85rem; color: var(--ink-muted); margin-bottom: 0.75rem;">
@@ -61,24 +75,6 @@ import proposedData from '../data/proposed-figures.json';
           ))
         }
       </div>
-
-      <section style="margin-top: 3rem;">
-        <div class="eyebrow">Also on the Longlist</div>
-        <h2 style="font-size: 1.75rem; margin-bottom: 1rem;">Honorable Mentions for Future Editions</h2>
-        <div class="grid-2">
-          {
-            proposedData.honorableMentions.map((hm) => (
-              <div class="card">
-                <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem;">
-                  <h3 style="font-size: 1.3rem; margin-bottom: 0.35rem;">{hm.name}</h3>
-                  <span class="mono" style="font-size: 0.8rem; color: var(--ink-muted);">{hm.era}</span>
-                </div>
-                <p style="margin: 0; color: var(--ink-muted); font-size: 0.95rem;">{hm.note}</p>
-              </div>
-            ))
-          }
-        </div>
-      </section>
 
       <div style="margin-top: 2rem;">
         <a class="btn btn-secondary" href={withBase('/methodology/#add-figure')}>

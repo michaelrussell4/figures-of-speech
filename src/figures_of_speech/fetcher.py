@@ -4,6 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 import httpx
 
@@ -52,6 +53,29 @@ def _fetch_source(client: httpx.Client, reg: FigureRegistry, source: dict[str, A
         return {"id": sid, "status": "cached", "raw_file": out_path.name, "bytes": out_path.stat().st_size}
 
     try:
+        if strategy == "jsp_multipage":
+            from bs4 import BeautifulSoup
+
+            base = source["fetch_url"].rstrip("/")
+            start_page = int(source.get("start_page", 1))
+            max_pages = int(source.get("max_pages", 10))
+            pages: list[dict[str, Any]] = []
+            for pno in range(start_page, max_pages + 1):
+                try:
+                    _, _, pbytes = _fetch_url(client, f"{base}/{pno}")
+                    psoup = BeautifulSoup(pbytes.decode("utf-8", errors="replace"), "html.parser")
+                    nd = psoup.find("script", id="__NEXT_DATA__")
+                    if nd and nd.string:
+                        ndata = json.loads(nd.string)
+                        summary = ndata.get("props", {}).get("pageProps", {}).get("summary", {})
+                        pages.append({"page": pno, "summary": summary})
+                except Exception:
+                    if pno == start_page:
+                        raise
+                    break
+            out_path.write_text(json.dumps({"fetched_at": now, "pages": pages}, ensure_ascii=False), encoding="utf-8")
+            return {"id": sid, "status": "fetched", "raw_file": out_path.name, "bytes": out_path.stat().st_size}
+
         if strategy in {"text", "html"}:
             status_code, ct, content = _fetch_url(client, source["fetch_url"])
             out_path.write_bytes(content)
@@ -64,10 +88,36 @@ def _fetch_source(client: httpx.Client, reg: FigureRegistry, source: dict[str, A
             return {"id": sid, "status": "fetched", "http_status": status_code, "content_type": ct, "raw_file": out_path.name, "bytes": len(content)}
 
         if strategy == "ia_text":
-            if source.get("metadata_url"):
-                _, _, mcontent = _fetch_url(client, source["metadata_url"])
+            ia_meta_json: dict[str, Any] = {}
+            meta_url = source.get("metadata_url")
+            if not meta_url and "archive.org/details/" in source.get("origin_url", ""):
+                ia_id = source["origin_url"].rstrip("/").split("/")[-1]
+                meta_url = f"https://archive.org/metadata/{ia_id}"
+            if meta_url:
+                _, _, mcontent = _fetch_url(client, meta_url)
                 (raw_dir / f"{sid}.meta.json").write_bytes(mcontent)
-            status_code, ct, content = _fetch_url(client, source["fetch_url"])
+                ia_meta_json = json.loads(mcontent.decode("utf-8", errors="replace"))
+
+            target_url = source.get("fetch_url")
+            content: bytes | None = None
+            status_code = 200
+            ct = "text/plain"
+            if target_url:
+                try:
+                    status_code, ct, content = _fetch_url(client, target_url)
+                except httpx.HTTPStatusError as exc:
+                    if exc.response.status_code != 404:
+                        raise
+            if content is None:
+                ia_id = ia_meta_json.get("metadata", {}).get("identifier") or source.get("origin_url", "").rstrip("/").split("/")[-1]
+                files = ia_meta_json.get("files", [])
+                txt_candidates = [f["name"] for f in files if f.get("name", "").endswith("_djvu.txt")] or [
+                    f["name"] for f in files if f.get("name", "").endswith(".txt")
+                ]
+                if not txt_candidates:
+                    raise RuntimeError(f"No .txt file found in IA metadata for {ia_id}")
+                fallback_url = f"https://archive.org/download/{ia_id}/{quote(txt_candidates[0])}"
+                status_code, ct, content = _fetch_url(client, fallback_url)
             out_path.write_bytes(content)
             return {"id": sid, "status": "fetched", "http_status": status_code, "content_type": ct, "raw_file": out_path.name, "bytes": len(content)}
 

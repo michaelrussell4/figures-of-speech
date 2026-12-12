@@ -1,0 +1,177 @@
+{
+  "slug": "johnny-appleseed",
+  "name": "Johnny Appleseed (John Chapman)",
+  "epithet": "Swedenborgian Frontier Missionary Behind the Elementary-School Cartoon",
+  "lifespan": "1774–1845",
+  "era": "Early American Frontier & Swedenborgian Mysticism",
+  "region": "Massachusetts / Pennsylvania / Ohio / Indiana",
+  "roles": ["Frontier Nurseryman", "Swedenborgian Colporteur & Preacher", "Landowner"],
+  "editorialStance": "Reappraisal: Sanitized Folklore Restored",
+  "summary": "Schoolbooks turn John Chapman into a barefoot cartoon tossing apple seeds with a tin pot on his head—scrubbing out his passionate Swedenborgian mysticism, claimed conversations with angels, shrewd frontier land-nursery business, and radical compassion for every living creature.",
+  "leadThesis": "Johnny Appleseed is one of the clearest examples of modern education scrubbing the soul out of a historical figure. Nineteenth-century Ohio and Indiana eyewitness records compiled by Henry Howe (1848) and W. D. Haley (1871) show that John Chapman did not wander aimlessly scattering seeds for sweet eating apples: he planted strategic cider-apple nurseries ahead of frontier settlement, owned over 1,200 acres of land, and traveled primarily as an ardent Swedenborgian evangelist—tearing apart copies of Emanuel Swedenborg's mystical books to share 'news right fresh from heaven' and claiming ongoing conversations with angels.",
+  "portraitInitials": "JC",
+  "accentColor": "#5E6B38",
+  "readTimeMinutes": 9,
+  "historicalContext": [
+    {
+      "title": "Frontier Cider Economics & Land Law",
+      "body": "Under Northwest Territory and Ohio frontier land rules, planting fifty fruit trees helped settlers establish legal improvement claims. Chapman purchased or leased rich creek-bottom land ahead of incoming migration, fenced nurseries of hardy seedling apples (prized on the frontier for hard cider and vinegar), and sold or gave saplings to pioneers."
+    },
+    {
+      "title": "Swedenborgianism on the Early American Frontier",
+      "body": "Born in Leominster, Massachusetts in 1774, Chapman embraced the writings of 18th-century Swedish scientist-mystic Emanuel Swedenborg (1688–1772), whose Church of the New Jerusalem taught direct correspondence between the natural and spiritual worlds and vivid, ongoing interaction with angelic realms."
+    },
+    {
+      "title": "Why Elementary Schools Scrubbed His Religion",
+      "body": "By the mid-20th century, children's books and Disney animations kept the eccentric barefoot wanderer and tin-pan hat while erasing both his business acumen and his Swedenborgian theology—turning an intensely devout mystic into a harmless secular conservation mascot."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Swedenborgian Evangelist and Listener to Angels",
+    "summary": "For John Chapman, apple nurseries and spiritual mission were inseparable. Contemporary frontier witnesses consistently remembered him first as a fearless, eccentric Swedenborgian missionary who risked wilderness solitude to circulate mystical theology and spoke casually of conversing with angels.",
+    "experiences": [
+      {
+        "title": "Conversations with Angels & Celestial Betrothal",
+        "date": "c. 1800–1845",
+        "detail": "W. D. Haley's 1871 Harper's compilation of Ohio pioneer memories records that Chapman never married because he believed two female spirits had revealed to him in angelic conversations that they would be his spiritual wives in heaven if he remained celibate on earth.",
+        "sourceId": "appleseed-haley-1871",
+        "quote": "Johnny's faith in Swedenborg's works was so reverential as almost to be superstitious... [He] claimed to have frequent conversations with angels and spirits; two of the latter, of the feminine gender, he asserted, had revealed to him that they were to be his wives in a future state if he abstained from a matrimonial alliance on earth."
+      },
+      {
+        "title": "Tearing Swedenborg Books to Multiply 'News Fresh from Heaven'",
+        "date": "1817–1845",
+        "detail": "Both Henry Howe (1848) and the 1817 Manchester Swedenborg Society report document that when books were scarce on the frontier, Chapman literally divided Swedenborg volumes (like Heaven and Hell) into sections, lending one chapter to each cabin and rotating them so entire settlements could read.",
+        "sourceId": "appleseed-haley-1871",
+        "quote": "He entertained a profound reverence for the revelations of the Swedish seer and always carried a few old volumes with him... he was probably not only the first colporteur in the wilderness of Ohio, but as he had no tract society to furnish him supplies, he was compelled to divide his few books into fragments."
+      },
+      {
+        "title": "Radical Reverence for Insects, Snakes & Trees",
+        "date": "c. 1805–1845",
+        "detail": "Convinced by Swedenborgian spiritual correspondence that cruelty scarred the soul, Chapman opposed tree-grafting as unnatural mutilation, ate no meat, and extinguished a campfire when mosquitoes flew into the flames—even sleeping in snow rather than disturb a hibernating bear.",
+        "sourceId": "appleseed-haley-1871",
+        "quote": "He immediately brought water and quenched the fire, accounting for his conduct afterward by saying, 'God forbid that I should build a fire for my comfort which should be the means of destroying any of His creatures!'"
+      }
+    ],
+    "whyItMatters": "Without Swedenborg's Heaven and Hell in Chapman's knapsack, his asceticism—walking barefoot through frost, sleeping on cabin floors, giving away money, and refusing to graft trees—looks like random madness. With his theology restored, every quirk forms a coherent, deeply lived spiritual discipline."
+  },
+  "timeline": [
+    {
+      "date": "September 26, 1774",
+      "title": "Born in Leominster, Massachusetts",
+      "detail": "Son of Nathaniel Chapman (a Minuteman at Bunker Hill) and Elizabeth Simonds.",
+      "sourceId": "appleseed-haley-1871"
+    },
+    {
+      "date": "c. 1797–1801",
+      "title": "Early Nurseries in Western Pennsylvania & Ohio",
+      "detail": "Begins gathering apple seeds from Pennsylvania cider presses and clearing creek-bank nurseries along the Ohio frontier.",
+      "sourceId": "appleseed-howe-ohio-1848"
+    },
+    {
+      "date": "1817",
+      "title": "Manchester Swedenborg Society Report",
+      "detail": "British Swedenborgians publish an eyewitness letter praising Chapman's 'extraordinary zeal' tearing books into tracts across Ohio while refusing worldly comforts.",
+      "sourceId": "appleseed-swedenborg-heaven-hell"
+    },
+    {
+      "date": "War of 1812",
+      "title": "Midnight Run to Mount Vernon",
+      "detail": "Runs thirty miles barefoot through wilderness night to warn Mount Vernon settlers of impending frontier raids.",
+      "sourceId": "appleseed-haley-1871"
+    },
+    {
+      "date": "1830s–1845",
+      "title": "Fort Wayne Nurseries & Estate",
+      "detail": "Establishes substantial orchards and land holdings across Allen County, Indiana; dies in March 1845 near Fort Wayne.",
+      "sourceId": "appleseed-knew-him-1922"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "random-seed-wanderer",
+      "claim": "Johnny Appleseed was a penniless eccentric who wandered randomly tossing apple seeds wherever he walked.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Primary annals show Chapman systematically cleared, fenced, and tended stationary nurseries ahead of settlement, and died owning over 1,200 acres of land.",
+      "analysis": "Henry Howe's 1848 Ohio annals and Fort Wayne probate/witness recollections make clear that wild scattering does not produce viable orchards in dense forest. Chapman scouted fertile river bottoms—along the Mohican, Walhonding, and Maumee—cleared brush, planted fenced nurseries, and returned periodically to tend and sell seedlings, accumulating significant property he largely left untouched for cash.",
+      "primaryEvidence": [
+        {
+          "quote": "He was accustomed to clear spots in the loamy lands on the banks of the streams, plant his seeds, build a brush fence around the spot, and leave the young trees to grow until settlers arrived.",
+          "sourceId": "appleseed-howe-ohio-1848",
+          "sourceLabel": "Henry Howe, Historical Collections of Ohio (1848)",
+          "date": "1848",
+          "originalLanguage": "en",
+          "contextNote": "Howe interviewed Ohio pioneers within two years of Chapman's death, confirming his disciplined nursery method."
+        }
+      ]
+    },
+    {
+      "id": "secular-folk-hero",
+      "claim": "Johnny Appleseed was simply a secular frontier conservationist and nature lover.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Every early witness identifies Chapman's intense Swedenborgian faith—carrying theological tracts and claiming angelic guidance—as the central passion of his life.",
+      "analysis": "Haley (1871) and Glines (1922) record that wherever Chapman stayed the night, after eating a simple bowl of milk and bread on the floor, he pulled worn Swedenborg volumes from his shirt and read aloud, calling them 'news right fresh from heaven.' Even his famous refusal to graft fruit trees stemmed from religious scruple against tampering with God's created seed.",
+      "primaryEvidence": [
+        {
+          "quote": "He held in abhorrence all devices of pruning and grafting and would speak of the act of cutting a tree as if it were a cruelty inflicted upon a sentient being.",
+          "sourceId": "appleseed-haley-1871",
+          "sourceLabel": "W. D. Haley, Harper's New Monthly Magazine (1871)",
+          "date": "1871-11",
+          "originalLanguage": "en",
+          "contextNote": "His environmental ethic was explicitly theological and Swedenborgian, not modern secular environmentalism."
+        }
+      ]
+    },
+    {
+      "id": "tin-pot-and-coffee-sack",
+      "claim": "He famously wore a tin mush-pot as a hat and a coffee sack for a shirt.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Early Ohio/Indiana witnesses really did see him wearing cast-off sacks and using a tin cooking vessel as a makeshift hat while traveling light.",
+      "analysis": "Unlike the sanitized Disney myth, the eccentric attire is genuinely attested in 1848 and 1871 eyewitness testimony—though witnesses note he chose coarse sacks and bare feet deliberately as ascetic humility and to save money for books and orphan/poor families rather than out of mental incapacity.",
+      "primaryEvidence": [
+        {
+          "quote": "He was once asked if, in traveling barefooted through forests abounding with venomous reptiles, he was not afraid of being bitten. With his peculiar smile, he drew his book from his bosom and said, 'This book is an infallible protection against all danger here and hereafter.'",
+          "sourceId": "appleseed-haley-1871",
+          "sourceLabel": "W. D. Haley, Harper's New Monthly Magazine (1871)",
+          "date": "1871-11",
+          "originalLanguage": "en",
+          "contextNote": "His ascetic dress functioned as a visible frontier sign of Swedenborgian trust in Providence."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Quenching the Campfire to Spare Mosquitoes",
+      "date": "c. 1820s",
+      "sourceId": "appleseed-haley-1871",
+      "sourceLabel": "W. D. Haley (1871 Pioneer Witness)",
+      "quote": "God forbid that I should build a fire for my comfort which should be the means of destroying any of His creatures!",
+      "commentary": "Recorded across multiple independent Ohio recollections, encapsulating his fierce gentleness toward all creatures."
+    },
+    {
+      "title": "On Swedenborg's 'Heaven and Hell'",
+      "date": "1758",
+      "sourceId": "appleseed-swedenborg-heaven-hell",
+      "sourceLabel": "Emanuel Swedenborg, Heaven and Hell",
+      "quote": "The man who is in good and truth from the Lord is continually accompanied by angels, and his spirit is in society with them even while he lives in the body.",
+      "commentary": "The exact mystical framework Chapman read aloud by cabin candlelight across Ohio and Indiana."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "He was neither a mindless seed-tosser nor a secular conservation cartoon—he ran organized nurseries and owned over 1,200 acres.",
+      "His Swedenborgian mysticism, celibacy vow for celestial wives, and angelic conversations were central to his identity, though scrubbed from modern children's books."
+    ],
+    "whatSurvivesScrutiny": [
+      "His extraordinary physical toughness, generosity to frontier families, vegetarian/animal-sparing scruples, and eccentric ascetic dress are strongly confirmed by early witnesses.",
+      "His cider-apple nurseries genuinely helped anchor early settlement from Pennsylvania through Indiana."
+    ],
+    "closingSynthesis": "Restore Emanuel Swedenborg to John Chapman's knapsack, and 'Johnny Appleseed' transforms from a hollow elementary-school mascot into one of the most original religious mystics of the American frontier."
+  },
+  "sourceIds": [
+    "appleseed-haley-1871",
+    "appleseed-knew-him-1922",
+    "appleseed-howe-ohio-1848",
+    "appleseed-swedenborg-heaven-hell"
+  ]
+}

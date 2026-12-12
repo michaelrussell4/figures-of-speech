@@ -12,7 +12,8 @@ from .models import (
     CORPUS_DIR,
     SEARCH_DB_PATH,
     SITE_MANIFEST_PATH,
-    SITE_SEARCH_INDEX_PATH,
+    SITE_SEARCH_MANIFEST_PATH,
+    SITE_SEARCH_SHARDS_DIR,
     load_registries,
     parse_frontmatter,
 )
@@ -50,7 +51,6 @@ def _chunk_markdown(body: str, target_words: int = 240, max_words: int = 340) ->
         if len(buf_words) + len(p_words) > max_words and buf_paras:
             flush()
 
-        # Split single gigantic OCR paragraphs if needed
         if len(p_words) > max_words:
             for start in range(0, len(p_words), target_words):
                 part = " ".join(p_words[start : start + target_words])
@@ -68,13 +68,26 @@ def _chunk_markdown(body: str, target_words: int = 240, max_words: int = 340) ->
     return chunks
 
 
+def _select_evenly(items: list[dict[str, str]], cap: int) -> list[dict[str, str]]:
+    """Evenly sample up to `cap` items across the full span of a large volume."""
+    if len(items) <= cap:
+        return items
+    step = len(items) / cap
+    return [items[int(i * step)] for i in range(cap)]
+
+
 def run_index() -> dict[str, Any]:
-    """Rebuild SQLite FTS5 index and export static site manifest & search index."""
+    """Rebuild SQLite FTS5 index and export sharded per-figure static search JSON."""
     registries = load_registries(None)
     manifest = build_manifest(registries)
 
     SITE_MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
     SITE_MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    # Remove legacy monolithic search-index.json if present
+    legacy_index = SITE_SEARCH_MANIFEST_PATH.parent / "search-index.json"
+    if legacy_index.exists():
+        legacy_index.unlink()
 
     if SEARCH_DB_PATH.exists():
         SEARCH_DB_PATH.unlink()
@@ -115,15 +128,8 @@ def run_index() -> dict[str, Any]:
         """
     )
 
-    web_entries: list[dict[str, Any]] = []
+    shards_by_figure: dict[str, list[dict[str, Any]]] = {f["figure"]: [] for f in manifest["figures"]}
     total_chunks = 0
-
-    # Per-source cap for browser JSON so redundant huge OCR editions don't bloat static download
-    REDUNDANT_LARGE_OCR_CAP = {
-        "columbus-relaciones-cartas-1892": 80,
-        "columbus-loc-personal-narrative-1827": 80,
-        "columbus-loc-four-voyages-1892": 80,
-    }
 
     for src in manifest["sources"]:
         docs_to_index: list[tuple[Path, str, bool]] = []
@@ -137,7 +143,6 @@ def run_index() -> dict[str, Any]:
                 continue
             _, body = parse_frontmatter(path.read_text(encoding="utf-8"))
             chunks = _chunk_markdown(body)
-            web_cap = None if is_trans else REDUNDANT_LARGE_OCR_CAP.get(src["id"])
 
             for idx, ch in enumerate(chunks):
                 cur = conn.execute(
@@ -170,35 +175,67 @@ def run_index() -> dict[str, Any]:
                 )
                 total_chunks += 1
 
-                if web_cap is None or idx < web_cap:
-                    compact_text = re.sub(r"\s+", " ", ch["text"]).strip()
-                    web_entries.append(
-                        {
-                            "s": src["id"],
-                            "f": src["figure"],
-                            "fn": src["figure_name"],
-                            "t": src["title"],
-                            "l": lang,
-                            "tr": is_trans,
-                            "st": src["source_type"],
-                            "as": src["access_status"],
-                            "d": src["date"],
-                            "h": ch["heading"],
-                            "c": compact_text[:1400],
-                        }
-                    )
+            # For browser JSON shards, keep 100% of translations and focused texts;
+            # evenly sample huge >45k-word volumes across the whole book (~45 passages).
+            word_count = len(body.split())
+            web_chunks = chunks if (is_trans or word_count <= 45000) else _select_evenly(chunks, 45)
+            for ch in web_chunks:
+                compact_text = re.sub(r"\s+", " ", ch["text"]).strip()
+                shards_by_figure[src["figure"]].append(
+                    {
+                        "s": src["id"],
+                        "f": src["figure"],
+                        "fn": src["figure_name"],
+                        "t": src["title"],
+                        "l": lang,
+                        "tr": is_trans,
+                        "st": src["source_type"],
+                        "as": src["access_status"],
+                        "d": src["date"],
+                        "h": ch["heading"],
+                        "c": compact_text[:1100],
+                    }
+                )
 
     conn.commit()
     conn.close()
 
-    SITE_SEARCH_INDEX_PATH.parent.mkdir(parents=True, exist_ok=True)
-    web_payload = {
+    SITE_SEARCH_SHARDS_DIR.mkdir(parents=True, exist_ok=True)
+    for old_shard in SITE_SEARCH_SHARDS_DIR.glob("*.json"):
+        old_shard.unlink()
+
+    shard_meta: list[dict[str, Any]] = []
+    total_web_passages = 0
+    total_web_kb = 0.0
+
+    for fig in manifest["figures"]:
+        slug = fig["figure"]
+        passages = shards_by_figure.get(slug, [])
+        shard_path = SITE_SEARCH_SHARDS_DIR / f"{slug}.json"
+        shard_payload = {"figure": slug, "passages": passages}
+        shard_path.write_text(json.dumps(shard_payload, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
+        kb = round(shard_path.stat().st_size / 1024, 1)
+        total_web_passages += len(passages)
+        total_web_kb += kb
+        shard_meta.append(
+            {
+                "figure": slug,
+                "figure_name": fig["name"],
+                "file": f"search/{slug}.json",
+                "passages": len(passages),
+                "size_kb": kb,
+            }
+        )
+
+    manifest_payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "total_passages": len(web_entries),
-        "passages": web_entries,
+        "total_passages": total_web_passages,
+        "total_size_kb": round(total_web_kb, 1),
+        "shards": shard_meta,
     }
-    SITE_SEARCH_INDEX_PATH.write_text(json.dumps(web_payload, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
-    size_kb = SITE_SEARCH_INDEX_PATH.stat().st_size / 1024
+    SITE_SEARCH_MANIFEST_PATH.write_text(
+        json.dumps(manifest_payload, separators=(",", ":"), ensure_ascii=False), encoding="utf-8"
+    )
     print(f"Indexed {total_chunks:,} passages into SQLite FTS5 ({SEARCH_DB_PATH.name})")
-    print(f"Exported {len(web_entries):,} passages to {SITE_SEARCH_INDEX_PATH.relative_to(CORPUS_DIR.parent)} ({size_kb:,.1f} KB)")
-    return {"total_chunks": total_chunks, "web_passages": len(web_entries), "web_size_kb": round(size_kb, 1)}
+    print(f"Exported {total_web_passages:,} browser passages across {len(shard_meta)} shards ({total_web_kb:,.1f} KB total)")
+    return {"total_chunks": total_chunks, "web_passages": total_web_passages, "web_size_kb": round(total_web_kb, 1)}

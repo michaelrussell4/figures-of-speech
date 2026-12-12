@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.cervantesvirtual.com/portales/cristobal_colon/imagenes_documentos/
 citation: 'Biblioteca Virtual Miguel de Cervantes. ''Portal Cristóbal Colón: Documentos.'''
 notes: Catalog of digitized high-resolution facsimiles including the Capitulaciones de Santa Fe, Treaty of Tordesillas, and Columbus's autograph signature.
-fetched_at: '2026-12-12T14:26:12.174623+00:00'
+fetched_at: '2026-12-12T15:52:46.639846+00:00'
 sha256: 109022d018851622cdeaa32c8cb09859dd28c28aac868f8b8d67c41e9757d76b
 word_count: 460
 ---

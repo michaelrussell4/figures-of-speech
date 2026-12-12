@@ -87,3 +87,22 @@ This English companion translates the structural Table of Contents of the 1892 M
 > Nowadays, when so much gold is found, there is division over which brings greater profit—to go robbing or to go to the mines. For a woman a hundred *castellanos* are as readily paid as for a farm, and it is very common; and there are now plenty of merchants who go about seeking girls: from nine to ten [years old] are now in demand [*muchachas: de nueve á diez son agora en precio*]; of all ages one must have a good price.
 >
 > I say that the force of the slander of disorderly men has done me more harm than my services have done me good: an evil example for the present and for the future. I swear an oath that a great number of men have gone to the Indies who did not deserve water before God and before the whole world, and now they are returning there."
+
+
+---
+
+## 5. *Libro de las Profecías* (*Book of Prophecies*, 1501–1502) — Columbus's Mystical & Apocalyptic Self-Understanding
+
+*Context: Compiled with Carthusian monk Fray Gaspar Gorricio at Las Cuevas (Seville) between Columbus's third and fourth voyages. In this letter to Ferdinand and Isabella, Columbus rejects the image of himself as a mere secular navigator and attributes his Atlantic breakthrough directly to illumination from the Holy Spirit and biblical prophecy.*
+
+> "Most High Kings: From a very tender age I entered upon the sea sailing, and I have continued it until today. The same art inclines whoever follows it to wish to know the secrets of this world. More than forty years have passed since I entered this practice. Everything that is navigated until today, I have traveled. Conversation and dealings have I had with learned people—ecclesiastics and laypersons, Latins and Greeks, Jews and Moors, and many others of other sects.
+>
+> To this my desire I found our Lord very propitious, and I had from Him for this purpose the spirit of understanding [*espíritu de inteligencia*]. In seamanship He made me abundant; of astrology [astronomy] He gave me what sufficed, and likewise of geometry and arithmetic, and skill in mind and hands to draw a sphere, and upon it the cities, rivers and mountains, islands and ports, each in its proper place.
+>
+> In this time I have seen and applied myself to studying all writings—cosmography, histories, chronicles, and philosophy, and other arts—so that our Lord opened my understanding with a palpable hand, showing that it was feasible to sail from here to the Indies, and He opened my will to carry it out; and with this fire I came to Your Highnesses. All those who learned of my enterprise denied it with laughter, mocking it; all the sciences I spoke of above profited me nothing, nor their authorities: in Your Highnesses alone remained faith and constancy. Who doubts that this light was from the Holy Spirit—as well as in me—which with marvelous rays of clarity consoled Your Highnesses with His holy and sacred Scripture, in forty-four books of the Old Testament and four Gospels with twenty-three Epistles of those blessed Apostles, urging me onward, and continually without ceasing for a single moment they urge me on with great haste?
+>
+> Our Lord wished to work a most evident miracle in this voyage to the Indies to console me and others in this other matter of the Holy House [the restitution of Jerusalem]...
+>
+> I say that the Holy Spirit works in Christians, Jews, Moors, and in all others of every sect, and not only in the learned, but in the unlearned; for in my time I have seen a villager give an account of the heavens and stars and their course better than others who spent money on it; and I say that not only does the Holy Spirit reveal things to come to rational creatures, but shows them to us by signs in the sky, in the air, and in beasts when it pleases Him...
+>
+> Sacred Scripture testifies in the Old Testament by the mouth of the Prophets, and in the New by our Redeemer Jesus Christ, that this world must have an end... According to this reckoning [of King Alfonso], there are lacking only one hundred and fifty-five years for the completion of seven thousand, in which, as I said above by the said authorities, the world must come to an end."

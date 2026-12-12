@@ -1,0 +1,35 @@
+{
+  "figure": "brigham-young",
+  "updated_at": "2026-12-12T15:47:53.993015+00:00",
+  "results": [
+    {
+      "id": "young-journal-of-discourses-vol2",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "young-journal-of-discourses-vol2.txt",
+      "bytes": 1358989
+    },
+    {
+      "id": "young-discourses-1925",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "young-discourses-1925.txt",
+      "bytes": 1596488
+    },
+    {
+      "id": "young-jod-vol1-1854",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "young-jod-vol1-1854.txt",
+      "bytes": 1409990
+    },
+    {
+      "id": "young-utah-territorial-archive",
+      "status": "archival_reference",
+      "raw_file": "young-utah-territorial-archive.json"
+    }
+  ]
+}

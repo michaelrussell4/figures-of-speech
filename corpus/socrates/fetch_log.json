@@ -1,0 +1,54 @@
+{
+  "figure": "socrates",
+  "updated_at": "2026-12-12T15:48:35.767148+00:00",
+  "results": [
+    {
+      "id": "socrates-plato-apology",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "socrates-plato-apology.txt",
+      "bytes": 107485
+    },
+    {
+      "id": "socrates-plato-crito",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "socrates-plato-crito.txt",
+      "bytes": 56139
+    },
+    {
+      "id": "socrates-plato-phaedo",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "socrates-plato-phaedo.txt",
+      "bytes": 257103
+    },
+    {
+      "id": "socrates-xenophon-memorabilia",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "socrates-xenophon-memorabilia.txt",
+      "bytes": 420971
+    },
+    {
+      "id": "socrates-xenophon-apology",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "socrates-xenophon-apology.txt",
+      "bytes": 48059
+    },
+    {
+      "id": "socrates-aristophanes-clouds",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "socrates-aristophanes-clouds.txt",
+      "bytes": 115837
+    }
+  ]
+}

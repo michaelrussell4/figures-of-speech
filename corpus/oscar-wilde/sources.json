@@ -1,0 +1,77 @@
+{
+  "figure": "oscar-wilde",
+  "name": "Oscar Wilde",
+  "lifespan": "1854–1900",
+  "era": "Victorian Fin-de-Siècle London & Paris Exile",
+  "sources": [
+    {
+      "id": "wilde-de-profundis-1897",
+      "title": "De Profundis (Reading Gaol Prison Letter, 1897)",
+      "author": "Oscar Wilde",
+      "date": "1897",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/921",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/921/pg921.txt",
+      "citation": "Wilde, Oscar. De Profundis. 1905 (written 1897). Project Gutenberg #921.",
+      "notes": "Wilde's devastating, luminous prison meditation on suffering, humility, sorrow, and Christ as the supreme romantic artist—shattering the shallow 'witty dandy' stereotype."
+    },
+    {
+      "id": "wilde-reading-gaol-1898",
+      "title": "The Ballad of Reading Gaol (1898)",
+      "author": "Oscar Wilde",
+      "date": "1898",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/301",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/301/pg301.txt",
+      "citation": "Wilde, Oscar. The Ballad of Reading Gaol. London: Leonard Smithers, 1898. Project Gutenberg #301.",
+      "notes": "Written immediately after his release from Reading Gaol, condemning Victorian penal cruelty and bearing witness to the hanging of Charles Thomas Wooldridge."
+    },
+    {
+      "id": "wilde-soul-of-man-1891",
+      "title": "The Soul of Man under Socialism (1891)",
+      "author": "Oscar Wilde",
+      "date": "1891",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/1017",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/1017/pg1017.txt",
+      "citation": "Wilde, Oscar. The Soul of Man under Socialism. Fortnightly Review, 1891. Project Gutenberg #1017.",
+      "notes": "Wilde's paradoxical libertarian-individualist essay arguing against authoritarianism and poverty while praising Jesus's 'Know thyself / Be thyself' ethic."
+    },
+    {
+      "id": "wilde-intentions-1891",
+      "title": "Intentions (1891 — Aesthetic & Critical Essays)",
+      "author": "Oscar Wilde",
+      "date": "1891",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/887",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/887/pg887.txt",
+      "citation": "Wilde, Oscar. Intentions. London: Osgood, McIlvaine, 1891. Project Gutenberg #887.",
+      "notes": "Contains 'The Decay of Lying', 'Pen, Pencil and Poison', 'The Critic as Artist', and 'The Truth of Masks'—demonstrating his rigorous classical scholarship beneath his wit."
+    },
+    {
+      "id": "wilde-trial-shorthand-1906",
+      "title": "The Trial of Oscar Wilde: From the Shorthand Reports (1906)",
+      "author": "Charles Grolleau (ed., 1906 Paris shorthand edition)",
+      "date": "1895 (1906 ed.)",
+      "original_language": "en",
+      "source_type": "legal_treaty",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/trialofoscarwild00wildrich",
+      "fetch_strategy": "ia_text",
+      "citation": "The Trial of Oscar Wilde: From the Shorthand Reports. Paris: Privately Printed, 1906. Internet Archive (trialofoscarwild00wildrich).",
+      "notes": "Verbatim courtroom exchanges across the 1895 Queensberry libel trial and Old Bailey criminal trials—revealing Edward Carson's cross-examination, Wilde's defense of 'the Love that dare not speak its name', and the actual evidence."
+    }
+  ]
+}

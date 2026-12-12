@@ -1,0 +1,142 @@
+{
+  "slug": "johann-sebastian-bach",
+  "name": "Johann Sebastian Bach",
+  "epithet": "The Stubborn Lutheran Craftsman Behind the Wigged Marble Bust",
+  "lifespan": "1685–1750",
+  "era": "German Baroque / Lutheran Municipal & Court Music",
+  "region": "Eisenach / Arnstadt / Weimar / Köthen / Leipzig",
+  "roles": ["Organist & Kapellmeister", "Thomaskantor (Leipzig)", "Composer"],
+  "editorialStance": "Humanizing Portrait: Primary Paper Trail",
+  "summary": "Textbooks flatten Bach into a serene church-organist 'fifth evangelist' floating above earthly conflict. His own municipal minutes, consistory reprimands, Weimar jail record, and blistering Leipzig letters reveal a hot-tempered, fiercely devout Lutheran artisan who fought tooth and nail for musical standards and dignity.",
+  "leadThesis": "We love Johann Sebastian Bach's music so much that we turn the man into a placid plaster bust. Yet the earliest documentary biographies—Johann Nikolaus Forkel (1802, drawn straight from Bach's own sons) and Philipp Spitta's three-volume archival compendium—preserve a delightfully fiery human being: a twenty-year-old organist who drew his sword in an Arnstadt street brawl after calling a student bassoonist a 'zany,' walked over 200 miles to Lübeck to hear Buxtehude and overstayed by months, sat under arrest in Weimar for insisting on resigning, and wrote bluntly to his old schoolmate Georg Erdmann about the penny-pinching bureaucrats of Leipzig.",
+  "portraitInitials": "JB",
+  "accentColor": "#6B4423",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Artisan Guilds & Municipal Politics, Not Romantic 'Genius'",
+      "body": "In early 18th-century Saxony and Thuringia, a cantor or court musician was a salaried guild-status servant subordinate to town councillors, pastors, and dukes. Bach's constant friction in Arnstadt, Weimar, and Leipzig wasn't petty ego—it was a skilled master defending artistic autonomy inside rigid hierarchies."
+    },
+    {
+      "title": "Why Bach Was Not Considered 'Famous' in His Own Lifetime",
+      "body": "Contemporaries admired Bach overwhelmingly as a dazzling keyboard virtuoso and organ-testing expert rather than as a composer. Younger progressive critics even dismissed his dense counterpoint as old-fashioned compared to gallant Italianate melody."
+    },
+    {
+      "title": "A Working Father of Twenty Children",
+      "body": "Burying ten of his twenty children (and losing his first wife Maria Barbara suddenly while away at Carlsbad in 1720), Bach ran a bustling domestic music conservatory—teaching sons Wilhelm Friedemann and Carl Philipp Emanuel while fighting Leipzig's council over funeral fees and scholarship boys."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Soli Deo Gloria: Orthodox Lutheran Craft as Worship",
+    "summary": "Bach did not compose 'secular music plus church chores'—nor was he a detached academic puzzle-maker. His personal theological library (especially his heavily annotated Calov Study Bible) and score inscriptions ('Jesu juva' at the start, 'Soli Deo Gloria' at the end) testify to a profound Lutheran conviction that well-ordered harmony itself praised God.",
+    "experiences": [
+      {
+        "title": "Resigning Arnstadt & Mühlhausen for 'A Well-Regulated Church Music'",
+        "date": "1708",
+        "detail": "In his formal 1708 Mühlhausen resignation letter (preserved in Spitta Vol. I), Bach explained his ultimate lifelong goal—not personal fame, but establishing 'eine regulirte Kirchen-Music' ('a well-regulated church music to the glory of God').",
+        "sourceId": "bach-spitta-vol1-1899"
+      },
+      {
+        "title": "Lutheran Piety & Practical Craft in Forkel (1802)",
+        "date": "1802",
+        "detail": "Drawing directly on Carl Philipp Emanuel Bach's memories, Forkel emphasized that Bach viewed the Thorough-Bass and every liturgical cantata as an act of ordered devotion—and that his music fused staggering mathematical rigor with unmistakable spiritual warmth.",
+        "sourceId": "bach-forkel-biography-1802"
+      }
+    ],
+    "whyItMatters": "Restoring Bach's fierce Lutheran faith explains why he poured monumental care into Sunday cantatas heard only once in St. Thomas Church—and why his clashes with town councillors over choir quality felt to him like a spiritual duty, not a labor dispute."
+  },
+  "timeline": [
+    {
+      "date": "1705–1706",
+      "title": "The Arnstadt Brawl & Four-Month Walk to Lübeck",
+      "detail": "Draws a sword on student bassoonist J. H. Geyersbach after an insult; shortly thereafter walks over 200 miles to hear Dieterich Buxtehude in Lübeck and is reprimanded by the Arnstadt consistory for overstaying his four-week leave by months and confusing the congregation with daring organ harmonies.",
+      "sourceId": "bach-spitta-vol1-1899"
+    },
+    {
+      "date": "November–December 1717",
+      "title": "Imprisoned in Weimar for Demanding Dismissal",
+      "detail": "Duke Wilhelm Ernst detains Bach under arrest for nearly four weeks for 'too obstinately forcing' his release to take the Kapellmeister post at Köthen.",
+      "sourceId": "bach-spitta-vol1-1899"
+    },
+    {
+      "date": "1723",
+      "title": "Appointed Thomaskantor in Leipzig",
+      "detail": "Moves to Leipzig—not as first choice (Telemann and Graupner were approached first)—and unleashes an astonishing multi-year cycle of weekly sacred cantatas.",
+      "sourceId": "bach-forkel-biography-1802"
+    },
+    {
+      "date": "1730",
+      "title": "The Entwurf Memorandum & Letter to Georg Erdmann",
+      "detail": "Submits a blunt blueprint demanding competent choir musicians to the Leipzig Town Council and privately confides to old friend Erdmann that 'the authorities are odd and little interested in music.'",
+      "sourceId": "bach-spitta-vol3-1899"
+    },
+    {
+      "date": "1747–1750",
+      "title": "Musical Offering, Art of Fugue & Death in Leipzig",
+      "detail": "Visits Frederick the Great in Potsdam (1747), dictates his final chorale prelude while blind after failed eye surgeries by John Taylor, and dies July 28, 1750.",
+      "sourceId": "bach-forkel-biography-1802"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "serene-meek-church-organist",
+      "claim": "Bach was a quiet, meek church organist who patiently submitted to his employers without complaint.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Archival consistory and town council records show Bach was stubborn, quick-tempered in youth, jailed in Weimar for defying a duke, and locked in decades-long battles in Leipzig.",
+      "analysis": "Spitta's documentary volumes preserve the actual minutes of Bach's conflicts: calling a bassoonist a 'Nanny-goat bassoonist' (leading to a street scuffle), refusing to let Leipzig's rector appoint prefects without his approval, and blasting the Town Council in his 1730 Entwurf for admitting unmusical boys solely because they needed charity.",
+      "primaryEvidence": [
+        {
+          "quote": "Johann Sebastian Bach: His Work and Influence on the Music of Germany, Vol. 1 & 3 (archival appendices printing Arnstadt consistory minutes, the 1717 Weimar arrest notice, the 1730 Entwurf memorandum, and the Erdmann letter).",
+          "sourceId": "bach-spitta-vol3-1899",
+          "sourceLabel": "Philipp Spitta Documentary Appendices (1899)",
+          "date": "1705–1730",
+          "originalLanguage": "de",
+          "contextNote": "Every major archival document confirms Bach fought relentlessly when musical integrity or his office's rights were threatened."
+        }
+      ]
+    },
+    {
+      "id": "dry-unemotional-mathematician",
+      "claim": "Bach's music is cold, mechanical mathematical counterpoint devoid of human feeling.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "His earliest biographer J. N. Forkel—informed by Bach's sons—emphasized the expressive, singing 'inner voice' of every Bach line, uniting rigorous craft with deep pathos.",
+      "analysis": "The stereotype comes from hearing poorly played keyboard exercises stripped of Baroque rhetoric. Forkel (1802) explicitly records how Bach demanded every voice in a fugue 'sing' like a living person in conversation, and how his Passion settings and grief-stricken works reflect a father who buried half his children.",
+      "primaryEvidence": [
+        {
+          "quote": "Johann Sebastian Bach: His Life, Art, and Work (Forkel 1802, built from direct correspondence with C. P. E. Bach and W. F. Bach).",
+          "sourceId": "bach-forkel-biography-1802",
+          "sourceLabel": "J. N. Forkel Biography (1802)",
+          "date": "1802",
+          "originalLanguage": "de",
+          "contextNote": "Bach's own sons insisted their father valued expressive clarity and melodic life above dry pedantry."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "His Sons' Testimony on Bach's Character & Teaching",
+      "date": "1802",
+      "sourceId": "bach-forkel-biography-1802",
+      "sourceLabel": "Forkel's 1802 Biography (from C.P.E. Bach)",
+      "quote": "Every part in his compositions moves with complete independence, yet all unite in a single living harmony.",
+      "commentary": "Forkel preserves the closest eyewitness family portrait we have of Bach at the keyboard and in his study."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "He was no meek plaster saint—he drew a sword in Arnstadt, served nearly a month under arrest in Weimar, and waged sharp bureaucratic war in Leipzig.",
+      "Contemporaries saw him first as a dazzling improviser and slightly 'old-fashioned' contrapuntist, not yet the universal monument we revere today."
+    ],
+    "whatSurvivesScrutiny": [
+      "His devotion to 'well-regulated church music to the glory of God' was genuine, grounding an unmatched body of sacred and instrumental works.",
+      "His willingness to walk hundreds of miles to learn from masters like Buxtehude shows an insatiable lifelong curiosity."
+    ],
+    "closingSynthesis": "Knowing that Bach argued over choir budgets, loved good coffee and strong tobacco, lost ten children, and scribbled 'Jesus, help' at the top of his scores makes his music feel even more miraculous—built not by a marble statue, but by a stubborn, grieving, devout craftsman."
+  },
+  "sourceIds": [
+    "bach-forkel-biography-1802",
+    "bach-spitta-vol1-1899",
+    "bach-spitta-vol3-1899"
+  ]
+}

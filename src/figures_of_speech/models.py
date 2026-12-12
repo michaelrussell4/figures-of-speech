@@ -14,7 +14,8 @@ SITE_DIR = REPO_ROOT / "site"
 SEARCH_DB_PATH = CORPUS_DIR / "search.db"
 MANIFEST_PATH = CORPUS_DIR / "manifest.json"
 SITE_MANIFEST_PATH = SITE_DIR / "src" / "data" / "corpus-manifest.json"
-SITE_SEARCH_INDEX_PATH = SITE_DIR / "public" / "data" / "search-index.json"
+SITE_SEARCH_MANIFEST_PATH = SITE_DIR / "public" / "data" / "search-manifest.json"
+SITE_SEARCH_SHARDS_DIR = SITE_DIR / "public" / "data" / "search"
 
 USER_AGENT = "figures-of-speech/0.1 (+https://github.com/michaelrussell4/figures-of-speech; research)"
 

@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://www.researchgate.net/publication/275627314_Les_cotes_tenebreux_de_Mere_Teresa
 citation: 'Larivée, Serge, Carole Sénéchal, and Geneviève Chénard. ''Les côtés ténébreux de Mère Teresa.'' Studies in Religion / Sciences Religieuses 42, no. 3 (2013): 319–345. DOI: 10.1177/0008429812469894.'
 notes: Université de Montréal literature review synthesizing critical claims about medical standards, financial opacity, and media image. ResearchGate blocks automated scraping (403); metadata and abstract retrieved cleanly via Crossref and OpenAlex APIs.
-fetched_at: '2026-12-12T14:26:12.931913+00:00'
+fetched_at: '2026-12-12T15:52:49.570149+00:00'
 sha256: 11f7bd58ebe1bd41a80e30ab0478337ea10d662b14a13028c533148423ff5959
 word_count: 237
 ---

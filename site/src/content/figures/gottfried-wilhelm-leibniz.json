@@ -1,0 +1,153 @@
+{
+  "slug": "gottfried-wilhelm-leibniz",
+  "name": "Gottfried Wilhelm Leibniz",
+  "epithet": "Dismantling Voltaire's 'Dr. Pangloss' Caricature",
+  "lifespan": "1646–1716",
+  "era": "Early Enlightenment / Hanover & European Republic of Letters",
+  "region": "Leipzig / Paris / Hanover",
+  "roles": ["Mathematician & Inventor of Calculus", "Philosopher & Diplomat", "Pioneer of Binary Logic"],
+  "editorialStance": "Reappraisal: Satire vs. Primary Texts",
+  "summary": "Millions know Leibniz only through Voltaire's Candide character Dr. Pangloss—a fool repeating 'all is for the best in the best of all possible worlds' amid earthquakes and torture. Reading Theodicy, Monadology, and the Leibniz–Clarke Correspondence restores a dazzling polymath whose philosophy was never naive optimism.",
+  "leadThesis": "Few great thinkers have been assassinated by satire as effectively as Gottfried Wilhelm Leibniz. Voltaire's 1759 Candide turned Leibniz's phrase 'the best of all possible worlds' into a punchline for blind denial of evil. Yet reading Leibniz's own 1710 Theodicy reveals he wrote the phrase to grapple painfully with why real suffering exists—arguing mathematically that even an omnipotent God faces trade-offs among compossible goods, not that earthly life is painless. Add his binary arithmetic inspired by Chinese I Ching hexagrams, his lifelong dream of reuniting Catholic and Protestant churches, and his shabby treatment by Newton's Royal Society, and Leibniz emerges as one of history's most unfairly mocked geniuses.",
+  "portraitInitials": "GL",
+  "accentColor": "#3F5E5A",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "The Lisbon Earthquake & Voltaire's Satire (1755–1759)",
+      "body": "Written forty years after Leibniz's death in the shock following the 1755 Lisbon earthquake, Voltaire's Candide caricatured shallow Enlightenment optimism as 'Dr. Pangloss'—pinning a distorted slogan onto Leibniz's subtle modal metaphysics."
+    },
+    {
+      "title": "The Last Universal Polymath",
+      "body": "Trained as a jurist and employed as court librarian/historian in Hanover, Leibniz invented differential and integral calculus notation (dx/dy, still used today), built stepped-drum mechanical calculators, pioneered binary (base-2) arithmetic, anticipated symbolic logic, and corresponded with over 1,100 thinkers from Paris to Beijing."
+    },
+    {
+      "title": "Dying Unattended in Hanover",
+      "body": "When his patron Elector George of Hanover became King George I of Great Britain in 1714, Leibniz was left behind to finish dynastic archives—and died in 1716 with almost no court attendance, overshadowed in England by Newton's Royal Society."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Ecumenical Reunion, Pre-Established Harmony & Binary Creation",
+    "summary": "Leibniz's mathematics and metaphysics were fueled by an irenic Christian mysticism: he spent decades trying to heal the Catholic-Protestant schism, saw binary 1 and 0 as an emblem of God creating the universe out of nothing, and envisioned all souls as conscious mirrors of the 'City of God.'",
+    "experiences": [
+      {
+        "title": "Theodicy: God Choosing Among Infinite Possible Worlds (1710)",
+        "date": "1710",
+        "detail": "Written at the urging of Queen Sophie Charlotte of Prussia, Theodicy argued that God did not create evil capriciously—rather, every possible universe involves interconnected trade-offs, and God chose the richest harmony compatible with moral freedom.",
+        "sourceId": "leibniz-theodicy-1710",
+        "quote": "These metaphysical considerations concern the nature of the possible and of the necessary; they go against my fundamental assumption that God has chosen the best of all possible worlds."
+      },
+      {
+        "title": "Critiquing Newton's 'Clockmaker' God (Leibniz–Clarke, 1715–1716)",
+        "date": "1715–1716",
+        "detail": "In his brilliant closing letters to Newton's spokesman Samuel Clarke, Leibniz argued that a God who constantly has to 'wind up' and repair His universe lacks infinite wisdom—defending an orderly creation governed by sufficient reason.",
+        "sourceId": "leibniz-clarke-correspondence-1717",
+        "quote": "According to their Doctrine, God Almighty wants to wind up his Watch from Time to Time: Otherwise it would cease to move. He had not, it seems, sufficient Foresight to make it a perpetual Motion."
+      }
+    ],
+    "whyItMatters": "Without his deeply theological conviction that reality is rationally intelligible ('nothing happens without a sufficient reason'), Leibniz would never have invented binary logic, calculus notation, or modal philosophy."
+  },
+  "timeline": [
+    {
+      "date": "1672–1676",
+      "title": "Paris Years & Invention of Calculus Notation",
+      "detail": "Working alongside Christiaan Huygens in Paris, independently invents differential and integral calculus and publishes his notation in 1684.",
+      "sourceId": "leibniz-philosophical-works-1890"
+    },
+    {
+      "date": "1703",
+      "title": "Explication of Binary Arithmetic",
+      "detail": "Publishes base-2 (0 and 1) mathematics—connecting his binary table to ancient Chinese I Ching hexagrams sent by Jesuit missionaries.",
+      "sourceId": "leibniz-philosophical-works-1890"
+    },
+    {
+      "date": "1710",
+      "title": "Theodicy Published",
+      "detail": "Releases his landmark treatise on divine justice, human freedom, and why moral and physical evil exist.",
+      "sourceId": "leibniz-theodicy-1710"
+    },
+    {
+      "date": "1714",
+      "title": "The Monadology",
+      "detail": "Composes his concise ninety-paragraph masterpiece proposing that reality consists of simple, perceptive centers of force ('monads') harmonized by God.",
+      "sourceId": "leibniz-monadology-1714"
+    },
+    {
+      "date": "1715–1716",
+      "title": "The Leibniz–Clarke Correspondence",
+      "detail": "Debates Newtonian absolute space, gravity, and divine providence with Samuel Clarke right up to his death in November 1716.",
+      "sourceId": "leibniz-clarke-correspondence-1717"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "pangloss-naive-optimism",
+      "claim": "Leibniz naively believed the world is painless perfection where everything happens for the best ('Dr. Pangloss').",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Voltaire's Candide lampooned a caricature: Leibniz's actual Theodicy openly acknowledged immense suffering, arguing 'best' meant optimal mathematical compossibility—the least overall evil consistent with the greatest good and free will.",
+      "analysis": "Leibniz never denied plagues, cruelty, or sin. In Theodicy §168 and throughout the work, he explicitly opposed fatalism ('brute and blind necessity') and compared creation to a complex symphony or architectural design where removing a dissonance might destroy a higher harmony. 'Best' is a comparative superlative among constrained possibilities, not 'everything feels good.'",
+      "primaryEvidence": [
+        {
+          "quote": "There are philosophers who have maintained that there is nothing possible except that which actually happens... Some were of this opinion because they admitted a brute and blind necessity in the cause of the existence of things: and it is these I have most reason for opposing.",
+          "sourceId": "leibniz-theodicy-1710",
+          "sourceLabel": "Leibniz, Theodicy §168 (1710)",
+          "date": "1710",
+          "originalLanguage": "fr",
+          "contextNote": "Leibniz explicitly rejected fatalistic Panglossianism in the very paragraph defending 'best of all possible worlds.'"
+        }
+      ]
+    },
+    {
+      "id": "stole-calculus-from-newton",
+      "claim": "Leibniz plagiarized calculus from Isaac Newton's private papers.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Modern historians of mathematics agree Leibniz and Newton invented calculus independently—Newton earlier in private (c. 1666), Leibniz independently in Paris (1675) with far superior notation published first (1684).",
+      "analysis": "Newton's Royal Society committee accused Leibniz of theft in 1712 based on selective reading of 1676 letters, yet Leibniz's surviving Paris notebooks prove his geometric differential approach developed independently—and his dy/dx and ∫ notations are the ones science actually uses today.",
+      "primaryEvidence": [
+        {
+          "quote": "A Collection of Papers, Which Passed between the Late Learned Mr. Leibnitz, and Dr. Clarke, in the Years 1715 and 1716 (preserving Leibniz's penetrating critiques of Newtonian absolute space and mechanics).",
+          "sourceId": "leibniz-clarke-correspondence-1717",
+          "sourceLabel": "Leibniz–Clarke Correspondence (1717)",
+          "date": "1717",
+          "originalLanguage": "en",
+          "contextNote": "Shows Leibniz operating at the absolute summit of European mathematical physics, anticipating Einsteinian relational space."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "On Newton's 'Clockmaker' God",
+      "date": "1715",
+      "sourceId": "leibniz-clarke-correspondence-1717",
+      "sourceLabel": "Leibniz–Clarke Correspondence",
+      "quote": "According to their Doctrine, God Almighty wants to wind up his Watch from Time to Time: Otherwise it would cease to move.",
+      "commentary": "Leibniz's famous opening volley against Newtonian physics—witty, sharp, and deeply theological."
+    },
+    {
+      "title": "Rejecting Blind Necessity in Theodicy",
+      "date": "1710",
+      "sourceId": "leibniz-theodicy-1710",
+      "sourceLabel": "Theodicy",
+      "quote": "These metaphysical considerations concern the nature of the possible and of the necessary; they go against my fundamental assumption that God has chosen the best of all possible worlds.",
+      "commentary": "Shows his optimism was a rigorous modal-logic argument about possibility and freedom, never naive cheerleading."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Voltaire's Candide satirized shallow optimism, not Leibniz's actual modal metaphysics in Theodicy.",
+      "He did not steal calculus from Newton—both invented it independently, and Leibniz's notation won."
+    ],
+    "whatSurvivesScrutiny": [
+      "Leibniz sometimes overpromised court patrons (such as never finishing the massive Hanover dynastic history he was paid to write) and scattered his brilliance across unfinished fragments.",
+      "Even admirers admit his Theodicy does not fully dissolve the emotional sting of innocent suffering."
+    ],
+    "closingSynthesis": "Take away Dr. Pangloss, and Leibniz stands alongside Aristotle and Newton as one of the supreme universal minds of Western history—father of binary logic, co-inventor of calculus, ecumenical visionary, and relational-space pioneer."
+  },
+  "sourceIds": [
+    "leibniz-theodicy-1710",
+    "leibniz-monadology-1714",
+    "leibniz-philosophical-works-1890",
+    "leibniz-clarke-correspondence-1717"
+  ]
+}

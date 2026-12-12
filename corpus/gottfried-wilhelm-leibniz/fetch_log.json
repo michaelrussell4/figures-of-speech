@@ -1,0 +1,38 @@
+{
+  "figure": "gottfried-wilhelm-leibniz",
+  "updated_at": "2026-12-12T15:48:05.480034+00:00",
+  "results": [
+    {
+      "id": "leibniz-theodicy-1710",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leibniz-theodicy-1710.txt",
+      "bytes": 1122339
+    },
+    {
+      "id": "leibniz-monadology-1714",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leibniz-monadology-1714.txt",
+      "bytes": 521244
+    },
+    {
+      "id": "leibniz-philosophical-works-1890",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leibniz-philosophical-works-1890.txt",
+      "bytes": 1088507
+    },
+    {
+      "id": "leibniz-clarke-correspondence-1717",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "leibniz-clarke-correspondence-1717.txt",
+      "bytes": 752881
+    }
+  ]
+}

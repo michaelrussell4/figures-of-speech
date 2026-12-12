@@ -1,0 +1,62 @@
+{
+  "figure": "napoleon-hill",
+  "name": "Napoleon Hill",
+  "lifespan": "1883–1970",
+  "era": "Progressive-Era Hucksterism & 20th-Century Self-Help",
+  "sources": [
+    {
+      "id": "hill-law-of-success-1928",
+      "title": "The Law of Success in Sixteen Lessons (1928)",
+      "author": "Napoleon Hill",
+      "date": "1928",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/1928HillLawOfSuccess",
+      "fetch_strategy": "ia_text",
+      "citation": "Hill, Napoleon. The Law of Success in Sixteen Lessons. Meriden, CT: Ralston University Press, 1928. Internet Archive (1928HillLawOfSuccess).",
+      "notes": "Hill's foundational 1928 multi-lesson treatise containing his explicit claims of a twenty-year commission from Andrew Carnegie, interviews with 500+ industrialists, and his 'Master Mind' & 'Invisible Counselors' practices."
+    },
+    {
+      "id": "hill-carnegie-autobiography-1920",
+      "title": "Autobiography of Andrew Carnegie (1920 Primary Cross-Reference)",
+      "author": "Andrew Carnegie",
+      "date": "1920",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/17976",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/17976/pg17976.txt",
+      "citation": "Carnegie, Andrew. Autobiography of Andrew Carnegie. Boston: Houghton Mifflin, 1920. Project Gutenberg #17976.",
+      "notes": "Carnegie's own detailed memoir (published posthumously in 1920)—notable here for containing zero mention of Napoleon Hill or any supposed twenty-year 'Law of Success' commission."
+    },
+    {
+      "id": "hill-think-and-grow-rich-meta",
+      "title": "Think and Grow Rich (1937 / 1947 Print Edition Bibliographic Record)",
+      "author": "Napoleon Hill",
+      "date": "1937 (1947 printing)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "metadata_only",
+      "origin_url": "https://archive.org/details/thinkgrowrich1940000napo",
+      "fetch_strategy": "ia_meta",
+      "fetch_url": "https://archive.org/metadata/thinkgrowrich1940000napo",
+      "citation": "Hill, Napoleon. Think and Grow Rich. Meriden, CT: Ralston Society, 1937. Internet Archive (thinkgrowrich1940000napo).",
+      "notes": "Controlled-lending Internet Archive bibliographic record of Hill's bestselling 1937 book introducing his 'Invisible Counselors' nocturnal cabinet meetings and repeating his unverified Carnegie origin legend."
+    },
+    {
+      "id": "hill-chronicling-america-archival",
+      "title": "Early Career Legal & Newspaper Records (1908–1920): Lumber Fraud, Blue-Sky Warrants & FTC Complaint",
+      "author": "Library of Congress Chronicling America / Illinois Securities Dept. / Federal Trade Commission",
+      "date": "1908–1920",
+      "original_language": "en",
+      "source_type": "archival_reference",
+      "access_status": "archival_reference",
+      "origin_url": "https://www.loc.gov/collections/chronicling-america/",
+      "fetch_strategy": "archival_reference",
+      "citation": "U.S. Newspaper & Regulatory Filings (1908–1920): Acree-Hill Lumber Co. notices (Mobile/Wise County, 1908–1909); Chicago Tribune / Illinois 'Blue Sky Law' arrest warrant for George Washington Institute of Advertising (June 1918); Federal Trade Commission deceptive-advertising complaint against Hill's Golden Rule (1919–1920).",
+      "notes": "Documented archival summary of the contemporary legal and press trail compiled by biographers (e.g., Matt Novak, Paleofuture / Gizmodo archival investigation) contradicting Hill's polished origin story."
+    }
+  ]
+}

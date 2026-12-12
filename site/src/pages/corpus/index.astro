@@ -4,7 +4,8 @@ import { withBase } from '../../lib/urls';
 import { formatAccessStatus, formatSourceType, getManifest } from '../../lib/corpus';
 
 const manifest = getManifest();
-const searchJsonUrl = withBase('/data/search-index.json');
+const searchManifestUrl = withBase('/data/search-manifest.json');
+const searchDataBaseUrl = withBase('/data/');
 const corpusBaseUrl = withBase('/corpus/');
 const sourceTypes = Array.from(new Set(manifest.sources.map((s) => s.source_type))).sort();
 const languages = Array.from(new Set(manifest.sources.map((s) => s.original_language))).sort();
@@ -12,15 +13,16 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
 
 <BaseLayout
   title="Primary Source Corpus & Search — Figures of Speech"
-  description="Search and inspect cleaned primary-source manuscripts, speeches, legal treaties, and scholarly metadata across all figures."
+  description="Search and inspect cleaned primary-source manuscripts, speeches, legal treaties, and scholarly metadata across all twelve figures."
 >
   <section class="section">
     <div class="container">
-      <div class="eyebrow">Full-Text Search & Source Inventory</div>
+      <div class="eyebrow">Sharded Full-Text Search & Source Inventory</div>
       <h1 style="font-size: 2.45rem; margin-bottom: 0.6rem;">Primary Source Corpus</h1>
       <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1.75rem;">
-        Every claim on this site traces back to the {manifest.total_sources} primary and archival records catalogued below
-        ({manifest.total_words.toLocaleString()} cleaned words). Search passages directly in your browser or filter the catalog.
+        Every claim on this site traces back to the {manifest.total_sources} primary and archival records across{' '}
+        {manifest.total_figures} figures ({manifest.total_words.toLocaleString()} cleaned words). Search passages
+        directly via our per-figure sharded search index or filter the full catalog below.
       </p>
 
       <div class="card search-workbench">
@@ -30,13 +32,13 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
             <input
               id="corpus-q"
               type="search"
-              placeholder="Search keywords or phrases (e.g. Santangel, nueve á diez, abortion, morphine, Tordesillas)..."
+              placeholder="Search keywords or phrases (e.g. Santangel, Swedenborg, daimonion, Liberty Jail, Christ)..."
             />
           </div>
           <div>
             <label class="ui label-sm" for="filter-figure">Figure</label>
             <select id="filter-figure">
-              <option value="all">All Figures</option>
+              <option value="all">All Figures ({manifest.total_figures})</option>
               {manifest.figures.map((f) => <option value={f.figure}>{f.name}</option>)}
             </select>
           </div>
@@ -89,7 +91,7 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
                 data-lang={src.original_language}
                 data-access={src.access_status}
                 data-type={src.source_type}
-                data-search={`${src.title} ${src.author} ${src.notes} ${src.citation}`.toLowerCase()}
+                data-search={`${src.figure_name} ${src.title} ${src.author} ${src.notes} ${src.citation}`.toLowerCase()}
               >
                 <div style="display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.45rem;">
                   <span class="mono" style="font-size: 0.76rem; color: var(--brass); font-weight: 600;">
@@ -101,7 +103,7 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
                     <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
                   </div>
                 </div>
-                <h3 style="font-size: 1.2rem; margin-bottom: 0.25rem;">
+                <h3 style="font-size: 1.18rem; margin-bottom: 0.25rem;">
                   <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
                 </h3>
                 <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted); margin-bottom: 0.55rem;">
@@ -124,7 +126,7 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
   </section>
 </BaseLayout>
 
-<script is:inline define:vars={{ searchJsonUrl, corpusBaseUrl }}>
+<script is:inline define:vars={{ searchManifestUrl, searchDataBaseUrl, corpusBaseUrl }}>
   (() => {
     const qInput = document.getElementById('corpus-q');
     const figSel = document.getElementById('filter-figure');
@@ -136,8 +138,8 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
     const catalogCountEl = document.getElementById('catalog-count');
     const cards = Array.from(document.querySelectorAll('.catalog-card'));
 
-    let indexPromise = null;
-    let indexData = null;
+    let manifestPromise = null;
+    const shardCache = new Map();
 
     const params = new URLSearchParams(window.location.search);
     if (params.get('q')) qInput.value = params.get('q');
@@ -145,10 +147,7 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
     if (params.get('lang')) langSel.value = params.get('lang');
 
     function escapeHtml(str) {
-      return str
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;');
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
 
     function highlightTerms(snippet, terms) {
@@ -161,18 +160,38 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
       return html;
     }
 
-    function ensureIndex() {
-      if (indexData) return Promise.resolve(indexData);
-      if (!indexPromise) {
-        statusEl.textContent = 'Loading full-text corpus search index...';
-        indexPromise = fetch(searchJsonUrl)
-          .then((r) => r.json())
-          .then((json) => {
-            indexData = json.passages || [];
-            return indexData;
-          });
+    function getManifestData() {
+      if (!manifestPromise) {
+        manifestPromise = fetch(searchManifestUrl).then((r) => r.json());
       }
-      return indexPromise;
+      return manifestPromise;
+    }
+
+    async function loadPassages(figureFilter) {
+      const m = await getManifestData();
+      const targetShards = figureFilter === 'all'
+        ? m.shards
+        : m.shards.filter((sh) => sh.figure === figureFilter);
+
+      statusEl.textContent = figureFilter === 'all'
+        ? `Loading ${targetShards.length} corpus search shards...`
+        : `Loading ${figureFilter} search shard...`;
+
+      const lists = await Promise.all(
+        targetShards.map((sh) => {
+          if (shardCache.has(sh.figure)) {
+            return Promise.resolve(shardCache.get(sh.figure));
+          }
+          return fetch(`${searchDataBaseUrl}${sh.file}`)
+            .then((r) => r.json())
+            .then((json) => {
+              const p = json.passages || [];
+              shardCache.set(sh.figure, p);
+              return p;
+            });
+        })
+      );
+      return lists.flat();
     }
 
     function filterCatalog() {
@@ -206,11 +225,11 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
         return;
       }
 
-      const passages = await ensureIndex();
       const fig = figSel.value;
       const lang = langSel.value;
       const acc = accSel.value;
       const typ = typeSel.value;
+      const passages = await loadPassages(fig);
 
       const phraseMatch = rawQuery.match(/^"(.+)"$/);
       const terms = phraseMatch
@@ -230,23 +249,20 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
         let score = 0;
         let allPresent = true;
         for (const t of terms) {
-          const idx = hay.indexOf(t);
-          if (idx === -1) {
+          if (!hay.includes(t)) {
             allPresent = false;
             break;
           }
           score += p.t.toLowerCase().includes(t) ? 4 : 1;
           if (p.tr) score += 1.5;
         }
-        if (allPresent) {
-          matches.push({ p, score });
-        }
+        if (allPresent) matches.push({ p, score });
       }
 
       matches.sort((a, b) => b.score - a.score);
-      const top = matches.slice(0, 25);
+      const top = matches.slice(0, 30);
 
-      statusEl.textContent = `Found ${matches.length} matching passage(s) for "${rawQuery}"${matches.length > 25 ? ' (showing top 25)' : ''}.`;
+      statusEl.textContent = `Found ${matches.length} matching passage(s) for "${rawQuery}"${matches.length > 30 ? ' (showing top 30)' : ''}.`;
 
       if (!top.length) {
         resultsEl.hidden = false;

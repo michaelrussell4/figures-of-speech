@@ -1,0 +1,169 @@
+{
+  "slug": "napoleon-hill",
+  "name": "Napoleon Hill",
+  "epithet": "When the Primary Record Dismantles the Legend",
+  "lifespan": "1883–1970",
+  "era": "Progressive-Era Hucksterism & 20th-Century Self-Help",
+  "region": "Wise County, Virginia / Chicago / Washington, D.C.",
+  "roles": ["Self-Help Author", "Promoter & Magazine Publisher", "Creator of Think and Grow Rich"],
+  "editorialStance": "Critical Dossier: Claims Contradicted by Archive",
+  "summary": "Not every subject in Figures of Speech receives a gentler verdict. Putting Napoleon Hill's autobiographical claims alongside Andrew Carnegie's own Autobiography, early 1900s court records, and FTC filings reveals a strangely entertaining pattern of audacious invention.",
+  "leadThesis": "If anti-presentism rescues misunderstood figures like Columbus or Mother Teresa from unfair caricature, primary-source scrutiny works just as sharply in reverse when a figure's fame rests on a fabricated origin story. Napoleon Hill claimed for forty years that steel titan Andrew Carnegie personally commissioned him in 1908 to spend twenty years interviewing 500 captains of industry. Yet Andrew Carnegie's detailed 1920 Autobiography contains zero mentions of Napoleon Hill—and contemporary newspapers, Illinois blue-sky warrants, and FTC complaints paint a far funnier, shadier portrait of a serial promoter who kept reinventing himself until Think and Grow Rich finally made the pitch pay.",
+  "portraitInitials": "NH",
+  "accentColor": "#8C5820",
+  "readTimeMinutes": 9,
+  "historicalContext": [
+    {
+      "title": "The Late-Gilded Age Correspondence-School Boom",
+      "body": "Between 1905 and 1925, American magazines overflowed with mail-order 'success colleges,' patent-medicine ads, and stock-promotion schemes. Hill operated directly in this boom-and-bust milieu—launching one venture after another (lumber company, automobile school, candy shop, advertising institute, 'Golden Rule' magazine) before hitting gold in 1937."
+    },
+    {
+      "title": "Why Contemporaries Already Caught On",
+      "body": "Criticizing Hill isn't modern cynicism: Illinois securities regulators issued blue-sky fraud arrest warrants for him in 1918 over his George Washington Institute stock pitch, and the Federal Trade Commission investigated his magazine promotions in 1919–1920."
+    },
+    {
+      "title": "Spiritualism Rebranded as 'Mental Chemistry'",
+      "body": "Hill blended New Thought, late-Victorian spiritualism, and corporate salesmanship—replacing church theology with 'sex transmutation,' 'ether vibrations,' and nightly imaginary board meetings with dead heroes."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Commodified Mysticism & the 'Invisible Counselors'",
+    "summary": "Even a notorious self-help huckster had an unmistakable esoteric streak. Hill absorbed New Thought metaphysics and practiced nightly mental séances he called his 'Invisible Counselors'—treating the universe as a kind of cosmic radio transmitter tuned to desire.",
+    "experiences": [
+      {
+        "title": "The 'Invisible Counselors' Nocturnal Council (1937)",
+        "date": "1937",
+        "detail": "In Think and Grow Rich (detailed in our bibliographic record), Hill described closing his eyes every night to summon an imaginary council of nine dead men—Emerson, Paine, Edison, Darwin, Lincoln, Burbank, Napoleon, Ford, and Carnegie—asking each for character traits until his visualizations grew unnervingly vivid.",
+        "sourceId": "hill-think-and-grow-rich-meta"
+      },
+      {
+        "title": "The 'Master Mind' & Telepathic Ether in The Law of Success (1928)",
+        "date": "1928",
+        "detail": "Hill framed business networking as an occult-adjacent 'Master Mind' generating a third, unseen spiritual intelligence whenever minds harmonized around a definite chief aim.",
+        "sourceId": "hill-law-of-success-1928",
+        "quote": "Teaching, for the First Time in the History of the World, the True Philosophy upon which all Personal Success is Built."
+      }
+    ],
+    "whyItMatters": "Hill's genius as a promoter was translating American spiritualist hunger into corporate ambition—letting readers feel they were tapping mystical cosmic laws while chasing cash."
+  },
+  "timeline": [
+    {
+      "date": "1908–1909",
+      "title": "Acree-Hill Lumber Company Collapse",
+      "detail": "Hill's early Alabama/Virginia lumber venture ends in fraud allegations and newspaper notices seeking his whereabouts.",
+      "sourceId": "hill-chronicling-america-archival"
+    },
+    {
+      "date": "1915–1918",
+      "title": "Betsy Ross Candy & George Washington Institute Arrest Warrants",
+      "detail": "After being ousted from a Chicago candy venture, Hill launches the unaccredited George Washington Institute of Advertising and faces 1918 Illinois blue-sky warrants for attempting to sell $100,000 in stock against negligible assets.",
+      "sourceId": "hill-chronicling-america-archival"
+    },
+    {
+      "date": "1919–1920",
+      "title": "Hill's Golden Rule & FTC Complaint / Carnegie's Autobiography",
+      "detail": "The FTC charges Hill's magazine with deceptive ads; meanwhile, Andrew Carnegie's posthumous Autobiography (1920) is published with zero mention of Hill.",
+      "sourceId": "hill-carnegie-autobiography-1920"
+    },
+    {
+      "date": "1928",
+      "title": "The Law of Success in Sixteen Lessons",
+      "detail": "Hill publishes his 16-lesson course dedicated to 'ANDREW CARNEGIE Who suggested the writing of the course'—nine years after Carnegie's death, when Carnegie could no longer dispute it.",
+      "sourceId": "hill-law-of-success-1928"
+    },
+    {
+      "date": "1937",
+      "title": "Think and Grow Rich",
+      "detail": "Condensed during the Great Depression into a snappy, iconic bestseller that turns Hill's origin myth into modern business folklore.",
+      "sourceId": "hill-think-and-grow-rich-meta"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "andrew-carnegie-commission",
+      "claim": "Andrew Carnegie personally mentored young Napoleon Hill in 1908 and commissioned his twenty-year research into the secrets of wealth.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Zero contemporaneous evidence exists of any meeting between Hill and Carnegie; Hill first claimed Carnegie's patronage in print in the 1920s, safely after Carnegie died in 1919.",
+      "analysis": "Hill dedicated his 1928 Law of Success to Andrew Carnegie 'Who suggested the writing of the course,' and later claimed a three-day marathon conversation in 1908 launched his life's work. Yet Andrew Carnegie—an obsessive correspondent and proud mentor who kept meticulous records—mentions Napoleon Hill zero times across his entire 117,000-word 1920 Autobiography, nor do Carnegie's papers preserve a single letter from Hill.",
+      "primaryEvidence": [
+        {
+          "quote": "Dedicated to ANDREW CARNEGIE Who suggested the writing of the course, and to HENRY FORD Whose astounding achievements form the foundation for practically all of the Sixteen Lessons...",
+          "sourceId": "hill-law-of-success-1928",
+          "sourceLabel": "Napoleon Hill, The Law of Success (1928)",
+          "date": "1928",
+          "originalLanguage": "en",
+          "contextNote": "Contrast Hill's sweeping 1928 dedication with Andrew Carnegie's 1920 Autobiography in our corpus, which has 0 matches for 'Napoleon Hill.'"
+        }
+      ]
+    },
+    {
+      "id": "self-made-ethical-success-guru",
+      "claim": "Hill taught a proven, honest blueprint for business success grounded in his own spotless career.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Contemporary newspaper and regulatory records document repeated business collapses, blue-sky fraud warrants (1918), and an FTC deceptive-advertising complaint (1919) long before he sold 'success.'",
+      "analysis": "What makes Hill's biography darkly comic is how shamelessly he kept pitching 'mastery' while leaving a trail of unpaid debts, vanished schools, and angry partners across Virginia, Alabama, Washington, D.C., and Chicago. Rather than proving his principles worked in commerce, Hill discovered that selling the dream of wealth was far more lucrative than running a legitimate lumberyard or candy shop.",
+      "primaryEvidence": [
+        {
+          "quote": "U.S. Newspaper & Regulatory Filings (1908–1920): Acree-Hill Lumber Co. notices; Chicago / Illinois 'Blue Sky Law' arrest warrant for George Washington Institute of Advertising (June 1918); FTC complaint against Hill's Golden Rule (1919–1920).",
+          "sourceId": "hill-chronicling-america-archival",
+          "sourceLabel": "Archival Legal & Press Record (1908–1920)",
+          "date": "1908–1920",
+          "originalLanguage": "en",
+          "contextNote": "Contemporary legal notices from Hill's pre-1928 career directly contradict his self-styled legend as Carnegie's chosen researcher."
+        }
+      ]
+    },
+    {
+      "id": "enduring-psychological-appeal",
+      "claim": "Despite his fabrications, Hill's books genuinely shaped modern motivational psychology and goal-setting culture.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "True: whatever one thinks of his veracity, Hill distilled New Thought confidence, definite purpose, and visualization into prose so punchy that millions still read it nearly a century later.",
+      "analysis": "Even critics have to tip their hats to his craft as a writer of slogans. Strip away the fake Carnegie interviews and the dubious lumber deals, and Think and Grow Rich remains a masterwork of Depression-era persuasive storytelling—demonstrating why 'success literature' often thrives precisely by inventing an irresistible origin myth.",
+      "primaryEvidence": [
+        {
+          "quote": "Controlled-lending archival record of Think and Grow Rich (1937 / 1947 edition), introducing his 'Invisible Counselors' and Carnegie origin legend.",
+          "sourceId": "hill-think-and-grow-rich-meta",
+          "sourceLabel": "Think and Grow Rich (Internet Archive Record)",
+          "date": "1937",
+          "originalLanguage": "en",
+          "contextNote": "Its global commercial longevity shows how powerfully a fabricated narrative can outlive contemporary legal scandals."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "The Grand 1928 Title Page & Carnegie Claim",
+      "date": "1928",
+      "sourceId": "hill-law-of-success-1928",
+      "sourceLabel": "The Law of Success in Sixteen Lessons",
+      "quote": "Teaching, for the First Time in the History of the World, the True Philosophy upon which all Personal Success is Built.",
+      "commentary": "Pure Napoleon Hill: audacious, breathless certainty backed by a dead philanthropist's borrowed authority."
+    },
+    {
+      "title": "Andrew Carnegie's Silence (1920)",
+      "date": "1920",
+      "sourceId": "hill-carnegie-autobiography-1920",
+      "sourceLabel": "Autobiography of Andrew Carnegie",
+      "quote": "[Zero mentions of 'Napoleon Hill' across 117,001 words of Andrew Carnegie's complete autobiography.]",
+      "commentary": "Sometimes the loudest primary-source evidence is an unmistakable archival silence."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "The popular self-help myth treats Hill as an authoritative historian of Gilded Age billionaires rather than an inventive storyteller.",
+      "Treating him purely as a solemn villain misses the sheer comedic audacity of what he got away with in print."
+    ],
+    "whatSurvivesScrutiny": [
+      "There is zero credible primary evidence that Andrew Carnegie ever commissioned Hill—and Hill only claimed it in books published after Carnegie's death.",
+      "Contemporary press and legal records document multiple failed promotions, a 1918 Illinois blue-sky warrant, and an FTC deceptive-advertising complaint."
+    ],
+    "closingSynthesis": "Napoleon Hill is the cautionary foil to our entire archive: a reminder that you can't just believe a charismatic author's own press release—check the contemporary court filings and the mentor's own autobiography."
+  },
+  "sourceIds": [
+    "hill-law-of-success-1928",
+    "hill-carnegie-autobiography-1920",
+    "hill-think-and-grow-rich-meta",
+    "hill-chronicling-america-archival"
+  ]
+}

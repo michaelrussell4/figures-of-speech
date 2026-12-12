@@ -1,0 +1,61 @@
+{
+  "figure": "johnny-appleseed",
+  "name": "Johnny Appleseed (John Chapman)",
+  "lifespan": "1774–1845",
+  "era": "Early American Frontier & Swedenborgian Mysticism",
+  "sources": [
+    {
+      "id": "appleseed-haley-1871",
+      "title": "Johnny Appleseed: A Pioneer Hero (Harper's New Monthly Magazine, 1871)",
+      "author": "W. D. Haley",
+      "date": "1871-11",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/johnnyappleseedp00hale",
+      "fetch_strategy": "ia_text",
+      "citation": "Haley, W. D. 'Johnny Appleseed: A Pioneer Hero.' Harper's New Monthly Magazine 43, no. 258 (November 1871). Reprint, Fort Wayne, 1955. Internet Archive (johnnyappleseedp00hale).",
+      "notes": "Foundational 19th-century biographical sketch compiled from Ohio/Indiana frontier witnesses, documenting Chapman's Swedenborgian tracts, angel conversations, vegetarian/animal-gentleness ethics, and real apple nurseries."
+    },
+    {
+      "id": "appleseed-knew-him-1922",
+      "title": "Johnny Appleseed by One Who Knew Him (1922)",
+      "author": "William M. Glines (Fort Wayne / Ohio Witness Recollections)",
+      "date": "1922",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/johnnyappleseedb00glin",
+      "fetch_strategy": "ia_text",
+      "citation": "Johnny Appleseed by One Who Knew Him. 1922. Internet Archive (johnnyappleseedb00glin).",
+      "notes": "Firsthand pioneer recollection preserving personal memories of John Chapman's habits, Swedenborgian preaching, and frontier hospitality."
+    },
+    {
+      "id": "appleseed-howe-ohio-1848",
+      "title": "Historical Collections of Ohio (1848) — Early John Chapman Annals",
+      "author": "Henry Howe",
+      "date": "1848",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/historicalcollect00inhowe",
+      "fetch_strategy": "ia_text",
+      "citation": "Howe, Henry. Historical Collections of Ohio. Cincinnati: Bradley & Anthony, 1848. Internet Archive (historicalcollect00inhowe).",
+      "notes": "Collected in Ohio just two years after Chapman's death while settlers who knew him personally were alive; documents his Swedenborgian book-tearing distribution and frontier travels."
+    },
+    {
+      "id": "appleseed-swedenborg-heaven-hell",
+      "title": "Heaven and Its Wonders and Hell (From Things Heard and Seen)",
+      "author": "Emanuel Swedenborg",
+      "date": "1758 (English edition)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/15345",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/15345/pg15345.txt",
+      "citation": "Swedenborg, Emanuel. Heaven and Its Wonders and Hell: From Things Heard and Seen. 1758. Project Gutenberg #15345.",
+      "notes": "The central Swedenborgian mystical treatise—describing angelic societies, spiritual correspondence, and 'news right fresh from heaven'—that John Chapman carried and read aloud across Ohio and Indiana."
+    }
+  ]
+}

@@ -30,6 +30,34 @@
       "body": "Refuting presentism does not mean pretending 15th-century contemporaries saw nothing wrong. Queen Isabella rejected Columbus's shipments of enslaved indigenous vassals, and in 1500 the Catholic Monarchs dispatched Royal Commissioner Francisco de Bobadilla to investigate complaints of severe misrule—resulting in Columbus's arrest and return to Spain in irons."
     }
   ],
+  "spiritualDimension": {
+    "heading": "Prophecy, Fever Visions, and the 'Christ-Bearer' Mission",
+    "summary": "Secular textbooks almost always portray Christopher Columbus as a strictly commercial gold-seeker or pragmatic map-gambler. Yet his own manuscripts—especially the Libro de las Profecías (1501–1502) and his Fourth Voyage Lettera Rarissima (1503)—reveal a deeply apocalyptic, Franciscan-leaning mystic who signed his letters 'Xpo FERENS' ('Christ-bearer') and believed the Holy Spirit guided his Atlantic crossing.",
+    "experiences": [
+      {
+        "title": "The Veragua / Jamaica Fever Vision (1503)",
+        "date": "1503",
+        "detail": "Marooned off Veragua with worm-eaten ships, sick with fever and surrounded by hostile currents, Columbus fell asleep exhausted on the stern castle and recorded hearing a direct, compassionate divine voice rebuking his despair and reminding him of Moses and David.",
+        "sourceId": "columbus-northmen-columbus-cabot-1906",
+        "quote": "At length, groaning with exhaustion, I fell asleep, and heard a compassionate voice address me thus: 'O fool, and slow to believe and to serve thy God, the God of all! what did He do more for Moses, or for David his servant, than He has done for thee?... He gave thee also the keys of those barriers of the ocean sea which were closed with such mighty chains...'"
+      },
+      {
+        "title": "Illumination by the Holy Spirit & The Book of Prophecies (1501–1502)",
+        "date": "1501–1502",
+        "detail": "Working alongside Carthusian monk Fray Gaspar Gorricio at Las Cuevas in Seville, Columbus compiled biblical prophecies and explicitly told Ferdinand and Isabella that mathematics and world maps alone did not explain his discovery—it was an urgent prophetic fire lit by the Holy Spirit to hasten the gospel before the seventh millennium and fund the recovery of Jerusalem.",
+        "sourceId": "columbus-relaciones-cartas-1892",
+        "quote": "Who doubts that this light was from the Holy Spirit—as well as in me—which with marvelous rays of clarity consoled Your Highnesses with His holy and sacred Scripture... urging me onward, and continually without ceasing for a single moment they urge me on with great haste?"
+      },
+      {
+        "title": "Pneumatology Across Borders & Franciscan Devotion",
+        "date": "1501–1506",
+        "detail": "In his late years Columbus wore a simple Franciscan cord/habit in Spain, signed himself Xpo FERENS, and remarkably insisted in the Book of Prophecies that 'the Holy Spirit works in Christians, Jews, Moors, and in all others of every sect, and not only in the learned, but in the unlearned.'",
+        "sourceId": "columbus-relaciones-cartas-1892",
+        "quote": "I say that the Holy Spirit works in Christians, Jews, Moors, and in all others of every sect, and not only in the learned, but in the unlearned..."
+      }
+    ],
+    "whyItMatters": "Columbus's mystical certainty cuts both ways historically: it explains his extraordinary courage to sail into an unmapped ocean when learned councils mocked him—and it also helps explain his tragic blind spots in Hispaniola, where viewing himself as God's prophetic instrument made him unforgiving toward rebels and tragically paternalistic toward indigenous peoples he assumed were waiting for conversion."
+  },
   "timeline": [
     {
       "date": "April 17 & 30, 1492",

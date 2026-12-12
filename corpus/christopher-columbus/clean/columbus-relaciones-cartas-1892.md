@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/BRes140146
 citation: 'Colón, Cristóbal. Relaciones y cartas de Cristóbal Colón. Biblioteca Clásica, vol. 164. Madrid: Librería de la Viuda de Hernando y Cª, 1892. Internet Archive (BRes140146).'
 notes: Complete Spanish compilation of Columbus's first-voyage Diario (Las Casas abstract), Santángel letter, Chanca's second-voyage letter, third and fourth voyage relations, and the 1500 letter to Doña Juana de la Torre.
-fetched_at: '2026-12-12T14:26:10.631623+00:00'
+fetched_at: '2026-12-12T15:52:46.216659+00:00'
 sha256: bad4596bf36e4c884b2d2a76d6b5c033e263476be62d2f8c3c1d5abba3c6db90
 word_count: 144939
 ---

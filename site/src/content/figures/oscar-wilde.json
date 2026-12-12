@@ -1,0 +1,147 @@
+{
+  "slug": "oscar-wilde",
+  "name": "Oscar Wilde",
+  "epithet": "Beyond the Witty Dandy: The 1895 Trials and the Prison Awakening of De Profundis",
+  "lifespan": "1854–1900",
+  "era": "Victorian Fin-de-Siècle London & Reading Gaol",
+  "region": "Dublin / Oxford / London / Paris",
+  "roles": ["Playwright & Essayist", "Aesthetic Critic", "Prison Reform Witness"],
+  "editorialStance": "Reappraisal: Wit & Spiritual Depth",
+  "summary": "Popular culture freezes Oscar Wilde as a sparkling epigram machine in a velvet coat. Pairing the verbatim 1895 courtroom shorthand transcripts with De Profundis and The Ballad of Reading Gaol uncovers a far braver, more tragic, and deeply spiritual artist—one who found humility, compassion, and Christ inside a Victorian prison cell.",
+  "leadThesis": "If you only know Oscar Wilde from clever internet quote cards, you miss half the man—and the bravest part of his life. The 1906 shorthand transcripts of his 1895 libel and criminal trials show Wilde initially matching Edward Carson's cross-examination wit for wit before hubris turned into catastrophe, hard labor, and bankruptcy. Yet inside Reading Gaol, stripped of fame, family, and applause, Wilde composed De Profundis—a luminous, aching meditation on sorrow, humility, and Jesus Christ as the supreme poet of human suffering—before dying in Paris exile received into the Catholic Church.",
+  "portraitInitials": "OW",
+  "accentColor": "#63324B",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Victorian Criminal Law & the 1895 Queensberry Gamble",
+      "body": "Wilde did not start in the dock as a defendant: stung by the Marquess of Queensberry leaving an insulting card at his club, Wilde fatally sued Queensberry for criminal libel. When Queensberry's investigators produced working-class male witnesses under the 1885 Labouchère Amendment ('gross indecency'), the libel collapse triggered Wilde's own criminal prosecution."
+    },
+    {
+      "title": "Two Years of Victorian Hard Labor",
+      "body": "Sentenced to two years' imprisonment with hard labor—picking oakum, turning the crank/treadwheel, sleeping on bare plank beds, forbidden speech—Wilde endured brutal penal conditions that shattered his health and moved him to write The Ballad of Reading Gaol against prison cruelty toward children and condemned inmates."
+    },
+    {
+      "title": "Classical Scholar Beneath the Epigrams",
+      "body": "Before becoming London's celebrity playwright, Wilde won a Double First in Classics (Greats) at Magdalen College, Oxford—an erudition visible across Intentions and his courtroom appeal to Plato."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Sorrow, Humility & Christ as the Supreme Artist in Reading Gaol",
+    "summary": "Critics often overlook how deeply religious Wilde's imagination became in prison. In De Profundis—written on prison-issue blue foolscap paper—Wilde wrestled honestly with his own vanity and articulated one of the most original Christological reflections in modern English prose.",
+    "experiences": [
+      {
+        "title": "Christ & the True Life of the Artist (De Profundis, 1897)",
+        "date": "1897",
+        "detail": "In Reading Gaol, Wilde read the Greek Gospels and saw Christ not as a solemn Victorian moralist, but as the supreme romantic artist who transformed suffering, outcasts, and sorrow into beauty.",
+        "sourceId": "wilde-de-profundis-1897",
+        "quote": "I see a far more intimate and immediate connection between the true life of Christ and the true life of the artist; and I take a keen pleasure in the reflection that long before sorrow had made my days her own and bound me to her wheel I had written in The Soul of Man that he who would lead a Christ-like life must be entirely and absolutely himself..."
+      },
+      {
+        "title": "Humility Learned in Chains & Deathbed Reception (1897–1900)",
+        "date": "1897–1900",
+        "detail": "In De Profundis, Wilde confessed that success had hardened him and only prison sorrow broke open his compassion; three years later in Paris on November 29, 1900, a Passionist priest baptized and received a dying Wilde into the Roman Catholic Church, a longing dating back to his Oxford youth.",
+        "sourceId": "wilde-de-profundis-1897"
+      }
+    ],
+    "whyItMatters": "Reducing Wilde to salon quips ignores his spiritual transformation in Reading Gaol: the superficial dandy died in prison, and what walked out wrote De Profundis and The Ballad of Reading Gaol."
+  },
+  "timeline": [
+    {
+      "date": "1891",
+      "title": "Intentions & The Soul of Man under Socialism",
+      "detail": "Publishes his sharpest aesthetic and social essays while riding literary triumph in London.",
+      "sourceId": "wilde-intentions-1891"
+    },
+    {
+      "date": "February–May 1895",
+      "title": "The Queensberry Libel Suit & Old Bailey Criminal Trials",
+      "detail": "At the height of The Importance of Being Earnest's triumph, Wilde's libel suit collapses; after a hung first criminal jury, he is convicted and sentenced to two years' hard labor.",
+      "sourceId": "wilde-trial-shorthand-1906"
+    },
+    {
+      "date": "1897",
+      "title": "Writes De Profundis in Reading Gaol",
+      "detail": "Composes his 50,000-word prison letter to Lord Alfred Douglas confronting vanity, ruin, and spiritual rebirth.",
+      "sourceId": "wilde-de-profundis-1897"
+    },
+    {
+      "date": "1898–1900",
+      "title": "The Ballad of Reading Gaol & Death in Paris",
+      "detail": "Publishes his searing poem on prison reform in 1898; dies in Paris on November 30, 1900 after receiving Catholic last rites.",
+      "sourceId": "wilde-reading-gaol-1898"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "frivolous-dandy-only",
+      "claim": "Oscar Wilde was merely a shallow aesthetic dandy who cared only for fashion and witty one-liners.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "His Oxford Classics scholarship, Intentions, De Profundis, and campaign against child imprisonment in Reading Gaol reveal profound philosophical and moral seriousness beneath the wit.",
+      "analysis": "Wilde used paradox as a scalpel against Victorian hypocrisy. Even at his trial's darkest hour, he defended 'the love that dare not speak its name' in philosophical terms drawn from Plato and David and Jonathan—drawing spontaneous applause in the Old Bailey courtroom—and after prison risked his last energies exposing the cruelty of locking children in solitary confinement.",
+      "primaryEvidence": [
+        {
+          "quote": "The love he alluded to was that between an elder and younger man, as between David and Jonathan; such love as Plato made the basis of his philosophy...",
+          "sourceId": "wilde-trial-shorthand-1906",
+          "sourceLabel": "1895 Trial Shorthand Transcript (1906 ed.)",
+          "date": "1895",
+          "originalLanguage": "en",
+          "contextNote": "Verbatim courtroom exchange showing Wilde refusing cowardly evasion under brutal cross-examination."
+        }
+      ]
+    },
+    {
+      "id": "self-inflicted-catastrophe",
+      "claim": "Wilde was solely an innocent victim blindsided by Victorian prejudice with no role in his own downfall.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "The Labouchère Amendment was undeniably unjust—yet Wilde's own reckless decision to sue the Marquess of Queensberry for criminal libel despite friends begging him to flee forced the state's prosecution.",
+      "analysis": "De Profundis itself refuses cheap victimhood: Wilde fiercely blames himself for letting pride and obsession with Lord Alfred Douglas override common sense when he initiated the Queensberry libel suit and stayed in London between trials rather than crossing to France.",
+      "primaryEvidence": [
+        {
+          "quote": "The ideals that we owe to Christ are the ideals of the man who abandons society entirely, or of the man who resists society absolutely.",
+          "sourceId": "wilde-soul-of-man-1891",
+          "sourceLabel": "The Soul of Man under Socialism (1891)",
+          "date": "1891",
+          "originalLanguage": "en",
+          "contextNote": "Even before 1895, Wilde understood the perilous price of colliding with rigid social orthodoxy."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Christ and the Artist (De Profundis, 1897)",
+      "date": "1897",
+      "sourceId": "wilde-de-profundis-1897",
+      "sourceLabel": "De Profundis",
+      "quote": "I see a far more intimate and immediate connection between the true life of Christ and the true life of the artist...",
+      "commentary": "Written inside Reading Gaol—shattering the shallow caricature of Wilde as merely flippant."
+    },
+    {
+      "title": "On Individualism & Pain (1891)",
+      "date": "1891",
+      "sourceId": "wilde-soul-of-man-1891",
+      "sourceLabel": "The Soul of Man under Socialism",
+      "quote": "The ideals that we owe to Christ are the ideals of the man who abandons society entirely, or of the man who resists society absolutely.",
+      "commentary": "Prophetic words penned four years before his own collision with Victorian law."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "The epigram-quoting velvet dandy hides an Oxford classicist, serious social critic, and deeply penitent prison writer.",
+      "His prison spirituality in De Profundis and deathbed Catholic reception were genuine, not theatrical stunts."
+    ],
+    "whatSurvivesScrutiny": [
+      "Wilde's fatal vanity in launching the 1895 Queensberry libel suit—and his turbulent, self-destructive entanglement with Alfred Douglas—brought on a disaster friends begged him to avoid.",
+      "The Victorian criminalization of private consensual relations and brutal prison hard-labor system inflicted genuine, disproportionate cruelty."
+    ],
+    "closingSynthesis": "Oscar Wilde lived two lives in forty-six years: the glittering prince of London wit, and the broken prisoner who found unexpected spiritual clarity at the bottom of Reading Gaol."
+  },
+  "sourceIds": [
+    "wilde-de-profundis-1897",
+    "wilde-reading-gaol-1898",
+    "wilde-soul-of-man-1891",
+    "wilde-intentions-1891",
+    "wilde-trial-shorthand-1906"
+  ]
+}

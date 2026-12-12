@@ -1,18 +1,23 @@
 # Figures of Speech
 
-**Primary-source historical dossiers challenging modern presentism and internet caricature.**
+**Primary-source historical dossiers challenging modern presentism, secular erasure, and internet caricature.**
 
 Live site: **https://michaelrussell4.github.io/figures-of-speech/**
 
-## What This Project Does
+## Profiled Figures (12 Live Dossiers · 85 Sources · ~4.8M Cleaned Words)
 
-1. **Primary-Source Corpus (`corpus/`)**: Collects, preserves, and standardizes primary manuscripts, voyage logs, speeches, legal charters, peer-reviewed medical/regulatory records, and archival finding-aid pointers into UTF-8 Markdown with YAML frontmatter and SHA-256 verification.
-2. **Python CLI Pipeline (`src/figures_of_speech/`)**:
-   - `fetch`: Polite HTTP/API downloader (`httpx`) supporting HTML, plain text, Project Gutenberg, Library of Congress, Internet Archive, PubMed/PMC XML, Crossref, OpenAlex, and archival references.
-   - `clean`: Strips boilerplate, normalizes OCR and character encodings, emits standardized Markdown under `corpus/<figure>/clean/`, and updates `corpus/manifest.json`.
-   - `index`: Chunks cleaned texts and English companion translations (`corpus/<figure>/translations/*.en.md`) into a local SQLite FTS5 + BM25 search database (`corpus/search.db`) and exports compact static search JSON (`site/public/data/search-index.json`) for browser search.
-   - `search` & `status`: Instant command-line querying and corpus inventory reporting.
-3. **Static Editorial Site (`site/`)**: Built with **Astro 5**, featuring light/dark archival themes, primary-source claim audits with verdict filters, bilingual/side-by-side translation toggles, client-side full-text corpus search, and a scalable Content Collection architecture.
+- **Christopher Columbus** (*c. 1451–1506*) — First Voyage *Diario*, 1492 Privileges, Treaty of Tordesillas, 1500 Juana de la Torre letter, *Libro de las Profecías*, and Las Casas.
+- **Mother Teresa** (*1910–1997*) — 1979 Oslo Nobel speeches, Vatican 2003/2016 dossiers, *Lancet* medical records, India 1985 NDPS Act palliative context, and *Come Be My Light*.
+- **Johnny Appleseed (John Chapman)** (*1774–1845*) — Haley (1871), Henry Howe (1848), 1922 witness recollections, and Emanuel Swedenborg's *Heaven and Hell*.
+- **Galileo Galilei** (*1564–1642*) — 1615 *Letter to Grand Duchess Christina*, Cardinal Bellarmine's letters/certificate, 1633 depositions/sentence/abjuration, and Favaro's Vatican dossier.
+- **Joseph Smith** (*1805–1844*) — *The Joseph Smith Papers* (1832 & 1838 First Visions, 1839 Liberty Jail letter, 1842 Wentworth Letter, 1844 King Follett Discourse & Nauvoo Council minutes), Lucy Mack Smith memoir, and *Book of Mormon*.
+- **Napoleon Hill** (*1883–1970*) — *The Law of Success* (1928) audited against Andrew Carnegie's *Autobiography* (1920), *Think and Grow Rich* metadata, and 1908–1920 legal/FTC archival records.
+- **Johann Sebastian Bach** (*1685–1750*) — Forkel (1802) and Philipp Spitta's documentary appendices (Arnstadt consistory, Weimar arrest, 1730 *Entwurf* & Erdmann letter).
+- **Isaac Newton** (*1643–1727*) — *Principia*, *Opticks*, *Prophecies of Daniel*, and *The Newton Project* theological, alchemical, and Royal Mint archives.
+- **Brigham Young** (*1801–1877*) — *Journal of Discourses* Vols. 1–2, *Discourses of Brigham Young*, and Utah territorial/Office Files archival records.
+- **Gottfried Wilhelm Leibniz** (*1646–1716*) — *Theodicy* (1710), *Monadology* (1714), *Philosophical Works* (1890), and the 1717 *Leibniz–Clarke Correspondence*.
+- **Socrates** (*470–399 BCE*) — Plato (*Apology*, *Crito*, *Phaedo*), Xenophon (*Memorabilia*, *Apology*), and Aristophanes (*The Clouds*).
+- **Oscar Wilde** (*1854–1900*) — *De Profundis*, *Ballad of Reading Gaol*, *Soul of Man*, *Intentions*, and 1906 shorthand reports of the 1895 trials.
 
 ## Quick Start
 
@@ -24,8 +29,10 @@ uv run figures-of-speech status
 uv run figures-of-speech fetch
 uv run figures-of-speech clean
 uv run figures-of-speech index
-uv run figures-of-speech search '"good servants"' --figure christopher-columbus
+uv run figures-of-speech search '"Swedenborg"' --figure johnny-appleseed
 ```
+
+Note: Raw downloads under `corpus/*/raw/` are gitignored and reproducible anytime with `uv run figures-of-speech fetch`. Browser search is exported as per-figure JSON shards (`site/public/data/search-manifest.json` + `site/public/data/search/<figure>.json`), while `corpus/search.db` indexes 100% of every passage locally with SQLite FTS5 + BM25.
 
 ### Static Site (`site/`)
 
@@ -35,10 +42,3 @@ npm install
 npm run dev      # http://localhost:4321/figures-of-speech/
 npm run build    # outputs to site/dist/
 ```
-
-## Adding a New Historical Figure
-
-1. Create `corpus/<slug>/sources.json` defining primary-source URLs and metadata.
-2. Run `uv run figures-of-speech fetch --figure <slug>`, `clean --figure <slug>`, add any `translations/*.en.md` files, and run `index`.
-3. Add `site/src/content/figures/<slug>.json` matching the Zod schema in `site/src/content.config.ts`.
-4. Commit and push to `main`; GitHub Actions automatically builds and deploys to GitHub Pages.

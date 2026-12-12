@@ -1,0 +1,54 @@
+{
+  "figure": "isaac-newton",
+  "updated_at": "2026-12-12T15:48:07.975935+00:00",
+  "results": [
+    {
+      "id": "newton-principia-1687",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "newton-principia-1687.txt",
+      "bytes": 851750
+    },
+    {
+      "id": "newton-opticks-1704",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "newton-opticks-1704.txt",
+      "bytes": 596299
+    },
+    {
+      "id": "newton-prophecies-daniel-1733",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "newton-prophecies-daniel-1733.txt",
+      "bytes": 450220
+    },
+    {
+      "id": "newton-project-them00001",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "raw_file": "newton-project-them00001.html",
+      "bytes": 58004
+    },
+    {
+      "id": "newton-project-alchemical-catalog",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "raw_file": "newton-project-alchemical-catalog.html",
+      "bytes": 55160
+    },
+    {
+      "id": "newton-project-mint-catalog",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "raw_file": "newton-project-mint-catalog.html",
+      "bytes": 52906
+    }
+  ]
+}

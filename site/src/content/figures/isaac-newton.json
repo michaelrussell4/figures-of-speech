@@ -1,0 +1,161 @@
+{
+  "slug": "isaac-newton",
+  "name": "Isaac Newton",
+  "epithet": "Alchemist, Apocalypticist, and Ruthless Royal Mint Warden",
+  "lifespan": "1643–1727",
+  "era": "Restoration England & Scientific Revolution",
+  "region": "Woolsthorpe / Cambridge / London",
+  "roles": ["Lucasian Professor of Mathematics", "President of the Royal Society", "Master of the Royal Mint"],
+  "editorialStance": "Reappraisal: Full Manuscript Record",
+  "summary": "Modern textbooks sanitize Sir Isaac Newton into a purely secular clockwork physicist hit on the head by an apple. His own manuscripts at The Newton Project, Principia's General Scholium, and his Prophecies of Daniel reveal a man who wrote far more on alchemy and biblical apocalypse than on physics—and hunted counterfeiters ruthlessly.",
+  "leadThesis": "When John Maynard Keynes purchased Newton's long-hidden Portsmouth papers at Sotheby's in 1936, he famously concluded Newton was 'not the first of the age of reason' but 'the last of the magicians.' Our primary corpus—combining Newton's Principia, Opticks, Observations upon the Prophecies of Daniel, and The Newton Project's Latin and English manuscripts—shows a single fiercely unified mind: Newton believed gravity, light, alchemical 'vegetation,' and Daniel's prophecies were all different chapters of one divine prisca sapientia (ancient wisdom) lost after Eden.",
+  "portraitInitials": "IN",
+  "accentColor": "#284B63",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "Natural Philosophy as Theology, Not Secular Science",
+      "body": "In 17th-century Cambridge, physics was 'natural philosophy'—exploring God's creation. Newton explicitly added the General Scholium to the Principia and Queries 28 and 31 to Opticks to insist that gravity and cosmic order pointed directly to an active, omnipresent Creator."
+    },
+    {
+      "title": "Secret Heterodoxy Under the Test Act",
+      "body": "Because Cambridge Fellows were legally required to swear orthodox Anglican Trinitarian doctrine, Newton kept his passionate anti-Trinitarian (Arian) church-history manuscripts locked in trunks—even obtaining a rare royal dispensation from Charles II to avoid Anglican ordination."
+    },
+    {
+      "title": "From Cloistered Scholar to London Prosecutor",
+      "body": "Leaving Cambridge in 1696 to become Warden (and later Master) of the Royal Mint, Newton transformed into a formidable administrator who stabilized England's recoinage and personally interrogated scores of clippers and counterfeiters—sending notorious forgers like William Chaloner to the gallows at Tyburn."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Apocalyptic Chronology, Alchemy & Secret Arian Faith",
+    "summary": "Newton devoted roughly one million words to alchemy and over one million words to biblical prophecy and early church history—more than his published mathematics and physics combined. Understanding his mysticism is impossible to separate from his science.",
+    "experiences": [
+      {
+        "title": "Tuba Quarta & Apocalyptic Exegesis (THEM00001)",
+        "date": "c. 1670s",
+        "detail": "Written in the very decade of his optical breakthroughs, this Latin manuscript synchronizes Roman and Gothic war chronicles (Procopius, Cassiodorus, Pope Gregory the Great) with the trumpets of the Book of Revelation—reflecting Newton's lifelong certainty that God encoded history's timeline in Scripture.",
+        "sourceId": "newton-project-them00001",
+        "quote": "In the years 533 & 534 war was waged in Africa... we rightly establish that the north wind now blows, and the Fourth Trumpet has begun to sound."
+      },
+      {
+        "title": "Observations upon the Prophecies of Daniel (1733)",
+        "date": "1733 (posthumous)",
+        "detail": "Newton argued that God gave the prophecies of Daniel and John not to turn readers into fortune-tellers, but so that after fulfillment they would testify unmistakably to divine Providence.",
+        "sourceId": "newton-prophecies-daniel-1733",
+        "quote": "The kingdoms represented by the second and third Beasts, or the Bear and Leopard, are again described by Daniel in his last Prophecy..."
+      },
+      {
+        "title": "Alchemical Lab Notebooks & Divine Presence in Opticks",
+        "date": "1669–1704",
+        "detail": "Across decades of secretive furnace work catalogued at The Newton Project, Newton sought the active 'vegetative' spirit of matter—while in Opticks Query 31 he praised the 'powerful ever-living Agent' sustaining the universe.",
+        "sourceId": "newton-project-alchemical-catalog"
+      }
+    ],
+    "whyItMatters": "Treating Newton's theology and alchemy as embarrassing quirks misreads his mind: Newton genuinely believed God's universe had subtle active principles that mechanical materialism alone could never explain."
+  },
+  "timeline": [
+    {
+      "date": "1665–1667",
+      "title": "The Plague Years (Annus Mirabilis)",
+      "detail": "At Woolsthorpe Manor, develops fluxions (calculus), prism optics experiments, and early inverse-square gravitational insights.",
+      "sourceId": "newton-opticks-1704"
+    },
+    {
+      "date": "1670s–1690s",
+      "title": "Secret Theological & Alchemical Manuscripts",
+      "detail": "Writes massive manuscripts on Revelation (Tuba Quarta), early Church Trinitarian controversies, and chymical experiments.",
+      "sourceId": "newton-project-them00001"
+    },
+    {
+      "date": "1687 (2nd ed. 1713)",
+      "title": "Principia Mathematica & General Scholium",
+      "detail": "Publishes universal gravitation and laws of motion, adding the famous theological General Scholium in the second edition.",
+      "sourceId": "newton-principia-1687"
+    },
+    {
+      "date": "1696–1727",
+      "title": "Warden & Master of the Royal Mint / Leibniz Priority War",
+      "detail": "Cracks down on counterfeiters in London, presides over the Royal Society, and wages a relentless anonymous priority campaign against Leibniz.",
+      "sourceId": "newton-project-mint-catalog"
+    },
+    {
+      "date": "1733",
+      "title": "Posthumous Prophecies of Daniel",
+      "detail": "His heirs publish his biblical prophecy studies, revealing his lifelong theological obsession to the wider public.",
+      "sourceId": "newton-prophecies-daniel-1733"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "secular-clockwork-rationalist",
+      "claim": "Newton founded modern science as a secular rationalist who pushed God out of physics.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Newton wrote openly in Principia and Opticks that cosmic order required an intelligent, active God—and spent millions of private words studying prophecy and alchemy.",
+      "analysis": "Later French Enlightenment writers (like Laplace) stripped God out of Newtonian mechanics, projecting 19th-century materialism backward onto Newton himself. In fact, Newton criticized Leibnizians for turning the universe into a self-sufficient clockwork machine that risked forgetting God's active dominion.",
+      "primaryEvidence": [
+        {
+          "quote": "I shall conclude with proposing only some Queries, in order to a farther search to be made by others.",
+          "sourceId": "newton-opticks-1704",
+          "sourceLabel": "Newton's Opticks (Queries 1–31)",
+          "date": "1704 / 1730",
+          "originalLanguage": "en",
+          "contextNote": "Queries 28 and 31 explicitly argue from the symmetry of nature and motion to an intelligent, incorporeal God."
+        }
+      ]
+    },
+    {
+      "id": "saintly-absentminded-professor",
+      "claim": "Newton was a gentle, detached scholar above worldly rivalries and politics.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Primary Royal Society and Royal Mint records show Newton was fiercely vindictive in his calculus priority war with Leibniz and relentless as a Mint prosecutor.",
+      "analysis": "When Leibniz and Newton clashed over who invented calculus first (both discovered it independently—Newton earlier in private, Leibniz publishing first), Newton used his presidency of the Royal Society to stack an 'impartial' committee, secretly draft its report (Commercium Epistolicum), and coach Samuel Clarke in the Leibniz–Clarke debate. Meanwhile, Mint papers document his dogged, unforgiving pursuit of counterfeiters.",
+      "primaryEvidence": [
+        {
+          "quote": "The Newton Project — Royal Mint Papers Index (1696–1727), cataloguing depositions, informant networks, and capital prosecutions led by Newton as Warden and Master.",
+          "sourceId": "newton-project-mint-catalog",
+          "sourceLabel": "Royal Mint Papers Index (Oxford)",
+          "date": "1696–1727",
+          "originalLanguage": "en",
+          "contextNote": "Demonstrates Newton's formidable bureaucratic toughness in London."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Synchronizing Empire & Apocalypse (Tuba Quarta)",
+      "date": "c. 1670s",
+      "sourceId": "newton-project-them00001",
+      "sourceLabel": "Newton Project THEM00001 (English Companion)",
+      "quote": "In the years 533 & 534 war was waged in Africa... we rightly establish that the north wind now blows, and the Fourth Trumpet has begun to sound.",
+      "commentary": "Reveals Newton reading Procopius and Revelation side by side with the same rigor he brought to planetary orbits."
+    },
+    {
+      "title": "Studying Daniel's Prophecies",
+      "date": "1733",
+      "sourceId": "newton-prophecies-daniel-1733",
+      "sourceLabel": "Observations upon the Prophecies of Daniel",
+      "quote": "The kingdoms represented by the second and third Beasts, or the Bear and Leopard, are again described by Daniel in his last Prophecy written in the third year of Cyrus over Babylon...",
+      "commentary": "Proof that Newton's biblical scholarship was vast, lifelong, and deeply earnest."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "He was never a secular deist or clockwork materialist—he believed intimately in divine providence, biblical prophecy, and alchemical active principles.",
+      "The harmless 'apple-tree professor' erases both his secret Arian theology and his razor-sharp institutional ferocity."
+    ],
+    "whatSurvivesScrutiny": [
+      "His mathematical and experimental genius in Principia and Opticks genuinely reshaped human knowledge.",
+      "His pettiness in the Leibniz priority dispute—ghost-writing anonymous attacks while pretending neutrality—was very real."
+    ],
+    "closingSynthesis": "Isaac Newton wasn't a modern secular physicist trapped in 1687; he was a brilliant, secretive, prophetic-minded polymath whose obsessive drive unlocked the heavens while leaving fierce human scars on earth."
+  },
+  "sourceIds": [
+    "newton-principia-1687",
+    "newton-opticks-1704",
+    "newton-prophecies-daniel-1733",
+    "newton-project-them00001",
+    "newton-project-alchemical-catalog",
+    "newton-project-mint-catalog"
+  ]
+}
