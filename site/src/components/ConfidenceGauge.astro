@@ -1,0 +1,351 @@
+---
+import type { FigureConfidence } from '../lib/confidence';
+
+interface Props {
+  confidence: FigureConfidence;
+  compact?: boolean;
+  accentColor?: string;
+}
+
+const { confidence, compact = false, accentColor } = propsOrDefault(Astro.props);
+
+function propsOrDefault(p: Props) {
+  return p;
+}
+
+const radius = 34;
+const circumference = 2 * Math.PI * radius;
+const dashOffset = circumference * (1 - confidence.score / 100);
+
+const toneColorMap: Record<FigureConfidence['tierTone'], string> = {
+  high: 'var(--verdict-myth-ink)',
+  substantial: 'var(--slate)',
+  moderate: 'var(--verdict-context-ink)',
+  witness: 'var(--brass)',
+};
+
+const toneBgMap: Record<FigureConfidence['tierTone'], string> = {
+  high: 'var(--verdict-myth-bg)',
+  substantial: 'var(--verdict-complex-bg)',
+  moderate: 'var(--verdict-context-bg)',
+  witness: 'var(--brass-soft)',
+};
+
+const activeStroke = accentColor || toneColorMap[confidence.tierTone];
+const breakdownRows = [
+  {
+    label: 'Primary & Verbatim Authorship',
+    value: confidence.breakdown.authorship,
+    max: 35,
+  },
+  {
+    label: 'Witness & Record Corroboration',
+    value: confidence.breakdown.corroboration,
+    max: 25,
+  },
+  {
+    label: 'Full-Text Archival Coverage',
+    value: confidence.breakdown.coverage,
+    max: 20,
+  },
+  {
+    label: 'Archived Corpus Depth',
+    value: confidence.breakdown.depth,
+    max: 20,
+  },
+];
+---
+
+{compact ? (
+  <div class="conf-compact" title={`${confidence.tierLabel} (${confidence.score}/100) — ${confidence.summary}`}>
+    <div class="conf-compact-top">
+      <span class="conf-compact-label">Documentary Confidence</span>
+      <span
+        class="conf-compact-pill"
+        style={`color: ${toneColorMap[confidence.tierTone]}; background: ${toneBgMap[confidence.tierTone]};`}
+      >
+        {confidence.score}/100 · {confidence.tierLabel}
+      </span>
+    </div>
+    <div class="conf-meter-track" aria-hidden="true">
+      <div
+        class="conf-meter-fill"
+        style={`width: ${confidence.score}%; background: ${activeStroke};`}
+      ></div>
+    </div>
+  </div>
+) : (
+  <aside class="conf-panel" aria-label="Documentary Confidence Breakdown">
+    <div class="conf-header">
+      <div class="conf-dial-wrap">
+        <svg class="conf-dial" viewBox="0 0 88 88" width="88" height="88" role="img" aria-label={`Documentary confidence score ${confidence.score} out of 100`}>
+          <circle class="conf-track" cx="44" cy="44" r={radius} />
+          <circle
+            class="conf-arc"
+            cx="44"
+            cy="44"
+            r={radius}
+            style={`stroke: ${toneColorMap[confidence.tierTone]}; stroke-dasharray: ${circumference}; stroke-dashoffset: ${dashOffset};`}
+          />
+        </svg>
+        <div class="conf-dial-center">
+          <span class="conf-score-num">{confidence.score}</span>
+          <span class="conf-score-den">/100</span>
+        </div>
+      </div>
+
+      <div class="conf-intro">
+        <div class="conf-kicker-row">
+          <span class="conf-kicker">Documentary Confidence</span>
+          <span
+            class="conf-tier-badge"
+            style={`color: ${toneColorMap[confidence.tierTone]}; background: ${toneBgMap[confidence.tierTone]};`}
+          >
+            {confidence.tierLabel}
+          </span>
+        </div>
+        <p class="conf-summary">{confidence.summary}</p>
+        <div class="conf-facts">
+          <span>{confidence.metrics.sourceCount} sources</span>
+          <span>·</span>
+          <span>{confidence.metrics.fullTextCount} full-text</span>
+          <span>·</span>
+          <span>{confidence.metrics.totalWords.toLocaleString()} words</span>
+          {confidence.metrics.translationCount > 0 && (
+            <>
+              <span>·</span>
+              <span>{confidence.metrics.translationCount} English companion{confidence.metrics.translationCount === 1 ? '' : 's'}</span>
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+
+    <div class="conf-bars">
+      {breakdownRows.map((row) => {
+        const pct = Math.round((row.value / row.max) * 100);
+        return (
+          <div class="conf-bar-row">
+            <div class="conf-bar-meta">
+              <span class="conf-bar-label">{row.label}</span>
+              <span class="conf-bar-val">{row.value} / {row.max}</span>
+            </div>
+            <div class="conf-bar-track" aria-hidden="true">
+              <div
+                class="conf-bar-fill"
+                style={`width: ${pct}%; background: ${toneColorMap[confidence.tierTone]};`}
+              ></div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </aside>
+)}
+
+<style>
+  .conf-compact {
+    margin-top: 0.2rem;
+    padding-top: 0.7rem;
+    border-top: 1px dashed var(--border);
+  }
+
+  .conf-compact-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    margin-bottom: 0.36rem;
+    flex-wrap: wrap;
+  }
+
+  .conf-compact-label {
+    font-family: var(--font-ui);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+    font-weight: 600;
+  }
+
+  .conf-compact-pill {
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    font-weight: 600;
+    padding: 0.1rem 0.48rem;
+    border-radius: 999px;
+  }
+
+  .conf-meter-track {
+    height: 5px;
+    background: var(--bg-panel);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+
+  .conf-meter-fill {
+    height: 100%;
+    border-radius: 999px;
+  }
+
+  .conf-panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.15rem 1.25rem;
+    box-shadow: var(--shadow-sm);
+    margin-top: 1.2rem;
+  }
+
+  .conf-header {
+    display: flex;
+    gap: 1.1rem;
+    align-items: center;
+  }
+
+  .conf-dial-wrap {
+    position: relative;
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+  }
+
+  .conf-dial {
+    transform: rotate(-90deg);
+    display: block;
+  }
+
+  .conf-track {
+    fill: none;
+    stroke: var(--bg-panel);
+    stroke-width: 7;
+  }
+
+  .conf-arc {
+    fill: none;
+    stroke-width: 7;
+    stroke-linecap: round;
+  }
+
+  .conf-dial-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+  }
+
+  .conf-score-num {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .conf-score-den {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--ink-muted);
+    margin-top: 0.1rem;
+  }
+
+  .conf-intro {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .conf-kicker-row {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.35rem;
+  }
+
+  .conf-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+    font-weight: 600;
+  }
+
+  .conf-tier-badge {
+    font-family: var(--font-ui);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.14rem 0.58rem;
+    border-radius: 999px;
+  }
+
+  .conf-summary {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--ink-muted);
+    margin: 0 0 0.45rem;
+  }
+
+  .conf-facts {
+    display: flex;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    font-family: var(--font-mono);
+    font-size: 0.73rem;
+    color: var(--ink-muted);
+  }
+
+  .conf-bars {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 1.25rem;
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .conf-bar-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.4rem;
+    font-family: var(--font-ui);
+    font-size: 0.76rem;
+    margin-bottom: 0.24rem;
+  }
+
+  .conf-bar-label {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .conf-bar-val {
+    font-family: var(--font-mono);
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+  }
+
+  .conf-bar-track {
+    height: 6px;
+    background: var(--bg-panel);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .conf-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+  }
+
+  @media (max-width: 680px) {
+    .conf-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .conf-bars {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

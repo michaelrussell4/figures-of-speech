@@ -18,8 +18,8 @@ const currentPath = Astro.url.pathname;
 
 const navItems = [
   { label: 'Figures', href: withBase('/figures/') },
+  { label: 'Timeline', href: withBase('/timeline/') },
   { label: 'Source Corpus', href: withBase('/corpus/') },
-  { label: 'Next Five', href: withBase('/queue/') },
   { label: 'Methodology', href: withBase('/methodology/') },
 ];
 
@@ -107,9 +107,9 @@ const isCurrent = (href: string) => currentPath === href || (href !== withBase('
           <ul class="footer-links">
             <li><a href={withBase('/')}>Home</a></li>
             <li><a href={withBase('/figures/')}>Profiled Figures</a></li>
+            <li><a href={withBase('/timeline/')}>Timeline &amp; Confidence</a></li>
             <li><a href={withBase('/corpus/')}>Search Primary Corpus</a></li>
-            <li><a href={withBase('/queue/')}>Next Five Figures</a></li>
-            <li><a href={withBase('/methodology/')}>Methodology & Charter</a></li>
+            <li><a href={withBase('/methodology/')}>Methodology &amp; Charter</a></li>
           </ul>
         </div>
         <div>

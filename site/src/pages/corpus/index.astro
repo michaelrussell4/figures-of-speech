@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SourceProximityBadge from '../../components/SourceProximityBadge.astro';
 import { withBase } from '../../lib/urls';
 import { formatAccessStatus, formatSourceType, getManifest } from '../../lib/corpus';
+import { computeSourceProximity } from '../../lib/confidence';
 
 const manifest = getManifest();
 const searchManifestUrl = withBase('/data/search-manifest.json');
@@ -9,21 +11,118 @@ const searchDataBaseUrl = withBase('/data/');
 const corpusBaseUrl = withBase('/corpus/');
 const sourceTypes = Array.from(new Set(manifest.sources.map((s) => s.source_type))).sort();
 const languages = Array.from(new Set(manifest.sources.map((s) => s.original_language))).sort();
+
+const totalSources = Math.max(manifest.sources.length, 1);
+const proximitySummary = manifest.sources.map((s) => computeSourceProximity(s));
+const tierBuckets = [
+  {
+    label: 'Direct Primary & Verbatim (Tier 5)',
+    count: proximitySummary.filter((p) => p.tier === 5).length,
+    color: 'var(--verdict-myth-ink)',
+  },
+  {
+    label: 'Witness & Legal Record (Tier 4)',
+    count: proximitySummary.filter((p) => p.tier === 4).length,
+    color: 'var(--slate)',
+  },
+  {
+    label: 'Documentary Study & Bio (Tier 3)',
+    count: proximitySummary.filter((p) => p.tier === 3).length,
+    color: 'var(--brass)',
+  },
+  {
+    label: 'Metadata, Polemic & Pointer (Tier 1–2)',
+    count: proximitySummary.filter((p) => p.tier <= 2).length,
+    color: 'var(--accent)',
+  },
+].filter((b) => b.count > 0);
+
+const accessBuckets = [
+  {
+    label: 'Full Text Archived',
+    count: manifest.sources.filter((s) => s.access_status === 'full_text').length,
+    color: 'var(--verdict-myth-ink)',
+  },
+  {
+    label: 'Metadata & Abstract',
+    count: manifest.sources.filter((s) => s.access_status === 'metadata_only').length,
+    color: 'var(--brass)',
+  },
+  {
+    label: 'External Pointer',
+    count: manifest.sources.filter((s) => s.access_status === 'archival_reference').length,
+    color: 'var(--accent)',
+  },
+].filter((b) => b.count > 0);
+
+const langBuckets = languages.map((lang) => ({
+  label: lang.toUpperCase(),
+  count: manifest.sources.filter((s) => s.original_language === lang).length,
+}));
 ---
 
 <BaseLayout
   title="Primary Source Corpus & Search — Figures of Speech"
-  description="Search and inspect cleaned primary-source manuscripts, speeches, legal treaties, and scholarly metadata across all twelve figures."
+  description={`Search and inspect cleaned primary-source manuscripts, speeches, legal treaties, and scholarly metadata across all ${manifest.total_figures} figures.`}
 >
   <section class="section">
     <div class="container">
       <div class="eyebrow">Sharded Full-Text Search & Source Inventory</div>
       <h1 style="font-size: 2.45rem; margin-bottom: 0.6rem;">Primary Source Corpus</h1>
-      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1.75rem;">
+      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1.35rem;">
         Every claim on this site traces back to the {manifest.total_sources} primary and archival records across{' '}
         {manifest.total_figures} figures ({manifest.total_words.toLocaleString()} cleaned words). Search passages
         directly via our per-figure sharded search index or filter the full catalog below.
       </p>
+
+      <div class="card corpus-overview-viz" aria-label="Archive Composition Overview">
+        <div class="cov-col">
+          <div class="cov-head">Authorship Proximity ({manifest.total_sources} Sources)</div>
+          <div class="cov-bar" role="img" aria-label={tierBuckets.map((b) => `${b.count} ${b.label}`).join(', ')}>
+            {tierBuckets.map((b) => (
+              <span
+                class="cov-seg"
+                style={`width: ${(b.count / totalSources) * 100}%; background: ${b.color};`}
+                title={`${b.label}: ${b.count}`}
+              ></span>
+            ))}
+          </div>
+          <div class="cov-legend">
+            {tierBuckets.map((b) => (
+              <span><i style={`background: ${b.color};`}></i><strong>{b.count}</strong> {b.label}</span>
+            ))}
+          </div>
+        </div>
+
+        <div class="cov-col">
+          <div class="cov-head">Archival Access Tier</div>
+          <div class="cov-bar" role="img" aria-label={accessBuckets.map((b) => `${b.count} ${b.label}`).join(', ')}>
+            {accessBuckets.map((b) => (
+              <span
+                class="cov-seg"
+                style={`width: ${(b.count / totalSources) * 100}%; background: ${b.color};`}
+                title={`${b.label}: ${b.count}`}
+              ></span>
+            ))}
+          </div>
+          <div class="cov-legend">
+            {accessBuckets.map((b) => (
+              <span><i style={`background: ${b.color};`}></i><strong>{b.count}</strong> {b.label}</span>
+            ))}
+          </div>
+        </div>
+
+        <div class="cov-col">
+          <div class="cov-head">Original Languages</div>
+          <div class="cov-lang-pills">
+            {langBuckets.map((l) => (
+              <span class="pill">
+                <strong>{l.label}</strong> · {l.count}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
 
       <div class="card search-workbench">
         <div class="search-controls">
@@ -84,41 +183,47 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
 
         <div id="catalog-grid" class="catalog-grid">
           {
-            manifest.sources.map((src) => (
-              <article
-                class="card catalog-card"
-                data-figure={src.figure}
-                data-lang={src.original_language}
-                data-access={src.access_status}
-                data-type={src.source_type}
-                data-search={`${src.figure_name} ${src.title} ${src.author} ${src.notes} ${src.citation}`.toLowerCase()}
-              >
-                <div style="display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.45rem;">
-                  <span class="mono" style="font-size: 0.76rem; color: var(--brass); font-weight: 600;">
-                    {src.figure_name}
-                  </span>
-                  <div style="display: flex; gap: 0.35rem; flex-wrap: wrap;">
-                    <span class="pill">{src.original_language.toUpperCase()}</span>
-                    {src.has_translation && <span class="pill pill-brass">+EN Trans</span>}
-                    <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
+            manifest.sources.map((src) => {
+              const proximity = computeSourceProximity(src);
+              return (
+                <article
+                  class="card catalog-card"
+                  data-figure={src.figure}
+                  data-lang={src.original_language}
+                  data-access={src.access_status}
+                  data-type={src.source_type}
+                  data-search={`${src.figure_name} ${src.title} ${src.author} ${src.notes} ${src.citation}`.toLowerCase()}
+                >
+                  <div style="display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.45rem;">
+                    <span class="mono" style="font-size: 0.76rem; color: var(--brass); font-weight: 600;">
+                      {src.figure_name}
+                    </span>
+                    <div style="display: flex; gap: 0.35rem; flex-wrap: wrap;">
+                      <span class="pill">{src.original_language.toUpperCase()}</span>
+                      {src.has_translation && <span class="pill pill-brass">+EN Trans</span>}
+                      <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
+                    </div>
                   </div>
-                </div>
-                <h3 style="font-size: 1.18rem; margin-bottom: 0.25rem;">
-                  <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
-                </h3>
-                <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted); margin-bottom: 0.55rem;">
-                  {src.author} · {src.date} · {formatSourceType(src.source_type)}
-                </div>
-                <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 0.85rem;">{src.notes}</p>
-                <div class="ui" style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-size: 0.84rem;">
-                  <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
-                  <div style="display: flex; gap: 0.85rem;">
-                    <a href={withBase(`/corpus/${src.id}/`)}>Open reader →</a>
-                    <a href={src.origin_url} target="_blank" rel="noopener">Archive ↗</a>
+                  <div style="margin-bottom: 0.45rem;">
+                    <SourceProximityBadge proximity={proximity} />
                   </div>
-                </div>
-              </article>
-            ))
+                  <h3 style="font-size: 1.18rem; margin-bottom: 0.25rem;">
+                    <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
+                  </h3>
+                  <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted); margin-bottom: 0.55rem;">
+                    {src.author} · {src.date} · {formatSourceType(src.source_type)}
+                  </div>
+                  <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 0.85rem;">{src.notes}</p>
+                  <div class="ui" style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-size: 0.84rem;">
+                    <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
+                    <div style="display: flex; gap: 0.85rem;">
+                      <a href={withBase(`/corpus/${src.id}/`)}>Open reader →</a>
+                      <a href={src.origin_url} target="_blank" rel="noopener">Archive ↗</a>
+                    </div>
+                  </div>
+                </article>
+              );
+            })
           }
         </div>
       </section>
@@ -365,5 +470,61 @@ const languages = Array.from(new Set(manifest.sources.map((s) => s.original_lang
   .catalog-card {
     display: flex;
     flex-direction: column;
+  }
+  .corpus-overview-viz {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin-bottom: 1.35rem;
+    padding: 1rem 1.15rem;
+  }
+  @media (max-width: 900px) {
+    .corpus-overview-viz {
+      grid-template-columns: 1fr;
+    }
+  }
+  .cov-head {
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.45rem;
+  }
+  .cov-bar {
+    display: flex;
+    height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+    gap: 2px;
+    background: var(--bg-panel);
+    margin-bottom: 0.55rem;
+  }
+  .cov-seg {
+    height: 100%;
+    min-width: 6px;
+  }
+  .cov-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.65rem;
+    font-family: var(--font-ui);
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+  }
+  .cov-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .cov-legend i {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .cov-lang-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
   }
 </style>

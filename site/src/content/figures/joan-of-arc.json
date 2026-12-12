@@ -1,0 +1,149 @@
+{
+  "slug": "joan-of-arc",
+  "name": "Joan of Arc",
+  "epithet": "The Unlettered Peasant Who Out-Debated University Theologians",
+  "lifespan": "c. 1412–1431",
+  "birthYear": 1412,
+  "deathYear": 1431,
+  "eraBand": "Medieval",
+  "era": "Hundred Years' War / Late Medieval France",
+  "region": "Domrémy / Orléans / Reims / Rouen",
+  "roles": ["French Military Standard-Bearer", "Defendant at the 1431 Rouen Trial"],
+  "editorialStance": "Reappraisal: Verbatim Trial Record",
+  "summary": "Almost uniquely among medieval commoners, Joan of Arc's own spoken words survive verbatim in the 1431 Rouen trial transcripts—shattering stereotypes of a delirious teen fanatic and revealing razor-sharp theological poise, wit, and unwavering fidelity to her voices.",
+  "leadThesis": "Modern retellings swing between reducing Joan of Arc to a nationalistic mascot or dismissing her as a hallucinating adolescent pawn. Yet Jules Quicherat's critical edition and W. P. Barrett's English translation of notary Guillaume Manchon's 1431 Latin transcript let us hear Joan answer sixty hostile university theologians without counsel or sleep. She never claimed infallibility, outmaneuvered scholastic traps ('If I am not [in God's grace], may God put me there; and if I am, may God so keep me'), and stood firm on her voices until her execution at nineteen.",
+  "portraitInitials": "JA",
+  "accentColor": "#8B2635",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "The Hundred Years' War & English-Occupied Rouen",
+      "body": "When Joan was captured at Compiègne in 1430 and sold to the English crown, pro-English Bishop Pierre Cauchon staged an ecclesiastical heresy trial in Rouen—English military headquarters in Normandy—specifically to discredit Charles VII's coronation at Reims as the work of sorcery."
+    },
+    {
+      "title": "Why She Wore Men's Clothing in Prison",
+      "body": "During her trial, Joan's judges relentlessly attacked her male soldier's attire. Rather than leaving her in a church prison guarded by nuns, English soldiers chained her in a secular military cell with male guards—where Joan explicitly testified she tied her tunic tightly for physical protection against assault."
+    },
+    {
+      "title": "The 1456 Nullification Trial",
+      "body": "Twenty-five years later, Pope Callixtus III authorized a formal Rehabilitation inquiry (preserved in Quicherat's volumes), interviewing dozens of Domrémy villagers, soldiers, and even the 1431 court notaries—concluding the original trial had been politically rigged."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "The Voices in the Garden & Fidelity Under Cross-Examination",
+    "summary": "To erase Joan's mystical voices—or reduce them purely to modern clinical speculation—misses everything she lived and died for. Under oath at nineteen, she calmly described hearing voices accompanied by light since age thirteen and refused to deny them even when threatened with fire.",
+    "experiences": [
+      {
+        "title": "The First Voice in Her Father's Garden (c. 1425)",
+        "date": "c. 1425",
+        "detail": "In her sworn February 22, 1431 testimony, Joan recounted that around age thirteen at noon in summer she first heard a voice from the direction of the church accompanied by a great light—later identifying St. Michael, St. Catherine, and St. Margaret.",
+        "sourceId": "joan-rouen-trial-1431",
+        "quote": "...at the age of thirteen she had a voice from God to help her and guide her. And the first time she was much afraid. And this voice came towards noon, in summer, in her father's garden... and she seldom heard it without a light."
+      },
+      {
+        "title": "The Famous 'State of Grace' Reply (February 24, 1431)",
+        "date": "1431-02-24",
+        "detail": "When inquisitors tried to trap her in heresy—since Catholic theology held no mortal could know with certainty they were in grace, while saying 'No' would brand her a sinner—Joan gave one of the most famous theological answers in courtroom history.",
+        "sourceId": "joan-rouen-trial-1431",
+        "quote": "If I am not, may God put me there; and if I am, may God so keep me. I should be the saddest creature in the world if I knew I were not in His grace."
+      }
+    ],
+    "whyItMatters": "Joan's spiritual conviction wasn't passive daydreaming: it gave an illiterate teenager from Lorraine the audacity to confront dukes, inspire broken armies at Orléans, and out-think Paris theology doctors in chains."
+  },
+  "timeline": [
+    {
+      "date": "c. 1412 & 1425",
+      "title": "Born in Domrémy; First Voices at Thirteen",
+      "detail": "Grows up on the contested Lorraine border; experiences her first visions around age thirteen.",
+      "sourceId": "joan-rouen-trial-1431"
+    },
+    {
+      "date": "May–July 1429",
+      "title": "Relief of Orléans & Coronation at Reims",
+      "detail": "After ecclesiastical examination at Poitiers, leads French forces lifting the English siege of Orléans and escorts Charles VII to Reims.",
+      "sourceId": "joan-gower-documents-1893"
+    },
+    {
+      "date": "May 1430",
+      "title": "Captured at Compiègne & Sold to England",
+      "detail": "Captured by Burgundian troops and purchased by King Henry VI's English regency for 10,000 gold crowns.",
+      "sourceId": "joan-gower-documents-1893"
+    },
+    {
+      "date": "February–May 1431",
+      "title": "Rouen Condemnation Trial & Execution",
+      "detail": "Tried by Bishop Cauchon, pressured into a disputed abjuration, relapses upon resuming male dress in military prison, and is burned at the stake May 30, 1431.",
+      "sourceId": "joan-quicherat-proces-1841"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "delirious-or-ignorant-zealot",
+      "claim": "Joan of Arc was an unstable, simple-minded fanatic easily manipulated by medieval priests and generals.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "The verbatim 1431 court minutes show an alert, razor-sharp witness who repeatedly spotted verbal traps and refused intimidation by sixty trained theologians.",
+      "analysis": "Even hostile assessors recorded their astonishment at Joan's composure. Across months of chained interrogation without legal counsel, she distinguished clearly between earthly kingship and God's authority, joked dryly with judges about whether St. Michael spoke French or had hair, and left notaries admiring her integrity.",
+      "primaryEvidence": [
+        {
+          "quote": "If I am not, may God put me there; and if I am, may God so keep me. I should be the saddest creature in the world if I knew I were not in His grace.",
+          "sourceId": "joan-rouen-trial-1431",
+          "sourceLabel": "Rouen Trial Transcript (Feb 24, 1431)",
+          "date": "1431-02-24",
+          "originalLanguage": "fr",
+          "contextNote": "Notary Manchon's Latin record preserves this exchange verbatim, proving her extraordinary mental clarity under pressure."
+        }
+      ]
+    },
+    {
+      "id": "purely-secular-proto-feminist-or-political-puppet",
+      "claim": "Her trial was purely about wearing pants or serving as a figurehead mascot with no genuine spiritual agency.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Cross-dressing was the technical relapse trigger, yet the trial itself was a political-theological battle over whether her visions and Charles VII's kingship came from God or Satan.",
+      "analysis": "English regents needed Joan convicted as a heretic so Charles VII's Reims coronation looked tainted. Meanwhile, Joan herself insisted every step—from riding to Chinon to protecting her body with fastened soldier's hose in a secular guardroom—came from obeying God first.",
+      "primaryEvidence": [
+        {
+          "quote": "In the name of the Lord, Amen. Here begins the trial in a matter of faith against a certain woman, Jeanne, commonly called La Pucelle...",
+          "sourceId": "joan-quicherat-proces-1841",
+          "sourceLabel": "Quicherat Procès Vol. 1 (English Companion)",
+          "date": "1431",
+          "originalLanguage": "la",
+          "contextNote": "Framed legally as a trial of faith while funded and overseen in English-occupied Rouen."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "On Being in God's Grace (February 24, 1431)",
+      "date": "1431-02-24",
+      "sourceId": "joan-rouen-trial-1431",
+      "sourceLabel": "1431 Rouen Trial Transcript",
+      "quote": "If I am not, may God put me there; and if I am, may God so keep me. I should be the saddest creature in the world if I knew I were not in His grace.",
+      "commentary": "Her single most famous courtroom reply—theologically orthodox, humble, and disarming."
+    },
+    {
+      "title": "Her First Voice at Thirteen",
+      "date": "1431-02-22",
+      "sourceId": "joan-rouen-trial-1431",
+      "sourceLabel": "1431 Rouen Trial Transcript",
+      "quote": "...at the age of thirteen she had a voice from God to help her and guide her. And the first time she was much afraid.",
+      "commentary": "Candid testimony acknowledging natural fear before stepping into an impossible historical role."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "The 1431 shorthand minutes show she was neither a passive puppet nor an unhinged fanatic, but a remarkably lucid, fearless young woman.",
+      "Her male military dress in prison was a practical defense against guard assault, not merely symbolic rebellion."
+    ],
+    "whatSurvivesScrutiny": [
+      "Joan did temporarily sign a disputed abjuration out of mortal terror of the stake before retracting it and accepting death.",
+      "Her military career was brief and deeply entangled with Valois royal propaganda, even though her personal faith was plainly sincere."
+    ],
+    "closingSynthesis": "Few figures in human history speak to us across six centuries with such immediacy: read Guillaume Manchon's 1431 transcript, and a nineteen-year-old peasant girl still commands the room."
+  },
+  "sourceIds": [
+    "joan-rouen-trial-1431",
+    "joan-quicherat-proces-1841",
+    "joan-gower-documents-1893"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "figure": "marcus-aurelius",
+  "name": "Marcus Aurelius",
+  "lifespan": "121–180 CE",
+  "era": "Antonine Roman Empire & Stoic Philosophy",
+  "sources": [
+    {
+      "id": "marcus-meditations-long",
+      "title": "Meditations (Ta eis heauton — 'To Himself')",
+      "author": "Marcus Aurelius (trans. George Long)",
+      "date": "c. 170–180 CE",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/2680",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+      "citation": "Marcus Aurelius. The Meditations. Translated by George Long. Project Gutenberg #2680.",
+      "notes": "Private Stoic spiritual notebooks composed largely on the Danube military frontier—never intended for publication—saturated with prayers, gratitude, and cosmic Providence."
+    },
+    {
+      "id": "marcus-fronto-correspondence-1919",
+      "title": "The Correspondence of Marcus Cornelius Fronto with Marcus Aurelius Antoninus, Vol. 1",
+      "author": "Marcus Aurelius & Marcus Cornelius Fronto (trans. C. R. Haines)",
+      "date": "139–166 CE (1919 Loeb ed.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/correspondenceof01fronuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Fronto, Marcus Cornelius. The Correspondence of Marcus Cornelius Fronto with Marcus Aurelius Antoninus, Vol. 1. Translated by C. R. Haines. London: Heinemann, 1919. Internet Archive (correspondenceof01fronuoft).",
+      "notes": "Intimate surviving letters between young Marcus, his rhetoric teacher Fronto, and his family—showing humor, illness, affection, and personal warmth missing from Stoic quote cards."
+    },
+    {
+      "id": "marcus-eusebius-lyons-177",
+      "title": "Eusebius, Ecclesiastical History (Book V — 177 CE Persecution at Lyons & Vienne)",
+      "author": "Eusebius of Caesarea (trans. C. F. Cruse, 1856)",
+      "date": "c. 324 CE (preserving 177 CE eyewitness letter)",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/ecclesiasticalhi00euse",
+      "fetch_strategy": "ia_text",
+      "citation": "Eusebius of Caesarea. The Ecclesiastical History. Translated by C. F. Cruse. London, 1856. Internet Archive (ecclesiasticalhi00euse).",
+      "notes": "Book V preserves the contemporaneous 177 CE Letter of the Churches of Vienne and Lyons documenting martyrdoms during Marcus Aurelius's reign alongside the Thundering Legion rain-miracle tradition."
+    }
+  ]
+}

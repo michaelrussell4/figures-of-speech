@@ -1,0 +1,91 @@
+{
+  "figure": "thomas-more",
+  "name": "Thomas More",
+  "lifespan": "1478–1535",
+  "era": "Tudor England & English Reformation",
+  "sources": [
+    {
+      "id": "more-utopia-1516",
+      "title": "Utopia (1516)",
+      "author": "Thomas More (trans. Gilbert Burnet)",
+      "date": "1516",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/2130",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/2130/pg2130.txt",
+      "citation": "More, Thomas. Utopia. 1516. Project Gutenberg #2130.",
+      "notes": "More's celebrated Latin humanist dialogue critiquing English enclosure poverty, war, and royal flattery through an imagined 'Nowhere' commonwealth."
+    },
+    {
+      "id": "more-dialogue-of-comfort-1534",
+      "title": "A Dialogue of Comfort Against Tribulation (1534 Tower Manuscript)",
+      "author": "Thomas More",
+      "date": "1534",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/64927",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/64927/pg64927.txt",
+      "citation": "More, Thomas. A Dialogue of Comfort Against Tribulation. 1534. Project Gutenberg #64927.",
+      "notes": "Composed inside the Tower of London while awaiting trial—his deepest spiritual testament on conscience, fear of death, and Christian endurance."
+    },
+    {
+      "id": "more-roper-life-1556",
+      "title": "The Life of Sir Thomas More (by His Son-in-Law William Roper)",
+      "author": "William Roper",
+      "date": "c. 1556 (1905 ed.)",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/lifeofsirthomasm00ropeuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Roper, William. The Life of Sir Thomas More. London: Alexander Moring / De La More Press, 1905. Internet Archive (lifeofsirthomasm00ropeuoft).",
+      "notes": "Intimate eyewitness biography written by More's son-in-law who lived sixteen years in his Chelsea household—recording his hair-shirt devotion, humor, and scaffold constancy."
+    },
+    {
+      "id": "more-interrogations-margaret-1534",
+      "title": "Thomas More's Tower Letter to Margaret Roper on His Interrogations (1534)",
+      "author": "Thomas More",
+      "date": "1534-04",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://famous-trials.com/thomasmore/992-moreinterrogations",
+      "fetch_strategy": "html",
+      "fetch_url": "https://famous-trials.com/thomasmore/992-moreinterrogations",
+      "citation": "More, Thomas. 'Letter to Margaret Roper Recounting His Interrogations (April 1534).' Famous Trials, UMKC School of Law.",
+      "notes": "More's own written account of standing alone before Cranmer and Cromwell over the Oath of Succession while refusing to condemn others' consciences."
+    },
+    {
+      "id": "more-trial-report-1535",
+      "title": "The Trial of Sir Thomas More at Westminster Hall (July 1, 1535)",
+      "author": "Tudor Court Record / Harpsfield Witness Tradition",
+      "date": "1535-07-01",
+      "original_language": "en",
+      "source_type": "legal_treaty",
+      "access_status": "full_text",
+      "origin_url": "https://famous-trials.com/thomasmore/997-moretrialreport",
+      "fetch_strategy": "html",
+      "fetch_url": "https://famous-trials.com/thomasmore/997-moretrialreport",
+      "citation": "'The Trial of Sir Thomas More Knight, Lord Chancellor of England (July 1, 1535).' Famous Trials, UMKC School of Law.",
+      "notes": "Detailed 1535 trial report recording Richard Rich's disputed perjury testimony and More's legal defense of silence under the Treason Act."
+    },
+    {
+      "id": "more-paris-newsletter-1535",
+      "title": "The Paris News Letter — Eyewitness Account of More's Trial & Execution (July 1535)",
+      "author": "Anonymous Continental Eyewitness",
+      "date": "1535-07",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://famous-trials.com/thomasmore/995-morenewsreport",
+      "fetch_strategy": "html",
+      "fetch_url": "https://famous-trials.com/thomasmore/995-morenewsreport",
+      "citation": "'The Paris News Letter (July 1535).' Famous Trials, UMKC School of Law.",
+      "notes": "Earliest surviving contemporary printed news report circulating across Europe weeks after More's July 6, 1535 execution, preserving his final scaffold words."
+    }
+  ]
+}

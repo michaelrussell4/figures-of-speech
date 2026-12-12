@@ -1,0 +1,30 @@
+{
+  "figure": "blaise-pascal",
+  "updated_at": "2026-12-12T17:54:18.509211+00:00",
+  "results": [
+    {
+      "id": "pascal-pensees-1670",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "pascal-pensees-1670.txt",
+      "bytes": 663179
+    },
+    {
+      "id": "pascal-provincial-letters-1657",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "pascal-provincial-letters-1657.txt",
+      "bytes": 905451
+    },
+    {
+      "id": "pascal-thoughts-letters-opuscules-1890",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "pascal-thoughts-letters-opuscules-1890.txt",
+      "bytes": 1269468
+    }
+  ]
+}

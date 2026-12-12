@@ -1,8 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConfidenceGauge from '../../components/ConfidenceGauge.astro';
+import SourceProximityBadge from '../../components/SourceProximityBadge.astro';
+import VerdictBar from '../../components/VerdictBar.astro';
 import { withBase } from '../../lib/urls';
 import { formatAccessStatus, formatSourceType, getSourcesForFigure } from '../../lib/corpus';
+import { computeFigureConfidence, computeSourceProximity } from '../../lib/confidence';
 
 export async function getStaticPaths() {
   const figures = await getCollection('figures');
@@ -15,6 +19,7 @@ export async function getStaticPaths() {
 const { figure } = Astro.props;
 const sources = getSourcesForFigure(figure.slug);
 const totalWords = sources.reduce((sum, s) => sum + s.word_count, 0);
+const confidence = computeFigureConfidence(figure.slug, sources);
 
 function verdictClass(v: string): string {
   if (v === 'Unsupported / Myth') return 'verdict-badge verdict-myth';
@@ -61,6 +66,8 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
         <span class="pill">{figure.readTimeMinutes} min read</span>
         {figure.roles.map((r) => <span class="pill">{r}</span>)}
       </div>
+
+      <ConfidenceGauge confidence={confidence} accentColor={figure.accentColor} />
     </div>
   </header>
 
@@ -154,6 +161,8 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
         <p style="color: var(--ink-muted); margin-bottom: 1rem;">
           Filter the claims below by archival verdict. Every finding links directly to the cleaned primary document in our corpus.
         </p>
+
+        <VerdictBar claims={figure.claimsAudit} />
 
         <div class="filter-bar" role="group" aria-label="Filter claims by verdict">
           <button class="filter-chip active" type="button" data-verdict="all">
@@ -279,32 +288,38 @@ const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
         <h2>7. Archival & Primary Source Corpus ({sources.length})</h2>
         <div style="display: flex; flex-direction: column; gap: 0.85rem; margin-top: 1rem;">
           {
-            sources.map((src) => (
-              <div class="card source-row">
-                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; flex-wrap: wrap;">
-                  <div>
-                    <h3 style="font-size: 1.14rem; margin-bottom: 0.2rem;">
-                      <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
-                    </h3>
-                    <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted);">
-                      {src.author} · {src.date}
+            sources.map((src) => {
+              const proximity = computeSourceProximity(src);
+              return (
+                <div class="card source-row">
+                  <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; flex-wrap: wrap;">
+                    <div>
+                      <div style="margin-bottom: 0.35rem;">
+                        <SourceProximityBadge proximity={proximity} />
+                      </div>
+                      <h3 style="font-size: 1.14rem; margin-bottom: 0.2rem;">
+                        <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
+                      </h3>
+                      <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted);">
+                        {src.author} · {src.date}
+                      </div>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.35rem;">
+                      <span class="pill">{src.original_language.toUpperCase()}</span>
+                      {src.has_translation && <span class="pill pill-brass">+EN Trans</span>}
+                      <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
+                      <span class="pill">{formatSourceType(src.source_type)}</span>
                     </div>
                   </div>
-                  <div style="display: flex; flex-wrap: wrap; gap: 0.35rem;">
-                    <span class="pill">{src.original_language.toUpperCase()}</span>
-                    {src.has_translation && <span class="pill pill-brass">+EN Trans</span>}
-                    <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
-                    <span class="pill">{formatSourceType(src.source_type)}</span>
+                  <p style="margin: 0.55rem 0; font-size: 0.92rem; color: var(--ink-muted);">{src.notes}</p>
+                  <div class="ui" style="display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.84rem; align-items: center;">
+                    <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
+                    <a href={withBase(`/corpus/${src.id}/`)}>Read cleaned record →</a>
+                    <a href={src.origin_url} target="_blank" rel="noopener">Original archive ↗</a>
                   </div>
                 </div>
-                <p style="margin: 0.55rem 0; font-size: 0.92rem; color: var(--ink-muted);">{src.notes}</p>
-                <div class="ui" style="display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.84rem; align-items: center;">
-                  <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
-                  <a href={withBase(`/corpus/${src.id}/`)}>Read cleaned record →</a>
-                  <a href={src.origin_url} target="_blank" rel="noopener">Original archive ↗</a>
-                </div>
-              </div>
-            ))
+              );
+            })
           }
         </div>
       </section>

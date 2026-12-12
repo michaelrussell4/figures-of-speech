@@ -165,6 +165,27 @@ def _clean_html(raw_bytes: bytes, source: dict[str, Any]) -> str:
             or soup.select_one("article")
             or soup.select_one("main")
         )
+    elif "epistolae.ctl.columbia.edu/letter/" in source.get("origin_url", ""):
+        container = soup.select_one("main") or soup.select_one("body")
+        if container is not None:
+            for bad in container.select("script, style, nav, footer, aside, form, button, svg"):
+                bad.decompose()
+            parts: list[str] = []
+            for h in container.select("h1, h2"):
+                htxt = re.sub(r"\s+", " ", h.get_text(" ", strip=True)).strip()
+                if htxt:
+                    parts.append(f"{'#' if h.name == 'h1' else '##'} {htxt}")
+                sib_texts: list[str] = []
+                for sib in h.next_siblings:
+                    if isinstance(sib, Tag) and sib.name in {"h1", "h2"}:
+                        break
+                    txt = re.sub(r"\s+", " ", sib.get_text(" ", strip=True) if isinstance(sib, Tag) else str(sib)).strip()
+                    if txt:
+                        sib_texts.append(txt)
+                if sib_texts:
+                    parts.append(" ".join(sib_texts))
+            if parts:
+                return _normalize_whitespace("\n\n".join(parts))
     elif "fordham.edu" in source.get("origin_url", ""):
         container = soup.select_one("body")
     elif "cervantes" in sid or "upenn" in sid:

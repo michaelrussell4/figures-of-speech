@@ -1,0 +1,152 @@
+{
+  "slug": "thomas-more",
+  "name": "Thomas More",
+  "epithet": "Between 'Man for All Seasons' and Tudor Heresy Trials",
+  "lifespan": "1478–1535",
+  "birthYear": 1478,
+  "deathYear": 1535,
+  "eraBand": "Renaissance & Early Modern",
+  "era": "Tudor England & English Reformation",
+  "region": "London / Chelsea / Tower of London",
+  "roles": ["Humanist Author of Utopia", "Lord Chancellor of England", "Tudor Martyr"],
+  "editorialStance": "Reappraisal: Conscience & 16th-Century Law",
+  "summary": "Modern culture splits Thomas More in two: either a soft-focus liberal champion of free speech ('A Man for All Seasons'), or a cruel persecutor of early Protestants. Reading his Tower Dialogue of Comfort, William Roper's memoir, and the 1535 Westminster trial records holds both sides together honestly.",
+  "leadThesis": "Thomas More is the ultimate test against presentism—and against selective hagiography. In Robert Bolt's famous play, More sounds almost like a 20th-century civil libertarian defending every citizen's right to dissent. In reality, More stood firmly inside 16th-century Christendom: as Lord Chancellor he earnestly prosecuted Lutheran heretics under English statute because he believed heresy destroyed eternal souls—yet when King Henry VIII demanded More swear an oath against the unity of Christendom, More refused to swear against his own conscience, accepted fifteen months in the Tower, and died saying he was 'the King's good servant, and God's first.'",
+  "portraitInitials": "TM",
+  "accentColor": "#513B34",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "Christian Humanist & Secret Ascetic",
+      "body": "Friend of Erasmus and celebrated London lawyer, More educated his daughters (especially Margaret Roper) in Latin and Greek at a time when women were rarely schooled—while secretly wearing a rough hair shirt beneath his Lord Chancellor robes and praying hours daily in his Chelsea chapel."
+    },
+    {
+      "title": "What Utopia (1516) Was Actually Doing",
+      "body": "Written in Latin for European humanists, Utopia satirized Tudor enclosure greed ('sheep that eat men'), harsh theft hangings, and reckless royal wars—not as a literal blueprint for More's own politics, since Utopia's society practiced things More personally opposed."
+    },
+    {
+      "title": "Henry VIII's 'Great Matter' & the Oath of Succession",
+      "body": "Refusing to attend Anne Boleyn's coronation or swear to the 1534 Act of Succession's anti-papal preamble, More invoked legal silence rather than preaching treason—until Solicitor General Richard Rich testified to a disputed private conversation at Westminster Hall."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Hair Shirt, Tower Vigil & 'God's First'",
+    "summary": "More's refusal to sign Henry VIII's oath wasn't stubborn legal pedantry—it flowed from an intensely disciplined Catholic spirituality shaped by four years living near London's Carthusian monks and expressed unforgettably inside the Tower of London.",
+    "experiences": [
+      {
+        "title": "Standing Alone on Conscience Before Cranmer & Cromwell (1534)",
+        "date": "1534-04",
+        "detail": "In his own surviving letter to Margaret Roper, More described refusing the Oath of Succession while carefully refusing to judge anyone else who swore it—leaving every man to his own conscience before God.",
+        "sourceId": "more-interrogations-margaret-1534",
+        "quote": "I showed unto them that my purpose was not to put any fault either in the act or any man that made it, or in the oath or any man that sware it, nor to condemn the conscience of any other man. But as for myself in good faith my conscience so moved me..."
+      },
+      {
+        "title": "Scaffold Witness in the Paris News Letter (July 6, 1535)",
+        "date": "1535-07-06",
+        "detail": "Weeks after More's execution, the earliest European eyewitness dispatch recorded his calm final sentence on Tower Hill—putting loyalty to king and conscience in crisp, unforgettable order.",
+        "sourceId": "more-paris-newsletter-1535",
+        "quote": "...protesting that he died his good servant, and God's first."
+      }
+    ],
+    "whyItMatters": "Without More's monastic asceticism and profound fear of swearing falsely before God, his willingness to forfeit wealth, status, and his beloved family for a silent point of conscience makes no sense."
+  },
+  "timeline": [
+    {
+      "date": "1516",
+      "title": "Publishes Utopia in Louvain",
+      "detail": "Delights European humanists with his ironic Latin dialogue on justice, property, and counseling kings.",
+      "sourceId": "more-utopia-1516"
+    },
+    {
+      "date": "1529–1532",
+      "title": "Lord Chancellor of England & Heresy Statutes",
+      "detail": "Succeeds Cardinal Wolsey; defends Catholic orthodoxy against Tyndale and Lutheran books and enforces English anti-heresy laws before resigning when Henry claims supremacy over the English Church.",
+      "sourceId": "more-roper-life-1556"
+    },
+    {
+      "date": "April 1534 – 1535",
+      "title": "Tower Imprisonment & Dialogue of Comfort",
+      "detail": "Refuses the anti-papal oath, writes his Tower letters to Margaret Roper and A Dialogue of Comfort Against Tribulation.",
+      "sourceId": "more-dialogue-of-comfort-1534"
+    },
+    {
+      "date": "July 1 & 6, 1535",
+      "title": "Westminster Hall Trial & Tower Hill Execution",
+      "detail": "Convicted of treason on Richard Rich's contested testimony; beheaded July 6, 1535.",
+      "sourceId": "more-trial-report-1535"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "modern-free-speech-pluralist",
+      "claim": "Thomas More was a proto-modern champion of universal religious freedom and free speech, except when Henry VIII oppressed him.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "More defended his own silent conscience against swearing an oath he believed violated Christendom—while during his Chancellorship he actively enforced Tudor anti-heresy laws and supported burning unrepentant heretics.",
+      "analysis": "Applying 21st-century First Amendment expectations to 1530 England distorts More from both ends. In 16th-century Europe, both Catholic and Protestant magistrates treated heresy as spiritual contagion worse than counterfeiting coin. More himself opposed extra-legal torture rumors in his Apology, yet openly defended legal execution of relapsed heretics like Bilney, Bayfield, and Bainham while insisting on due process.",
+      "primaryEvidence": [
+        {
+          "quote": "Bill being preferred in Parliament, November 1534, to attaint Elizabeth Barton... Bishop Fisher and Sir Thomas More were also brought into it for Misprision of Treason...",
+          "sourceId": "more-trial-report-1535",
+          "sourceLabel": "Westminster Hall Trial Record (1535)",
+          "date": "1535-07-01",
+          "originalLanguage": "en",
+          "contextNote": "More used every legitimate legal defense of 16th-century English common law—not modern pluralist slogans—to fight his treason indictment."
+        }
+      ]
+    },
+    {
+      "id": "sadistic-torturer-myth",
+      "claim": "More kept heretics chained to trees in his Chelsea garden and personally tortured prisoners.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "That rumor originated with John Foxe's later Protestant polemic and was explicitly denied by More in his own printed 1533 Apology—leaving zero contemporary legal corroboration.",
+      "analysis": "More freely admitted having two specific individuals whipped/restrained briefly in one case (a boy in his household and an offender who disrupted church worship) while flatly challenging accusers to name a single person he tortured in Chelsea—even as his genuine record of sending six convicted heretics to the stake under royal writ remains an undeniable historical fact.",
+      "primaryEvidence": [
+        {
+          "quote": "The Life of Sir Thomas More by William Roper (1556) — sixteen-year eyewitness household record of More's Chelsea family life, devotion, and trial.",
+          "sourceId": "more-roper-life-1556",
+          "sourceLabel": "William Roper's Life of Sir Thomas More",
+          "date": "1556",
+          "originalLanguage": "en",
+          "contextNote": "Confirms More's personal asceticism and courtroom integrity within 16th-century Catholic norms."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Refusing to Condemn Others' Consciences (1534)",
+      "date": "1534-04",
+      "sourceId": "more-interrogations-margaret-1534",
+      "sourceLabel": "Tower Letter to Margaret Roper",
+      "quote": "...my purpose was not to put any fault either in the act or any man that made it, or in the oath or any man that sware it, nor to condemn the conscience of any other man.",
+      "commentary": "Remarkable 16th-century restraint: dying for his own conscience without demanding others share his martyrdom."
+    },
+    {
+      "title": "Last Words on Tower Hill (July 6, 1535)",
+      "date": "1535-07-06",
+      "sourceId": "more-paris-newsletter-1535",
+      "sourceLabel": "Paris News Letter (1535)",
+      "quote": "...protesting that he died his good servant, and God's first.",
+      "commentary": "Preserved within weeks of his execution by a contemporary European news report."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "More was not a 20th-century free-speech pluralist—he genuinely believed heresy threatened souls and upheld Tudor anti-heresy statutes.",
+      "Equally false are Foxe's lurid tales of More personally torturing prisoners chained to garden trees."
+    ],
+    "whatSurvivesScrutiny": [
+      "His moral courage in resisting Henry VIII's coercive oath—facing prison and execution rather than perjuring his conscience—was extraordinary and deeply documented.",
+      "He also oversaw real heresy prosecutions and burnings as Lord Chancellor under 1530s English law."
+    ],
+    "closingSynthesis": "Thomas More wasn't a modern liberal in Tudor velvet, nor a sadistic villain: he was a brilliant, devout 16th-century Catholic lawyer who enforced his era's harsh orthodoxy and then refused to exempt his own neck when conscience collided with the Crown."
+  },
+  "sourceIds": [
+    "more-utopia-1516",
+    "more-dialogue-of-comfort-1534",
+    "more-roper-life-1556",
+    "more-interrogations-margaret-1534",
+    "more-trial-report-1535",
+    "more-paris-newsletter-1535"
+  ]
+}

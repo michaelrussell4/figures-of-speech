@@ -1,0 +1,30 @@
+{
+  "figure": "marcus-aurelius",
+  "updated_at": "2026-12-12T17:54:53.463033+00:00",
+  "results": [
+    {
+      "id": "marcus-meditations-long",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "marcus-meditations-long.txt",
+      "bytes": 425304
+    },
+    {
+      "id": "marcus-fronto-correspondence-1919",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "marcus-fronto-correspondence-1919.txt",
+      "bytes": 579141
+    },
+    {
+      "id": "marcus-eusebius-lyons-177",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "marcus-eusebius-lyons-177.txt",
+      "bytes": 1371083
+    }
+  ]
+}

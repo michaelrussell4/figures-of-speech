@@ -1,0 +1,147 @@
+---
+interface ClaimRef {
+  verdict: string;
+}
+
+interface Props {
+  claims: ClaimRef[];
+}
+
+const { claims } = Astro.props;
+const total = Math.max(claims.length, 1);
+
+const categories = [
+  {
+    key: 'Unsupported / Myth',
+    label: 'Unsupported / Myth',
+    count: claims.filter((c) => c.verdict === 'Unsupported / Myth').length,
+    bgVar: 'var(--verdict-myth-ink)',
+    pillBg: 'var(--verdict-myth-bg)',
+    pillInk: 'var(--verdict-myth-ink)',
+  },
+  {
+    key: 'Misattributed / Distorted',
+    label: 'Misattributed / Distorted',
+    count: claims.filter((c) => c.verdict === 'Misattributed / Distorted').length,
+    bgVar: 'var(--verdict-distorted-ink)',
+    pillBg: 'var(--verdict-distorted-bg)',
+    pillInk: 'var(--verdict-distorted-ink)',
+  },
+  {
+    key: 'Missing Critical Context',
+    label: 'Missing Context',
+    count: claims.filter((c) => c.verdict === 'Missing Critical Context').length,
+    bgVar: 'var(--verdict-context-ink)',
+    pillBg: 'var(--verdict-context-bg)',
+    pillInk: 'var(--verdict-context-ink)',
+  },
+  {
+    key: 'Genuine Complexity',
+    label: 'Genuine Complexity',
+    count: claims.filter(
+      (c) =>
+        c.verdict !== 'Unsupported / Myth' &&
+        c.verdict !== 'Misattributed / Distorted' &&
+        c.verdict !== 'Missing Critical Context',
+    ).length,
+    bgVar: 'var(--verdict-complex-ink)',
+    pillBg: 'var(--verdict-complex-bg)',
+    pillInk: 'var(--verdict-complex-ink)',
+  },
+];
+
+const active = categories.filter((c) => c.count > 0);
+---
+
+<div class="vbar-card" aria-label="Claims Verdict Breakdown">
+  <div class="vbar-top">
+    <span class="vbar-title">Verdict Distribution Across {claims.length} Audited Claims</span>
+    <span class="vbar-sub">Forensic audit of popular tropes vs. documentary record</span>
+  </div>
+
+  <div class="vbar-track" role="img" aria-label={active.map((a) => `${a.count} ${a.label}`).join(', ')}>
+    {active.map((item) => {
+      const pct = (item.count / total) * 100;
+      return (
+        <div
+          class="vbar-seg"
+          style={`width: ${pct}%; background: ${item.bgVar};`}
+          title={`${item.label}: ${item.count} of ${claims.length} (${Math.round(pct)}%)`}
+        ></div>
+      );
+    })}
+  </div>
+
+  <div class="vbar-legend">
+    {active.map((item) => (
+      <span
+        class="vbar-pill"
+        style={`background: ${item.pillBg}; color: ${item.pillInk};`}
+      >
+        <strong>{item.count}</strong> {item.label}
+      </span>
+    ))}
+  </div>
+</div>
+
+<style>
+  .vbar-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.05rem;
+    margin-bottom: 1.2rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .vbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.55rem;
+  }
+
+  .vbar-title {
+    font-family: var(--font-ui);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .vbar-sub {
+    font-family: var(--font-ui);
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+  }
+
+  .vbar-track {
+    display: flex;
+    height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+    gap: 2px;
+    background: var(--bg-panel);
+    margin-bottom: 0.65rem;
+  }
+
+  .vbar-seg {
+    height: 100%;
+    min-width: 10px;
+  }
+
+  .vbar-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .vbar-pill {
+    font-family: var(--font-ui);
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 0.16rem 0.58rem;
+    border-radius: 999px;
+  }
+</style>

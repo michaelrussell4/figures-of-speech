@@ -1,0 +1,49 @@
+{
+  "figure": "joan-of-arc",
+  "name": "Joan of Arc",
+  "lifespan": "c. 1412–1431",
+  "era": "Hundred Years' War / Late Medieval France",
+  "sources": [
+    {
+      "id": "joan-rouen-trial-1431",
+      "title": "The Trial of Joan of Arc (1431 Rouen Condemnation Transcript)",
+      "author": "Jean d'Estivet, Pierre Cauchon, Guillaume Manchon (notary); trans. W. P. Barrett",
+      "date": "1431",
+      "original_language": "en",
+      "source_type": "legal_treaty",
+      "access_status": "full_text",
+      "origin_url": "https://sourcebooks.fordham.edu/basis/joanofarc-trial.asp",
+      "fetch_strategy": "html",
+      "fetch_url": "https://sourcebooks.fordham.edu/basis/joanofarc-trial.asp",
+      "citation": "Barrett, W. P., trans. The Trial of Jeanne d'Arc. New York: Gotham House, 1932. Internet History Sourcebooks Project, Fordham University.",
+      "notes": "Complete English translation of the verbatim Latin courtroom record compiled by notary Guillaume Manchon during Joan's February–May 1431 interrogations in Rouen."
+    },
+    {
+      "id": "joan-quicherat-proces-1841",
+      "title": "Procès de condamnation et de réhabilitation de Jeanne d'Arc, Tome I (1841)",
+      "author": "Jules Quicherat (ed.)",
+      "date": "1841 (compiling 1431–1456 Latin/French trial manuscripts)",
+      "original_language": "fr",
+      "source_type": "legal_treaty",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/procsdecondam01joanuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Quicherat, Jules, ed. Procès de condamnation et de réhabilitation de Jeanne d'Arc, dite La Pucelle, Vol. 1. Paris: Jules Renouard, 1841. Internet Archive (procsdecondam01joanuoft).",
+      "notes": "Authoritative critical French/Latin edition of the 1431 condemnation dossier compiled directly from surviving Parisian and Rouen manuscripts."
+    },
+    {
+      "id": "joan-gower-documents-1893",
+      "title": "Joan of Arc (1893 Documentary Biography & Letters)",
+      "author": "Lord Ronald Sutherland Gower",
+      "date": "1893",
+      "original_language": "en",
+      "source_type": "biographical_reference",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/16933",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/16933/pg16933.txt",
+      "citation": "Gower, Ronald Sutherland. Joan of Arc. London: J. C. Nimmo, 1893. Project Gutenberg #16933.",
+      "notes": "19th-century documentary narrative quoting Joan's 1429 letters (including her Letter to the King of England) and summarizing the 1456 Nullification testimonies."
+    }
+  ]
+}

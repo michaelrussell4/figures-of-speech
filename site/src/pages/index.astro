@@ -1,14 +1,41 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ConfidenceGauge from '../components/ConfidenceGauge.astro';
+import HistoricalTimeline, { type TimelineFigureItem } from '../components/HistoricalTimeline.astro';
 import { withBase } from '../lib/urls';
-import { getManifest } from '../lib/corpus';
-import proposedData from '../data/proposed-figures.json';
+import { getManifest, getSourcesForFigure } from '../lib/corpus';
+import { computeFigureConfidence } from '../lib/confidence';
 
 const figures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const manifest = getManifest();
 const languages = Array.from(new Set(manifest.sources.map((s) => s.original_language.toUpperCase())));
 const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_text').length;
+
+const enrichedFigures = figures.map(({ data }) => {
+  const sources = getSourcesForFigure(data.slug);
+  const conf = computeFigureConfidence(data.slug, sources);
+  const figMeta = manifest.figures.find((f) => f.figure === data.slug);
+  const timelineItem: TimelineFigureItem = {
+    slug: data.slug,
+    name: data.name,
+    epithet: data.epithet,
+    lifespan: data.lifespan,
+    birthYear: data.birthYear,
+    deathYear: data.deathYear,
+    eraBand: data.eraBand,
+    region: data.region,
+    summary: data.summary,
+    accentColor: data.accentColor,
+    portraitInitials: data.portraitInitials,
+    confidenceScore: conf.score,
+    confidenceLabel: conf.tierLabel,
+    wordCount: figMeta?.total_words ?? conf.metrics.totalWords,
+    sourceCount: figMeta?.source_count ?? conf.metrics.sourceCount,
+  };
+  return { data, conf, figMeta, timelineItem };
+});
+const timelineItems = enrichedFigures.map((e) => e.timelineItem);
 ---
 
 <BaseLayout
@@ -23,11 +50,12 @@ const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_t
         <p class="hero-lead">
           Modern debates about historical figures too often flatten centuries of context—and strip out their deepest
           spiritual and mystical convictions—into presentist slogans. <strong>Figures of Speech</strong> collects,
-          translates, and indexes primary documents across twelve figures so every claim—favorable or damning—stands or
+          translates, and indexes primary documents across {manifest.total_figures} figures so every claim—favorable or damning—stands or
           falls on the original record.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href={withBase('/figures/')}>Browse All {manifest.total_figures} Figures</a>
+          <a class="btn btn-secondary" href={withBase('/timeline/')}>Timeline &amp; Confidence</a>
           <a class="btn btn-secondary" href={withBase('/corpus/')}>
             Search {manifest.total_words.toLocaleString()} Words
           </a>
@@ -43,8 +71,9 @@ const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_t
           repeated about them online.
         </p>
         <p class="mono" style="font-size: 0.78rem; color: var(--ink-muted); margin: 0;">
-          Anti-presentism ≠ apologetics. Columbus, Mother Teresa, Joseph Smith, Johnny Appleseed, Galileo, Bach,
-          Newton, Brigham Young, Leibniz, Socrates, Oscar Wilde—and Napoleon Hill's con.
+          Anti-presentism ≠ apologetics. Seventeen primary-source dossiers from Socrates and Marcus Aurelius to
+          Hildegard, Joan of Arc, Thomas More, Columbus, Pascal, Leibniz, Newton, Bach, Johnny Appleseed, Joseph Smith,
+          Brigham Young, Oscar Wilde, Mother Teresa—and Napoleon Hill's con.
         </p>
       </aside>
     </div>
@@ -71,11 +100,17 @@ const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_t
     </div>
   </section>
 
+  <section class="section-tight" style="padding-bottom: 0;">
+    <div class="container">
+      <HistoricalTimeline figures={timelineItems} compact={true} />
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="section-head">
         <div>
-          <div class="eyebrow">The Complete 12-Figure Archive</div>
+          <div class="eyebrow">The Complete {manifest.total_figures}-Figure Archive</div>
           <h2 style="font-size: 2rem; margin: 0;">Primary-Source Dossiers</h2>
         </div>
         <a class="ui" href={withBase('/figures/')} style="font-size: 0.92rem; font-weight: 600;">
@@ -85,8 +120,7 @@ const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_t
 
       <div class="figures-home-grid" style="margin-top: 1.5rem;">
         {
-          figures.map(({ data }) => {
-            const figMeta = manifest.figures.find((f) => f.figure === data.slug);
+          enrichedFigures.map(({ data, conf, figMeta }) => {
             return (
               <article class="card figure-card">
                 <div class="figure-card-top">
@@ -102,6 +136,7 @@ const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_t
                 </div>
                 <p class="figure-epithet">{data.epithet}</p>
                 <p style="color: var(--ink-muted); font-size: 0.93rem; margin: 0;">{data.summary}</p>
+                <ConfidenceGauge confidence={conf} compact={true} accentColor={data.accentColor} />
                 <div class="pill-row">
                   <span class="pill pill-accent">{data.claimsAudit.length} Claims</span>
                   <span class="pill">{figMeta?.source_count ?? data.sourceIds.length} Sources</span>
@@ -140,32 +175,6 @@ const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_t
             <button class="btn btn-primary" type="submit">Search Corpus</button>
           </form>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">Wave 3 Research Queue</div>
-          <h2 style="font-size: 1.85rem; margin: 0;">Upcoming Candidates</h2>
-        </div>
-        <a class="ui" href={withBase('/queue/')} style="font-size: 0.92rem; font-weight: 600;">
-          View full roadmap →
-        </a>
-      </div>
-      <div class="queue-strip" style="margin-top: 1.25rem;">
-        {
-          proposedData.nextFive.map((item) => (
-            <a class="card queue-mini" href={withBase('/queue/')}>
-              <div class="mono" style="font-size: 0.74rem; color: var(--brass);">0{item.rank} · {item.tone}</div>
-              <h3 style="font-size: 1.15rem; margin: 0.35rem 0 0.25rem;">{item.name}</h3>
-              <div class="mono" style="font-size: 0.76rem; color: var(--ink-muted); margin-bottom: 0.45rem;">{item.lifespan}</div>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); margin: 0;">{item.headline}</p>
-            </a>
-          ))
-        }
       </div>
     </div>
   </section>

@@ -1,0 +1,38 @@
+{
+  "figure": "hildegard-of-bingen",
+  "updated_at": "2026-12-12T17:56:34.036905+00:00",
+  "results": [
+    {
+      "id": "hildegard-letter-bernard-1146",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html",
+      "raw_file": "hildegard-letter-bernard-1146.html",
+      "bytes": 19500
+    },
+    {
+      "id": "hildegard-epistolae-catalog",
+      "status": "cached",
+      "raw_file": "hildegard-epistolae-catalog.html",
+      "bytes": 18662
+    },
+    {
+      "id": "hildegard-letter-eleanor-1154",
+      "status": "cached",
+      "raw_file": "hildegard-letter-eleanor-1154.html",
+      "bytes": 12189
+    },
+    {
+      "id": "hildegard-schriften-1922-de",
+      "status": "cached",
+      "raw_file": "hildegard-schriften-1922-de.txt",
+      "bytes": 606100
+    },
+    {
+      "id": "hildegard-may-lebensbild-1911-de",
+      "status": "cached",
+      "raw_file": "hildegard-may-lebensbild-1911-de.txt",
+      "bytes": 875093
+    }
+  ]
+}

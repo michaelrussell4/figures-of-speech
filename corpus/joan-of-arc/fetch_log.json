@@ -1,0 +1,30 @@
+{
+  "figure": "joan-of-arc",
+  "updated_at": "2026-12-12T17:54:07.092927+00:00",
+  "results": [
+    {
+      "id": "joan-rouen-trial-1431",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html",
+      "raw_file": "joan-rouen-trial-1431.html",
+      "bytes": 1317280
+    },
+    {
+      "id": "joan-quicherat-proces-1841",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "joan-quicherat-proces-1841.txt",
+      "bytes": 1037533
+    },
+    {
+      "id": "joan-gower-documents-1893",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "joan-gower-documents-1893.txt",
+      "bytes": 512403
+    }
+  ]
+}

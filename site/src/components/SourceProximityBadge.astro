@@ -1,0 +1,91 @@
+---
+import type { SourceProximity } from '../lib/confidence';
+
+interface Props {
+  proximity: SourceProximity;
+  showExplanation?: boolean;
+}
+
+const { proximity, showExplanation = false } = Astro.props;
+const pips = [1, 2, 3, 4, 5];
+---
+
+<div class="prox-wrap" title={proximity.explanation}>
+  <div class={`prox-badge tone-${proximity.tone}`}>
+    <span class="prox-pips" aria-hidden="true">
+      {pips.map((n) => (
+        <span class={`prox-pip ${n <= proximity.tier ? 'filled' : ''}`}></span>
+      ))}
+    </span>
+    <span class="prox-label">{proximity.shortLabel}</span>
+  </div>
+  {showExplanation && <p class="prox-note">{proximity.explanation}</p>}
+</div>
+
+<style>
+  .prox-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .prox-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.16rem 0.56rem;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    width: fit-content;
+    border: 1px solid transparent;
+  }
+
+  .prox-pips {
+    display: inline-flex;
+    align-items: center;
+    gap: 2.5px;
+  }
+
+  .prox-pip {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.22;
+  }
+
+  .prox-pip.filled {
+    opacity: 1;
+  }
+
+  .tone-high {
+    background: var(--verdict-myth-bg);
+    color: var(--verdict-myth-ink);
+  }
+
+  .tone-medium {
+    background: var(--verdict-complex-bg);
+    color: var(--verdict-complex-ink);
+  }
+
+  .tone-contested {
+    background: var(--verdict-distorted-bg);
+    color: var(--verdict-distorted-ink);
+  }
+
+  .tone-reference {
+    background: var(--bg-panel);
+    color: var(--ink-muted);
+    border-color: var(--border);
+  }
+
+  .prox-note {
+    margin: 0;
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    line-height: 1.45;
+  }
+</style>

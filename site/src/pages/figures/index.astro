@@ -1,17 +1,26 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConfidenceGauge from '../../components/ConfidenceGauge.astro';
 import { withBase } from '../../lib/urls';
-import { getManifest } from '../../lib/corpus';
+import { getManifest, getSourcesForFigure } from '../../lib/corpus';
+import { computeFigureConfidence } from '../../lib/confidence';
 
 const figures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const manifest = getManifest();
 const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
+
+const enrichedFigures = figures.map(({ data }) => {
+  const sources = getSourcesForFigure(data.slug);
+  const conf = computeFigureConfidence(data.slug, sources);
+  const figMeta = manifest.figures.find((f) => f.figure === data.slug);
+  return { data, conf, figMeta };
+});
 ---
 
 <BaseLayout
   title="Profiled Figures — Figures of Speech"
-  description="Directory of all twelve historical figures examined through primary-source dossiers and spiritual contexts."
+  description={`Directory of all ${figures.length} historical figures examined through primary-source dossiers, documentary confidence metrics, and spiritual contexts.`}
 >
   <section class="section">
     <div class="container">
@@ -27,8 +36,18 @@ const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
           id="fig-filter-input"
           type="search"
           placeholder="Filter figures by name, era, or theme..."
-          style="flex: 1 1 240px; padding: 0.55rem 0.85rem; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg); color: var(--ink); font-family: var(--font-ui);"
+          style="flex: 1 1 220px; padding: 0.55rem 0.85rem; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg); color: var(--ink); font-family: var(--font-ui);"
         />
+        <select
+          id="fig-sort-select"
+          aria-label="Sort figures"
+          style="padding: 0.52rem 0.8rem; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 0.84rem;"
+        >
+          <option value="name">Sort: A – Z</option>
+          <option value="birth">Sort: Chronological (Earliest)</option>
+          <option value="confidence">Sort: Documentary Confidence</option>
+          <option value="words">Sort: Archived Words</option>
+        </select>
         <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
           <button class="filter-chip active" type="button" data-stance="all">All ({figures.length})</button>
           {
@@ -43,13 +62,17 @@ const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
 
       <div class="grid-2" id="figures-dir-grid">
         {
-          figures.map(({ data }) => {
-            const figMeta = manifest.figures.find((f) => f.figure === data.slug);
+          enrichedFigures.map(({ data, conf, figMeta }) => {
+            const totalWords = figMeta?.total_words ?? conf.metrics.totalWords;
             return (
               <article
                 class="card fig-dir-card"
                 data-stance={data.editorialStance}
-                data-hay={`${data.name} ${data.era} ${data.region} ${data.epithet} ${data.summary}`.toLowerCase()}
+                data-name={data.name}
+                data-birth={String(data.birthYear)}
+                data-conf={String(conf.score)}
+                data-words={String(totalWords)}
+                data-hay={`${data.name} ${data.era} ${data.eraBand} ${data.region} ${data.epithet} ${data.summary}`.toLowerCase()}
                 style="display: flex; flex-direction: column; gap: 0.85rem;"
               >
                 <div style="display: flex; align-items: center; gap: 0.9rem;">
@@ -67,12 +90,13 @@ const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
                 </div>
                 <p style="font-style: italic; margin: 0;">{data.epithet}</p>
                 <p style="color: var(--ink-muted); margin: 0; font-size: 0.96rem;">{data.summary}</p>
+                <ConfidenceGauge confidence={conf} compact={true} accentColor={data.accentColor} />
                 <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
                   <span class={data.editorialStance.startsWith('Critical') ? 'verdict-badge verdict-distorted' : 'pill pill-accent'}>
                     {data.editorialStance}
                   </span>
                   <span class="pill">{figMeta?.source_count ?? data.sourceIds.length} Sources</span>
-                  <span class="pill">{(figMeta?.total_words ?? 0).toLocaleString()} Words</span>
+                  <span class="pill">{totalWords.toLocaleString()} Words</span>
                   <span class="pill">{data.readTimeMinutes} min read</span>
                 </div>
                 <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-top: auto; padding-top: 0.4rem;">
@@ -84,17 +108,6 @@ const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
           })
         }
       </div>
-
-      <div class="panel" style="margin-top: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
-        <div>
-          <div class="eyebrow">Wave 3 Shortlist</div>
-          <h2 style="font-size: 1.4rem; margin-bottom: 0.25rem;">Next Candidates in Research Queue</h2>
-          <p style="color: var(--ink-muted); margin: 0;">
-            Joan of Arc, Blaise Pascal, Hildegard of Bingen, Marcus Aurelius, and Thomas More.
-          </p>
-        </div>
-        <a class="btn btn-secondary" href={withBase('/queue/')}>View Queue →</a>
-      </div>
     </div>
   </section>
 </BaseLayout>
@@ -102,8 +115,10 @@ const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
 <script is:inline>
   (() => {
     const input = document.getElementById('fig-filter-input');
+    const sortSel = document.getElementById('fig-sort-select');
+    const grid = document.getElementById('figures-dir-grid');
     const chips = document.querySelectorAll('.filter-chip');
-    const cards = document.querySelectorAll('.fig-dir-card');
+    const cards = Array.from(document.querySelectorAll('.fig-dir-card'));
     let activeStance = 'all';
 
     function apply() {
@@ -113,9 +128,25 @@ const stances = Array.from(new Set(figures.map((f) => f.data.editorialStance)));
         const okQ = !q || (card.getAttribute('data-hay') || '').includes(q);
         card.style.display = okStance && okQ ? 'flex' : 'none';
       });
+
+      const mode = sortSel?.value || 'name';
+      const sorted = [...cards].sort((a, b) => {
+        if (mode === 'birth') {
+          return Number(a.getAttribute('data-birth') || '0') - Number(b.getAttribute('data-birth') || '0');
+        }
+        if (mode === 'confidence') {
+          return Number(b.getAttribute('data-conf') || '0') - Number(a.getAttribute('data-conf') || '0');
+        }
+        if (mode === 'words') {
+          return Number(b.getAttribute('data-words') || '0') - Number(a.getAttribute('data-words') || '0');
+        }
+        return (a.getAttribute('data-name') || '').localeCompare(b.getAttribute('data-name') || '');
+      });
+      sorted.forEach((card) => grid?.appendChild(card));
     }
 
     input?.addEventListener('input', apply);
+    sortSel?.addEventListener('change', apply);
     chips.forEach((c) => {
       c.addEventListener('click', () => {
         activeStance = c.getAttribute('data-stance') || 'all';

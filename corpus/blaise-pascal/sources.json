@@ -1,0 +1,49 @@
+{
+  "figure": "blaise-pascal",
+  "name": "Blaise Pascal",
+  "lifespan": "1623–1662",
+  "era": "17th-Century France & Port-Royal Jansenism",
+  "sources": [
+    {
+      "id": "pascal-pensees-1670",
+      "title": "Pensées (Thoughts on Religion and Other Subjects)",
+      "author": "Blaise Pascal (trans. W. F. Trotter)",
+      "date": "1670 (written 1656–1662)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/18269",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/18269/pg18269.txt",
+      "citation": "Pascal, Blaise. Pensées. Translated by W. F. Trotter. Project Gutenberg #18269.",
+      "notes": "Pascal's unfinished apologia for Christianity, containing his famous Wager fragment alongside profound reflections on human misery, greatness, reason, and the 'hidden God' (Deus absconditus)."
+    },
+    {
+      "id": "pascal-provincial-letters-1657",
+      "title": "The Provincial Letters (Lettres provinciales, 1656–1657)",
+      "author": "Blaise Pascal (trans. Thomas M'Crie)",
+      "date": "1656–1657",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/5754",
+      "fetch_strategy": "text",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/5754/pg5754.txt",
+      "citation": "Pascal, Blaise. The Provincial Letters. Translated by Thomas M'Crie. Project Gutenberg #5754.",
+      "notes": "Eighteen anonymous polemical letters defending Port-Royal Jansenists and satirizing lax moral casuistry—celebrated as a landmark of French prose irony."
+    },
+    {
+      "id": "pascal-thoughts-letters-opuscules-1890",
+      "title": "The Thoughts, Letters, and Opuscules of Blaise Pascal (incl. Gilberte Périer's Life & the 1654 Memorial)",
+      "author": "Blaise Pascal & Gilberte Périer (trans. O. W. Wight)",
+      "date": "1890 (compiling 1647–1684 texts)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/thoughtsofpascal00pascuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Pascal, Blaise. The Thoughts, Letters, and Opuscules of Blaise Pascal. Translated by O. W. Wight. Boston: Houghton, Mifflin, 1890. Internet Archive (thoughtsofpascal00pascuoft).",
+      "notes": "Essential compilation preserving Gilberte Périer's firsthand sisterly biography, Pascal's November 23, 1654 'Night of Fire' Memorial sewn into his coat, letters, and philosophical essays."
+    }
+  ]
+}

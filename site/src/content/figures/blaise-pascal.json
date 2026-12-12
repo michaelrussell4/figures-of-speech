@@ -1,0 +1,149 @@
+{
+  "slug": "blaise-pascal",
+  "name": "Blaise Pascal",
+  "epithet": "Beyond 'Pascal's Wager': The Night of Fire & The Thinking Reed",
+  "lifespan": "1623–1662",
+  "birthYear": 1623,
+  "deathYear": 1662,
+  "eraBand": "Enlightenment & Baroque",
+  "era": "17th-Century France & Port-Royal Jansenism",
+  "region": "Clermont-Ferrand / Paris / Port-Royal",
+  "roles": ["Mathematician & Physicist", "Inventor of the Pascaline Calculator", "Christian Apologist"],
+  "editorialStance": "Reappraisal: Science & Mysticism United",
+  "summary": "Introductory philosophy textbooks reduce Blaise Pascal to a cynical coin-flip ('Pascal's Wager'). Reading his Pensées, Provincial Letters, and the secret 'Night of Fire' parchment sewn into his coat lining reveals a towering physicist who saw mathematical reason and heart-knowledge as allies.",
+  "leadThesis": "Pascal is routinely misrepresented by a single fragment torn out of context. Critics mock 'Pascal's Wager' as shallow spiritual gambling—forgetting that Pascal placed that argument inside an unfinished apologia addressed to Parisian libertine gamblers precisely to clear away apathy, not as his personal reason for faith. His real spiritual anchor was discovered only after he died at thirty-nine: a stitched parchment ('God of Abraham, God of Isaac, God of Jacob, not of philosophers and scholars') sewn inside his coat after an unforgettable two-hour mystical encounter on November 23, 1654.",
+  "portraitInitials": "BP",
+  "accentColor": "#2F4858",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "A Teen Prodigy in Conics, Barometers & Calculating Machines",
+      "body": "Before his 1654 conversion, Pascal proved Pascal's Theorem in projective geometry at sixteen, built working mechanical adding machines (the Pascaline) to help his tax-commissioner father, proved atmospheric pressure via Puy-de-Dôme experiments, and co-founded probability theory with Fermat."
+    },
+    {
+      "title": "Port-Royal & The Provincial Letters (1656–1657)",
+      "body": "Drawing close to the austere Jansenist convent at Port-Royal (where his sister Jacqueline became a nun), Pascal wrote eighteen sparkling satirical Provincial Letters attacking moral relativism ('casuistry')—helping forge modern French prose."
+    },
+    {
+      "title": "Fragile Health & Paris's First Public Transit",
+      "body": "Suffering chronic illness nearly all his adult life, Pascal died at just thirty-nine—shortly after helping launch Paris's first public carriage transit line (carrosses à cinq sols) to fund relief for the poor."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "The 1654 'Night of Fire' & Knowledge of the Heart",
+    "summary": "Pascal did not argue himself into Christianity with a probability table. On the night of November 23, 1654, he experienced an overwhelming two-hour mystical encounter he recorded on parchment and kept stitched inside his coat for the remaining eight years of his life.",
+    "experiences": [
+      {
+        "title": "The Memorial Parchment (November 23, 1654)",
+        "date": "1654-11-23",
+        "detail": "Found sewn inside his coat lining by a servant after Pascal's death (preserved in our 1890 Thoughts, Letters & Opuscules volume), this ecstatic note marks 'Fire' and distinguishes the living God of Scripture from abstract philosophical abstractions.",
+        "sourceId": "pascal-thoughts-letters-opuscules-1890",
+        "quote": "God of Abraham, Isaac, and Jacob, not of scholars and philosophers... In entire submission to Jesus Christ and my spiritual director."
+      },
+      {
+        "title": "Reasons of the Heart (Pensées §277)",
+        "date": "c. 1658",
+        "detail": "Far from anti-rationalism, Pascal distinguished discursive syllogisms from direct intuitive apprehension of first principles and love—writing one of the most quoted and misunderstood lines in European thought.",
+        "sourceId": "pascal-pensees-1670",
+        "quote": "The heart has its reasons, which reason does not know. We feel it in a thousand things."
+      }
+    ],
+    "whyItMatters": "Reading the Memorial alongside the Pensées resolves the apparent contradiction between the cold probability theorist and the ardent mystic: Pascal knew firsthand that logic alone cannot force love, yet refused to abandon rigorous reason either."
+  },
+  "timeline": [
+    {
+      "date": "1640–1648",
+      "title": "Projective Geometry, Pascaline & Atmospheric Pressure",
+      "detail": "Invents the mechanical calculator (1642) and demonstrates vacuum/barometric pressure changes on Puy-de-Dôme.",
+      "sourceId": "pascal-thoughts-letters-opuscules-1890"
+    },
+    {
+      "date": "November 23, 1654",
+      "title": "The 'Night of Fire' Memorial",
+      "detail": "Experiences a transformative two-hour spiritual awakening between 10:30 PM and 12:30 AM, stitching its record into his garments.",
+      "sourceId": "pascal-thoughts-letters-opuscules-1890"
+    },
+    {
+      "date": "1656–1657",
+      "title": "The Provincial Letters",
+      "detail": "Publishes eighteen anonymous masterpieces defending Port-Royal and skewering lax ethical loopholes.",
+      "sourceId": "pascal-provincial-letters-1657"
+    },
+    {
+      "date": "1658–1662",
+      "title": "Pensées Fragments & Early Death",
+      "detail": "Jots down hundreds of aphorisms for an unfinished Christian apologia before dying in Paris August 19, 1662 at age thirty-nine.",
+      "sourceId": "pascal-pensees-1670"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "pascals-wager-as-whole-faith",
+      "claim": "Pascal's entire philosophy of religion boils down to a selfish, cynical bet on Heaven vs. Hell.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "The Wager was a tactical opening move for hardened 17th-century Parisian gamblers to overcome indifference—never Pascal's own reason for belief or the whole of the Pensées.",
+      "analysis": "Out of nearly a thousand fragments in the Pensées, the Wager occupies a tiny rhetorical dialogue designed for skeptics who claimed reason couldn't decide God's existence yet spent their evenings wagering at dice. Immediately elsewhere, Pascal insists genuine faith is 'God felt by the heart, not by the reason,' rooted in Jesus Christ and humility.",
+      "primaryEvidence": [
+        {
+          "quote": "The heart has its reasons, which reason does not know. We feel it in a thousand things.",
+          "sourceId": "pascal-pensees-1670",
+          "sourceLabel": "Blaise Pascal, Pensées (§277)",
+          "date": "1670",
+          "originalLanguage": "fr",
+          "contextNote": "Proves Pascal did not treat faith as a cold casino calculation."
+        }
+      ]
+    },
+    {
+      "id": "abandoned-science-for-mysticism",
+      "claim": "After his 1654 conversion, Pascal became anti-science and abandoned mathematics.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "In 1658—four years after the Night of Fire—Pascal solved major cycloid integration problems and in 1662 engineered Paris's first public transit network.",
+      "analysis": "Gilberte Périer's biography and Pascal's late mathematical letters show he subordinated scientific vanity to charity, not science itself—continuing dazzling mathematical work even during sleepless bouts of toothache.",
+      "primaryEvidence": [
+        {
+          "quote": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed... All our dignity consists, then, in thought.",
+          "sourceId": "pascal-pensees-1670",
+          "sourceLabel": "Blaise Pascal, Pensées (§347)",
+          "date": "1670",
+          "originalLanguage": "fr",
+          "contextNote": "Pascal never degraded human thought—he crowned it as man's nobility before infinite space."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "The Thinking Reed (Pensées §347)",
+      "date": "c. 1658",
+      "sourceId": "pascal-pensees-1670",
+      "sourceLabel": "Pensées (Trotter trans.)",
+      "quote": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed. The entire universe need not arm itself to crush him... But, if the universe were to crush him, man would still be more noble than that which killed him, because he knows that he dies...",
+      "commentary": "One of the finest bridges between scientific awe and existential humility ever written."
+    },
+    {
+      "title": "The Heart's Reasons (Pensées §277)",
+      "date": "c. 1658",
+      "sourceId": "pascal-pensees-1670",
+      "sourceLabel": "Pensées (Trotter trans.)",
+      "quote": "The heart has its reasons, which reason does not know.",
+      "commentary": "Not anti-reason, but recognition that intuition and love precede syllogisms."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "The textbook 'Pascal's Wager' snippet strips out the rhetorical context and ignores his deeply personal 1654 Night of Fire.",
+      "Conversion did not end his mathematical or engineering creativity."
+    ],
+    "whatSurvivesScrutiny": [
+      "His late Jansenist rigor could be harshly austere toward human pleasure and natural affection.",
+      "His Provincial Letters occasionally leaned into sharp partisan caricature against his Jesuit opponents."
+    ],
+    "closingSynthesis": "Blaise Pascal refused the modern split between scientist and mystic: the same mind that invented the calculator and co-founded probability wept through the Night of Fire and wrote of the thinking reed."
+  },
+  "sourceIds": [
+    "pascal-pensees-1670",
+    "pascal-provincial-letters-1657",
+    "pascal-thoughts-letters-opuscules-1890"
+  ]
+}

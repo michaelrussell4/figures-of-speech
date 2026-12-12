@@ -1,0 +1,151 @@
+{
+  "slug": "hildegard-of-bingen",
+  "name": "Hildegard of Bingen",
+  "epithet": "Visionary Abbess, Naturalist & Fearless Correspondent to Popes and Kings",
+  "lifespan": "1098–1179",
+  "birthYear": 1098,
+  "deathYear": 1179,
+  "eraBand": "Medieval",
+  "era": "High Medieval Rhineland & Benedictine Monasticism",
+  "region": "Bermersheim / Disibodenberg / Rupertsberg (Rhineland)",
+  "roles": ["Benedictine Abbess & Mystic", "Composer & Playwright", "Medical & Naturalist Author"],
+  "editorialStance": "Reappraisal: Mysticism & Polymath Agency",
+  "summary": "Modern summaries either package Hildegard of Bingen as a dreamy medieval chant composer or reduce her visions to migraine auras. Her surviving Latin letters to St. Bernard of Clairvaux, Queen Eleanor of Aquitaine, and popes—plus Scivias and her medical books—reveal a formidable theologian, naturalist, and public reformer.",
+  "leadThesis": "If you think medieval cloistered women stayed quiet and passive, Hildegard of Bingen will cure that illusion in ten pages. Entrusted to an anchorage at age eight and silent for decades about her childhood visions of the 'Living Light,' Hildegard began writing at forty-two after a visionary command, founded her own independent abbey at Rupertsberg against monastic opposition, preached publicly across German cities, rebuked Emperor Frederick Barbarossa over papal schisms, and authored sweeping botanical/medical encyclopedias alongside soaring liturgical music.",
+  "portraitInitials": "HB",
+  "accentColor": "#5E4B75",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Twelfth-Century Monastic Reform & Female Authority",
+      "body": "In an era when women were barred from scholastic university chairs and formal preaching offices, prophetic visionary authority—once vetted by figures like Bernard of Clairvaux and Pope Eugenius III at the 1147–1148 Synod of Trier—gave Hildegard rare public standing to rebuke corrupt clergy and rulers."
+    },
+    {
+      "title": "Founder of Rupertsberg & Eibingen",
+      "body": "When the monks of Disibodenberg resisted her plan to move her growing women's community to an independent site at Rupertsberg near Bingen, Hildegard fell paralyzed in bed until the abbot relented—establishing a thriving, self-governing women's scriptorium and infirmary."
+    },
+    {
+      "title": "Whole-Creation Medicine (Viriditas)",
+      "body": "Across Physica and Causae et Curae, Hildegard coined viriditas ('greenness' / vital life-force), treating physical illness, herbs, gemstones, music, and spiritual despair as one interconnected ecology."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "The 'Shadow of the Living Light' & Prophetic Courage",
+    "summary": "Hildegard insisted in her letter to St. Bernard of Clairvaux (1146–1147) and in Scivias that she saw 'not with my fleshly eyes but only in my spirit,' receiving an uninterrupted luminous awareness while fully awake.",
+    "experiences": [
+      {
+        "title": "Seeking Bernard of Clairvaux's Counsel (1146–1147)",
+        "date": "1146–1147",
+        "detail": "Uncertain whether to publish the visions she had kept silent since childhood, the forty-eight-year-old nun wrote candidly to Europe's most influential churchman describing an interior spirit-vision that flooded her with scriptural understanding.",
+        "sourceId": "hildegard-letter-bernard-1146",
+        "quote": "Father, I am greatly disturbed by a vision which has appeared to me through divine revelation, a vision seen not with my fleshly eyes but only in my spirit... I have from earliest childhood seen great marvels which my tongue has no power to express..."
+      },
+      {
+        "title": "Spiritual Counsel to Queen Eleanor of Aquitaine (c. 1154–1170)",
+        "date": "c. 1154–1170",
+        "detail": "Even Europe's mightiest monarchs wrote to Bingen for spiritual discernment—receiving blunt, poetic warnings rather than court flattery.",
+        "sourceId": "hildegard-letter-eleanor-1154",
+        "quote": "Your mind is like a wall which is covered with clouds, and you look everywhere but have no rest. Flee this and attain stability with God and men, and God will help you in all your tribulations."
+      }
+    ],
+    "whyItMatters": "Whether one attributes her visual phenomena partly to neurological scotomas or purely to mystical grace, reducing Hildegard's theology, music, and medical encyclopedias to 'just migraines' misses the staggering creative intellect that interpreted and built a world out of those experiences."
+  },
+  "timeline": [
+    {
+      "date": "1098–1136",
+      "title": "Oblated at Disibodenberg Under Jutta",
+      "detail": "Enters monastic enclosure around age eight under anchoress Jutta of Sponheim; succeeds her as magistra in 1136.",
+      "sourceId": "hildegard-may-lebensbild-1911-de"
+    },
+    {
+      "date": "1141–1151",
+      "title": "Call to Write Scivias & Synod of Trier Approval",
+      "detail": "At age forty-two begins dictating Scivias; Bernard of Clairvaux and Pope Eugenius III examine and endorse her writings in 1147–1148.",
+      "sourceId": "hildegard-letter-bernard-1146"
+    },
+    {
+      "date": "1150–1165",
+      "title": "Rupertsberg Foundation, Physica & Preaching Tours",
+      "detail": "Establishes her independent abbey on the Rhine, composes liturgical music and Ordo Virtutum, writes medical treatises, and preaches across Germany.",
+      "sourceId": "hildegard-schriften-1922-de"
+    },
+    {
+      "date": "1178–1179",
+      "title": "Defying Interdict & Death at Eighty-One",
+      "detail": "Refuses to exhume an excommunicated nobleman buried in Rupertsberg churchyard—defending mercy until the interdict is lifted shortly before her death Sept 17, 1179.",
+      "sourceId": "hildegard-may-lebensbild-1911-de"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "migraines-explain-everything",
+      "claim": "Hildegard's visions were simply migraine headaches, explaining away her religious and philosophical work.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Neurologists note her descriptions of shimmering stars resemble visual migraine auras, yet millions of people get migraines without writing Scivias, composing Ordo Virtutum, or advising emperors.",
+      "analysis": "Even if a physiological predisposition shaped the visual geometry of her experiences—which Hildegard herself linked to frequent physical frailty—her letters to Bernard and Eleanor demonstrate deliberate theological mastery, moral courage, and polymathic synthesis that no headache can author.",
+      "primaryEvidence": [
+        {
+          "quote": "Father, I am greatly disturbed by a vision which has appeared to me through divine revelation, a vision seen not with my fleshly eyes but only in my spirit.",
+          "sourceId": "hildegard-letter-bernard-1146",
+          "sourceLabel": "Letter to Bernard of Clairvaux (1146–47)",
+          "date": "1146–1147",
+          "originalLanguage": "la",
+          "contextNote": "Hildegard carefully distinguished inner spiritual perception from physical optical hallucination."
+        }
+      ]
+    },
+    {
+      "id": "cloistered-powerless-medieval-woman",
+      "claim": "Medieval nuns had no public voice or intellectual independence.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "Hildegard's Epistolae preserve hundreds of letters lecturing popes, Emperor Frederick Barbarossa, Henry II, and Queen Eleanor of Aquitaine—plus four public preaching tours.",
+      "analysis": "Operating within Benedictine obedience yet claiming direct prophetic commission, Hildegard broke free from Disibodenberg monks, governed two independent abbeys, and stood down Mainz prelates when they placed her community under interdict.",
+      "primaryEvidence": [
+        {
+          "quote": "Your mind is like a wall which is covered with clouds, and you look everywhere but have no rest. Flee this and attain stability with God and men...",
+          "sourceId": "hildegard-letter-eleanor-1154",
+          "sourceLabel": "Letter to Eleanor of Aquitaine",
+          "date": "c. 1154–1170",
+          "originalLanguage": "la",
+          "contextNote": "Direct, unvarnished spiritual counsel from an abbess to one of Europe's most powerful queens."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Confiding Her Childhood Visions to Bernard (1146–47)",
+      "date": "1146–1147",
+      "sourceId": "hildegard-letter-bernard-1146",
+      "sourceLabel": "Letter to Bernard of Clairvaux (Columbia Epistolae)",
+      "quote": "I have from earliest childhood seen great marvels which my tongue has no power to express but which the Spirit of God has taught me that I may believe.",
+      "commentary": "Written in trembling humility yet decisive confidence—the turning point that launched her public writings."
+    },
+    {
+      "title": "Counseling Queen Eleanor (c. 1154–1170)",
+      "date": "c. 1154–1170",
+      "sourceId": "hildegard-letter-eleanor-1154",
+      "sourceLabel": "Letter to Eleanor of Aquitaine (Columbia Epistolae)",
+      "quote": "Your mind is like a wall which is covered with clouds, and you look everywhere but have no rest.",
+      "commentary": "Proof of the fearless moral authority Hildegard wielded across 12th-century Europe."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "She was neither a passive cloistered mystic nor merely a 'New Age' chant artist—she fought abbots, prelates, and emperors.",
+      "Reducing her entire intellectual output to migraine neurology confuses a possible sensory medium with the mind that created Scivias and Physica."
+    ],
+    "whatSurvivesScrutiny": [
+      "Her aristocratic Rupertsberg abbey favored noblewomen over peasant novices—a genuine social hierarchy she defended in medieval terms.",
+      "Her fiery apocalyptic warnings could be severe toward political rivals and dissenters alike."
+    ],
+    "closingSynthesis": "Hildegard of Bingen proves that mysticism and fierce practical agency were never opposites in the 12th century: her visions didn't pull her out of the world—they armed her to confront it."
+  },
+  "sourceIds": [
+    "hildegard-letter-bernard-1146",
+    "hildegard-epistolae-catalog",
+    "hildegard-letter-eleanor-1154",
+    "hildegard-schriften-1922-de",
+    "hildegard-may-lebensbild-1911-de"
+  ]
+}
