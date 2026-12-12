@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/887
 citation: 'Wilde, Oscar. Intentions. London: Osgood, McIlvaine, 1891. Project Gutenberg #887.'
 notes: Contains 'The Decay of Lying', 'Pen, Pencil and Poison', 'The Critic as Artist', and 'The Truth of Masks'—demonstrating his rigorous classical scholarship beneath his wit.
-fetched_at: '2026-12-12T15:52:49.884428+00:00'
+fetched_at: '2026-12-12T22:36:00.336934+00:00'
 sha256: 55b067a62dc598dacfa7564ea075e010b2c55675374efacd6e140a83005c31c7
 word_count: 58466
 ---

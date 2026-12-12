@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/2376
 citation: 'Booker T. Washington, Up from Slavery: An Autobiography (New York: Doubleday, Page & Co., 1901; Project Gutenberg #2376).'
 notes: Complete text of Washington's classic memoir chronicling his Virginia slave childhood, walking 500 miles to Hampton Institute, founding Tuskegee in a shanty, and delivering the 1895 Atlanta Exposition Address.
-fetched_at: '2026-12-12T21:28:55.561273+00:00'
+fetched_at: '2026-12-12T22:35:52.160254+00:00'
 sha256: b165aafe0f367f2c07d6b5424e0d6efaa569bdf2c103af2b6c4074ca5fc71485
 word_count: 76742
 ---

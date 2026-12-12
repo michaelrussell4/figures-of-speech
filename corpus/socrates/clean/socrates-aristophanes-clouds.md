@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/2562
 citation: 'Aristophanes. The Clouds. 423 BCE. Project Gutenberg #2562.'
 notes: Contemporaneous Athenian comedy portraying Socrates in a basket studying clouds and teaching dishonest rhetoric—explicitly blamed by Socrates at his 399 BCE trial as his earliest 'accuser.'
-fetched_at: '2026-12-12T15:52:50.009567+00:00'
+fetched_at: '2026-12-12T22:36:01.460441+00:00'
 sha256: a601465665cf82c029731260c7d58c95f0ea606436db45bc0a252c3d54bd33de
 word_count: 15287
 ---

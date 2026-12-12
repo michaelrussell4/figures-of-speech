@@ -10,9 +10,9 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/1
 citation: Smith, Joseph. 'History, 1838–1856, volume A-1 [23 December 1805–30 August 1834].' The Joseph Smith Papers.
 notes: Publicly serialized 1842 manuscript detailing the 1820 grove vision, Moroni's 1823 visits, and early persecution.
-fetched_at: '2026-12-12T21:28:57.562406+00:00'
-sha256: 8075a0805c424f15a26c489f26507438a828100562ae6fe8142c42b34cf5f852
-word_count: 5413
+fetched_at: '2026-12-12T22:35:56.040579+00:00'
+sha256: b060b786199dced4756c26baa8fdc53a8c09180e4ff88bbfd6f3cddc248ce4fa
+word_count: 5403
 ---
 
 # History, 1838–1856, volume A-1 [23 December 1805–30 August 1834]
@@ -21,7 +21,6 @@ word_count: 5413
 
 ## Historical Introduction (The Joseph Smith Papers)
 
-{'text': '
 This document, “History, 1838–1856, volume A-1, [23 December 1805–30 August 1834],” is the first of the six volumes of the “Manuscript History of the Church” (in
 The Joseph Smith Papers
  it bears the editorial title “History, 1838-1856”). The completed six-volume collection covers the period from 23 December 1805–8 August 1844. Volume A-1 encompasses the period from JS’s birth in 1805 to 30 August 1834, just after the return of the Camp of Israel (later known as Zion’s Camp) from
@@ -72,19 +71,14 @@ Aside from the material dictated or supplied by JS prior to his death, the texts
 ,
 , and
 . While it remains difficult to distinguish JS’s own contributions from composition of his historian-scribes, the narrative trenchantly captures the poignancy and intensity of his life while offering an enlightening account of the birth of the church he labored to establish.
-', 'footnotes': []}
 
 ## Source Note
-
-{'text': '
 
 JS, History, 1838–1856, vol. A-1, created 11 June 1839–24 Aug. 1843; handwriting of
 ,
 ,
 , and
 ; 553 pages, plus 16 pages of addenda; CHL. This is the first volume of a six-volume manuscript history of the church. This first volume covers the period from 23 December 1805 to 30 August 1834; the remaining five volumes, labeled B-1 through F-1, continue through 8 August 1844.
-
-', 'footnotes': []}
 
 ## Full Manuscript Transcript
 

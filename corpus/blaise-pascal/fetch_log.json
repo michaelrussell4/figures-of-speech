@@ -1,6 +1,6 @@
 {
   "figure": "blaise-pascal",
-  "updated_at": "2026-12-12T17:54:18.509211+00:00",
+  "updated_at": "2026-12-12T22:34:19.712696+00:00",
   "results": [
     {
       "id": "pascal-pensees-1670",
@@ -16,7 +16,7 @@
       "http_status": 200,
       "content_type": "text/plain; charset=utf-8",
       "raw_file": "pascal-provincial-letters-1657.txt",
-      "bytes": 905451
+      "bytes": 911133
     },
     {
       "id": "pascal-thoughts-letters-opuscules-1890",

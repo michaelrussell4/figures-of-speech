@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://famous-trials.com/galileotrial/1020-recantation
 citation: '''The Recantation of Galileo (June 22, 1633).'' Famous Trials, UMKC School of Law.'
 notes: Full text of the formal abjuration oath Galileo knelt and read at Santa Maria sopra Minerva in Rome.
-fetched_at: '2026-12-12T15:53:23.433037+00:00'
+fetched_at: '2026-12-12T22:35:53.756750+00:00'
 sha256: d9b16794eb7591f054d1be29cb33b13a5160d3638bc1b6348325745dc519510e
 word_count: 572
 ---

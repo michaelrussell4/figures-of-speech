@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/20321
 citation: 'Las Casas, Bartolomé de. A Brief Account of the Destruction of the Indies. 1552. Project Gutenberg #20321.'
 notes: Contemporaneous witness account of Spanish colonization in Hispaniola and the Caribbean, documenting real abuses while distinguishing eyewitness testimony from later polemic.
-fetched_at: '2026-12-12T15:52:46.621599+00:00'
+fetched_at: '2026-12-12T22:35:53.183493+00:00'
 sha256: 4915625be70b2463bab5ea39a82568d9b8de07723c6d8811aff57f69b7ab3e00
 word_count: 31096
 ---

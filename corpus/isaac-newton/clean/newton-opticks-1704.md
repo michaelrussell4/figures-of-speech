@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/33504
 citation: 'Newton, Isaac. Opticks. 4th ed. London, 1730. Project Gutenberg #33504.'
 notes: Contains Queries 28 and 31 explicitly integrating experimental natural philosophy, atomism, divine providence, and moral philosophy.
-fetched_at: '2026-12-12T15:52:47.337344+00:00'
+fetched_at: '2026-12-12T22:35:54.652627+00:00'
 sha256: 3b956d1a9ee75862d0010bebc25b23b4cae978d5e8defd4d3c8e0cd3e0ba4d2a
 word_count: 100785
 ---

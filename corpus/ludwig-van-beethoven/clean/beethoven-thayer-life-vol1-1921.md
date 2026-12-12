@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/lifeofludwigvanb01thay
 citation: 'Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, Vol. 1, ed. Henry Edward Krehbiel (New York: The Beethoven Association, 1921; Internet Archive).'
 notes: Landmark documentary biography assembling archival records, Ries and Wegeler's eyewitness recollections, and early Bonn/Vienna testimony.
-fetched_at: '2026-12-12T21:50:36.380268+00:00'
+fetched_at: '2026-12-12T22:35:57.361913+00:00'
 sha256: 2f5f5fd206a752da81081d190fe5630f1c8b814595e40c3b3f435c4e83b5a174
 word_count: 178129
 ---

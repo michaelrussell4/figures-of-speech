@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/pli.kerala.rare.28155
 citation: 'Srinivasa Ramanujan, Collected Papers of Srinivasa Ramanujan, ed. G. H. Hardy, P. V. Seshu Aiyar, and B. M. Wilson (Cambridge: Cambridge University Press, 1927; Internet Archive).'
 notes: Foundational 1927 collected edition opening with firsthand Indian biographical recollections by Seshu Aiyar and R. Ramachandra Rao, G. H. Hardy's 1921 Royal Society / London Mathematical Society obituary (including the 1729 taxicab conversation), Ramanujan's 1913 letters from Madras to Cambridge, and 37 published papers.
-fetched_at: '2026-12-12T21:50:23.240986+00:00'
+fetched_at: '2026-12-12T22:36:01.494523+00:00'
 sha256: fa39b88d7d92211d9d8ffe48f98872b474b245146e2f3d3dc072389c3e2ba214
 word_count: 106914
 ---

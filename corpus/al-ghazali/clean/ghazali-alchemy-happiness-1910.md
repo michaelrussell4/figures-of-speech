@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/in.ernet.dli.2015.106793
 citation: 'Al-Ghazali, The Alchemy of Happiness, trans. Claud Field (London: John Murray, Wisdom of the East, 1910; Internet Archive).'
 notes: Distillation of Al-Ghazali's magnum opus on self-knowledge, spiritual discipline, music/listening, friendship, and the knowledge of God.
-fetched_at: '2026-12-12T21:06:30.673871+00:00'
+fetched_at: '2026-12-12T22:35:50.638532+00:00'
 sha256: 95841c3001c944e35c1bafc94550bb491e8833aa87f4839786bb989d3d29a511
 word_count: 27799
 ---

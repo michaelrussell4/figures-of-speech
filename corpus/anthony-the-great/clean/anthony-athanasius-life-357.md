@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.newadvent.org/fathers/2811.htm
 citation: Athanasius of Alexandria, Vita S. Antoni, trans. H. Ellershaw, NPNF Series II Vol. 4 (New Advent).
 notes: Contemporaneous biography written within two years of Anthony's death by Athanasius, Bishop of Alexandria, who knew Anthony personally and transmitted his desert discourses.
-fetched_at: '2026-12-12T21:07:08.792902+00:00'
+fetched_at: '2026-12-12T22:35:50.934176+00:00'
 sha256: b0e26f16327cdedeae4b8682adbbbdba4f21b49fd23f0faa2bef00b71f8d55f5
 word_count: 25310
 ---

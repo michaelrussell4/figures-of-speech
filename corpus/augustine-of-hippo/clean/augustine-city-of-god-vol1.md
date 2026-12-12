@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/45304
 citation: 'Augustine of Hippo, The City of God, Vol. I, trans. Marcus Dods (Edinburgh: T. & T. Clark, 1871; Project Gutenberg #45304).'
 notes: Written immediately after the 410 CE Gothic sack of Rome to refute pagan charges against Christianity and critique Roman imperial mythology.
-fetched_at: '2026-12-12T21:06:24.628814+00:00'
+fetched_at: '2026-12-12T22:35:51.213304+00:00'
 sha256: 045d22f820262f41cf7c766b0ef73d5376f3c699a4ce02a99bcaf20625ae939a
 word_count: 231170
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/202
 citation: 'Frederick Douglass, My Bondage and My Freedom (New York: Miller, Orton & Mulligan, 1855; Project Gutenberg #202).'
 notes: Expanded second autobiography chronicling Douglass's break with William Lloyd Garrison over whether the U.S. Constitution was pro-slavery or an anti-slavery liberty document.
-fetched_at: '2026-12-12T21:07:32.161522+00:00'
+fetched_at: '2026-12-12T22:35:53.445945+00:00'
 sha256: 5ec086cfc57f7e453fbabab920f0bfc113e9bd456408ee230af5241f3643da10
 word_count: 134381
 ---

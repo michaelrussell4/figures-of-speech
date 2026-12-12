@@ -10,9 +10,9 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-12-november-1838/1
 citation: Smith, Joseph. 'Letter to Emma Smith, 12 November 1838.' The Joseph Smith Papers.
 notes: Chained inside Richmond, Missouri jail during treason court-martial, Joseph writes gently to Emma asking for kisses for their four young children and promising mutual faithfulness unto death.
-fetched_at: '2026-12-12T21:28:58.282463+00:00'
-sha256: 6cf99d32b25b5614a3d00de6fc160082bddaee52005fe3ef1e4346b30f0f6828
-word_count: 685
+fetched_at: '2026-12-12T22:35:56.636632+00:00'
+sha256: 86f411d16fd076b3fa704722cb2eb0f295c6ee6174ff370f334b0777038540ac
+word_count: 1001
 ---
 
 # Letter to Emma Smith, 12 November 1838
@@ -21,17 +21,39 @@ word_count: 685
 
 ## Historical Introduction (The Joseph Smith Papers)
 
-See Introduction to Part 3: 4 Nov. 1838–16 Apr. 1839 .
+On 12 November 1838, JS wrote to his wife
+ from
+, Missouri. He and six other church leaders—
+,
+,
+,
+,
+, and
+—were in the custody of
+ state officials. After spending five days in
+, Missouri, the prisoners were transported to
+ on 9 November. In Richmond, they and forty-six other Latter-day Saint defendants were scheduled to appear before Judge
+ at a criminal court of inquiry, or preliminary hearing, to determine whether the state possessed sufficient evidence to hold a full trial on charges of treason and other crimes allegedly committed during the recent conflict.
+ For the remainder of the month, JS and his companions were held in “an old log house,” while the forty-six other prisoners were confined in the unfinished
+ Courthouse.
 
-Lyman Wight, Journal, in History of the Reorganized Church, 2:296–297; see also Berrett, Sacred Places, 4:243–249.
-
-The History of the Reorganized Church of Jesus Christ of Latter Day Saints. 8 vols. Independence, MO: Herald Publishing House, 1896–1976.
-
-Berrett, LaMar C., ed. Sacred Places: A Comprehensive Guide to Early LDS Historical Sites. 6 vols. Salt Lake City: Deseret Book, 1999–2007.
+The day the hearing was scheduled to begin—12 November—JS wrote this letter to
+, perhaps from the log house jail or the county courthouse. He acknowledged receipt of an apparently nonextant missive from Emma, expressed his love and affection for her, wrote personal notes for each of their children, and included a prayer that he would be reunited with his family. He also described the loyalty and unity among the
+ prisoners, affirmed his innocence, and explained that attorneys
+ and
+ had agreed to represent him and his companions. JS noted that Lieutenant Colonel
+ was screening the prisoners’ correspondence, which may have influenced how JS crafted his letter. JS indicated that a “Brother Babbitt,” whose identity remains uncertain, would carry the letter to
+.
 
 ## Source Note
 
-See Richard Howard, email to Rachel Killebrew, 5 Jan. 2015; Rachel Killebrew, email to David W. Grua, 26 June 2015, copies in editors’ possession.
+JS, Letter,
+, Ray Co., MO, to
+,
+, Caldwell Co., MO, 12 Nov. 1838; handwriting of JS; three pages; CHL. Includes address, wafer seal, and redactions.
+
+Bifolium measuring 12½ × 7½ inches (32 × 19 cm). The document was trifolded twice in letter style, sealed with an adhesive wafer, and addressed. Later, the leaves became separated and were numbered in graphite. The upper left and right corners of each leaf contain a small hole, perhaps indicating the use of a fastening device. The upper left corners of the leaves were fastened together with staples. Adhesive tape was later applied to both leaves. The letter likely remained in the Smith family’s possession until transferred to the archives of the Reorganized Church of Jesus Christ of Latter Day Saints (now Community of Christ).
+ In 2024, The Church of Jesus Christ of Latter-day Saints acquired the letter from the Community of Christ, and it is now held at the Church History Library in Salt Lake City.
 
 ## Full Manuscript Transcript
 

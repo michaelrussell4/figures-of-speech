@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/5307
 citation: 'Wolfgang Amadeus Mozart, The Letters of Wolfgang Amadeus Mozart (1769–1791), Vol. 1, trans. Lady Wallace (New York: Hurd and Houghton, 1866; Project Gutenberg #5307).'
 notes: First volume of Mozart's intimate correspondence with his father Leopold, sister Nannerl, and wife Constanze across Italy, Paris, Mannheim, and early Vienna.
-fetched_at: '2026-12-12T21:50:27.367847+00:00'
+fetched_at: '2026-12-12T22:36:01.744390+00:00'
 sha256: 441e6db5b0330b7f7ca42661db7353f6f8040d5b53d203bb5f8516c3ea92c61d
 word_count: 89393
 ---

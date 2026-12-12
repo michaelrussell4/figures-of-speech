@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/ecclesiasticalhi00euse
 citation: Eusebius of Caesarea. The Ecclesiastical History. Translated by C. F. Cruse. London, 1856. Internet Archive (ecclesiasticalhi00euse).
 notes: Book V preserves the contemporaneous 177 CE Letter of the Churches of Vienne and Lyons documenting martyrdoms during Marcus Aurelius's reign alongside the Thundering Legion rain-miracle tradition.
-fetched_at: '2026-12-12T17:54:54.512959+00:00'
+fetched_at: '2026-12-12T22:35:57.657239+00:00'
 sha256: c66faa2feaea311d1f9066c971dc7a1ea4ed550898a378427087153c15686cb1
 word_count: 203218
 ---

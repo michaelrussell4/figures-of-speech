@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.newtonproject.ox.ac.uk/texts/newtons-works/mint
 citation: The Newton Project. 'Mint Papers.' University of Oxford.
 notes: Index of Newton's official depositions, informant networks, and prosecutions as Warden and Master of the Royal Mint (including the pursuit of counterfeiter William Chaloner).
-fetched_at: '2026-12-12T15:52:47.545914+00:00'
+fetched_at: '2026-12-12T22:35:54.942264+00:00'
 sha256: 69f823e4ea155a0d8e7dd2feb63237b2bde39992f215a4ca89fd33f142eb307b
 word_count: 1444
 ---

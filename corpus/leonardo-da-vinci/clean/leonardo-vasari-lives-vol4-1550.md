@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/28420
 citation: 'Giorgio Vasari, Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 4, trans. Gaston du C. de Vere (London: Macmillan / Medici Society, 1913; Project Gutenberg #28420).'
 notes: Earliest major Renaissance biography preserving stories of Leonardo's Milan years, unfinished commissions, caged-bird purchases, and deathbed repentance at Amboise.
-fetched_at: '2026-12-12T21:50:39.669462+00:00'
+fetched_at: '2026-12-12T22:35:56.990686+00:00'
 sha256: 5b36c79d252bc59ee6e28d99591aeba5add7ec59fed561a3775f57004de06a87
 word_count: 95807
 ---

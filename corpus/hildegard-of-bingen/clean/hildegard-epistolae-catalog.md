@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://epistolae.ctl.columbia.edu/woman/115.html
 citation: 'Columbia University Epistolae Project. ''Hildegard of Bingen: Medieval Women''s Latin Letters.'''
 notes: Scholarly index of Hildegard's Latin correspondence and English translations with popes, kings, bishops, and monastic leaders.
-fetched_at: '2026-12-12T17:56:36.968752+00:00'
+fetched_at: '2026-12-12T22:35:54.263418+00:00'
 sha256: 5190511850197476321ed48d6230c6d6a8e23609c2b7d4a527cc20d2edc4f67e
 word_count: 1141
 ---

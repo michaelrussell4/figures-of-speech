@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/23
 citation: 'Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (Boston: Anti-Slavery Office, 1845; Project Gutenberg #23).'
 notes: First autobiography naming his former enslavers at great personal risk—including his fierce Appendix distinguishing Christian hypocrisy in slaveholders from 'the Christianity of Christ.'
-fetched_at: '2026-12-12T21:07:32.085112+00:00'
+fetched_at: '2026-12-12T22:35:53.352936+00:00'
 sha256: 0d93d24e23036c0697373f8ce411484a23d355e3799177178cd3fef900c8eaf7
 word_count: 40750
 ---

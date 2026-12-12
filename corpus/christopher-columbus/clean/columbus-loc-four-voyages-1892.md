@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.loc.gov/item/17021234/
 citation: The Voyages of Christopher Columbus. Translated from Martín Fernández de Navarrete's Colección de los viajes y descubrimientos. Library of Congress (17021234).
 notes: English volume compiling Navarrete's primary voyage texts across Columbus's four expeditions.
-fetched_at: '2026-12-12T15:52:46.380107+00:00'
+fetched_at: '2026-12-12T22:35:53.086373+00:00'
 sha256: 75096c20eca3d13677c8c37ddf9b67ad3a971571e5daf540d2783f6253c58f39
 word_count: 110932
 ---

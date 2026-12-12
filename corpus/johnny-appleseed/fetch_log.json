@@ -1,6 +1,6 @@
 {
   "figure": "johnny-appleseed",
-  "updated_at": "2026-12-12T15:48:27.772352+00:00",
+  "updated_at": "2026-12-12T22:34:44.036947+00:00",
   "results": [
     {
       "id": "appleseed-haley-1871",
@@ -32,7 +32,7 @@
       "http_status": 200,
       "content_type": "text/plain; charset=utf-8",
       "raw_file": "appleseed-swedenborg-heaven-hell.txt",
-      "bytes": 968857
+      "bytes": 999855
     }
   ]
 }

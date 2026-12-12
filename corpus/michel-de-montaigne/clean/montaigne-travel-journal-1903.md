@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/thejournalofmont00montuoft
 citation: 'Michel de Montaigne, The Journal of Montaigne''s Travels in Italy, trans. W. G. Waters (London: John Murray, 1903; Internet Archive).'
 notes: Unvarnished travel diary never meant for print, capturing Montaigne sampling spas, visiting a Roman synagogue circumcision ceremony, conversing with Inquisition censors, and joking about bad German inns.
-fetched_at: '2026-12-12T21:06:32.884371+00:00'
+fetched_at: '2026-12-12T22:35:58.006529+00:00'
 sha256: ed74921b473637a7303f23696f4c660bed2adc84a9e6d006130200e0c73fc4f6
 word_count: 41241
 ---

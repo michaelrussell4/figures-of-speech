@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20031019_madre-teresa_en.html
 citation: 'Vatican News Services. ''Mother Teresa of Calcutta (1910–1997): Biography.'' Beatification Ceremony, October 19, 2003.'
 notes: Official Holy See biographical dossier prepared for her 2003 beatification, summarizing her 1946 'Call within a Call', institutional growth, and interior darkness.
-fetched_at: '2026-12-12T15:52:49.504830+00:00'
+fetched_at: '2026-12-12T22:35:59.369243+00:00'
 sha256: a2ec757f9baf60c597c41a16a30cf90dd83bd79b260ef06ad5eac6ae1cc5cb19
 word_count: 1508
 ---

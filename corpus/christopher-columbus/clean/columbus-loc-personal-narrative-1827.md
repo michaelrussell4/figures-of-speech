@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.loc.gov/item/02008207/
 citation: 'Kettell, Samuel, trans. Personal Narrative of the First Voyage of Columbus to America: From a Manuscript Recently Discovered in Spain. Boston: Thomas B. Wait and Son, 1827. Library of Congress (02008207).'
 notes: First English translation of Navarrete's 1825 publication of the Las Casas abridgment of Columbus's 1492–1493 Diario.
-fetched_at: '2026-12-12T15:52:46.334763+00:00'
+fetched_at: '2026-12-12T22:35:53.005163+00:00'
 sha256: 0e0327a2e2df147a0abde0ebc3d1398dde835eb7a2a56d3f2ed0bbc4860e3494
 word_count: 70646
 ---

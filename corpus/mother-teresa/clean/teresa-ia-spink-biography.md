@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://archive.org/details/motherteresacomp0000spin
 citation: 'Spink, Kathryn. Mother Teresa: A Complete Authorized Biography. San Francisco: HarperSanFrancisco, 1997. Internet Archive (motherteresacomp0000spin).'
 notes: Authorized biography compiled with direct access to Missionaries of Charity records; metadata catalogued via IA Metadata API.
-fetched_at: '2026-12-12T15:52:49.593634+00:00'
+fetched_at: '2026-12-12T22:35:59.884878+00:00'
 sha256: dc092e0f0f70e1fb43777f02053657c72797bc4fa1b87c1ff1713d0c37597895
 word_count: 384
 ---

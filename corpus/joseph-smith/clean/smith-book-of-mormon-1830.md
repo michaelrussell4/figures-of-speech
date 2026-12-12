@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/17
 citation: 'The Book of Mormon: An Account Written by the Hand of Mormon upon Plates Taken from the Plates of Nephi. 1830. Project Gutenberg #17.'
 notes: Published in March 1830 in Palmyra, New York; includes the signed formal testimonies of the Three Witnesses (Cowdery, Whitmer, Harris) and Eight Witnesses.
-fetched_at: '2026-12-12T21:28:58.173737+00:00'
+fetched_at: '2026-12-12T22:35:56.557852+00:00'
 sha256: 42c956d2230c37e21f915e4bb7a2ca609b50d5ed8f9a65f31dab81b8ad702082
 word_count: 275775
 ---

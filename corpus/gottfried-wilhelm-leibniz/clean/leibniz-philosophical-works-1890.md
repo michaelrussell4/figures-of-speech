@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/philosophicalwor00leibuoft
 citation: 'Leibniz, Gottfried Wilhelm. The Philosophical Works of Leibnitz. Translated by George Martin Duncan. New Haven: Tuttle, Morehouse & Taylor, 1890. Internet Archive (philosophicalwor00leibuoft).'
 notes: Includes Leibniz's Discourse on Metaphysics, New System of Nature, correspondence with Arnauld, and essays on innate ideas and universal harmony.
-fetched_at: '2026-12-12T15:52:47.120662+00:00'
+fetched_at: '2026-12-12T22:35:54.097766+00:00'
 sha256: 50be77b289d4580a5190488bf41735b533fab3d10bfdc3638ba4dc8755ca80bc
 word_count: 164328
 ---

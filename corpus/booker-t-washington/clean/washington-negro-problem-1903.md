@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/15041
 citation: 'Booker T. Washington et al., The Negro Problem (New York: James Pott & Co., 1903; Project Gutenberg #15041).'
 notes: Historic 1903 anthology printing Washington's 'Industrial Education for the Negro' directly beside W. E. B. Du Bois's 'The Talented Tenth'—showing their debate in original primary context.
-fetched_at: '2026-12-12T21:28:55.598032+00:00'
+fetched_at: '2026-12-12T22:35:52.203115+00:00'
 sha256: 06bde715a0c3f71a9b53cf43a6da8edfff41dad797e464603d25f5215b289ca5
 word_count: 36580
 ---

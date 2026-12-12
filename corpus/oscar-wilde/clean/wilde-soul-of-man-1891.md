@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/1017
 citation: 'Wilde, Oscar. The Soul of Man under Socialism. Fortnightly Review, 1891. Project Gutenberg #1017.'
 notes: Wilde's paradoxical libertarian-individualist essay arguing against authoritarianism and poverty while praising Jesus's 'Know thyself / Be thyself' ethic.
-fetched_at: '2026-12-12T15:52:49.846107+00:00'
+fetched_at: '2026-12-12T22:36:00.272254+00:00'
 sha256: bb7f18bd80da2b2a3d80c32c88784be3fc15b8fa7ccb00aead61200f0aac676e
 word_count: 14406
 ---

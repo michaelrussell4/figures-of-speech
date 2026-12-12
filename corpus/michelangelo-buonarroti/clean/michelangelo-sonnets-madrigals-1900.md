@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/73109
 citation: 'Michelangelo Buonarroti, Sonnets and Madrigals of Michelangelo Buonarroti, trans. William Wells Newell (Boston: Houghton, Mifflin & Co., 1900; Project Gutenberg #73109).'
 notes: Parallel verse translation with notes on Michelangelo's Florentine idiom, Neoplatonism, and religious poetry.
-fetched_at: '2026-12-12T21:50:50.450828+00:00'
+fetched_at: '2026-12-12T22:35:58.163536+00:00'
 sha256: 63cfdbb6d9ce3e42258bfe894a1aadfb2b066575198ae4a800e435022b5d7251
 word_count: 23223
 ---

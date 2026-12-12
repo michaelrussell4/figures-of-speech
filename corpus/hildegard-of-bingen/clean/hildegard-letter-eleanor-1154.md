@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://epistolae.ctl.columbia.edu/letter/1187.html
 citation: Hildegard of Bingen. 'Letter to Eleanor of Aquitaine.' Columbia University Epistolae Project.
 notes: Direct Latin text and English translation of Hildegard's fearless spiritual counsel to Queen Eleanor.
-fetched_at: '2026-12-12T17:56:36.975575+00:00'
+fetched_at: '2026-12-12T22:35:54.304509+00:00'
 sha256: e89fd5218b6ce10fd0f8f7c016435f91452a7d8aca8d15ba491e76d69ff3ea7a
 word_count: 532
 ---

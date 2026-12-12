@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://archive.org/details/motherteresacome0000tere
 citation: 'Teresa, Mother, and Brian Kolodiejchuk, ed. Mother Teresa: Come Be My Light. New York: Doubleday, 2007. Internet Archive (motherteresacome0000tere).'
 notes: In-copyright Internet Archive lending volume containing 66 years of private correspondence with spiritual directors. Bibliographic metadata retrieved cleanly via IA Metadata API without bypassing controlled lending.
-fetched_at: '2026-12-12T15:52:49.586364+00:00'
+fetched_at: '2026-12-12T22:35:59.845835+00:00'
 sha256: 8e652048161fe229e380ae0f4b07cb89fe11f7fff643231877ba37e9d9cb67bb
 word_count: 220
 ---

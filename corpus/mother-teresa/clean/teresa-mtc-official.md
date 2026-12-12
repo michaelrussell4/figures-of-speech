@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.motherteresa.org/mtc
 citation: Mother Teresa Center (MTC). Official Publications and Postulation Archive.
 notes: Official custodian portal of the Missionaries of Charity for authorized writings, exhibitions, and archival permissions.
-fetched_at: '2026-12-12T15:52:49.545901+00:00'
+fetched_at: '2026-12-12T22:35:59.550313+00:00'
 sha256: 6ec798c4c932033c96d598a8ed84a0550e9963acd3186c66a47064175d0f6fa1
 word_count: 1367
 ---

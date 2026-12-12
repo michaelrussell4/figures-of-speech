@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160904_omelia-canonizzazione-madre-teresa.html
 citation: 'Francis, Pope. ''Holy Mass and Canonization of Blessed Mother Teresa of Calcutta: Homily.'' Vatican.va, September 4, 2016.'
 notes: Official canonization homily framing her mission in Catholic theology of mercy and care for the unborn, sick, and abandoned.
-fetched_at: '2026-12-12T15:52:49.525406+00:00'
+fetched_at: '2026-12-12T22:35:59.470641+00:00'
 sha256: ceb03f243fde81cada8fc414f6f0e0929855dbe2e01724386785ffa38312dccc
 word_count: 1123
 ---

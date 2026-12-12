@@ -1,16 +1,16 @@
 ---
 id: anthony-paradise-fathers-1907
 figure: anthony-the-great
-title: The Paradise or Garden of the Holy Fathers, Vol. I (Sayings & Historia Monachorum)
+title: The Paradise or Garden of the Holy Fathers, Vol. II (Sayings of the Fathers of Egypt)
 author: Palladius, Jerome & Syriac Compilers (Ed. E. A. Wallis Budge)
 date: 4th–5th c. CE (1907 ed.)
 original_language: en
 source_type: primary_witness
 access_status: full_text
 origin_url: https://archive.org/details/theparadiseorgar00unkwuoft
-citation: 'E. A. Wallis Budge (trans.), The Paradise or Garden of the Holy Fathers, Vol. I (London: Chatto & Windus, 1907; Internet Archive).'
+citation: 'E. A. Wallis Budge (trans.), The Paradise or Garden of the Holy Fathers, Vol. II (London: Chatto & Windus, 1907; Internet Archive).'
 notes: Complete English translation of the Syriac monastic collection preserving Athanasius's Life, Palladius's Lausiac History, and sayings (Apophthegmata) of Abba Anthony and the Desert Fathers.
-fetched_at: '2026-12-12T21:07:08.852367+00:00'
+fetched_at: '2026-12-12T22:35:50.994927+00:00'
 sha256: 1942d91510c13073ea95e2baadce267b20559b9b677fda1d21d27a65228136d9
 word_count: 184291
 ---

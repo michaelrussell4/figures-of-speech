@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/29904
 citation: 'Leonardo da Vinci, Thoughts on Art and Life, trans. Maurice Baring (Boston: Merrymount Press, 1906; Project Gutenberg #29904).'
 notes: Thematic English translation grouping Leonardo's aphorisms on truth, nature, scientific observation, and artistic creation.
-fetched_at: '2026-12-12T21:50:39.603459+00:00'
+fetched_at: '2026-12-12T22:35:56.922754+00:00'
 sha256: b02b0efe3677a8b33682e25c5fbbe7cbc8532410ee3b4a5f1e0b888de2633875
 word_count: 47519
 ---

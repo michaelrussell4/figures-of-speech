@@ -10,12 +10,12 @@ access_status: full_text
 origin_url: https://sourcebooks.fordham.edu/basis/joanofarc-trial.asp
 citation: 'Barrett, W. P., trans. The Trial of Jeanne d''Arc. New York: Gotham House, 1932. Internet History Sourcebooks Project, Fordham University.'
 notes: Complete English translation of the verbatim Latin courtroom record compiled by notary Guillaume Manchon during Joan's February–May 1431 interrogations in Rouen.
-fetched_at: '2026-12-12T17:54:08.476757+00:00'
-sha256: 603dfc240f3b9af07b41a1d4f02df915626f2f355233ebf5962ad08adb22555a
-word_count: 177349
+fetched_at: '2026-12-12T22:35:55.305346+00:00'
+sha256: 9535500b3de1be90a5d86326754c7332c89daa6b94173de03384145fdc88b6aa
+word_count: 177312
 ---
 
-Home | Ancient History Sourcebook | Medieval Sourcebook | Modern History Sourcebook | Byzantine Studies Page Other History Sourcebooks: African | East Asian | Indian | Islamic | Jewish | Lesbian and Gay | Science | Women's | Global
+| Global
 
 IHSP
 

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/correspondenceof01fronuoft
 citation: 'Fronto, Marcus Cornelius. The Correspondence of Marcus Cornelius Fronto with Marcus Aurelius Antoninus, Vol. 1. Translated by C. R. Haines. London: Heinemann, 1919. Internet Archive (correspondenceof01fronuoft).'
 notes: Intimate surviving letters between young Marcus, his rhetoric teacher Fronto, and his family—showing humor, illness, affection, and personal warmth missing from Stoic quote cards.
-fetched_at: '2026-12-12T17:54:54.280723+00:00'
+fetched_at: '2026-12-12T22:35:57.481069+00:00'
 sha256: cf20dab67b4ad14c28dab8d10a8ad9711b502ac24d7281b5b05cb3523a3d29e5
 word_count: 94214
 ---

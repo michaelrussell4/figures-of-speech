@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/historicalcollect00inhowe
 citation: 'Howe, Henry. Historical Collections of Ohio. Cincinnati: Bradley & Anthony, 1848. Internet Archive (historicalcollect00inhowe).'
 notes: Collected in Ohio just two years after Chapman's death while settlers who knew him personally were alive; documents his Swedenborgian book-tearing distribution and frontier travels.
-fetched_at: '2026-12-12T15:52:47.953710+00:00'
+fetched_at: '2026-12-12T22:35:55.830722+00:00'
 sha256: a3a72b7329c3c48d3eac7c4f4fea4efa302cd6fac30b35eb827d7437aaace1d8
 word_count: 392826
 ---

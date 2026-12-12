@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/17147
 citation: 'Leibniz, Gottfried Wilhelm. Theodicy: Essays on the Goodness of God, the Freedom of Man, and the Origin of Evil. 1710. Project Gutenberg #17147.'
 notes: Leibniz's only full philosophical book published in his lifetime—essential for seeing what 'best of all possible worlds' actually argued versus Voltaire's Candide parody.
-fetched_at: '2026-12-12T15:52:46.984129+00:00'
+fetched_at: '2026-12-12T22:35:53.964440+00:00'
 sha256: fa70fffdba93ff2af3f1458f49d2f7d526cecd7a8fe242d3a9f67f2cb3498def
 word_count: 189217
 ---

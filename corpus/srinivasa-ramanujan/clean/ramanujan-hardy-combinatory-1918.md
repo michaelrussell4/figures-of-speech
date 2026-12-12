@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/hardy-ramanujan-1918-asymptotic-formulaae-in-combinatory-analysis
 citation: G. H. Hardy and S. Ramanujan, 'Asymptotic Formulae in Combinatory Analysis,' Proceedings of the London Mathematical Society, ser. 2, vol. 17 (1918), pp. 75–115 (Internet Archive).
 notes: Landmark joint memoir inventing the Hardy-Ramanujan circle method to derive the asymptotic partition formula p(n)—vividly illustrating the fusion of Ramanujan's insight and Hardy's analytic machinery.
-fetched_at: '2026-12-12T21:50:23.272756+00:00'
+fetched_at: '2026-12-12T22:36:01.502608+00:00'
 sha256: 11c2fe8356e4a91dcd0117abde12b9180f6f0139e90db33722b31df8132d9c4f
 word_count: 11997
 ---

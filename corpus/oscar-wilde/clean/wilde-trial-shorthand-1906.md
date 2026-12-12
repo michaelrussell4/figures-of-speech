@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/trialofoscarwild00wildrich
 citation: 'The Trial of Oscar Wilde: From the Shorthand Reports. Paris: Privately Printed, 1906. Internet Archive (trialofoscarwild00wildrich).'
 notes: Verbatim courtroom exchanges across the 1895 Queensberry libel trial and Old Bailey criminal trials—revealing Edward Carson's cross-examination, Wilde's defense of 'the Love that dare not speak its name', and the actual evidence.
-fetched_at: '2026-12-12T15:52:49.903919+00:00'
+fetched_at: '2026-12-12T22:36:00.377939+00:00'
 sha256: 09ba98ebc7f73b9d473828ef034b710a34018c23daddb804c40891b74a46982c
 word_count: 41571
 ---

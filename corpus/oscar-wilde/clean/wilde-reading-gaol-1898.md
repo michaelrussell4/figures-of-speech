@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/301
 citation: 'Wilde, Oscar. The Ballad of Reading Gaol. London: Leonard Smithers, 1898. Project Gutenberg #301.'
 notes: Written immediately after his release from Reading Gaol, condemning Victorian penal cruelty and bearing witness to the hanging of Charles Thomas Wooldridge.
-fetched_at: '2026-12-12T15:52:49.833339+00:00'
+fetched_at: '2026-12-12T22:36:00.247976+00:00'
 sha256: 4688f178355a128c37d47226f4bf951e1eb428c3c84da0201d1bc6bebc47013b
 word_count: 8202
 ---

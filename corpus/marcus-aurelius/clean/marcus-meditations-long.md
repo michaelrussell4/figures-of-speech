@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/2680
 citation: 'Marcus Aurelius. The Meditations. Translated by George Long. Project Gutenberg #2680.'
 notes: Private Stoic spiritual notebooks composed largely on the Danube military frontier—never intended for publication—saturated with prayers, gratitude, and cosmic Providence.
-fetched_at: '2026-12-12T17:54:54.231772+00:00'
+fetched_at: '2026-12-12T22:35:57.428848+00:00'
 sha256: 8665d4250b2a99e8258ac076fb03c18c3ed277fcfe55b68cb647d7d478802f7e
 word_count: 71957
 ---

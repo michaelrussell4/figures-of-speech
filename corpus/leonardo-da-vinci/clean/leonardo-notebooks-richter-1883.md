@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/5000
 citation: 'Leonardo da Vinci, The Notebooks of Leonardo da Vinci, compiled and edited from the original manuscripts by Jean Paul Richter (London: Sampson Low, 1883; Project Gutenberg #5000).'
 notes: The classic English compilation of Leonardo's mirror-script notebooks—anatomy, optics, mechanics, fables, prophecies, letters (including the 1482 job application to Ludovico Sforza), grocery lists, and philosophy.
-fetched_at: '2026-12-12T21:50:39.479204+00:00'
+fetched_at: '2026-12-12T22:35:56.777641+00:00'
 sha256: 9e85809b1ce2998b07bd074f56b620fbaa74ea646e80e31610e47bcd566b56ad
 word_count: 249735
 ---

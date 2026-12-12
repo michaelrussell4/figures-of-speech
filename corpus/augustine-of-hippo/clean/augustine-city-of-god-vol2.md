@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/45305
 citation: 'Augustine of Hippo, The City of God, Vol. II, trans. Marcus Dods (Edinburgh: T. & T. Clark, 1871; Project Gutenberg #45305).'
 notes: Books VIII–XXII detailing Platonism, the two cities, justice vs. empire, and Christian eschatology.
-fetched_at: '2026-12-12T21:06:24.804084+00:00'
+fetched_at: '2026-12-12T22:35:51.373734+00:00'
 sha256: 800098eba03658004664e80b136a8d5997ea1cf61d26f46924f418bfaa76ad9f
 word_count: 243882
 ---

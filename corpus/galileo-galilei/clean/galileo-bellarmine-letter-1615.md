@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://famous-trials.com/galileotrial/1024-bellarmineletter
 citation: Bellarmine, Robert. 'Letter to Father Paolo Antonio Foscarini (April 12, 1615).' Famous Trials, UMKC School of Law.
 notes: Crucial primary letter explaining Rome's exact epistemic distinction between mathematical hypothesis ('ex suppositione') and physical demonstration—noting that if true demonstration existed, theologians would have to reinterpret Scripture with great circumspection.
-fetched_at: '2026-12-12T15:53:23.034364+00:00'
+fetched_at: '2026-12-12T22:35:53.726138+00:00'
 sha256: fef5e625377f733d13ba81a4a8252993ce0610634c8aeb1e0091312d8c9c6276
 word_count: 553
 ---

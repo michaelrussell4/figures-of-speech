@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/4125
 citation: 'Samuel Pepys, Diary of Samuel Pepys — Complete 1660, ed. Henry B. Wheatley (Project Gutenberg #4125).'
 notes: 'Opening year of the Diary: Pepys sails to bring Charles II back from exile, witnesses the regicides'' executions, buys books on credit, and establishes himself at the Navy Board.'
-fetched_at: '2026-12-12T21:06:36.231797+00:00'
+fetched_at: '2026-12-12T22:36:01.153055+00:00'
 sha256: 5657186f9e25a6b01411f6afa724d3f2fa5b33c252a78558c2e731f6a56e3881
 word_count: 130126
 ---

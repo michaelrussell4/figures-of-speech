@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/4200
 citation: 'Samuel Pepys, The Diary of Samuel Pepys, ed. Henry B. Wheatley (1893; Project Gutenberg #4200).'
 notes: Complete nine-year private shorthand diary covering the Restoration, Plague of 1665, Great Fire of 1666, Royal Navy reform, Royal Society science, theater, marriage rows, and buried Parmesan cheese.
-fetched_at: '2026-12-12T21:06:36.088736+00:00'
+fetched_at: '2026-12-12T22:36:01.053205+00:00'
 sha256: f840abba7824ab4791eccd268cc72382c379fb374023d5e263699b3ab7ac8ccb
 word_count: 1277817
 ---

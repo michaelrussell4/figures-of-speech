@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/b30520022
 citation: 'Leibniz, Gottfried Wilhelm, and Samuel Clarke. A Collection of Papers, Which Passed between the Late Learned Mr. Leibnitz, and Dr. Clarke, in the Years 1715 and 1716. London: James Knapton, 1717. Internet Archive (b30520022).'
 notes: Original 1717 print edition of the celebrated 1715–1716 debate (with Newton silently advising Clarke) over God's 'clockwork' intervention, absolute vs. relational space, and sufficient reason.
-fetched_at: '2026-12-12T15:52:47.180221+00:00'
+fetched_at: '2026-12-12T22:35:54.146551+00:00'
 sha256: f4c55aefa897b15fc528366ca3f640f184e3fb6f9cf5a550e43fd3a8ce64a9ee
 word_count: 121462
 ---

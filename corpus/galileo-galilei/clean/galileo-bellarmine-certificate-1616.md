@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://famous-trials.com/galileotrial/1022-bellarminestatement
 citation: Bellarmine, Robert. 'Statement / Certificate to Galileo (May 26, 1616).' Famous Trials, UMKC School of Law.
 notes: Official signed affidavit Bellarmine gave Galileo confirming he was neither forced to abjure nor given any penance in 1616—only informed of the Index declaration.
-fetched_at: '2026-12-12T15:53:23.160959+00:00'
+fetched_at: '2026-12-12T22:35:53.735801+00:00'
 sha256: 2795f3f7d826f127c2ce40263e316826b5c1bf5bc7aa77296451f51c8d499a59
 word_count: 186
 ---

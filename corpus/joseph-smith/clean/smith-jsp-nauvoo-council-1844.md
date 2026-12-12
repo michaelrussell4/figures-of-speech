@@ -10,32 +10,38 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/nauvoo-city-council-rough-minute-book-february-1844-january-1845/30
 citation: '''Nauvoo City Council Rough Minute Book, February 1844–January 1845.'' The Joseph Smith Papers.'
 notes: Primary municipal record of the June 8–10, 1844 council deliberations declaring the Nauvoo Expositor a public nuisance under Blackstone's Commentaries.
-fetched_at: '2026-12-12T21:28:57.896776+00:00'
-sha256: b9f3b6e53c5600b28a7fe5b35632e14ddc0a43ff5e0f5e11d9773d0541f61625
-word_count: 2031
+fetched_at: '2026-12-12T22:35:56.277500+00:00'
+sha256: 6345f581bb61c60756cacac92311221cabe73dbc81f12ea211f84ec2a419a121
+word_count: 2397
 ---
 
 # Nauvoo City Council Rough Minute Book, February 1844–January 1845
 
 **Document Date:** February 1, 1844
 
-## Historical Introduction (The Joseph Smith Papers)
-
-{'text': '', 'footnotes': []}
-
 ## Source Note
 
-“An Act to Repeal the Nauvoo Charter,” 14th General Assembly, 1844–1845, Senate Bill no. 35 (House Bill no. 42), Illinois General Assembly, Enrolled Acts of the General Assembly, 1818–2018, Illinois State Archives, Springfield.
+City Council, “City council Rough book, commencing Feb 10– 1844,” Rough Minute Book, 10 Feb. 1844–13 Jan. 1845; handwriting of
+,
+, and
+; sixty-one pages; Nauvoo, IL, Records, CHL. Includes use marks and redactions.
 
-Illinois General Assembly. Enrolled Acts of the General Assembly, 1818–2012. Illinois State Archives, Springfield.
+The rough minutes dated from 10 February 1844 to 13 January 1845 consist of a gathering with an inserted leaf and an inserted bifolium. The bound gathering measures 12¾ × 8 inches (32 × 20 cm), and each page is ruled with thirty-seven printed lines, now faded, and includes header space. The gathering was bound with string and contains twenty-eight leaves, or fifty-six pages, fifty-five of which are inscribed. The first page is titled “City council Rough book, commencing Feb 10— 1844.”
+ recorded minutes from February through June 1844. A single loose leaf containing minutes apparently taken during the 10 June 1844 meeting and measuring 10¾ × 7½ inches (27 × 19 cm) was inserted into Richards’s copy of the 10 June minutes between pages [22] and [23].
+, Richards, and
+ then alternately recorded minutes until Bullock took over as recorder in October 1844. The minutes from 11 and 13 January 1845 are almost completely contained in a bifolium measuring 12½ × 7⅝ inches (32 × 19 cm) that was inserted after page [54] of the gathering. A faded, oval-shaped embossment appears on the upper left corner of the recto of the first leaf. Each page of the bifolium is ruled with thirty-five printed lines, now faded, and includes header space. All four pages of the bifolium are inscribed in black, blue, and brown ink. The minutes from 13 January 1845 end on page [55], the final inscribed page of the gathering. The first nineteen pages were paginated contemporaneously in ink; pages [20]–[55] were later paginated in graphite. The minutes were inscribed in ink.
 
-“Schedule of Church Records. Nauvoo 1846,” [1], Historian’s Office, Catalogs and Inventories, 1846–1904, CHL.
+Between 1841 and 1845,
+,
+, and
+ served successively as city recorder and inscribed minutes into the city’s rough minute books. Sloan appears to have kept minutes on loose leaves—some of which are still extant—and then copied them into the rough minute books. He then inscribed a fair copy of the minutes into the
+Nauvoo City Council Minute Book
+. By 1842 the more detailed city council minutes were entered in the rough minute book; proceedings such as council decisions and ordinances were recorded primarily in the official minute book. Richards and Bullock appear to have followed Sloan’s practice, taking their initial minutes on loose paper before transferring their record to the minute book.
 
-Historian’s Office. Catalogs and Inventories, 1846–1904. CHL. CR 100 130.
-
-“Inventory. Historian’s Office. 4 th April 1855,” [2]; “Index of Records and Journals in the Historian’s Office 1878,” [11]; “Index to Papers in the Historians Office,” ca. 1904, 7, Historian’s Office, Catalogs and Inventories, 1846–1904, CHL.
-
-Historian’s Office. Catalogs and Inventories, 1846–1904. CHL. CR 100 130.
+These rough minutes were presumably kept with the other rough minutes books among
+ city records. In 1845 the city of Nauvoo was disincorporated.
+ The city council rough minute books were listed in an inventory that was produced by the Church Historian’s Office (now CHL) in 1846, when they were packed up with church records that were taken to the Salt Lake Valley.
+ The listing of the books in subsequent inventories of church records in Salt Lake City indicates continuous institutional custody.
 
 ## Full Manuscript Transcript
 

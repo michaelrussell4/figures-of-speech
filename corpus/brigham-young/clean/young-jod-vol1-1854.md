@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/gtu_32400003383456
 citation: 'Watt, G. D., ed. Journal of Discourses, Vol. 1. Liverpool: F. D. Richards, 1854. Internet Archive (gtu_32400003383456).'
 notes: Opening volume of the 26-volume stenographic record of Utah territorial sermons and early 1850s theology.
-fetched_at: '2026-12-12T15:52:46.153700+00:00'
+fetched_at: '2026-12-12T22:35:52.744472+00:00'
 sha256: 7a9f64d548bbdd57900402c4db12fff86c14eea53ee222740a1c891c9d491766
 word_count: 256045
 ---

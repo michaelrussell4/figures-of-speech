@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/921
 citation: 'Wilde, Oscar. De Profundis. 1905 (written 1897). Project Gutenberg #921.'
 notes: Wilde's devastating, luminous prison meditation on suffering, humility, sorrow, and Christ as the supreme romantic artist—shattering the shallow 'witty dandy' stereotype.
-fetched_at: '2026-12-12T15:52:49.823390+00:00'
+fetched_at: '2026-12-12T22:36:00.223099+00:00'
 sha256: 800d38c91279e26d72b5404061f2db7deec03738c7b660e1be57d15b10ee1cfe
 word_count: 17748
 ---

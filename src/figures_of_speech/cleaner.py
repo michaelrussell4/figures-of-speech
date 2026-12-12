@@ -16,7 +16,7 @@ from .models import CORPUS_DIR, MANIFEST_PATH, FigureRegistry, load_registries, 
 
 def _normalize_whitespace(text: str) -> str:
     text = text.replace("\r\n", "\n").replace("\r", "\n")
-    text = text.replace("\x0c", "\n\n").replace("\u00a0", " ")
+    text = text.replace("\x0c", "\n\n").replace("\u00a0", " ").replace("\u00ad", "")
     text = re.sub(r"[\x00-\x08\x0b\x0e-\x1f\x7f]", "", text)
     # Rejoin soft-hyphenated words across line breaks in OCR texts
     text = re.sub(r"([A-Za-zÀ-ÿ])-\n([a-zà-ÿ])", r"\1\2", text)
@@ -90,6 +90,13 @@ def _decode_html_bytes(raw_bytes: bytes) -> str:
     return text
 
 
+def _jsp_html(val: Any) -> str:
+    """Unwrap JSP JSON field which may be a plain HTML string or {'text': ..., 'footnotes': ...}."""
+    if isinstance(val, dict):
+        return str(val.get("text") or val.get("html") or "")
+    return str(val or "")
+
+
 def _clean_jsp_next_data(soup: BeautifulSoup, source: dict[str, Any]) -> str | None:
     """Extract clean historical intro, source notes, and manuscript transcript from JSP __NEXT_DATA__."""
     nd = soup.find("script", id="__NEXT_DATA__")
@@ -111,18 +118,18 @@ def _clean_jsp_next_data(soup: BeautifulSoup, source: dict[str, Any]) -> str | N
         ("historicalIntro", "Historical Introduction (The Joseph Smith Papers)"),
         ("sourceNotes", "Source Note"),
     ]:
-        val = summary.get(key)
-        if val:
-            sub = BeautifulSoup(str(val), "html.parser")
+        val = _jsp_html(summary.get(key))
+        if val.strip():
+            sub = BeautifulSoup(val, "html.parser")
             for bad in sub.select("aside.popup-wrapper, .popup-wrapper"):
                 bad.decompose()
             md = _html_node_to_markdown(sub)
             if md:
                 sections.extend([f"## {heading}", md])
 
-    clear_html = summary.get("clearText") or summary.get("expandedText")
-    if clear_html:
-        sub = BeautifulSoup(str(clear_html), "html.parser")
+    clear_html = _jsp_html(summary.get("clearText") or summary.get("expandedText"))
+    if clear_html.strip():
+        sub = BeautifulSoup(clear_html, "html.parser")
         for bad in sub.select("aside.popup-wrapper, .popup-wrapper, .footnote, .editorial-note"):
             bad.decompose()
         md = _html_node_to_markdown(sub)
@@ -188,6 +195,16 @@ def _clean_html(raw_bytes: bytes, source: dict[str, Any]) -> str:
                 return _normalize_whitespace("\n\n".join(parts))
     elif "fordham.edu" in source.get("origin_url", ""):
         container = soup.select_one("body")
+        if container is not None:
+            raw_md = _html_node_to_markdown(container)
+            # Strip IHSP header banner lines at top of Fordham Sourcebook HTML pages
+            raw_md = re.sub(
+                r"^Home \| Ancient History Sourcebook.*?(?:Full Texts|Multimedia|Women's)\s*",
+                "",
+                raw_md,
+                flags=re.DOTALL,
+            )
+            return _normalize_whitespace(raw_md)
     elif "newadvent.org" in source.get("origin_url", ""):
         container = soup.select_one("#springfield2") or soup.select_one("body")
         if container is not None:
@@ -337,9 +354,9 @@ def _clean_json_dossier(raw_bytes: bytes, source: dict[str, Any]) -> str:
             ("historicalIntro", "Historical Introduction (The Joseph Smith Papers)"),
             ("sourceNotes", "Source Note"),
         ]:
-            val = first_sm.get(key)
-            if val:
-                sub = BeautifulSoup(str(val), "html.parser")
+            val = _jsp_html(first_sm.get(key))
+            if val.strip():
+                sub = BeautifulSoup(val, "html.parser")
                 for bad in sub.select("aside.popup-wrapper, .popup-wrapper"):
                     bad.decompose()
                 md = _html_node_to_markdown(sub)
@@ -348,9 +365,9 @@ def _clean_json_dossier(raw_bytes: bytes, source: dict[str, Any]) -> str:
         sections.append("## Full Manuscript Transcript")
         for pg in pages:
             sm = pg.get("summary", {})
-            clear_html = sm.get("clearText") or sm.get("expandedText")
-            if clear_html:
-                sub = BeautifulSoup(str(clear_html), "html.parser")
+            clear_html = _jsp_html(sm.get("clearText") or sm.get("expandedText"))
+            if clear_html.strip():
+                sub = BeautifulSoup(clear_html, "html.parser")
                 for bad in sub.select("aside.popup-wrapper, .popup-wrapper, .footnote, .editorial-note"):
                     bad.decompose()
                 md = _html_node_to_markdown(sub)

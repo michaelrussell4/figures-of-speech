@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/michelangeloreco1913mich
 citation: 'Michelangelo Buonarroti, Michelangelo: A Record of His Life as Told in His Own Letters and Papers, trans. Robert W. Carden (Boston: Houghton Mifflin, 1913; Internet Archive).'
 notes: Annotated chronological collection of Michelangelo's surviving family letters, papal contract disputes, workshop crises, and late correspondence on Urbino's death and St. Peter's.
-fetched_at: '2026-12-12T21:50:50.376700+00:00'
+fetched_at: '2026-12-12T22:35:58.082014+00:00'
 sha256: fa78bae7be4d4d4c9fb1e37cf6741dc113787b72d467bdb1dedd996e00011fb8
 word_count: 97669
 ---

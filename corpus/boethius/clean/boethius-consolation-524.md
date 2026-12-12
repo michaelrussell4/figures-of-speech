@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/14328
 citation: 'Boethius, The Consolation of Philosophy, trans. H. R. James (London: Elliot Stock, 1897; Project Gutenberg #14328).'
 notes: Written in prison at Pavia while awaiting execution for treason under King Theodoric; dialogues in prose and verse between the condemned statesman and Lady Philosophy.
-fetched_at: '2026-12-12T21:06:28.851245+00:00'
+fetched_at: '2026-12-12T22:35:52.026202+00:00'
 sha256: fd707c96d394cb26566bafdd15ca02d4d338cdb9accf787401ae5a7b4830a77a
 word_count: 42710
 ---

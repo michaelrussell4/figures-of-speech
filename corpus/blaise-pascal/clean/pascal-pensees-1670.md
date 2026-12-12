@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/18269
 citation: 'Pascal, Blaise. Pensées. Translated by W. F. Trotter. Project Gutenberg #18269.'
 notes: Pascal's unfinished apologia for Christianity, containing his famous Wager fragment alongside profound reflections on human misery, greatness, reason, and the 'hidden God' (Deus absconditus).
-fetched_at: '2026-12-12T17:54:19.304400+00:00'
+fetched_at: '2026-12-12T22:35:51.811665+00:00'
 sha256: 497db07f6566e541d191332834db9fb13b57338069641b85d33016ee59c22078
 word_count: 110958
 ---

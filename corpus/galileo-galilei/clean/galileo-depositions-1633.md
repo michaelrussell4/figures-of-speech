@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://famous-trials.com/galileotrial/1006-depositions
 citation: '''Galileo''s Depositions (1633).'' Famous Trials, UMKC School of Law.'
 notes: Verbatim courtroom interrogation transcripts from April–June 1633 showing Galileo's defense, Bellarmine's 1616 certificate, and the threat ('territio verbalis') without physical torture.
-fetched_at: '2026-12-12T15:53:23.584093+00:00'
+fetched_at: '2026-12-12T22:35:53.777316+00:00'
 sha256: 3fce4e12fa8fb8ae13735d1daa7322ab866f5583ae8e2f8428d3aa716cc334b5
 word_count: 4105
 ---

@@ -26,10 +26,10 @@
       "original_language": "en",
       "source_type": "primary_text",
       "access_status": "full_text",
-      "origin_url": "https://www.gutenberg.org/ebooks/39441",
-      "fetch_strategy": "text",
-      "fetch_url": "https://www.gutenberg.org/cache/epub/39441/pg39441.txt",
-      "citation": "Leibniz, Gottfried Wilhelm. The Monadology and Other Philosophical Writings. Translated by Robert Latta. Oxford: Clarendon Press, 1898. Project Gutenberg #39441.",
+      "origin_url": "https://archive.org/details/monadologyotherp00leibrich",
+      "metadata_url": "https://archive.org/metadata/monadologyotherp00leibrich",
+      "fetch_strategy": "ia_text",
+      "citation": "Leibniz, Gottfried Wilhelm. The Monadology and Other Philosophical Writings. Translated by Robert Latta. Oxford: Clarendon Press, 1898. Internet Archive (monadologyotherp00leibrich).",
       "notes": "Master synthesis of Leibniz's metaphysics of simple substances ('monads'), pre-established harmony, and the 'City of God.'"
     },
     {

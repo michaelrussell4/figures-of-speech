@@ -10,7 +10,7 @@ access_status: archival_reference
 origin_url: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/find?idAut=118571&archivo=10&tipoAsocAut=1&nomAut=Descripciones&idN=15
 citation: Ministerio de Cultura (España), Portal de Archivos Españoles (PARES), Archivo General de Indias, Authority ID 118571 (Patronato, Contratación, and Pleitos Colombinos).
 notes: Spanish state archival repository containing digitized Patronato records, royal decrees, and lawsuit documents. Automated scraping returns HTTP 429 rate-limiting; preserved as a verified archival pointer for direct browser/researcher inspection.
-fetched_at: '2026-12-12T15:52:46.648489+00:00'
+fetched_at: '2026-12-12T22:35:53.294635+00:00'
 sha256: d89bc0211c9408509358a4d477f8242c94558ede18278be51f2eac36301aee5a
 word_count: 94
 ---

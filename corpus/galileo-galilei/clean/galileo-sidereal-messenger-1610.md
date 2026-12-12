@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/siderealmessenge00gali_0
 citation: 'Galilei, Galileo. The Sidereal Messenger of Galileo Galilei. Translated by Edward Stafford Carlos. London: Rivingtons, 1880. Internet Archive (siderealmessenge00gali_0).'
 notes: Galileo's landmark 1610 telescopic observations of lunar mountains, the Milky Way, and Jupiter's four moons.
-fetched_at: '2026-12-12T15:53:23.639375+00:00'
+fetched_at: '2026-12-12T22:35:53.790492+00:00'
 sha256: 8392d0613d5cce3aff6956738515521c8a3fb72aaf4bdfd8528d2e855906dafb
 word_count: 27956
 ---

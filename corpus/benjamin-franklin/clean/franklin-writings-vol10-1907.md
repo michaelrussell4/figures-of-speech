@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/writingsofbenjam10franuoft
 citation: 'Benjamin Franklin, The Writings of Benjamin Franklin, Vol. 10 (1789–1790), ed. Albert Henry Smyth (New York: Macmillan, 1907; Internet Archive).'
 notes: Late-life correspondence containing Franklin's March 9, 1790 creed letter to Ezra Stiles, his 1790 Congressional anti-slavery memorial, and his final Sidi Mehemet Ibrahim satire.
-fetched_at: '2026-12-12T21:51:00.738870+00:00'
+fetched_at: '2026-12-12T22:35:51.745296+00:00'
 sha256: 23a2c5353a2fe9c8ea9f9a7fd617daa852de14d8bb060b4c7fc21f7f8ce7342b
 word_count: 240207
 ---

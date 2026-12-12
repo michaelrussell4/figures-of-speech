@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/10314
 citation: 'Michelangelo Buonarroti, The Sonnets of Michael Angelo Buonarroti and Tommaso Campanella, trans. John Addington Symonds (London: Smith, Elder & Co., 1878; Project Gutenberg #10314).'
 notes: Complete English verse translation of Michelangelo's sonnets to Vittoria Colonna, Tommaso de' Cavalieri, and late penitential poems turning from sculpture and painting to the Cross.
-fetched_at: '2026-12-12T21:50:50.425659+00:00'
+fetched_at: '2026-12-12T22:35:58.135487+00:00'
 sha256: a5d728d5d113844d0c4d10cfb57d6f88e7fa66c406e78fa928769ac0a4d21715
 word_count: 31465
 ---

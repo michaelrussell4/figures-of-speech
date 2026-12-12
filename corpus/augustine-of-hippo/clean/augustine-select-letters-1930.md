@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/selectletters00auguuoft
 citation: Augustine of Hippo, Select Letters, trans. J. H. Baxter (Loeb Classical Library, 1930; Internet Archive).
 notes: Pastoral, political, and personal correspondence showing Augustine as an overworked North African bishop dealing with Donatist violence, judicial mercy appeals, Jerome's temper, and imperial collapse.
-fetched_at: '2026-12-12T21:06:24.945703+00:00'
+fetched_at: '2026-12-12T22:35:51.492974+00:00'
 sha256: e32168918562711b0f1f5c25ae28cca2ac760c925b993e272dbca7eee9315a11
 word_count: 166538
 ---

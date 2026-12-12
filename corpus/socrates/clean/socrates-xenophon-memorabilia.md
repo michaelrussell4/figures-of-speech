@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/1177
 citation: 'Xenophon. Memorabilia. Translated by H. G. Dakyns. Project Gutenberg #1177.'
 notes: Independent contemporaneous testimony from Athenian soldier-historian Xenophon defending Socrates's traditional piety, divination, self-mastery, and civic loyalty.
-fetched_at: '2026-12-12T15:52:49.989661+00:00'
+fetched_at: '2026-12-12T22:36:01.407541+00:00'
 sha256: 2ca046c4e269d80a1a31e9a2144da57fc68b265f8a166da74dbde2aa77edd1ff
 word_count: 70313
 ---

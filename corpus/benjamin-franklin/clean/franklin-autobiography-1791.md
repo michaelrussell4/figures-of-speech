@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/20203
 citation: 'Benjamin Franklin, Autobiography of Benjamin Franklin (written 1771–1790; ed. Frank Woodworth Pine, 1916; Project Gutenberg #20203).'
 notes: Franklin's candid memoir from his Boston printer apprenticeship and Market Street arrival in Philadelphia to his thirteen virtues, civic institutions, and friendship with George Whitefield.
-fetched_at: '2026-12-12T21:51:00.542233+00:00'
+fetched_at: '2026-12-12T22:35:51.549807+00:00'
 sha256: 8d018b14e2d81429e7d7f492647b0091ecab6d62255ddc7a67a3cdd283880636
 word_count: 76203
 ---

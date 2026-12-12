@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/13316
 citation: 'Boethius, The Theological Tractates and The Consolation of Philosophy, trans. H. F. Stewart and E. K. Rand (Loeb Classical Library, 1918; Project Gutenberg #13316).'
 notes: Combines Boethius's five theological opuscula (De Trinitate, Contra Eutychen, etc.) with his prison Consolation—settling the modern debate over his Christian vs. Neoplatonic commitments.
-fetched_at: '2026-12-12T21:06:28.938589+00:00'
+fetched_at: '2026-12-12T22:35:52.105852+00:00'
 sha256: ef2014cefbb117713511baacb0796b449629b3ed025d8c3bc7925b5d396920cc
 word_count: 99103
 ---

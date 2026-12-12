@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/writingsofbenjam03franuoft
 citation: 'Benjamin Franklin, The Writings of Benjamin Franklin, Vol. 3 (1750–1759), ed. Albert Henry Smyth (New York: Macmillan, 1905; Internet Archive).'
 notes: Crucial scientific correspondence including Franklin's October 19, 1752 letter to Peter Collinson describing the electrical kite apparatus and insulation precautions.
-fetched_at: '2026-12-12T21:51:00.635975+00:00'
+fetched_at: '2026-12-12T22:35:51.643537+00:00'
 sha256: 616b890669967bd169f2254086ac9737f768768038f30f7aefe61914e4838b28
 word_count: 148031
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/11242
 citation: 'John Addington Symonds, The Life of Michelangelo Buonarroti, Based on Studies in the Archives of the Buonarroti Family at Florence (London: John C. Nimmo, 1893; Project Gutenberg #11242).'
 notes: Archival study quoting Condivi, Vasari, Sistine Chapel scaffolding accounts, and Michelangelo's comic poem to Giovanni da Pistoia in full.
-fetched_at: '2026-12-12T21:50:50.565282+00:00'
+fetched_at: '2026-12-12T22:35:58.285042+00:00'
 sha256: 4ed114f6588150182845a613807edbdc9819e11ae0e2602dfaad7406caa9fb84
 word_count: 186672
 ---

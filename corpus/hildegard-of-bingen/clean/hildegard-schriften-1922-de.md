@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/hildegard_schriftenderheiligenhildegardvonbingen_25_71-187_1922
 citation: 'Bühler, Johannes, ed. Schriften der Heiligen Hildegard von Bingen. Leipzig: Insel-Verlag, 1922. Internet Archive.'
 notes: German compilation of Hildegard's visions (Scivias), letters to Pope Eugenius III & Emperor Frederick Barbarossa, and natural-science excerpts.
-fetched_at: '2026-12-12T17:56:37.011351+00:00'
+fetched_at: '2026-12-12T22:35:54.397191+00:00'
 sha256: 9c80841748620db9b6ab94c7ac02039873d35a96f1afe3561a5e0a44c1872f21
 word_count: 81811
 ---

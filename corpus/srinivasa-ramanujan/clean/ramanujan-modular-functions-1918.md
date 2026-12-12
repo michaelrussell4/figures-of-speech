@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/philtrans03465196
 citation: G. H. Hardy and S. Ramanujan, 'On the Coefficients in the Expansions of Certain Modular Functions,' Proceedings of the Royal Society of London, Series A, vol. 95 (1918–1919), pp. 144–155 (Internet Archive).
 notes: Royal Society paper written during Ramanujan's wartime English residence and illness, presented in London the year he was elected FRS.
-fetched_at: '2026-12-12T21:50:23.296513+00:00'
+fetched_at: '2026-12-12T22:36:01.506494+00:00'
 sha256: 976b258fbd332a0e94940607f1e775219bd3fd9388936f9df3425f4c648163d7
 word_count: 4719
 ---

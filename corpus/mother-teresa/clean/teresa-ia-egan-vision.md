@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://archive.org/details/suchvisionofstreeetmoth0000egan
 citation: 'Egan, Eileen. Such a Vision of the Street: Mother Teresa — The Spirit and the Work. Garden City, NY: Doubleday, 1985. Internet Archive (suchvisionofstreeetmoth0000egan).'
 notes: Eyewitness account by longtime co-worker Eileen Egan (whose archival papers reside at CUA); metadata catalogued via IA Metadata API.
-fetched_at: '2026-12-12T15:52:49.596916+00:00'
+fetched_at: '2026-12-12T22:35:59.898813+00:00'
 sha256: 2698922579401d69a49348e36a89c7b8232bba53b10596281279347e1e166051
 word_count: 128
 ---

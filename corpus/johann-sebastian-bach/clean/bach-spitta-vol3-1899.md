@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/johannsebastianb03spituoft
 citation: 'Spitta, Philipp. Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685–1750, Vol. 3. London: Novello, 1899. Internet Archive (johannsebastianb03spituoft).'
 notes: Contains translated primary Leipzig Town Council disputes, the 1730 Entwurf ('Short but Most Necessary Draft for a Well-Appointed Church Music'), Bach's candid 1730 letter to Georg Erdmann, and the 1754 Nekrolog.
-fetched_at: '2026-12-12T15:52:47.793885+00:00'
+fetched_at: '2026-12-12T22:35:55.678842+00:00'
 sha256: fff6d05bc542dbaaca7152acf0523e1fc1e606fd533b3608e198e11d817a6040
 word_count: 149491
 ---

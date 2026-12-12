@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/journaldiscours02youngoog
 citation: 'Watt, G. D., ed. Journal of Discourses, Vol. 2. Liverpool: F. D. Richards, 1855. Internet Archive (journaldiscours02youngoog).'
 notes: Unedited Pitman-shorthand transcriptions of Young's raw, colloquial Great Salt Lake sermons—capturing his spiritual pragmatism, frontier humor, and fiery rhetoric side by side.
-fetched_at: '2026-12-12T15:52:45.950691+00:00'
+fetched_at: '2026-12-12T22:35:52.487561+00:00'
 sha256: 8db4d2cef8ef2340ac6ac187609e9e97b59bc88eef97ef7e3d278fafb17f3582
 word_count: 253089
 ---

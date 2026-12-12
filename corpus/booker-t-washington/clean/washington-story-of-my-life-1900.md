@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/storyofmylifeand00washrich
 citation: 'Booker T. Washington, The Story of My Life and Work (Toronto: J. L. Nichols & Co., 1900; Internet Archive).'
 notes: Washington's earlier, earthier autobiography prepared for African American subscription readers across the South before Up from Slavery was tailored for broader national magazines.
-fetched_at: '2026-12-12T21:28:55.637529+00:00'
+fetched_at: '2026-12-12T22:35:52.251179+00:00'
 sha256: bbfa5bc4b3cc91651574462332fa5310d9294cd4546e2f9022d1ddfdf563c651
 word_count: 85056
 ---

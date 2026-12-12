@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/1656
 citation: 'Plato. Apology. Translated by Benjamin Jowett. Project Gutenberg #1656.'
 notes: Eyewitness literary reconstruction of Socrates's 399 BCE trial defense, citing the Delphic Oracle, Aristophanes's Clouds, his divine inner voice (daimonion), and refusal to abandon philosophy.
-fetched_at: '2026-12-12T15:52:49.917108+00:00'
+fetched_at: '2026-12-12T22:36:01.231679+00:00'
 sha256: 3eb9f92e85cb946af7b68e2b75afa2b5cd22caa306cded4f4af2e59c158f21b2
 word_count: 16094
 ---

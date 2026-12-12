@@ -187,31 +187,36 @@
         "whyItRevealsThem": "No high abstractions—you are standing right inside Newton's quiet darkened bedroom watching him rotate a prism slowly with both hands."
       },
       {
-        "title": "Correcting His Own Prose Until the Week Before Death",
+        "title": "Hesitating Over Publication to Avoid Endless Disputes (1704 Advertisement)",
         "date": "1721–1730 Preface",
         "setting": "Old Sir Isaac revising Opticks at Kensington",
-        "excerpt": "_This new Edition of Sir_ Isaac Newton's Opticks _is carefully printed from the Third Edition, as it was corrected by the Author's own Hand, and left before his Death with the Bookseller. Since Sir_ Isaac's Lectiones Opticæ, _which he publickly read in the University of_ Cambridge _in the Years 1669, 1670, and 1671, are lately printed, it has been thought proper to make at the bottom of the Pages several Citations from thence, where may be found the Demonstrations, which the Author omitted in these_ Opticks.\n\n* * * * *",
+        "excerpt": "Part of the ensuing Discourse about Light was written at the Desire of some Gentlemen of the Royal-Society, in the Year 1675, and then sent to their Secretary, and read at their Meetings, and the rest was added about twelve Years after to complete the Theory; except the third Book, and the last Proposition of the Second, which were since put together out of scatter'd Papers. To avoid being engaged in Disputes about these Matters, I have hitherto delayed the printing, and should still have delayed it, had not the Importunity of Friends prevailed upon me. If any other Papers writ on this Subject are got out of my Hands they are imperfect, and were perhaps written before I had tried all the Experiments here set down, and fully satisfied my self about the Laws of Refractions and Composition of Colours. I have here publish'd what I think proper to come abroad, wishing that it may not be translated into another Language without my Consent.",
         "sourceId": "newton-opticks-1704",
         "sourceLabel": "Opticks (Preface / Frontmatter)",
-        "whyItRevealsThem": "Shows his obsessive craftsman's reluctance to ever declare a text 'finished' while still alive."
+        "whyItRevealsThem": "Shows his obsessive craftsman's reluctance to ever declare a text 'finished' while still alive.",
+        "dateOrAge": "April 1, 1704 (Age 61)"
       },
       {
-        "title": "Relentless Ledger Discipline as Warden of the Royal Mint",
+        "title": "Picturing Solid Atoms as Crafted at the Beginning (Opticks Query 31)",
         "date": "c. 1711–1715",
-        "setting": "Tower of London Mint office auditing silver receipts",
-        "excerpt": "## Holograph table of receipts and expenditure for each year 1711-15, preceded by a copy of the last few words of MINT00140 (Mint 19/1/325)\n\nAuthor: Isaac Newton\n\nMetadata: Ca. February 1715 [= 1716] , c. 172 words.\n\nSource: MINT 19/1/331, National Archives, Kew, Richmond, Surrey, UK\n\nNewton Catalogue ID: MINT00136\n\n[ Diplomatic text ] [ Catalogue Entry ]\n\n## John Bates: Untitled, 8 November 1698",
-        "sourceId": "newton-project-mint-catalog",
-        "sourceLabel": "The Newton Project — Mint Papers",
-        "whyItRevealsThem": "Newton took government auditing and counterfeiter investigations with the exact same obsessive rigor he brought to planetary orbits."
+        "setting": "Concluding Queries appended to Opticks",
+        "excerpt": "All these things being consider'd, it seems probable to me, that God in the Beginning form'd Matter in solid, massy, hard, impenetrable, moveable Particles, of such Sizes and Figures, and with such other Properties, and in such Proportion to Space, as most conduced to the End for which he form'd them; and that these primitive Particles being Solids, are incomparably harder than any porous Bodies compounded of them; even so very hard, as never to wear or break in pieces; no ordinary Power being able to divide what God himself made one in the first Creation. While the Particles continue entire, they may compose Bodies of one and the same Nature and Texture in all Ages: But should they wear away, or break in pieces, the Nature of Things depending on them, would be changed. Water and Earth, composed of old worn Particles and Fragments of Particles, would not be of the same Nature and Texture now, with Water and Earth composed of entire Particles in the Beginning. And therefore, that Nature may be lasting, the Changes of corporeal Things are to be placed only in the various Separations and new Associations and Motions of these permanent Particles; compound Bodies being apt to break, not in the midst of solid Particles, but where those Particles are laid together, and only touch in a few Points.",
+        "sourceId": "newton-opticks-1704",
+        "sourceLabel": "Isaac Newton, Opticks (4th ed., PG #33504)",
+        "whyItRevealsThem": "Newton took government auditing and counterfeiter investigations with the exact same obsessive rigor he brought to planetary orbits.",
+        "dateOrAge": "1704–1718 (Ages 61–75)",
+        "whyItMatters": "Reveals Newton's imaginative bridge between experimental chemistry and theology: hard, unwearing primary particles preserve water and earth unchanged across millennia—while his parallel Mint work applied the same exactitude to coinage."
       },
       {
-        "title": "Private Historical Notebooks Tracing the Fall of Rome (Latin THEM00001)",
+        "title": "Testing the Book of Daniel Like a Historian-philologist (Posthumous 1733)",
         "date": "c. 1670s–1680s",
-        "setting": "Secret Trinity College study reading Procopius & Cassiodorus beside Revelation",
-        "excerpt": "# *Tuba Quarta* (\"The Fourth Trumpet\") — English Companion\n\nIn this private theological manuscript (Keynes Ms. 1, King's College, Cambridge), Isaac Newton applies the same historical and chronological rigor he brought to physics to interpreting the fourth trumpet of Revelation (Revelation 8:12) through late-antique Mediterranean history.\n\n## Opening Chronological Argument (Translated from Latin)\n\n> \"In the years 533 and 534 war was waged in Africa, by which the Kingdom of the Vandals was brought to an end by the hand of Belisarius. In the following year began that most celebrated Ostrogothic War in Italy, in which the whole region was most wretchedly devastated for twenty continuous years and more. Until then, from the beginning of the Trumpets, no prolonged war had been waged on the northern quarter of Rome. And therefore, since almost this entire war was waged in Dalmatia, Liburnia, Venetia, Lombardy, Tuscany, and the remaining regions of the Gothic Empire which lay toward the northern parts of Rome, we rightly establish that the no",
-        "sourceId": "newton-project-them00001",
-        "sourceLabel": "Theological Manuscript THEM00001 (EN Translation)",
-        "whyItRevealsThem": "Shows Newton spending far more midnight oil comparing Procopius's Gothic Wars against biblical prophecy than modern textbooks ever admit."
+        "setting": "Observations upon the Prophecies of Daniel, Chapter I",
+        "excerpt": "The book of Daniel is a collection of papers written at several times. The six last chapters contain Prophecies written at several times by Daniel himself: the six first are a collection of historical papers written by others. The fourth chapter is a decree of Nebuchadnezzar. The first chapter was written after Daniel's death: for the author saith, that Daniel continued to the first year of Cyrus; that is, to his first year over the Persians and Medes, and third year over Babylon. And, for the same reason, the fifth and sixth chapters were also written after his death. For they end with these words: So this Daniel prospered in the reign of Darius and in the reign of Cyrus the Persian. Yet these words might be added by the collector of the papers, whom I take to be Ezra.",
+        "sourceId": "newton-prophecies-daniel-1733",
+        "sourceLabel": "Isaac Newton, Observations upon the Prophecies of Daniel (1733)",
+        "whyItRevealsThem": "Shows Newton spending far more midnight oil comparing Procopius's Gothic Wars against biblical prophecy than modern textbooks ever admit.",
+        "dateOrAge": "Composed c. 1700–1727, published 1733",
+        "whyItMatters": "Shows the private historical method behind his prophetic notebooks: Newton broke biblical books into dated literary strata rather than reading them as a flat monolith."
       }
     ],
     "furtherReading": [

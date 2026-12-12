@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/galileoelinquisi00galiuoft
 citation: 'Favaro, Antonio, ed. Galileo e l''Inquisizione: documenti del processo galileiano esistenti nell''Archivio del S. Uffizio e nell''Archivio Segreto Vaticano. Florence: Barbèra, 1907. Internet Archive (galileoelinquisi00galiuoft).'
 notes: Original Italian/Latin Vatican Secret Archives trial dossier (including the 1616 Segarizzi/Bellarmine records and 1633 interrogations).
-fetched_at: '2026-12-12T15:53:23.786383+00:00'
+fetched_at: '2026-12-12T22:35:53.862231+00:00'
 sha256: 3138371c9dc2bf4bb4c0343ff5c821a7ea0dea0e1e56e078c95d3ae24a23438c
 word_count: 62299
 ---

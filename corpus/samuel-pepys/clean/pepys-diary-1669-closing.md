@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/4199
 citation: 'Samuel Pepys, Diary of Samuel Pepys — Complete 1669, ed. Henry B. Wheatley (Project Gutenberg #4199).'
 notes: Final five months before Pepys reluctantly closed his shorthand journal forever on May 31, 1669 out of fear of going blind.
-fetched_at: '2026-12-12T21:06:36.287238+00:00'
+fetched_at: '2026-12-12T22:36:01.201465+00:00'
 sha256: 11dda2d88eb7ac1756877045ec8fea84865a991ed7234e4bea1c82cacf9792d0
 word_count: 53562
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://en.wikisource.org/wiki/What_to_the_Slave_Is_the_Fourth_of_July%3F
 citation: Frederick Douglass, 'What to the Slave Is the Fourth of July?', Corinthian Hall, Rochester, NY, July 5, 1852 (Wikisource).
 notes: Full verbatim text of Douglass's landmark oration—famous both for its scorching rebuke of hypocrisy and its rarely quoted closing defense of the U.S. Constitution as 'a glorious liberty document.'
-fetched_at: '2026-12-12T21:07:32.490019+00:00'
+fetched_at: '2026-12-12T22:35:53.692508+00:00'
 sha256: 765bd5c096d255c18790e15304027a5ef7f7c5d209f03cf3a3d1a45d48fbe6e0
 word_count: 10489
 ---

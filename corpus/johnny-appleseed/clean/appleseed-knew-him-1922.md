@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/johnnyappleseedb00glin
 citation: Johnny Appleseed by One Who Knew Him. 1922. Internet Archive (johnnyappleseedb00glin).
 notes: Firsthand pioneer recollection preserving personal memories of John Chapman's habits, Swedenborgian preaching, and frontier hospitality.
-fetched_at: '2026-12-12T15:52:47.803410+00:00'
+fetched_at: '2026-12-12T22:35:55.690307+00:00'
 sha256: 1db8883bfeba32668979d4a1f977aeebc8ec9f54e1f2483644280708b3266669
 word_count: 4050
 ---

@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://archive.org/details/thinkgrowrich1940000napo
 citation: 'Hill, Napoleon. Think and Grow Rich. Meriden, CT: Ralston Society, 1937. Internet Archive (thinkgrowrich1940000napo).'
 notes: Controlled-lending Internet Archive bibliographic record of Hill's bestselling 1937 book introducing his 'Invisible Counselors' nocturnal cabinet meetings and repeating his unverified Carnegie origin legend.
-fetched_at: '2026-12-12T15:52:49.806924+00:00'
+fetched_at: '2026-12-12T22:36:00.187614+00:00'
 sha256: 0949022b2f21bac47b20a7410763c4784cd7ca26785cdf61cd12d443cf1eaf8e
 word_count: 76
 ---

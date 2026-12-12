@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00001
 citation: Newton, Isaac. 'Theological Manuscript THEM00001.' The Newton Project, University of Oxford.
 notes: Normalized scholarly transcription of Newton's private anti-Trinitarian and early church-history manuscripts, kept secret during his lifetime to preserve his Cambridge fellowship.
-fetched_at: '2026-12-12T15:52:47.444018+00:00'
+fetched_at: '2026-12-12T22:35:54.789670+00:00'
 sha256: c7ff17957dbf44777c86963ea786af46c4cb05268fc6a6929c70aa37597f54aa
 word_count: 4079
 ---

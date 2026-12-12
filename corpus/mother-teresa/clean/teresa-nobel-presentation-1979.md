@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.nobelprize.org/prizes/peace/1979/ceremony-speech/
 citation: Sanness, John. 'Award Ceremony Speech — The Nobel Peace Prize 1979.' NobelPrize.org, December 10, 1979.
 notes: Contemporaneous official rationale from the Norwegian Nobel Committee detailing why the 1979 Peace Prize was awarded to Mother Teresa.
-fetched_at: '2026-12-12T15:52:49.464038+00:00'
+fetched_at: '2026-12-12T22:35:59.032278+00:00'
 sha256: ee536d16e1fd56fb0a13963ceaad95653157d2eec0124fb78b359f74e8face1b
 word_count: 2502
 ---

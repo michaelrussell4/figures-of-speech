@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://motherteresainstitute.org/research-visit/
 citation: Mother Teresa Institute. 'Research Visit & Archival Access.'
 notes: Official procedural documentation for researchers seeking access to the Rome/Vatican canonization and correspondence archives.
-fetched_at: '2026-12-12T15:52:49.559834+00:00'
+fetched_at: '2026-12-12T22:35:59.746693+00:00'
 sha256: d555176a393ead9111ae75fa5564abba1cdeeae0514f2272aa80b7c28cb7f162
 word_count: 608
 ---

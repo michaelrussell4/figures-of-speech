@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/poorrichardsalma00fran_0
 citation: 'Benjamin Franklin, Poor Richard''s Almanack, ed. Benjamin E. Smith (New York: The Century Co., 1902; Internet Archive).'
 notes: Collects Franklin's pseudonymous proverbs, satirical prefaces, and The Way to Wealth—frequently misread as humorless capitalism without their persona irony.
-fetched_at: '2026-12-12T21:51:00.572665+00:00'
+fetched_at: '2026-12-12T22:35:51.573100+00:00'
 sha256: 153464ef898c87f8e99ecd247b86b2c39069419cf11f216fd9f3341a16d37136
 word_count: 35254
 ---

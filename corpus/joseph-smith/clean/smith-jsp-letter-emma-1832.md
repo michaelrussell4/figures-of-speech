@@ -10,9 +10,9 @@ access_status: full_text
 origin_url: https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-6-june-1832/1
 citation: Smith, Joseph. 'Letter to Emma Smith, 6 June 1832.' The Joseph Smith Papers.
 notes: Tender early holograph letter written while stranded with a poisoned companion in Indiana, mourning the loss of their infant son and walking alone into the woods weeping.
-fetched_at: '2026-12-12T21:28:58.241946+00:00'
-sha256: b2070f06d0d800a042180e80f984ef98f2e542c85ab6271c6070bb2cf7dae32a
-word_count: 1343
+fetched_at: '2026-12-12T22:35:56.606496+00:00'
+sha256: 5a9061325246384676436e25daea75c134bd1a5d3f965b9ca3bb6aceccc80d14
+word_count: 1248
 ---
 
 # Letter to Emma Smith, 6 June 1832
@@ -21,39 +21,55 @@ word_count: 1343
 
 ## Historical Introduction (The Joseph Smith Papers)
 
-JS History, vol. A-1, 214 . Mr. Porter’s brother was the doctor who took care of Whitney ’s leg. Three Porter men (all apparently brothers) were in Greenville at this time: Daniel, James, and Julius. One source states that Daniel was a tavern keeper and postmaster and that James was a doctor. This same source explains that, at some point (no date is given), Julius succeeded his brother as tavern keeper and postmaster. Another source says that Daniel was a physician, not a tavern keeper. According to William Newnham Blaney, who visited Porter’s public house during the winter of 1822–1823, the tavern “was without exception the most clean and comfortable I had ever been in since I crossed the Alleghenies.” (1840 U.S. Census, Greenville, Floyd Co., IN, 299; History of the Ohio Falls Cities, 2:295–296; Wilson, “Pioneer Towns of Martin County,” 296; “Clan C,” 621.)
+After spending two weeks transacting church business in
+, Jackson County, Missouri, JS left for
+ by stagecoach on 6 May 1832 with
+ and
+. Near New Albany, Indiana, Whitney broke his ankle and leg in an accident with the stage. While Rigdon traveled on to
+, Ohio, JS stayed with Whitney at “Mr Porter’s public house” in
+, Indiana—about a dozen miles west of New Albany—while Whitney recuperated.
+ JS described the delay in Greenville as “very unpleasent,” and a later JS history indicates that he experienced loneliness and homesickness, as well as physical illness.
 
-Census (U.S.) / U.S. Bureau of the Census. Population Schedules. Microfilm. FHL.
+On 2 June,
+ arrived in
+ from
+—probably after hearing about JS and
+’s situation from
+.
+ Harris informed JS and Whitney that their immediate families were well; he may have also brought a letter from Whitney’s wife,
+, which JS references in his letter. On 6 June 1832, JS penned a letter—likely at Porter’s public house—to his wife
+. The letter is one of the few surviving pieces of correspondence written entirely in JS’s own handwriting. JS expressed his melancholy and concern for Emma and his daughter,
+, and offered condolences for his brother
+ and sister-in-law
+, who had just lost their three-year-old daughter.
 
-History of the Ohio Falls Cities and Their Counties, with Illustrations and Biographical Sketches. Vol. 2. Cleveland: L. A. Williams, 1882.
-
-Wilson, George R., ed. “Hindostan, Greenwich, and Mt. Pleasant. The Pioneer Towns of Martin County.—Memoirs of Thomas Jefferson Brooks.” Indiana Magazine of History 16 (Dec. 1920): 285–302.
-
-JS History, vol. A-1, 215 .
-
-Rigdon arrived in Kirtland on 26 May. (Cahoon, Diary, 26 May 1832.)
-
-Cahoon, Reynolds. Diaries, 1831–1832. CHL. MS 1115 .
-
-JS departed with Whitney a few days after writing the letter, and by the end of the month they were back in Kirtland . In 1842, Rigdon recalled that JS and Whitney reached Kirtland “about 4 weeks after I arrived,” which was 26 May 1832. (JS History, vol. A-1, 215–216 ; Sidney Rigdon, Statement, ca. 1842, Historian’s Office, JS History Documents, ca. 1839–1856, CHL; Cahoon, Diary, 26 May 1832.)
-
-Historian’s Office. Joseph Smith History Documents, 1839–1860. CHL. CR 100 396 .
-
-Cahoon, Reynolds. Diaries, 1831–1832. CHL. MS 1115 .
-
-Indiana Gazetteer, 79.
-
-The Indiana Gazetteer, or Topographical Dictionary of the State of Indiana. 3rd ed. Indianapolis, IN: E. Chamberlain, 1850.
+After being folded and sealed, the letter was addressed to
+ in
+ by
+. The folds in the letter and the posting show that it was mailed, probably by JS or
+, at the post office in
+.
 
 ## Source Note
 
-See Joseph Smith III, Plano, IL, to Albert D. Hagan, Chicago, IL, 22 Oct. 1880, microfilm, Chicago Historical Society, Collection of Mormon Materials, 1836–1886, CHL. In this letter to Hagan, Joseph Smith III discussed a piece of correspondence from his father to his mother that he found after his mother’s death and that he wanted to donate to the Chicago Historical Society. Although he did not identify the item as this 6 June letter, the JS and Emma Smith correspondence held at the Chicago Historical Society, together with subsequent correspondence between Smith and Hagan, suggests that the 6 June 1832 letter is the only possible letter to which he could be referring. An old typescript made by the Chicago Historical Society makes the same identification. (Joseph Smith III, Lamoni, IA, to Albert D. Hagan, Chicago, IL, 12 June 1885, microfilm, Chicago Historical Society, Collection of Mormon Materials, 1836–1886, CHL; JS, Greenville, IN, to Emma Smith, Kirtland, OH, 6 June 1832, typescript, Chicago Historical Society, Collection of Mormon Materials, 1836–1886, CHL.)
+JS, Letter,
+, IN, to
+,
+, OH, 6 June 1832; handwriting and signature of JS; addressed by
+; four pages; Manuscripts about Mormons at
+Chicago History Museum
+. Includes postmark, redactions, docket, and archival marking.
 
-Chicago Historical Society, Collection of Mormon Materials, 1836–1886. Microfilm. CHL. MS 8136.
+Bifolium measuring 9¾ × 7⅞ inches (25 × 20 cm) when folded (and trimmed). JS signed the letter at the bottom of the recto side of the second leaf of the bifolium. He then closed the bifolium and turned it over, so that the verso of the second leaf became the recto of the first leaf, and added the postscript regarding the intent for
+ to return with them at the top of this page (upside down in comparison with the rest of the letter). The bifolium letter was folded for mailing in double tri-fold envelope style, addressed by
+, and sealed with half an adhesive wafer. A docket, “
+ June 6, 1832 | Joseph Smith Jr.,” appears at the edge of the address panel. The placement of the docket suggests the letter was initially kept folded for storage. This docket was apparently written by
+, which suggests that the letter was kept for a time in JS’s
 
-A note on an old transcript of the letter locates the source as “Autograph Letters vol. 16, pp. 33–36.” The recto pages of the letter still bear the visible marks of the now-erased graphite inscriptions of page numbers “33” and “35.” Volume 16 of the Autograph Letters collection at the Chicago History Museum is no longer extant. However, volumes 5 and 21 of that collection, which are still intact, provide examples of how loose documents were attached to a scrapbook. (JS, Greenville, IN, to Emma Smith, Kirtland, OH, 6 June 1832, typescript, Chicago Historical Society, Collection of Mormon Materials, 1836–1886, CHL.)
-
-Chicago Historical Society, Collection of Mormon Materials, 1836–1886. Microfilm. CHL. MS 8136.
+. If so, the letter was eventually returned to the possession of
+, because it was found among her papers when she died. In 1880, her son
+ donated the letter to the Chicago Historical Society (now Chicago History Museum).
+ For a time, it was kept there in a scrapbook of autograph letters. The letter was attached to a leaf, which was cut short so the letter would fit within the book. The letter is also slightly trimmed, which was probably done in connection with placing it in the scrapbook. It was subsequently excised from the scrapbook, but the leaf stub is still attached to the folded edge on the back of the letter.
 
 ## Full Manuscript Transcript
 

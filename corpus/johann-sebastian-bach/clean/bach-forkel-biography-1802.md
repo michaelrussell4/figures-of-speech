@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/35041
 citation: 'Forkel, Johann Nikolaus. Johann Sebastian Bach: His Life, Art, and Work. Translated by Charles Sanford Terry. London: Constable, 1920. Project Gutenberg #35041.'
 notes: Earliest monograph biography, built directly from Forkel's correspondence with Bach's sons Carl Philipp Emanuel and Wilhelm Friedemann Bach.
-fetched_at: '2026-12-12T15:52:47.600120+00:00'
+fetched_at: '2026-12-12T22:35:55.480215+00:00'
 sha256: 84f3c937a58f463bcc79292b7e4bcb1da0b9b7c3bcab3fa32d643d78605dbff9
 word_count: 74669
 ---

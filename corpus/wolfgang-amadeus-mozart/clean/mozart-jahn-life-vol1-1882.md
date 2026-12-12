@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/43411
 citation: 'Otto Jahn, Life of Mozart, Vol. 1, trans. Pauline D. Townsend (London: Novello, Ewer & Co., 1882; Project Gutenberg #43411).'
 notes: Standard 19th-century archival biography drawing on Nannerl's reminiscences, Leopold's travel diaries, and Salzburg court records.
-fetched_at: '2026-12-12T21:50:27.537481+00:00'
+fetched_at: '2026-12-12T22:36:01.927888+00:00'
 sha256: f75e804fb6de3354a072eaf7a7c443b62aa4c32883cc3da1ca06109cfbe75540
 word_count: 167988
 ---

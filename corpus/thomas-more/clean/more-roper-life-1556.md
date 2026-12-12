@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/lifeofsirthomasm00ropeuoft
 citation: 'Roper, William. The Life of Sir Thomas More. London: Alexander Moring / De La More Press, 1905. Internet Archive (lifeofsirthomasm00ropeuoft).'
 notes: Intimate eyewitness biography written by More's son-in-law who lived sixteen years in his Chelsea household—recording his hair-shirt devotion, humor, and scaffold constancy.
-fetched_at: '2026-12-12T17:56:34.945447+00:00'
+fetched_at: '2026-12-12T22:36:01.610153+00:00'
 sha256: c66f59cde1916c3ce47180eb22ff09902e030a01a5c16aef74897be08cd9ed61
 word_count: 42322
 ---

@@ -10,7 +10,7 @@ access_status: archival_reference
 origin_url: https://archive.org/details/letters-of-st-antony-rubenson
 citation: 'Samuel Rubenson, The Letters of St. Antony: Monasticism and the Making of a Saint (Minneapolis: Fortress Press, 1995); Patrologia Graeca Vol. 40.'
 notes: Scholarly edition authenticating seven Coptic/Arabic/Syriac letters dictated by Anthony himself—demonstrating a Origenist theology of self-knowledge far richer than the stereotype of an illiterate hermit.
-fetched_at: '2026-12-12T21:07:08.858455+00:00'
+fetched_at: '2026-12-12T22:35:51.001543+00:00'
 sha256: 2e75f84bacdb4b01f5d3b52e8ddfd1b5b5bbcd8be93b304ce12d5653396a017a
 word_count: 96
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/beethovensletter01beet
 citation: 'Ludwig van Beethoven, Beethoven''s Letters: A Critical Edition with Explanatory Notes, Vol. 1, ed. A. C. Kalischer, trans. J. S. Shedlock (London: J. M. Dent & Co., 1909; Internet Archive).'
 notes: Expansive annotated correspondence illuminating Beethoven's humor, publishers' negotiations, friendships, and Vienna daily life.
-fetched_at: '2026-12-12T21:50:36.267977+00:00'
+fetched_at: '2026-12-12T22:35:57.242391+00:00'
 sha256: beb513fc0650e307f67b8a585c1145294133a95e17cf310f4be8796e8e3de013
 word_count: 179080
 ---

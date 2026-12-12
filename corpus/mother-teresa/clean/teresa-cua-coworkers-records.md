@@ -10,7 +10,7 @@ access_status: archival_reference
 origin_url: https://findingaids.lib.catholic.edu/repositories/2/resources/67
 citation: The Catholic University of America, American Catholic History Research Center and University Archives, 'Co-Workers of Mother Teresa in America Records (1962–1994)', Resource 67.
 notes: Physical archival records documenting American lay co-workers' correspondence and charitable operations; requires archival visit or reproduction request.
-fetched_at: '2026-12-12T15:52:49.606389+00:00'
+fetched_at: '2026-12-12T22:35:59.930646+00:00'
 sha256: 1d8927ffb163a41725ac4358135dd224f1f86fb4b5203fea26a59338e8c5c8b4
 word_count: 84
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/cu31924081260451
 citation: 'Booker T. Washington, My Larger Education: Being Chapters from My Experience (New York: Doubleday, Page & Co., 1911; Internet Archive).'
 notes: Candid late-life reflections on journalists, philanthropists, European travels, and critics—including rare insight into his political navigation of the Jim Crow South.
-fetched_at: '2026-12-12T21:28:55.735092+00:00'
+fetched_at: '2026-12-12T22:35:52.348551+00:00'
 sha256: 96d934552aa501079dfd888b7c7c861cfa57dc4edb39bc1c35095184c75bcc04
 word_count: 74244
 ---

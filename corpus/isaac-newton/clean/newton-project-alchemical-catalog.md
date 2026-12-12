@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.newtonproject.ox.ac.uk/texts/newtons-works/alchemical
 citation: The Newton Project. 'Alchemical Works.' University of Oxford.
 notes: Catalog of Newton's ~1 million words of chymical/alchemical notebooks ('vegetation of metals', Hermetic symbolism, and laboratory experiments).
-fetched_at: '2026-12-12T15:52:47.495140+00:00'
+fetched_at: '2026-12-12T22:35:54.875482+00:00'
 sha256: 4410406510199f47087fee474d466641c84e0d667992391db4a773716ce396e5
 word_count: 1790
 ---

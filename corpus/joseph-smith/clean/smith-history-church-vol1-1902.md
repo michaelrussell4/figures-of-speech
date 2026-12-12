@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/historyofchurcho01robe
 citation: 'Smith, Joseph, and B. H. Roberts, ed. History of the Church of Jesus Christ of Latter-day Saints, Vol. 1. Salt Lake City: Deseret News, 1902. Internet Archive (historyofchurcho01robe).'
 notes: Documentary chronicle of the 1820–1834 founding years, early revelations, Kirtland settlement, and Jackson County expulsion.
-fetched_at: '2026-12-12T21:28:58.028653+00:00'
+fetched_at: '2026-12-12T22:35:56.411768+00:00'
 sha256: b9a1e3aea3b394ba1ece922855922bb3206e01f53d5f50c15bf86a4f796b2816
 word_count: 266920
 ---

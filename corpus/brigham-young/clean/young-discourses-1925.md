@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/discoursesofbrig028407mbp
 citation: 'Young, Brigham. Discourses of Brigham Young. Selected and arranged by John A. Widtsoe. Salt Lake City: Deseret Book, 1925. Internet Archive (discoursesofbrig028407mbp).'
 notes: Topical primary-source anthology drawn from the Journal of Discourses covering revelation, temporal salvation, education, Native American diplomacy ('feed them, not fight them'), and territorial governance.
-fetched_at: '2026-12-12T15:52:46.048579+00:00'
+fetched_at: '2026-12-12T22:35:52.601846+00:00'
 sha256: aed91f363d83d489137a4503a269a4f226783e430b5450440e300c133b41729b
 word_count: 252349
 ---

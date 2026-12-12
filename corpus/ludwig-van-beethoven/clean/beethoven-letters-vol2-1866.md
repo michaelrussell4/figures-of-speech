@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/13272
 citation: 'Ludwig van Beethoven, Beethoven''s Letters (1790–1826), Vol. 2, trans. Lady Wallace (Boston: Oliver Ditson & Co., 1866; Project Gutenberg #13272).'
 notes: Late correspondence spanning the Missa Solemnis, Ninth Symphony, late quartets, guardianship anxiety over nephew Karl, puns, and final illness.
-fetched_at: '2026-12-12T21:50:36.106495+00:00'
+fetched_at: '2026-12-12T22:35:57.089303+00:00'
 sha256: 3aef5c86954844aaadd355b407e9909957fd9e2316dc6630d119e61e568875a1
 word_count: 61192
 ---

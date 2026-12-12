@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/dialoguesconcern00galiuoft
 citation: 'Galilei, Galileo. Dialogues Concerning Two New Sciences. Translated by Henry Crew and Alfonso de Salvio. New York: Macmillan, 1914. Internet Archive (dialoguesconcern00galiuoft).'
 notes: Written while under house arrest at Arcetri—demonstrating that Galileo's most enduring physics work emerged after the 1633 trial.
-fetched_at: '2026-12-12T15:53:23.705637+00:00'
+fetched_at: '2026-12-12T22:35:53.835568+00:00'
 sha256: 4ef918d1c6fda6bfff67f15ba8ffaf930eed4b9a74252f41f39b081b1023ce41
 word_count: 114467
 ---

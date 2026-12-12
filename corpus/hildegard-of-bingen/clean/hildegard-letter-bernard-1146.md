@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://epistolae.ctl.columbia.edu/letter/1188.html
 citation: Hildegard of Bingen. 'Letter to Bernard of Clairvaux (1146–47).' Columbia University Epistolae Project.
 notes: Hildegard's celebrated personal letter seeking counsel from Bernard of Clairvaux regarding the unshakeable 'interior vision' of the Living Light she experienced from childhood.
-fetched_at: '2026-12-12T17:56:36.956680+00:00'
+fetched_at: '2026-12-12T22:35:54.216928+00:00'
 sha256: ff8b9777214316f1fa313aa8b0166a5c837f7bfe0abb9db208f5fa341e16202d
 word_count: 4330
 ---

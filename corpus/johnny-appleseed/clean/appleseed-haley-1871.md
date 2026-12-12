@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/johnnyappleseedp00hale
 citation: 'Haley, W. D. ''Johnny Appleseed: A Pioneer Hero.'' Harper''s New Monthly Magazine 43, no. 258 (November 1871). Reprint, Fort Wayne, 1955. Internet Archive (johnnyappleseedp00hale).'
 notes: Foundational 19th-century biographical sketch compiled from Ohio/Indiana frontier witnesses, documenting Chapman's Swedenborgian tracts, angel conversations, vegetarian/animal-gentleness ethics, and real apple nurseries.
-fetched_at: '2026-12-12T15:52:47.800219+00:00'
+fetched_at: '2026-12-12T22:35:55.686591+00:00'
 sha256: b685ca2c337e75ad799778610cd4e12f479ab0f7f5da971c21ce78ed76eacd5c
 word_count: 5341
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/2130
 citation: 'More, Thomas. Utopia. 1516. Project Gutenberg #2130.'
 notes: More's celebrated Latin humanist dialogue critiquing English enclosure poverty, war, and royal flattery through an imagined 'Nowhere' commonwealth.
-fetched_at: '2026-12-12T17:56:34.762312+00:00'
+fetched_at: '2026-12-12T22:36:01.534694+00:00'
 sha256: 97a75a9d8290e55fc5adc239885b9182edc52806cb5591be97ff7870ec72371c
 word_count: 43522
 ---

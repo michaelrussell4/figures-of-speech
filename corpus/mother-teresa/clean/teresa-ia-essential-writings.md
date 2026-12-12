@@ -10,7 +10,7 @@ access_status: metadata_only
 origin_url: https://archive.org/details/motherteresaesse0000tere
 citation: 'Teresa, Mother. Mother Teresa: Essential Writings. Edited by Jean Maalouf. Maryknoll, NY: Orbis Books, 2001. Internet Archive (motherteresaesse0000tere).'
 notes: In-copyright anthology of addresses, prayers, and reflections; metadata catalogued via IA Metadata API.
-fetched_at: '2026-12-12T15:52:49.588997+00:00'
+fetched_at: '2026-12-12T22:35:59.860690+00:00'
 sha256: 63d87c3953e29a83c661cb6cbbf32be502beeae75ecbcdfa5fc67c1e5c5ab39f
 word_count: 138
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/16878
 citation: 'Newton, Isaac. Observations upon the Prophecies of Daniel, and the Apocalypse of St. John. London, 1733. Project Gutenberg #16878.'
 notes: Posthumously published biblical-prophecy treatise demonstrating Newton's lifelong devotion to apocalyptic chronology and scriptural interpretation.
-fetched_at: '2026-12-12T15:52:47.383258+00:00'
+fetched_at: '2026-12-12T22:35:54.715984+00:00'
 sha256: 5eed9aff23116335cfe4a343050d0b5e326eeb836e625080f67300ddda82d79a
 word_count: 71643
 ---

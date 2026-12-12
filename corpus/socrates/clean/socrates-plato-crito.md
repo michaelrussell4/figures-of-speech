@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/1657
 citation: 'Plato. Crito. Translated by Benjamin Jowett. Project Gutenberg #1657.'
 notes: Prison dialogue explaining why Socrates refused his friends' escape plan out of reverence for Athenian law and civic justice.
-fetched_at: '2026-12-12T15:52:49.923255+00:00'
+fetched_at: '2026-12-12T22:36:01.268028+00:00'
 sha256: d8ca57e29aa0cbef2d9605ca47e8ba08211ae8e672ac158e0478363d3d1bc031
 word_count: 6585
 ---

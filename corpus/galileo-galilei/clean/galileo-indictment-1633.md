@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://famous-trials.com/galileotrial/1012-condemnation
 citation: '''Papal Condemnation (Sentence) of Galileo (June 22, 1633).'' Famous Trials, UMKC School of Law.'
 notes: Official English translation of the 1633 Papal Condemnation detailing the 1616 injunction, the Dialogue's breach, and the sentence of formal house arrest and weekly penitential psalms.
-fetched_at: '2026-12-12T15:53:23.302802+00:00'
+fetched_at: '2026-12-12T22:35:53.746340+00:00'
 sha256: adfc61da0d988fe61d7f58b68ccdb4d03146fee29e4d260262913fc303debc21
 word_count: 1823
 ---

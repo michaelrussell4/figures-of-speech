@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/1928HillLawOfSuccess
 citation: 'Hill, Napoleon. The Law of Success in Sixteen Lessons. Meriden, CT: Ralston University Press, 1928. Internet Archive (1928HillLawOfSuccess).'
 notes: Hill's foundational 1928 multi-lesson treatise containing his explicit claims of a twenty-year commission from Andrew Carnegie, interviews with 500+ industrialists, and his 'Master Mind' & 'Invisible Counselors' practices.
-fetched_at: '2026-12-12T15:52:49.716938+00:00'
+fetched_at: '2026-12-12T22:36:00.056190+00:00'
 sha256: 852d1129332ec3d8ec700bc65609be6c6180c7ba5aec7a7fc8de3d1d4e776c75
 word_count: 260792
 ---

@@ -1,6 +1,6 @@
 {
   "figure": "thomas-more",
-  "updated_at": "2026-12-12T17:56:32.286491+00:00",
+  "updated_at": "2026-12-12T22:34:10.149655+00:00",
   "results": [
     {
       "id": "more-utopia-1516",
@@ -16,7 +16,7 @@
       "http_status": 200,
       "content_type": "text/plain; charset=utf-8",
       "raw_file": "more-dialogue-of-comfort-1534.txt",
-      "bytes": 1335712
+      "bytes": 581076
     },
     {
       "id": "more-roper-life-1556",
@@ -32,7 +32,7 @@
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
       "raw_file": "more-interrogations-margaret-1534.html",
-      "bytes": 44608
+      "bytes": 44943
     },
     {
       "id": "more-trial-report-1535",
@@ -40,7 +40,7 @@
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
       "raw_file": "more-trial-report-1535.html",
-      "bytes": 50348
+      "bytes": 50354
     },
     {
       "id": "more-paris-newsletter-1535",
@@ -48,7 +48,7 @@
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
       "raw_file": "more-paris-newsletter-1535.html",
-      "bytes": 22225
+      "bytes": 22580
     }
   ]
 }

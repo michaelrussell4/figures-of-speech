@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/in.ernet.dli.2015.106792
 citation: 'Al-Ghazali, The Confessions of Al Ghazzali, trans. Claud Field (London: John Murray, Wisdom of the East, 1909; Internet Archive).'
 notes: Autobiographical deliverance from epistemological skepticism and spiritual crisis—narrating how the most famous professor in Baghdad lost his voice, walked away from prestige, and spent a decade as a wandering Sufi.
-fetched_at: '2026-12-12T21:06:30.614694+00:00'
+fetched_at: '2026-12-12T22:35:50.609873+00:00'
 sha256: a8abc747721005b83f0fbd733e1715a4aea9b8d7f05680571f4620d830ce324f
 word_count: 14407
 ---

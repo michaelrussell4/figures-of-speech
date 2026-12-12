@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/46915
 citation: 'Leonardo da Vinci, A Treatise on Painting, trans. John Francis Rigaud (London: George Bell & Sons, 1877; Project Gutenberg #46915).'
 notes: Posthumously compiled by pupil Francesco Melzi from Leonardo's studio notes on proportion, chiaroscuro, human expression, and direct observation of nature.
-fetched_at: '2026-12-12T21:50:39.555995+00:00'
+fetched_at: '2026-12-12T22:35:56.875781+00:00'
 sha256: b0f4b15a768ef3e4e7aef355151ded6fc77fda8c1b9c0ad76845a6abde6a3915
 word_count: 72303
 ---

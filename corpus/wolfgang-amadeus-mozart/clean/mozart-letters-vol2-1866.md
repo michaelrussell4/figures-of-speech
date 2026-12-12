@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/lettersofwolfgan02moza
 citation: 'Wolfgang Amadeus Mozart, The Letters of Wolfgang Amadeus Mozart (1769–1791), Vol. 2, trans. Lady Wallace (New York: Hurd and Houghton, 1866; Internet Archive).'
 notes: Contains the mature Vienna correspondence, including the April 4, 1787 letter on death to his dying father Leopold, urgent borrowing letters to Michael Puchberg, and affectionate letters to Constanze from Prague, Frankfurt, and Baden.
-fetched_at: '2026-12-12T21:50:27.427466+00:00'
+fetched_at: '2026-12-12T22:36:01.807646+00:00'
 sha256: d98ab841e05e69a5e731cdaf95f4dbdb6aff746f84eb6b7c1ef779d7f2b37992
 word_count: 88324
 ---

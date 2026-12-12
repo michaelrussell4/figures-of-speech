@@ -10,7 +10,7 @@ access_status: archival_reference
 origin_url: https://www.bne.es/es/colecciones/hispanoamerica/viajes-cristobal-colon
 citation: 'Biblioteca Nacional de España, Colección Hispanoamérica: ''Viajes de Cristóbal Colón'', MS Vitr/6/7 (ca. 1552 transcription by Bartolomé de las Casas).'
 notes: Primary surviving manuscript witness of the 1492–1493 Diario. Direct automated fetch returns HTTP 403; preserved as an archival pointer alongside full Spanish/English critical editions in this corpus.
-fetched_at: '2026-12-12T15:52:46.651167+00:00'
+fetched_at: '2026-12-12T22:35:53.311317+00:00'
 sha256: e33b3eb16d5ed46f5d798be794588d548ad1efdba50ea2f5ec5e19604b00d30c
 word_count: 92
 ---

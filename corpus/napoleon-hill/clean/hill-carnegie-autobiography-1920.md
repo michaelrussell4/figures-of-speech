@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/17976
 citation: 'Carnegie, Andrew. Autobiography of Andrew Carnegie. Boston: Houghton Mifflin, 1920. Project Gutenberg #17976.'
 notes: Carnegie's own detailed memoir (published posthumously in 1920)—notable here for containing zero mention of Napoleon Hill or any supposed twenty-year 'Law of Success' commission.
-fetched_at: '2026-12-12T15:52:49.802416+00:00'
+fetched_at: '2026-12-12T22:36:00.166739+00:00'
 sha256: 0cfc268555043a3a7c941a0c46aa55e79a05d0bcd1809f79036266df6d708403
 word_count: 117001
 ---

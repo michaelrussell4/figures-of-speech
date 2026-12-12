@@ -10,8 +10,8 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/28233
 citation: 'Newton, Isaac. The Mathematical Principles of Natural Philosophy. Translated by Andrew Motte. Project Gutenberg #28233.'
 notes: Includes Newton's celebrated General Scholium declaring that 'this most beautiful system of the sun, planets, and comets, could only proceed from the counsel and dominion of an intelligent and powerful Being.'
-fetched_at: '2026-12-12T15:52:47.271151+00:00'
-sha256: d0ff3951a6e9e5b63b83a71475d0c2b2d5e214c41e0fd0c29823573e94155e27
+fetched_at: '2026-12-12T22:35:54.570600+00:00'
+sha256: cd22121dc828e8ff8af36d198dec318ddb5a30db7764ef7b888790e122f25799
 word_count: 126330
 ---
 
@@ -5844,7 +5844,7 @@ Propositionis præcedentis est ut longitudo ordinatim applicatæ DN, resolvet
 sese in tres partes
 
   2SLD × PS   LDq. × PS   ALB × PS
-  ­-------- - ­-------- - ­--------:
+  -------- - -------- - --------:
    PE × V      PE × V      PE × V
 
 [Illustration]

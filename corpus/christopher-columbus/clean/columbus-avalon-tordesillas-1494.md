@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://avalon.law.yale.edu/15th_century/mod001.asp
 citation: '''Treaty Between Spain and Portugal Concluded at Tordesillas; June 7, 1494.'' The Avalon Project, Yale Law School.'
 notes: Diplomatic treaty establishing the 370-league demarcation line west of the Cape Verde Islands.
-fetched_at: '2026-12-12T15:52:46.595936+00:00'
+fetched_at: '2026-12-12T22:35:53.149723+00:00'
 sha256: 932ecc2f782ee7349104078d7e994dcbd4aa54146c59e3e7237abc4635676faf
 word_count: 4285
 ---

@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/43413
 citation: 'Otto Jahn, Life of Mozart, Vol. 3, trans. Pauline D. Townsend (London: Novello, Ewer & Co., 1882; Project Gutenberg #43413).'
 notes: Covers Vienna masterworks, Freemasonry, The Magic Flute, the Requiem commission, contemporary witnesses Sophie Haibel and Benedikt Schack, and Vienna parish burial records.
-fetched_at: '2026-12-12T21:50:27.652279+00:00'
+fetched_at: '2026-12-12T22:36:02.049065+00:00'
 sha256: bd4f6d1f369c761a9456723c33ba86ea708998e7f7773743aa4c55fd8bb14a5f
 word_count: 161742
 ---

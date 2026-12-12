@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/procsdecondam01joanuoft
 citation: 'Quicherat, Jules, ed. Procès de condamnation et de réhabilitation de Jeanne d''Arc, dite La Pucelle, Vol. 1. Paris: Jules Renouard, 1841. Internet Archive (procsdecondam01joanuoft).'
 notes: Authoritative critical French/Latin edition of the 1431 condemnation dossier compiled directly from surviving Parisian and Rouen manuscripts.
-fetched_at: '2026-12-12T17:54:08.592708+00:00'
+fetched_at: '2026-12-12T22:35:55.365049+00:00'
 sha256: bcc264cb1a6b3cafc4c850c47545205e89e3542d968045289a73b23b4bdfba12
 word_count: 140400
 ---

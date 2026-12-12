@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/johannsebastianb01spituoft
 citation: 'Spitta, Philipp. Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685–1750, Vol. 1. London: Novello, 1899. Internet Archive (johannsebastianb01spituoft).'
 notes: Foundational documentary biography printing primary Arnstadt consistory minutes (including the 1705 Geyersbach sword incident and Buxtehude trip reprimand), Mühlhausen resignation, and Weimar court arrest.
-fetched_at: '2026-12-12T15:52:47.712832+00:00'
+fetched_at: '2026-12-12T22:35:55.597286+00:00'
 sha256: dd386b7f8c9e292a31883a750e2db13b655859d61291c6a9b3ed798ce98efe66
 word_count: 260938
 ---

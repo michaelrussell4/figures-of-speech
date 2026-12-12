@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/16933
 citation: 'Gower, Ronald Sutherland. Joan of Arc. London: J. C. Nimmo, 1893. Project Gutenberg #16933.'
 notes: 19th-century documentary narrative quoting Joan's 1429 letters (including her Letter to the King of England) and summarizing the 1456 Nullification testimonies.
-fetched_at: '2026-12-12T17:54:08.679134+00:00'
+fetched_at: '2026-12-12T22:35:55.412587+00:00'
 sha256: 0aae153282b60cce6d528e6273ebb39332f94f2267061a2db39160c8a601fec5
 word_count: 84397
 ---

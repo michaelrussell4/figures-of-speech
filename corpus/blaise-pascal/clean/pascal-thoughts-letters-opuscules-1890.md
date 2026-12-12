@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/thoughtsofpascal00pascuoft
 citation: 'Pascal, Blaise. The Thoughts, Letters, and Opuscules of Blaise Pascal. Translated by O. W. Wight. Boston: Houghton, Mifflin, 1890. Internet Archive (thoughtsofpascal00pascuoft).'
 notes: Essential compilation preserving Gilberte Périer's firsthand sisterly biography, Pascal's November 23, 1654 'Night of Fire' Memorial sewn into his coat, letters, and philosophical essays.
-fetched_at: '2026-12-12T17:54:19.501559+00:00'
+fetched_at: '2026-12-12T22:35:51.968648+00:00'
 sha256: 13ee64d15c6cb2b028a76fdfb6457795743c6bb974727179ae16b4883275d19f
 word_count: 196436
 ---

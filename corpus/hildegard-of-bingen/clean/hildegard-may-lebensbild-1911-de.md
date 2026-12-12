@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/HildegardVonBingenLebensbildVonJohannesMay
 citation: 'May, Johannes. Die heilige Hildegard von Bingen aus dem Orden des heiligen Benedikt (1098–1179): Ein Lebensbild. Kempten & Munich: Kösel, 1911. Internet Archive (HildegardVonBingenLebensbildVonJohannesMay).'
 notes: Comprehensive 1911 German documentary biography quoting Hildegard's monastic chronicles, correspondence with Bernard of Clairvaux and popes, and medical/naturalist works.
-fetched_at: '2026-12-12T17:56:37.068681+00:00'
+fetched_at: '2026-12-12T22:35:54.458850+00:00'
 sha256: da3b7ec386adac9cef350eb16849faa48c8c6e9f9785af0dc5283a9058a5ffe7
 word_count: 110469
 ---

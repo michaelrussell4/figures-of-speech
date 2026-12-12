@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/1658
 citation: 'Plato. Phaedo. Translated by Benjamin Jowett. Project Gutenberg #1658.'
 notes: Account of Socrates's final hours in prison—combining arguments on the immortality of the soul, Orphic/Pythagorean echoes, and his famous last words on a cock to Asclepius.
-fetched_at: '2026-12-12T15:52:49.949212+00:00'
+fetched_at: '2026-12-12T22:36:01.322505+00:00'
 sha256: d5e79afb00f61734d44e74a6f4ceef53b00bb1b64ba5b1395c5260b9c446622b
 word_count: 42778
 ---

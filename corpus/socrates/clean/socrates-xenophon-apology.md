@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/1171
 citation: 'Xenophon. The Apology of Socrates. Translated by H. G. Dakyns. Project Gutenberg #1171.'
 notes: Xenophon's complementary trial narrative emphasizing Socrates's refusal to grovel before the jury and his daimonion's approval of dying before senility.
-fetched_at: '2026-12-12T15:52:49.997482+00:00'
+fetched_at: '2026-12-12T22:36:01.431368+00:00'
 sha256: a92e95be44ada3ce328180ab0d438322f7c45aa4065630ef985bc340c2aba845
 word_count: 4814
 ---

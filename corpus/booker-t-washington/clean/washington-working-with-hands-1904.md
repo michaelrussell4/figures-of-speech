@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/Workingwithhand00Wash
 citation: 'Booker T. Washington, Working with the Hands: Being a Sequel to ''Up from Slavery'' (New York: Doubleday, Page & Co., 1904; Internet Archive).'
 notes: Detailed account of everyday student brick-making, farming, carpentry, and Tuskegee's Sunday evening chapel talks.
-fetched_at: '2026-12-12T21:28:55.699629+00:00'
+fetched_at: '2026-12-12T22:35:52.304496+00:00'
 sha256: f1eaa5b6fe0815f1dc1960b88476fe797e6cc1b4eb6a1e45c5a6cef9fbbf3343
 word_count: 61695
 ---

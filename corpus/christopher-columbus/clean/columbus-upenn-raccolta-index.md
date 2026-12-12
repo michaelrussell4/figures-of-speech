@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=ha100734044
 citation: Reale Commissione Colombiana. Raccolta di documenti e studi pubblicati dalla R. Commissione Colombiana pel quarto centenario dalla scoperta dell'America. Rome, 1892–1896. Indexed via UPenn Online Books.
 notes: Authoritative 14-volume critical edition index linking to digitized HathiTrust volumes in Spanish, Latin, and Italian.
-fetched_at: '2026-12-12T15:52:46.646311+00:00'
+fetched_at: '2026-12-12T22:35:53.284743+00:00'
 sha256: f35bc28eedefa9868db431cd8bbc6230ffcc84756963964dd1e2f7c967580fea
 word_count: 151
 ---

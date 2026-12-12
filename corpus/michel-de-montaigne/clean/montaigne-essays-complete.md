@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/3600
 citation: 'Michel de Montaigne, Essays, trans. Charles Cotton, ed. William Carew Hazlitt (Project Gutenberg #3600).'
 notes: Complete English text of all three books—inventing the personal essay while writing candidly about grief for La Boétie, kidney stones, his cat, cannibals, cruelty, tolerance, and human fallibility.
-fetched_at: '2026-12-12T21:06:32.838081+00:00'
+fetched_at: '2026-12-12T22:35:57.970000+00:00'
 sha256: 789f7ca72828a67161be426241a9e23eecb2a401751b64a7df6e5403a5037edc
 word_count: 525864
 ---

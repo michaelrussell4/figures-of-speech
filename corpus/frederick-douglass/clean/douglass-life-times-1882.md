@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://archive.org/details/lifetimesoffrede1882doug
 citation: 'Frederick Douglass, Life and Times of Frederick Douglass (Hartford: Park Publishing, 1882; Internet Archive).'
 notes: Complete third autobiography covering his meetings with John Brown and Abraham Lincoln, recruiting Black Union regiments, Reconstruction, and his tender reconciliation in 1877 with his former master Thomas Auld.
-fetched_at: '2026-12-12T21:07:32.235309+00:00'
+fetched_at: '2026-12-12T22:35:53.527297+00:00'
 sha256: bdaf6ee32c6545ed3d9b8f4c43af3ceb61a5702b6749dfccb390753c667e6db0
 word_count: 201774
 ---

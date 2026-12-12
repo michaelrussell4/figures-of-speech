@@ -4,7 +4,7 @@
 
 Live site: **https://michaelrussell4.github.io/figures-of-speech/**
 
-## Profiled Figures (31 Live Dossiers · 157 Sources · 12,830,249 Cleaned Words)
+## Profiled Figures (31 Live Dossiers · 157 Sources · 12,863,590 Cleaned Words)
 
 - **Socrates** (*470–399 BCE*) — Plato (*Apology*, *Crito*, *Phaedo*), Xenophon (*Memorabilia*, *Apology*), and Aristophanes (*The Clouds*).
 - **Marcus Aurelius** (*121–180 CE*) — *Meditations* (George Long), complete Fronto correspondence (Haines Loeb Vol. 1), and Eusebius's *Ecclesiastical History* Book V (*Martyrs of Lyons*).

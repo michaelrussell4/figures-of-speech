@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/3296
 citation: 'Augustine of Hippo, The Confessions, trans. Edward Bouverie Pusey (Project Gutenberg #3296).'
 notes: Complete thirteen books of Augustine's spiritual autobiography—covering his Carthaginian youth, Manichaean decade, stolen-pears confession, Ostia mystical ascent with Monica, and conversion in the Milan garden.
-fetched_at: '2026-12-12T21:06:24.459360+00:00'
+fetched_at: '2026-12-12T22:35:51.068958+00:00'
 sha256: b167d867111cfd7c84169006fcc580dfe840fe2b8206d7124ed27bf6ddaf7721
 word_count: 111821
 ---

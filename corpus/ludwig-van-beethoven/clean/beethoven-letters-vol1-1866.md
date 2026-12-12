@@ -10,7 +10,7 @@ access_status: full_text
 origin_url: https://www.gutenberg.org/ebooks/13065
 citation: 'Ludwig van Beethoven, Beethoven''s Letters (1790–1826), Vol. 1, trans. Lady Wallace (Boston: Oliver Ditson & Co., 1866; Project Gutenberg #13065).'
 notes: Includes the confiding 1801 letters to Franz Wegeler and Karl Amenda on encroaching deafness, the 1802 Heiligenstadt Testament to Carl and Johann, and the passionate undated letter ('My angel, my all, my very self').
-fetched_at: '2026-12-12T21:50:36.054724+00:00'
+fetched_at: '2026-12-12T22:35:57.038671+00:00'
 sha256: 6bfdc90fbf8bd69449fe08e70ca4ca36aafec20e0b43516e6baa29aa410329a0
 word_count: 58448
 ---
