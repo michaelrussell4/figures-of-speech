@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/urls';
+import { getManifest } from '../../lib/corpus';
+
+const figures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const manifest = getManifest();
+---
+
+<BaseLayout
+  title="Profiled Figures — Figures of Speech"
+  description="Directory of historical figures examined through primary-source dossiers."
+>
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">Directory</div>
+      <h1 style="font-size: 2.5rem; margin-bottom: 0.65rem;">Profiled Historical Figures</h1>
+      <p style="color: var(--ink-muted); max-width: 65ch; margin-bottom: 2rem;">
+        Every profile below pairs an anti-presentist historical framing with primary-source claim audits, full source
+        inventories, and honest reckoning of both misplaced smears and documented faults.
+      </p>
+
+      <div class="grid-2">
+        {
+          figures.map(({ data }) => {
+            const figMeta = manifest.figures.find((f) => f.figure === data.slug);
+            return (
+              <article class="card" style="display: flex; flex-direction: column; gap: 0.85rem;">
+                <div style="display: flex; align-items: center; gap: 0.9rem;">
+                  <span
+                    style={`width:3rem;height:3rem;border-radius:10px;background:${data.accentColor};color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.2rem;font-weight:700;`}
+                  >
+                    {data.portraitInitials}
+                  </span>
+                  <div>
+                    <div class="mono" style="font-size: 0.78rem; color: var(--ink-muted);">
+                      {data.lifespan} · {data.region}
+                    </div>
+                    <h2 style="font-size: 1.6rem; margin: 0;">{data.name}</h2>
+                  </div>
+                </div>
+                <p style="font-style: italic; margin: 0;">{data.epithet}</p>
+                <p style="color: var(--ink-muted); margin: 0;">{data.summary}</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                  <span class="pill pill-accent">{data.editorialStance}</span>
+                  <span class="pill">{figMeta?.source_count ?? data.sourceIds.length} Sources</span>
+                  <span class="pill">{(figMeta?.total_words ?? 0).toLocaleString()} Words</span>
+                  <span class="pill">{data.readTimeMinutes} min read</span>
+                </div>
+                <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-top: auto; padding-top: 0.4rem;">
+                  <a class="btn btn-primary" href={withBase(`/figures/${data.slug}/`)}>Read Dossier</a>
+                  <a class="btn btn-secondary" href={withBase(`/corpus/?figure=${data.slug}`)}>View Corpus</a>
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+
+      <div class="panel" style="margin-top: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+        <div>
+          <div class="eyebrow">Coming Next</div>
+          <h2 style="font-size: 1.4rem; margin-bottom: 0.25rem;">Five Proposed Next Figures</h2>
+          <p style="color: var(--ink-muted); margin: 0;">
+            Galileo Galilei, Joseph Smith, Napoleon Hill (skeptical takedown), Johann Sebastian Bach, and Isaac Newton.
+          </p>
+        </div>
+        <a class="btn btn-secondary" href={withBase('/queue/')}>Explore Next Five →</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

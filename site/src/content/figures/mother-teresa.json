@@ -1,0 +1,229 @@
+{
+  "slug": "mother-teresa",
+  "name": "Mother Teresa",
+  "epithet": "Saint of the Gutters or Cult of Suffering? Reading the Hospice, Law, and Letters",
+  "lifespan": "1910–1997",
+  "era": "Post-Partition Calcutta / Late 20th-Century Catholic Humanitarianism",
+  "region": "Skopje / Calcutta (Kolkata) / Global Missions",
+  "roles": ["Founder, Missionaries of Charity", "1979 Nobel Peace Prize Laureate", "Catholic Religious Sister"],
+  "editorialStance": "Reappraisal: Hospice Care vs. Modern Expectations",
+  "summary": "Measuring Mother Teresa's speeches, private spiritual letters, Lancet medical critiques, and India's 1985 narcotics laws against the modern internet caricature that she 'revelled in suffering' or ran fraudulent hospitals.",
+  "leadThesis": "Few 20th-century figures have swung so violently between uncritical hagiography and venomous internet caricature. Judging a 1952 Calcutta street hospice for abandoned dying destitute people as if it were a modern Western teaching hospital—without checking India's severe 1985 opioid laws or what Kalighat actually claimed to be—produces bad history. At the same time, primary medical reports, her own uncompromising 1979 Nobel Lecture, and academic audits raise real, substantive criticisms about medical training, financial transparency, and political donations that an honest portrait refuses to sweep under the rug.",
+  "portraitInitials": "MT",
+  "accentColor": "#2C4251",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Kalighat (Nirmal Hriday) Was a Hospice for the Dying, Not a Hospital",
+      "body": "Founded in 1952 in a converted Hindu temple hostel in Calcutta, Nirmal Hriday ('Pure Heart') was never established as an acute-care hospital. Its explicit purpose—witnessed in both Nobel Committee records and Mother Teresa's own speeches—was to take destitute people literally dying in gutters and train stations so they would not die alone on pavement, offering basic washing, shelter, food, and human presence."
+    },
+    {
+      "title": "India's 1985 NDPS Act Strangled Morphine Supply Nationwide",
+      "body": "When Lancet editor Robin Fox visited Kalighat in 1994 and noted the absence of strong analgesics, he was observing a facility inside a country where India's Narcotic Drugs and Psychotropic Substances (NDPS) Act of 1985 had collapsed legal medical morphine access across virtually all Indian hospitals and hospices. Peer-reviewed palliative policy reviews (including PMC13775317) document that reforming the 1985 NDPS Act remains a central battle for Indian palliative medicine decades later."
+    },
+    {
+      "title": "Vow of Radical Poverty & Spiritual 'Darkness'",
+      "body": "Beyond the standard vows of poverty, chastity, and obedience, the Missionaries of Charity took a fourth vow: 'wholehearted, free service to the very poorest.' Meanwhile, her posthumously published private letters (Come Be My Light, 2007) revealed nearly fifty years of interior spiritual desolation—known in Catholic mystical tradition as the 'dark night of the soul'—which she kept hidden behind an outward discipline of joy."
+    },
+    {
+      "title": "Public Controversy Over Donors, Medicine & Doctrine",
+      "body": "Rejecting internet caricature does not mean ignoring legitimate criticism. The 1994 Lancet correspondence documented real medical shortcomings in sterilization and triage; her acceptance of funds from Charles Keating and the Duvalier regime drew sharp ethical criticism; and the Missionaries of Charity never published comprehensive public financial audits—an institutional opacity that fueled decades of suspicion."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "August 26, 1910",
+      "title": "Born Gonxha Agnes Bojaxhiu in Skopje",
+      "detail": "Born into an Albanian Catholic family in Ottoman Skopje; raised by her widowed mother Drane after her father's sudden death.",
+      "sourceId": "teresa-vatican-beatification-bio-2003"
+    },
+    {
+      "date": "1929–1948",
+      "title": "Loreto Convent Teacher in Calcutta",
+      "detail": "Arrives in Calcutta in January 1929, teaches geography and catechism at St. Mary's School, and becomes principal in 1944.",
+      "sourceId": "teresa-vatican-beatification-bio-2003"
+    },
+    {
+      "date": "September 10, 1946 & 1948",
+      "title": "The 'Call Within a Call' & Entering the Slums",
+      "detail": "During a train ride to Darjeeling, experiences a spiritual call to serve the poorest; after basic medical training in Patna, enters Calcutta's slums in a white blue-bordered sari in 1948.",
+      "sourceId": "teresa-vatican-beatification-bio-2003"
+    },
+    {
+      "date": "1950–1952",
+      "title": "Founding of the Missionaries of Charity & Nirmal Hriday",
+      "detail": "Diocesan approval granted October 7, 1950; opens Nirmal Hriday ('Home for the Dying') at Kalighat in 1952, picking up destitute dying patients from Calcutta streets.",
+      "sourceId": "teresa-nobel-presentation-1979"
+    },
+    {
+      "date": "December 10–11, 1979",
+      "title": "Nobel Peace Prize Acceptance & Lecture in Oslo",
+      "detail": "Accepts the prize 'in the name of the poor,' requests cancellation of the ceremonial banquet to feed the hungry, teaches natural family planning stats, and calls abortion 'the greatest destroyer of peace.'",
+      "sourceId": "teresa-nobel-lecture-1979"
+    },
+    {
+      "date": "September–October 1994",
+      "title": "Robin Fox's Lancet Visit & Clinical Responses",
+      "detail": "The Lancet's editor praises the sisters' warmth and cleanliness while criticizing haphazard diagnosis, needle reuse, and lack of strong analgesics; clinical respondents debate hospice realities in India.",
+      "sourceId": "teresa-lancet-fox-1994"
+    },
+    {
+      "date": "1995 & 1997",
+      "title": "Hitchens's Polemic & Death in Calcutta",
+      "detail": "Christopher Hitchens publishes The Missionary Position (1995). Mother Teresa dies September 5, 1997, having overseen 610 foundations in 123 countries, and receives an Indian state funeral.",
+      "sourceId": "teresa-ia-hitchens-missionary"
+    },
+    {
+      "date": "2007 & 2013",
+      "title": "Come Be My Light & Larivée et al. Review",
+      "detail": "Publication of her private letters reveals decades of interior spiritual darkness (2007); Larivée, Sénéchal, and Chénard publish their critical literature synthesis in Studies in Religion (2013).",
+      "sourceId": "teresa-larivee-2013"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "sadistic-suffering-and-morphine",
+      "claim": "Mother Teresa ran fake 'hospitals' and deliberately withheld morphine because she loved watching the poor suffer.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Nirmal Hriday was a street hospice for the dying—not a hospital—and in 1994 India's 1985 NDPS Act had crippled legal oral morphine availability across the entire nation, though Lancet criticisms of hygiene and medical training were real.",
+      "analysis": "Robin Fox's September 1994 Lancet dispatch is the primary medical source behind modern critiques. Crucially, Fox praised the sisters' cleanliness, tenderness, and success in soothing dying patients, while delivering real clinical criticisms: volunteers lacked medical training, doctors visited sporadically, needles were rinsed in warm water rather than boiled, and no strong analgesics were stocked. Yet turning Fox's nuanced clinical note into 'she wanted people to suffer' strips away two vital facts: first, Kalighat was a street shelter for people already turned away or dying on pavements, and second, India's 1985 NDPS Act imposed draconian licensing penalties that starved Indian hospitals and hospices alike of oral morphine throughout the 1990s.",
+      "primaryEvidence": [
+        {
+          "quote": "We have a home for the dying in Calcutta, where we have picked up more than 36,000 people only from the streets of Calcutta, and out of that big number more than 18,000 have died a beautiful death.",
+          "sourceId": "teresa-nobel-lecture-1979",
+          "sourceLabel": "1979 Nobel Lecture (Oslo)",
+          "date": "1979-12-11",
+          "originalLanguage": "en",
+          "contextNote": "Mother Teresa openly described Kalighat as a 'home for the dying' taking in abandoned street cases—not a curative hospital—and also noted that roughly half of those brought in actually survived and recovered."
+        },
+        {
+          "quote": "Access to opioids was recognised across all policies, with reference to compliance with the NDPS Act and the need to improve availability of morphine and other essential palliative care medicines (“Adequate training should be provided for dispensing of morphine. Modification of the NDPS Act 1985: To ensure easier availability of Morphine for Patients.”).",
+          "sourceId": "teresa-pmc-india-palliative-policy",
+          "sourceLabel": "India Palliative Care Policy Review (PMC13775317)",
+          "date": "2026",
+          "originalLanguage": "en",
+          "contextNote": "Peer-reviewed policy evidence showing how the 1985 NDPS Act created nationwide structural barriers to morphine across Indian healthcare."
+        }
+      ]
+    },
+    {
+      "id": "financial-hoarding-and-opacity",
+      "claim": "She hoarded tens of millions of dollars in secret Vatican bank accounts instead of spending it on the poor.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "There is no primary evidence of personal enrichment—she lived in strict poverty—but the Missionaries of Charity's refusal to publish audited financial statements is a genuine, documented flaw.",
+      "analysis": "An honest assessment cannot dismiss financial accountability questions as mere anti-Catholic slander. As Larivée, Sénéchal, and Chénard (2013) and investigative reporters highlighted, the Missionaries of Charity maintained opaque centralized finances and declined to publish public balance sheets showing how global donations were allocated. At the same time, the viral leap from 'unpublished audits' to 'Vatican embezzlement' outruns the evidence: by 1997, the order operated 610 foundations across 123 countries (orphanages, leprosy colonies, soup kitchens, AIDS hospices, and homes for the dying) funded without government contracts, while the sisters themselves lived under strict vows of personal austerity.",
+      "primaryEvidence": [
+        {
+          "quote": "By 1997, Mother Teresa’s Sisters numbered nearly 4,000 members and were established in 610 foundations in 123 countries of the world.",
+          "sourceId": "teresa-vatican-beatification-bio-2003",
+          "sourceLabel": "Vatican Beatification Biography (2003)",
+          "date": "2003-10-19",
+          "originalLanguage": "en",
+          "contextNote": "Sustaining 610 global charitable missions required massive ongoing capital, even as the order's refusal to publish itemized public audits left critics with valid governance questions."
+        },
+        {
+          "quote": "The third part identifies four stumbling blocks on her way to canonization: her rather dogmatic religious views, her way of caring for the sick, her political choices, and her suspicious management of funds that she received.",
+          "sourceId": "teresa-larivee-2013",
+          "sourceLabel": "Larivée, Sénéchal & Chénard (2013, English Abstract)",
+          "date": "2013",
+          "originalLanguage": "fr",
+          "contextNote": "Academic literature review documenting why financial opacity remained one of the four recurring scholarly criticisms."
+        }
+      ]
+    },
+    {
+      "id": "secret-atheist-letters",
+      "claim": "Her posthumous letters prove she lost her faith completely and lived as a cynical hypocrite.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Come Be My Light documents nearly fifty years of excruciating spiritual dryness ('darkness'), which Catholic spiritual directors explicitly recognized as an agonizing test of faith rather than unbelief or cynicism.",
+      "analysis": "When Brian Kolodiejchuk published Mother Teresa's private correspondence in 2007, secular headlines framed her anguish as 'secret atheism.' Reading her letters within their actual genre—private spiritual direction notes she repeatedly asked to be destroyed—shows the opposite of hypocrisy. She never pretended to enjoy easy religious consolations; instead, she agonized privately over feeling abandoned by God while continuing daily prayer and grueling street service for nearly fifty years, concluding with her confessor's help that her interior darkness joined her mystically to Christ's cry on the cross and the loneliness of the abandoned poor.",
+      "primaryEvidence": [
+        {
+          "quote": "Hidden from all eyes, hidden even from those closest to her, was her interior life marked by an experience of a deep, painful and abiding feeling of being separated from God, even rejected by Him, along with an ever-increasing longing for His love. She called her inner experience, “the darkness.”",
+          "sourceId": "teresa-vatican-beatification-bio-2003",
+          "sourceLabel": "Vatican Beatification Biography (2003)",
+          "date": "2003-10-19",
+          "originalLanguage": "en",
+          "contextNote": "Even before Come Be My Light was published in 2007, the Holy See's official 2003 beatification dossier openly acknowledged her lifelong interior 'darkness.'"
+        }
+      ]
+    },
+    {
+      "id": "dogma-and-questionable-donors",
+      "claim": "Her rigid opposition to abortion and willingness to accept money from dictators and fraudsters compromised her humanitarian legacy.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "These critiques rest on real, verifiable public facts: she spoke forcefully against abortion at Oslo and Washington, and accepted donations from figures like Charles Keating and the Duvaliers without vetting their politics.",
+      "analysis": "Unlike false claims about sadism, this criticism engages the real historical Mother Teresa. She was never a secular NGO director; she was an orthodox post-Tridentine Catholic nun who told the Nobel audience in 1979 that abortion was 'the greatest destroyer of peace today' and praised natural family planning. Likewise, she consistently accepted charitable donations from deeply compromised patrons—including Haitian dictator Jean-Claude Duvalier and savings-and-loan fraudster Charles Keating (writing a leniency letter to the judge on Keating's behalf)—operating on a medieval alms ethic ('all money can be redeemed for the poor') that clashed sharply with modern nonprofit ethics.",
+      "primaryEvidence": [
+        {
+          "quote": "But I feel the greatest destroyer of peace today is abortion, because it is a direct war, a direct killing – direct murder by the mother herself.",
+          "sourceId": "teresa-nobel-lecture-1979",
+          "sourceLabel": "1979 Nobel Lecture (Oslo)",
+          "date": "1979-12-11",
+          "originalLanguage": "en",
+          "contextNote": "Her own unvarnished words on the world's largest stage—consistent with Catholic moral theology, and genuinely polarizing to secular admirers."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Dignity for the Abandoned Dying (Nobel Acceptance Speech, 1979)",
+      "date": "1979-12-10",
+      "sourceId": "teresa-nobel-acceptance-1979",
+      "sourceLabel": "1979 Nobel Acceptance Speech",
+      "quote": "I never forget when I brought a man from the street. He was covered with maggots; his face was the only place that was clean. And yet that man, when we brought him to our home for the dying, he said just one sentence: I have lived like an animal in the street, but I am going to die like an angel, love and care, and he died beautifully.",
+      "commentary": "This is the core Missionaries of Charity ethos in her own voice: Kalighat existed to restore human dignity at death to people left in open drains."
+    },
+    {
+      "title": "'We Are Not Real Social Workers' (Nobel Lecture, 1979)",
+      "date": "1979-12-11",
+      "sourceId": "teresa-nobel-lecture-1979",
+      "sourceLabel": "1979 Nobel Lecture",
+      "quote": "I believe that we are not real social workers. We may be doing social work in the eyes of the people, but we are really contemplatives in the heart of the world. For we are touching the Body of Christ 24 hours.",
+      "commentary": "Understanding this sentence resolves half the modern confusion around Mother Teresa: she explicitly rejected the category of secular social-service technocrat."
+    },
+    {
+      "title": "Why the Nobel Committee Honored Her (John Sanness, 1979)",
+      "date": "1979-12-10",
+      "sourceId": "teresa-nobel-presentation-1979",
+      "sourceLabel": "Norwegian Nobel Committee Presentation Speech",
+      "quote": "The hallmark of her work has been respect for the individual and the individual’s worth and dignity. The loneliest and the most wretched, the dying destitute, the abandoned lepers, have been received by her and her Sisters with warm compassion devoid of condescension...",
+      "commentary": "Contemporaneous witness from Oslo explaining why secular and religious observers alike saw her presence in Calcutta as transformative—even before later clinical critiques emerged."
+    }
+  ],
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Nirmal Hriday was a street refuge for dying destitute patients, not a modern hospital hoarding donated medical equipment out of cruelty.",
+      "Evaluating 1994 analgesic shortages without noting India's 1985 NDPS Act blames Mother Teresa personally for a nationwide narcotics bottleneck.",
+      "Her private letters in Come Be My Light show agonizing endurance through spiritual 'darkness,' not cynical atheism."
+    ],
+    "whatSurvivesScrutiny": [
+      "Robin Fox's 1994 Lancet report documented real lapses in medical diagnosis, triage, and needle sterilization that could have been reformed with professional medical oversight.",
+      "The Missionaries of Charity maintained centralized financial opacity, declining to publish independent audited accounts of global donations.",
+      "Her uncritical acceptance of donations from figures like Charles Keating and the Duvaliers—and her plea for leniency in Keating's fraud trial—reflects a real ethical blind spot."
+    ],
+    "closingSynthesis": "Mother Teresa was neither the infallible fairy-tale saint of soft-focus biographies nor a sadistic fraud. She was a formidable, stubbornly orthodox 20th-century Catholic mystic who spent fifty years picking dying strangers out of Calcutta gutters while enduring silent interior darkness—and whose fierce religious absolutism and suspicion of modern institutional bureaucracy produced both extraordinary personal mercy and genuine medical and financial blind spots."
+  },
+  "sourceIds": [
+    "teresa-nobel-acceptance-1979",
+    "teresa-nobel-lecture-1979",
+    "teresa-nobel-presentation-1979",
+    "teresa-nobel-biographical-1979",
+    "teresa-vatican-beatification-bio-2003",
+    "teresa-vatican-canonization-homily-2016",
+    "teresa-mtc-official",
+    "teresa-mti-research",
+    "teresa-lancet-fox-1994",
+    "teresa-lancet-responses-1994",
+    "teresa-larivee-2013",
+    "teresa-pmc-india-palliative-policy",
+    "teresa-ia-come-be-my-light",
+    "teresa-ia-essential-writings",
+    "teresa-ia-spink-biography",
+    "teresa-ia-egan-vision",
+    "teresa-ia-hitchens-missionary",
+    "teresa-cua-egan-collection",
+    "teresa-cua-coworkers-records"
+  ]
+}

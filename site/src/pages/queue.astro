@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/urls';
+import proposedData from '../data/proposed-figures.json';
+---
+
+<BaseLayout
+  title="Next Five Figures — Figures of Speech"
+  description="Five candidate historical figures selected for future primary-source dossiers, ranging from anti-presentist reappraisals to skeptical dismantlings."
+>
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">Editorial Prospectus</div>
+      <h1 style="font-size: 2.5rem; margin-bottom: 0.7rem;">Next Five Figures to Investigate</h1>
+      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 2.25rem;">
+        <em>Figures of Speech</em> is not an apologetics factory. Some subjects are unfairly flattened by modern slogans;
+        others—like Napoleon Hill—fare far <em>worse</em> once you inspect contemporary newspapers and court filings.
+        Below are the next five candidates prioritized by primary-source richness and historical payoff.
+      </p>
+
+      <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+        {
+          proposedData.nextFive.map((fig) => (
+            <article class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.6rem;">
+                <div style="display: flex; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;">
+                  <span class="mono" style="font-weight: 700; color: var(--brass);">#{fig.rank}</span>
+                  <h2 style="font-size: 1.75rem; margin: 0;">{fig.name}</h2>
+                  <span class="mono" style="font-size: 0.85rem; color: var(--ink-muted);">{fig.lifespan}</span>
+                </div>
+                <span class={fig.tone.includes('Critical') ? 'verdict-badge verdict-distorted' : 'pill pill-accent'}>
+                  {fig.tone}
+                </span>
+              </div>
+
+              <div class="ui" style="font-size: 0.85rem; color: var(--ink-muted); margin-bottom: 0.75rem;">
+                {fig.era}
+              </div>
+              <h3 style="font-size: 1.2rem; color: var(--accent); margin-bottom: 0.85rem;">{fig.headline}</h3>
+
+              <div class="grid-2" style="gap: 1.25rem;">
+                <div class="panel" style="padding: 1rem 1.15rem;">
+                  <div class="eyebrow" style="margin-bottom: 0.35rem;">Common Caricature</div>
+                  <p style="margin: 0; font-size: 0.96rem;">{fig.caricature}</p>
+                </div>
+                <div class="panel" style="padding: 1rem 1.15rem;">
+                  <div class="eyebrow" style="margin-bottom: 0.35rem;">What the Primary Record Shows</div>
+                  <p style="margin: 0; font-size: 0.96rem;">{fig.primaryAngle}</p>
+                </div>
+              </div>
+
+              <div style="margin-top: 1rem;">
+                <div class="ui" style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); margin-bottom: 0.45rem;">
+                  Primary Corpus Targets to Scrape Next
+                </div>
+                <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.94rem;">
+                  {fig.corpusTargets.map((t) => <li>{t}</li>)}
+                </ul>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+
+      <section style="margin-top: 3rem;">
+        <div class="eyebrow">Also on the Longlist</div>
+        <h2 style="font-size: 1.75rem; margin-bottom: 1rem;">Honorable Mentions for Future Editions</h2>
+        <div class="grid-2">
+          {
+            proposedData.honorableMentions.map((hm) => (
+              <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem;">
+                  <h3 style="font-size: 1.3rem; margin-bottom: 0.35rem;">{hm.name}</h3>
+                  <span class="mono" style="font-size: 0.8rem; color: var(--ink-muted);">{hm.era}</span>
+                </div>
+                <p style="margin: 0; color: var(--ink-muted); font-size: 0.95rem;">{hm.note}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <div style="margin-top: 2rem;">
+        <a class="btn btn-secondary" href={withBase('/methodology/#add-figure')}>
+          See how new figures are added to the pipeline →
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

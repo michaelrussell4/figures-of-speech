@@ -1,0 +1,1652 @@
+{
+  "fetched_at": "2026-12-12T14:18:38.096828+00:00",
+  "crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ],
+        "date-time": "2026-09-29T14:49:16Z",
+        "timestamp": 1790693356393,
+        "version": "4.1.0"
+      },
+      "reference-count": 76,
+      "publisher": "SAGE Publications",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2013-01-15T00:00:00Z",
+            "timestamp": 1358208000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "journals.sagepub.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Studies in Religion/Sciences Religieuses"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2013,
+            9
+          ]
+        ]
+      },
+      "abstract": "<jats:p>The impact of Mother Teresa’s work has no religious or geographical boundaries. In the four parts of this text, we try to understand this phenomenon. We first present the method used to collect the available information and then discuss a few biographical considerations to clarify her mission and the media’s contribution to her popularity. The third part identifies four stumbling blocks on her way to canonization: her rather dogmatic religious views, her way of caring for the sick, her political choices, and her suspicious management of funds that she received. Fourth, we discuss some elements of her life related to beatification, including her “night of faith,” the exorcism to which she was subjected as well as the validity of the miracle attributed to her. In conclusion, we question why the criticism of which she has been the target has been ignored by the Vatican.</jats:p>",
+      "DOI": "10.1177/0008429812469894",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2013,
+            1,
+            16
+          ]
+        ],
+        "date-time": "2013-01-16T00:04:16Z",
+        "timestamp": 1358294656000
+      },
+      "page": "319-345",
+      "update-policy": "https://doi.org/10.1177/sage-journals-update-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 7,
+      "title": [
+        "Les côtés ténébreux de Mère Teresa"
+      ],
+      "prefix": "10.1177",
+      "volume": "42",
+      "author": [
+        {
+          "given": "Serge",
+          "family": "Larivée",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "École de psychoéducation, Université de Montréal, Montréal, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Carole",
+          "family": "Sénéchal",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculté d’éducation, Université d’Ottawa, Ontario, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Geneviève",
+          "family": "Chénard",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "École de psychoéducation, Université de Montréal, Montréal, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "179",
+      "published-online": {
+        "date-parts": [
+          [
+            2013,
+            1,
+            15
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "bibr1-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/j.ctt211qxj4"
+        },
+        {
+          "key": "bibr2-0008429812469894",
+          "volume-title": "Mother Teresa : Saint or Celebrity",
+          "author": "Alpion GI",
+          "year": "2007"
+        },
+        {
+          "key": "bibr3-0008429812469894",
+          "volume-title": "Diagnostic and Statistical Manual of Mental Disorders : DSM-IV-TR",
+          "author": "American Psychiatric Association",
+          "year": "2000"
+        },
+        {
+          "key": "bibr4-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3406/arss.1986.2317"
+        },
+        {
+          "key": "bibr5-0008429812469894",
+          "volume-title": "St-John of the Cross : His Life and Poetry",
+          "author": "Brenan G",
+          "year": "1973"
+        },
+        {
+          "key": "bibr6-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4000/revueagone.833"
+        },
+        {
+          "issue": "17",
+          "key": "bibr7-0008429812469894",
+          "author": "Brouillet S",
+          "year": "2003",
+          "journal-title": "La Presse"
+        },
+        {
+          "issue": "45",
+          "key": "bibr8-0008429812469894",
+          "first-page": "37",
+          "volume": "24",
+          "author": "Byfield T",
+          "year": "1997",
+          "journal-title": "Alberta Report / Newsmagazine"
+        },
+        {
+          "key": "bibr9-0008429812469894",
+          "unstructured": "Chatterjee A (2003)\n                      Mother Teresa, the Final Verdict\n                      . Kolkata : Meteor Books."
+        },
+        {
+          "key": "bibr10-0008429812469894",
+          "volume-title": "Mère Teresa une vie pour l’amour",
+          "author": "Chawla N",
+          "year": "1992"
+        },
+        {
+          "key": "bibr11-0008429812469894",
+          "unstructured": "Clendenin DB (2007) Reflections. The journey with Jesus : Notes to myself. Available at : www.journeywithjesus.net/ (accessed 18 juin 2011)."
+        },
+        {
+          "key": "bibr12-0008429812469894",
+          "volume-title": "Mother Teresa",
+          "author": "Clucas JG",
+          "year": "1988"
+        },
+        {
+          "issue": "3",
+          "key": "bibr13-0008429812469894",
+          "first-page": "163",
+          "volume": "19",
+          "author": "Culligan K",
+          "year": "1973",
+          "journal-title": "Spiritual Life"
+        },
+        {
+          "key": "bibr14-0008429812469894",
+          "first-page": "119",
+          "volume-title": "Carmelite Prayer: A Tradition for the 21st Century",
+          "author": "Culligan K",
+          "year": "2003"
+        },
+        {
+          "key": "bibr15-0008429812469894",
+          "unstructured": "de Gaulmyn I (2007) Les conditions d’une canonisation ne sont pas encore réunies. La Croix. Repéré à / Available at : http://fr.wikipedia.org/wiki/M%C3%A8re_Teresa#Notes_et_r.C3.A9f.C3.A9rences (accessed 10 mai 2011)."
+        },
+        {
+          "key": "bibr16-0008429812469894",
+          "unstructured": "Donohue WA (1996) Hating Mother Teresa. Repéré à / Available at : www.catholicleague.org/research/hating_mother_teresa.htm (accessed 11 juillet 2011)."
+        },
+        {
+          "key": "bibr17-0008429812469894",
+          "volume-title": "Études de tristesse",
+          "author": "Dumais-Lvowski C",
+          "year": "2011"
+        },
+        {
+          "key": "bibr18-0008429812469894",
+          "volume-title": "The Context of Holiness : Psychological and Spiritual Reflections on the Life of Saint Therese of Lisieux",
+          "author": "Foley M",
+          "year": "2008"
+        },
+        {
+          "key": "bibr19-0008429812469894",
+          "unstructured": "Fosl PS (1996) [Recension de\n                      The Missionary Position : Mother Teresa in Theory and Practice\n                      ]. Available at : www.h.net.org/reviews/showrev.php?id=640 (accessed 15 mai 2011)."
+        },
+        {
+          "key": "bibr20-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0140-6736(94)92353-1"
+        },
+        {
+          "key": "bibr21-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/08854720903489246"
+        },
+        {
+          "key": "bibr22-0008429812469894",
+          "volume-title": "The Mystery of Mother Teresa & Sainthood",
+          "author": "Ghosha P",
+          "year": "2006"
+        },
+        {
+          "key": "bibr23-0008429812469894",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.5040/9798400687730",
+          "volume-title": "Mother Teresa : A Biography",
+          "author": "Greene M",
+          "year": "2004"
+        },
+        {
+          "key": "bibr24-0008429812469894",
+          "author": "Hitchens C",
+          "year": "1992",
+          "journal-title": "The nation"
+        },
+        {
+          "key": "bibr25-0008429812469894",
+          "volume-title": "The Missionary Position : Mother Teresa in Theory and Practice",
+          "author": "Hitchens C",
+          "year": "1995"
+        },
+        {
+          "key": "bibr26-0008429812469894",
+          "first-page": "32",
+          "author": "Hitchens C",
+          "year": "1996",
+          "journal-title": "Le monde diplomatique"
+        },
+        {
+          "issue": "20",
+          "key": "bibr27-0008429812469894",
+          "first-page": "85",
+          "volume": "43",
+          "author": "Hitchens C",
+          "year": "1996",
+          "journal-title": "New York Review of Books"
+        },
+        {
+          "key": "bibr28-0008429812469894",
+          "volume-title": "Le mythe de Mère Teresa",
+          "author": "Hitchens C",
+          "year": "1996"
+        },
+        {
+          "key": "bibr29-0008429812469894",
+          "unstructured": "Hitchens C (1997) Saint to the rich. Available at : www.salon.com/sept97/news/news3970905.html (accessed 2 juin 2011)."
+        },
+        {
+          "key": "bibr30-0008429812469894",
+          "unstructured": "Hitchens C (2003) Why Mother Teresa should not be a saint. Available at : www.mirror.co.ur/news/allnews/page.cfm?objectid=124950178method=full-siteid=50143 (accessed 16 juin 2011)."
+        },
+        {
+          "key": "bibr31-0008429812469894",
+          "unstructured": "Hitchens C (2004) Less than miraculous. Free Inquiry. Available at : http://secularhumanism.org/library/fi/hitchens_24_2.html (accessed 6 juillet 2011)."
+        },
+        {
+          "key": "bibr32-0008429812469894",
+          "volume-title": "Dieu n’est pas grand",
+          "author": "Hitchens C",
+          "year": "2009"
+        },
+        {
+          "key": "bibr33-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1037/1089-2680.11.3.209"
+        },
+        {
+          "key": "bibr34-0008429812469894",
+          "unstructured": "Jennings JA (1981) A reluctant demurrer on Mother Teresa. Available at : www.christiancentury.org/contributor/theresa-cho (accessed 6 juillet 2009)."
+        },
+        {
+          "key": "bibr35-0008429812469894",
+          "volume-title": "Corporate Killing : Bhopals Will Happen",
+          "author": "Jones T",
+          "year": "1988"
+        },
+        {
+          "key": "bibr36-0008429812469894",
+          "volume-title": "Collected Works of St John of the Cross",
+          "author": "Kavanaugh K",
+          "year": "1991"
+        },
+        {
+          "key": "bibr37-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1467-9744.2007.00865.x"
+        },
+        {
+          "key": "bibr38-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/1387521"
+        },
+        {
+          "key": "bibr39-0008429812469894",
+          "unstructured": "La croix\n                      , 5 avril 1980."
+        },
+        {
+          "issue": "19",
+          "key": "bibr40-0008429812469894",
+          "first-page": "A6",
+          "author": "Lapierre D",
+          "year": "2003",
+          "journal-title": "La Presse"
+        },
+        {
+          "key": "bibr41-0008429812469894",
+          "unstructured": "Légaré I (2010) Les exorcismes : pas juste une légende, une réalité. Le Nouvelliste. Available at : www.cyberpresse.ca/le-nouvelliste/actualites/201011/06/01-4339981-les-exorcismes-pas-juste-une-legende-une-realite.php (accessed 22 juin 2011)."
+        },
+        {
+          "key": "bibr42-0008429812469894",
+          "unstructured": "Le Grand Robert de la langue française\n                      (2001) Paris : Dictionnaires Le Robert."
+        },
+        {
+          "key": "bibr43-0008429812469894",
+          "volume-title": "Mother Teresa of Calcutta : A Biography",
+          "author": "Le Joly E",
+          "year": "1977"
+        },
+        {
+          "key": "bibr44-0008429812469894",
+          "volume-title": "Messenger of God’s Love",
+          "author": "Le Joly E",
+          "year": "1983"
+        },
+        {
+          "key": "bibr45-0008429812469894",
+          "author": "Leys S",
+          "year": "1997",
+          "journal-title": "The New York Review of Books"
+        },
+        {
+          "key": "bibr46-0008429812469894",
+          "unstructured": "Loudon M (1996) [Recension de\n                      The Missionary Position : Mother Teresa in Theory and Practice\n                      ]. Available at : www.h.net.org/reviews/showrev.php?id=640 (accessed 25 avril 2011)."
+        },
+        {
+          "issue": "4754",
+          "key": "bibr47-0008429812469894",
+          "first-page": "24",
+          "volume": "134",
+          "author": "MacIntyre D",
+          "year": "2005",
+          "journal-title": "New Statesman"
+        },
+        {
+          "key": "bibr48-0008429812469894",
+          "volume-title": "Ignatius of Loyola : The Psychology of a Saint",
+          "author": "Meissner WW",
+          "year": "1992"
+        },
+        {
+          "key": "bibr49-0008429812469894",
+          "volume-title": "De la souffrance à la joie / Mère Teresa de Calcutta et ses coopérateurs malades et affligés",
+          "author": "Mère Teresa",
+          "year": "1985"
+        },
+        {
+          "key": "bibr50-0008429812469894",
+          "volume-title": "Mère Teresa par elle-même",
+          "author": "Mère Teresa",
+          "year": "1994"
+        },
+        {
+          "key": "bibr51-0008429812469894",
+          "volume-title": "Mother Teresa : Come by my light",
+          "author": "Mère Teresa",
+          "year": "2007"
+        },
+        {
+          "key": "bibr52-0008429812469894",
+          "volume-title": "Something Beautiful for God : Mother Teresa of Calcutta",
+          "author": "Muggeridge M",
+          "year": "1971"
+        },
+        {
+          "issue": "4",
+          "key": "bibr53-0008429812469894",
+          "first-page": "250",
+          "volume": "6",
+          "author": "Noll R",
+          "year": "1993",
+          "journal-title": "Dissociation : Progress in the Dissociative Disorders"
+        },
+        {
+          "issue": "1",
+          "key": "bibr54-0008429812469894",
+          "first-page": "85",
+          "author": "Orwell G",
+          "year": "1949",
+          "journal-title": "Partisan Review"
+        },
+        {
+          "key": "bibr55-0008429812469894",
+          "volume-title": "Spirituality Integrated Psychotherapy : Understanding and Addressing the Sacred",
+          "author": "Pargament K",
+          "year": "2007"
+        },
+        {
+          "key": "bibr56-0008429812469894",
+          "author": "Perreault M",
+          "year": "2008",
+          "journal-title": "La Presse"
+        },
+        {
+          "key": "bibr57-0008429812469894",
+          "volume-title": "La mythologie programmée",
+          "author": "Perrot MD",
+          "year": "1992"
+        },
+        {
+          "key": "bibr58-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2044-8341.1994.tb01794.x"
+        },
+        {
+          "key": "bibr59-0008429812469894",
+          "volume-title": "Mother Teresa : The Early Years",
+          "author": "Porter D",
+          "year": "1986"
+        },
+        {
+          "issue": "18",
+          "key": "bibr60-0008429812469894",
+          "first-page": "A6",
+          "author": "Prakash P",
+          "year": "2003",
+          "journal-title": "Le Devoir"
+        },
+        {
+          "issue": "44",
+          "key": "bibr61-0008429812469894",
+          "first-page": "2856",
+          "volume": "32",
+          "author": "Prashad V",
+          "year": "1997",
+          "journal-title": "Economic and Political Weekly"
+        },
+        {
+          "key": "bibr62-0008429812469894",
+          "author": "Religious News Service and Catholic News Service",
+          "year": "2003",
+          "journal-title": "National Catholic Reporter"
+        },
+        {
+          "key": "bibr63-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1177/009164710303100203"
+        },
+        {
+          "key": "bibr64-0008429812469894",
+          "volume-title": "Mother Teresa : Beyond the Image",
+          "author": "Sebba A",
+          "year": "1997"
+        },
+        {
+          "key": "bibr65-0008429812469894",
+          "first-page": "339",
+          "volume-title": "Faith and Health",
+          "author": "Sloan RP",
+          "year": "2001"
+        },
+        {
+          "key": "bibr66-0008429812469894",
+          "unstructured": "Spink K (1997) Mère Teresa : A Complete Authorized Biography. San Francisco : HarperSanFrancisco."
+        },
+        {
+          "key": "bibr67-0008429812469894",
+          "volume-title": "Gideon’s Spies : The Secret History of the Mossad",
+          "author": "Thomas G",
+          "year": "1999"
+        },
+        {
+          "key": "bibr68-0008429812469894",
+          "unstructured": "Thomas PM (2010) Pointing fingers at Mother Teresa’s heirs. Forbes’ India. Available at : www.forbes.com/2010/08/10forbes-india-mother-teresa-charity-critical-public-review_printhtml (accessed 29 juin 2011)."
+        },
+        {
+          "issue": "1",
+          "key": "bibr69-0008429812469894",
+          "first-page": "20",
+          "volume": "19",
+          "author": "Tucker RA",
+          "year": "2000",
+          "journal-title": "Christian History"
+        },
+        {
+          "key": "bibr70-0008429812469894",
+          "volume": "36",
+          "author": "Tyrrell ER",
+          "year": "2003",
+          "journal-title": "The American Spectator"
+        },
+        {
+          "issue": "10",
+          "key": "bibr71-0008429812469894",
+          "first-page": "22",
+          "volume": "170",
+          "author": "van Biema D",
+          "year": "2007",
+          "journal-title": "Time"
+        },
+        {
+          "key": "bibr72-0008429812469894",
+          "unstructured": "Wikipedia, Mother Teresa. Available at : http://en.wikipedia.org/wiki/Mother_Teresa (accessed 16 juin 2011)."
+        },
+        {
+          "key": "bibr73-0008429812469894",
+          "volume-title": "The Life and Work of Mother Teresa",
+          "author": "Williams P",
+          "year": "2002"
+        },
+        {
+          "key": "bibr74-0008429812469894",
+          "unstructured": "Wuellenweber W (1998) Mother Teresa : Where are her millions ? Available at : www.zeriyt.com/mother-teresa-where-are-her-millions-t27759.0.html (accessed 20 juin 2011)."
+        },
+        {
+          "key": "bibr75-0008429812469894",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1353/scs.0.0086"
+        },
+        {
+          "key": "bibr76-0008429812469894",
+          "first-page": "24",
+          "volume": "133",
+          "author": "Zaleski C",
+          "year": "2003",
+          "journal-title": "First Things"
+        }
+      ],
+      "container-title": [
+        "Studies in Religion/Sciences Religieuses"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0008429812469894",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://journals.sagepub.com/doi/full-xml/10.1177/0008429812469894",
+          "content-type": "application/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0008429812469894",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2026-05-01T08:02:20Z",
+        "timestamp": 1777622540000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://journals.sagepub.com/doi/10.1177/0008429812469894"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            1,
+            15
+          ]
+        ]
+      },
+      "references-count": 76,
+      "journal-issue": {
+        "issue": "3",
+        "published-print": {
+          "date-parts": [
+            [
+              2013,
+              9
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1177/0008429812469894"
+      ],
+      "URL": "https://doi.org/10.1177/0008429812469894",
+      "relation": {},
+      "ISSN": [
+        "0008-4298",
+        "2042-0587"
+      ],
+      "issn-type": [
+        {
+          "value": "0008-4298",
+          "type": "print"
+        },
+        {
+          "value": "2042-0587",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            1,
+            15
+          ]
+        ]
+      }
+    }
+  },
+  "openalex": {
+    "id": "https://openalex.org/W2041214192",
+    "doi": "https://doi.org/10.1177/0008429812469894",
+    "title": "Les côtés ténébreux de Mère Teresa",
+    "display_name": "Les côtés ténébreux de Mère Teresa",
+    "alternate_titles": [],
+    "publication_year": 2013,
+    "publication_date": "2013-01-15",
+    "publication_date_precision": "day",
+    "ids": {
+      "openalex": "https://openalex.org/W2041214192",
+      "doi": "https://doi.org/10.1177/0008429812469894",
+      "mag": "2041214192"
+    },
+    "language": "en",
+    "primary_location": {
+      "id": "doi:10.1177/0008429812469894",
+      "doi": "https://doi.org/10.1177/0008429812469894",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1177/0008429812469894",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S75543290",
+        "display_name": "Studies in Religion/Sciences Religieuses",
+        "issn_l": "0008-4298",
+        "issn": [
+          "0008-4298",
+          "2042-0587"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "canadian-journals",
+          "erih-plus",
+          "jufo-1",
+          "norway-1",
+          "poland-70",
+          "russia-white-list-2"
+        ],
+        "host_organization": "https://openalex.org/P4310320017",
+        "host_organization_name": "SAGE Publishing",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320017"
+        ],
+        "host_organization_lineage_names": [
+          "SAGE Publishing"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Studies in Religion/Sciences Religieuses",
+      "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+      "https://openalex.org/W2041214192"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+      "crossref"
+    ],
+    "open_access": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    },
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5027482236",
+          "display_name": "Serge J. Larivée",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I70931966",
+            "display_name": "Université de Montréal",
+            "ror": "https://ror.org/0161xgx34",
+            "country_code": "CA",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I70931966"
+            ]
+          }
+        ],
+        "countries": [
+          "CA"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Serge Larivée",
+        "raw_affiliation_strings": [
+          "École de psychoéducation, Université de Montréal, Montréal, Canada"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "École de psychoéducation, Université de Montréal, Montréal, Canada",
+            "institution_ids": [
+              "https://openalex.org/I70931966"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5026083299",
+          "display_name": "Carole Sénéchal",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0000-2729-1854",
+          "observed_orcids": [
+            "https://orcid.org/0009-0000-2729-1854"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I153718931",
+            "display_name": "University of Ottawa",
+            "ror": "https://ror.org/03c4mmv16",
+            "country_code": "CA",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I153718931"
+            ]
+          }
+        ],
+        "countries": [
+          "CA"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Carole Sénéchal",
+        "raw_affiliation_strings": [
+          "Faculté d’éducation, Université d’Ottawa, Ontario, Canada"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Faculté d’éducation, Université d’Ottawa, Ontario, Canada",
+            "institution_ids": [
+              "https://openalex.org/I153718931"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5025098413",
+          "display_name": "Geneviève Chénard",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I70931966",
+            "display_name": "Université de Montréal",
+            "ror": "https://ror.org/0161xgx34",
+            "country_code": "CA",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I70931966"
+            ]
+          }
+        ],
+        "countries": [
+          "CA"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Geneviève Chénard",
+        "raw_affiliation_strings": [
+          "École de psychoéducation, Université de Montréal, Montréal, Canada"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "École de psychoéducation, Université de Montréal, Montréal, Canada",
+            "institution_ids": [
+              "https://openalex.org/I70931966"
+            ]
+          }
+        ]
+      }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+      "https://openalex.org/A5027482236"
+    ],
+    "corresponding_institution_ids": [
+      "https://openalex.org/I70931966"
+    ],
+    "apc_list": {
+      "value": 3650,
+      "currency": "USD",
+      "value_usd": 3650
+    },
+    "apc_paid": null,
+    "fwci": 14.6949,
+    "has_fulltext": false,
+    "cited_by_count": 15,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+      "value": 0.97930471,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+      "min": 84,
+      "max": 85
+    },
+    "biblio": {
+      "volume": "42",
+      "issue": "3",
+      "first_page": "319",
+      "last_page": "345"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+      "id": "https://openalex.org/T12862",
+      "display_name": "Catholicism and Religious Studies",
+      "score": 0.9574999809265137,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1212",
+        "display_name": "Religious studies"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/12",
+        "display_name": "Arts and Humanities"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T12862",
+        "display_name": "Catholicism and Religious Studies",
+        "score": 0.9574999809265137,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1212",
+          "display_name": "Religious studies"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/12",
+          "display_name": "Arts and Humanities"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T13356",
+        "display_name": "Early Modern Women Writers",
+        "score": 0.02329999953508377,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1212",
+          "display_name": "Religious studies"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/12",
+          "display_name": "Arts and Humanities"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T13347",
+        "display_name": "Christian Theology and Mission",
+        "score": 0.00839999970048666,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1212",
+          "display_name": "Religious studies"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/12",
+          "display_name": "Arts and Humanities"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/mother-teresa",
+        "display_name": "Mother Teresa",
+        "score": 0.9950000047683716
+      },
+      {
+        "id": "https://openalex.org/keywords/canonization",
+        "display_name": "canonization",
+        "score": 0.921999990940094
+      },
+      {
+        "id": "https://openalex.org/keywords/beatification",
+        "display_name": "beatification",
+        "score": 0.9829999804496765
+      },
+      {
+        "id": "https://openalex.org/keywords/catholic-church",
+        "display_name": "Catholic Church",
+        "score": 0.593999981880188
+      },
+      {
+        "id": "https://openalex.org/keywords/critique-of-religion",
+        "display_name": "critique of religion",
+        "score": 0.4779999852180481
+      },
+      {
+        "id": "https://openalex.org/keywords/religious-dogmatism",
+        "display_name": "religious dogmatism",
+        "score": 0.5889999866485596
+      },
+      {
+        "id": "https://openalex.org/keywords/care-of-the-sick",
+        "display_name": "care of the sick",
+        "score": 0.765999972820282
+      },
+      {
+        "id": "https://openalex.org/keywords/political-choice",
+        "display_name": "political choice",
+        "score": 0.796999990940094
+      },
+      {
+        "id": "https://openalex.org/keywords/investment-management",
+        "display_name": "investment management",
+        "score": 0.6230000257492065
+      },
+      {
+        "id": "https://openalex.org/keywords/miracles",
+        "display_name": "miracles",
+        "score": 0.6370000243186951
+      },
+      {
+        "id": "https://openalex.org/keywords/exorcism",
+        "display_name": "exorcism",
+        "score": 0.9300000071525574
+      },
+      {
+        "id": "https://openalex.org/keywords/vatican",
+        "display_name": "Vatican",
+        "score": 0.8140000104904175
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2779139534",
+        "wikidata": "https://www.wikidata.org/wiki/Q172663",
+        "display_name": "Exorcism",
+        "level": 2,
+        "score": 0.76570063829422
+      },
+      {
+        "id": "https://openalex.org/C2778875440",
+        "wikidata": "https://www.wikidata.org/wiki/Q170774",
+        "display_name": "Miracle",
+        "level": 2,
+        "score": 0.7466803789138794
+      },
+      {
+        "id": "https://openalex.org/C2778692574",
+        "wikidata": "https://www.wikidata.org/wiki/Q5410500",
+        "display_name": "Faith",
+        "level": 2,
+        "score": 0.7366744875907898
+      },
+      {
+        "id": "https://openalex.org/C2780586970",
+        "wikidata": "https://www.wikidata.org/wiki/Q1357284",
+        "display_name": "Popularity",
+        "level": 2,
+        "score": 0.675891637802124
+      },
+      {
+        "id": "https://openalex.org/C7991579",
+        "wikidata": "https://www.wikidata.org/wiki/Q17955",
+        "display_name": "Criticism",
+        "level": 2,
+        "score": 0.5887154936790466
+      },
+      {
+        "id": "https://openalex.org/C50335755",
+        "wikidata": "https://www.wikidata.org/wiki/Q483247",
+        "display_name": "Phenomenon",
+        "level": 2,
+        "score": 0.5832647681236267
+      },
+      {
+        "id": "https://openalex.org/C94625758",
+        "wikidata": "https://www.wikidata.org/wiki/Q7163",
+        "display_name": "Politics",
+        "level": 2,
+        "score": 0.5500938296318054
+      },
+      {
+        "id": "https://openalex.org/C144024400",
+        "wikidata": "https://www.wikidata.org/wiki/Q21201",
+        "display_name": "Sociology",
+        "level": 0,
+        "score": 0.4234706163406372
+      },
+      {
+        "id": "https://openalex.org/C24667770",
+        "wikidata": "https://www.wikidata.org/wiki/Q34187",
+        "display_name": "Religious studies",
+        "level": 1,
+        "score": 0.38532498478889465
+      },
+      {
+        "id": "https://openalex.org/C27206212",
+        "wikidata": "https://www.wikidata.org/wiki/Q34178",
+        "display_name": "Theology",
+        "level": 1,
+        "score": 0.28215834498405457
+      },
+      {
+        "id": "https://openalex.org/C138885662",
+        "wikidata": "https://www.wikidata.org/wiki/Q5891",
+        "display_name": "Philosophy",
+        "level": 0,
+        "score": 0.26420146226882935
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "wikidata": "https://www.wikidata.org/wiki/Q9418",
+        "display_name": "Psychology",
+        "level": 0,
+        "score": 0.25647154450416565
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "wikidata": "https://www.wikidata.org/wiki/Q9471",
+        "display_name": "Epistemology",
+        "level": 1,
+        "score": 0.2543407380580902
+      },
+      {
+        "id": "https://openalex.org/C77805123",
+        "wikidata": "https://www.wikidata.org/wiki/Q161272",
+        "display_name": "Social psychology",
+        "level": 1,
+        "score": 0.22542378306388855
+      },
+      {
+        "id": "https://openalex.org/C142362112",
+        "wikidata": "https://www.wikidata.org/wiki/Q735",
+        "display_name": "Art",
+        "level": 0,
+        "score": 0.21709281206130981
+      },
+      {
+        "id": "https://openalex.org/C124952713",
+        "wikidata": "https://www.wikidata.org/wiki/Q8242",
+        "display_name": "Literature",
+        "level": 1,
+        "score": 0.19425928592681885
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "wikidata": "https://www.wikidata.org/wiki/Q36442",
+        "display_name": "Political science",
+        "level": 0,
+        "score": 0.19052845239639282
+      },
+      {
+        "id": "https://openalex.org/C199539241",
+        "wikidata": "https://www.wikidata.org/wiki/Q7748",
+        "display_name": "Law",
+        "level": 1,
+        "score": 0.18479064106941223
+      }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+      {
+        "id": "doi:10.1177/0008429812469894",
+        "doi": "https://doi.org/10.1177/0008429812469894",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1177/0008429812469894",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S75543290",
+          "display_name": "Studies in Religion/Sciences Religieuses",
+          "issn_l": "0008-4298",
+          "issn": [
+            "0008-4298",
+            "2042-0587"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "canadian-journals",
+            "erih-plus",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310320017",
+          "host_organization_name": "SAGE Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320017"
+          ],
+          "host_organization_lineage_names": [
+            "SAGE Publishing"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Studies in Religion/Sciences Religieuses",
+        "raw_type": "journal-article"
+      }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+      "grobid_xml": false,
+      "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 21,
+    "referenced_works": [
+      "https://openalex.org/W22916626",
+      "https://openalex.org/W138219785",
+      "https://openalex.org/W563377115",
+      "https://openalex.org/W570919839",
+      "https://openalex.org/W596027953",
+      "https://openalex.org/W632079477",
+      "https://openalex.org/W1524196765",
+      "https://openalex.org/W1545062920",
+      "https://openalex.org/W1559422579",
+      "https://openalex.org/W1573538903",
+      "https://openalex.org/W2018897636",
+      "https://openalex.org/W2050701069",
+      "https://openalex.org/W2090118913",
+      "https://openalex.org/W2128619443",
+      "https://openalex.org/W2142988439",
+      "https://openalex.org/W2161639601",
+      "https://openalex.org/W2314972536",
+      "https://openalex.org/W2321088260",
+      "https://openalex.org/W4234034327",
+      "https://openalex.org/W4399955121",
+      "https://openalex.org/W7052751986"
+    ],
+    "related_works": [
+      "https://openalex.org/W7162408653",
+      "https://openalex.org/W4399955121",
+      "https://openalex.org/W1965670272",
+      "https://openalex.org/W4407757274",
+      "https://openalex.org/W3026965278",
+      "https://openalex.org/W1545062920",
+      "https://openalex.org/W2530373075",
+      "https://openalex.org/W2810706676",
+      "https://openalex.org/W2478941111",
+      "https://openalex.org/W4285257335"
+    ],
+    "abstract_inverted_index": {
+      "The": [
+        0,
+        54
+      ],
+      "impact": [
+        1
+      ],
+      "of": [
+        2,
+        16,
+        73,
+        85,
+        95,
+        104,
+        118,
+        131
+      ],
+      "Mother": [
+        3
+      ],
+      "Teresa’s": [
+        4
+      ],
+      "work": [
+        5
+      ],
+      "has": [
+        6,
+        134,
+        138
+      ],
+      "no": [
+        7
+      ],
+      "religious": [
+        8,
+        69
+      ],
+      "or": [
+        9
+      ],
+      "geographical": [
+        10
+      ],
+      "boundaries.": [
+        11
+      ],
+      "In": [
+        12,
+        124
+      ],
+      "the": [
+        13,
+        28,
+        33,
+        48,
+        76,
+        106,
+        116,
+        119,
+        129,
+        136,
+        142
+      ],
+      "four": [
+        14,
+        58
+      ],
+      "parts": [
+        15
+      ],
+      "this": [
+        17,
+        23
+      ],
+      "text,": [
+        18
+      ],
+      "we": [
+        19,
+        91,
+        126
+      ],
+      "try": [
+        20
+      ],
+      "to": [
+        21,
+        31,
+        43,
+        51,
+        64,
+        99,
+        108,
+        122
+      ],
+      "understand": [
+        22
+      ],
+      "phenomenon.": [
+        24
+      ],
+      "We": [
+        25
+      ],
+      "first": [
+        26
+      ],
+      "present": [
+        27
+      ],
+      "method": [
+        29
+      ],
+      "used": [
+        30
+      ],
+      "collect": [
+        32
+      ],
+      "available": [
+        34
+      ],
+      "information": [
+        35
+      ],
+      "and": [
+        36,
+        47,
+        81
+      ],
+      "then": [
+        37
+      ],
+      "discuss": [
+        38,
+        92
+      ],
+      "a": [
+        39
+      ],
+      "few": [
+        40
+      ],
+      "biographical": [
+        41
+      ],
+      "considerations": [
+        42
+      ],
+      "clarify": [
+        44
+      ],
+      "her": [
+        45,
+        52,
+        62,
+        66,
+        71,
+        78,
+        82,
+        96,
+        102
+      ],
+      "mission": [
+        46
+      ],
+      "media’s": [
+        49
+      ],
+      "contribution": [
+        50
+      ],
+      "popularity.": [
+        53
+      ],
+      "third": [
+        55
+      ],
+      "part": [
+        56
+      ],
+      "identifies": [
+        57
+      ],
+      "stumbling": [
+        59
+      ],
+      "blocks": [
+        60
+      ],
+      "on": [
+        61
+      ],
+      "way": [
+        63,
+        72
+      ],
+      "canonization:": [
+        65
+      ],
+      "rather": [
+        67
+      ],
+      "dogmatic": [
+        68
+      ],
+      "views,": [
+        70
+      ],
+      "caring": [
+        74
+      ],
+      "for": [
+        75
+      ],
+      "sick,": [
+        77
+      ],
+      "political": [
+        79
+      ],
+      "choices,": [
+        80
+      ],
+      "suspicious": [
+        83
+      ],
+      "management": [
+        84
+      ],
+      "funds": [
+        86
+      ],
+      "that": [
+        87
+      ],
+      "she": [
+        88,
+        110,
+        133
+      ],
+      "received.": [
+        89
+      ],
+      "Fourth,": [
+        90
+      ],
+      "some": [
+        93
+      ],
+      "elements": [
+        94
+      ],
+      "life": [
+        97
+      ],
+      "related": [
+        98
+      ],
+      "beatification,": [
+        100
+      ],
+      "including": [
+        101
+      ],
+      "“night": [
+        103
+      ],
+      "faith,”": [
+        105
+      ],
+      "exorcism": [
+        107
+      ],
+      "which": [
+        109,
+        132
+      ],
+      "was": [
+        111
+      ],
+      "subjected": [
+        112
+      ],
+      "as": [
+        113,
+        115
+      ],
+      "well": [
+        114
+      ],
+      "validity": [
+        117
+      ],
+      "miracle": [
+        120
+      ],
+      "attributed": [
+        121
+      ],
+      "her.": [
+        123
+      ],
+      "conclusion,": [
+        125
+      ],
+      "question": [
+        127
+      ],
+      "why": [
+        128
+      ],
+      "criticism": [
+        130
+      ],
+      "been": [
+        135,
+        139
+      ],
+      "target": [
+        137
+      ],
+      "ignored": [
+        140
+      ],
+      "by": [
+        141
+      ],
+      "Vatican.": [
+        143
+      ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2041214192",
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 2
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2023,
+        "cited_by_count": 4
+      },
+      {
+        "year": 2020,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2018,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2017,
+        "cited_by_count": 3
+      },
+      {
+        "year": 2016,
+        "cited_by_count": 3
+      }
+    ],
+    "updated_date": "2026-11-25T09:40:18.809321",
+    "created_date": "2016-06-24T00:00:00"
+  }
+}

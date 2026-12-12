@@ -1,0 +1,155 @@
+---
+import '../styles/global.css';
+import { withBase } from '../lib/urls';
+import { getManifest } from '../lib/corpus';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Primary-source historical dossiers examining misunderstood figures beyond modern presentism and caricature.',
+} = Astro.props;
+
+const manifest = getManifest();
+const currentPath = Astro.url.pathname;
+
+const navItems = [
+  { label: 'Figures', href: withBase('/figures/') },
+  { label: 'Source Corpus', href: withBase('/corpus/') },
+  { label: 'Next Five', href: withBase('/queue/') },
+  { label: 'Methodology', href: withBase('/methodology/') },
+];
+
+const isCurrent = (href: string) => currentPath === href || (href !== withBase('/') && currentPath.startsWith(href));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (() => {
+        const stored = localStorage.getItem('fos-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={withBase('/')}>
+          <span class="brand-mark">Figures of Speech</span>
+          <span class="brand-tag">Primary-Source Archive</span>
+        </a>
+
+        <div class="nav-wrap">
+          <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">
+            Menu
+          </button>
+          <ul class="nav-links" id="primary-nav">
+            {
+              navItems.map((item) => (
+                <li>
+                  <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+            <span id="theme-icon">◐</span>
+            <span id="theme-label">Theme</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-title">Figures of Speech</div>
+          <p style="margin-bottom: 0.75rem;">
+            An archival project examining controversial historical figures through their own letters, speeches, legal
+            charters, and contemporaneous witness accounts—rejecting both modern presentism and uncritical apologetics.
+          </p>
+          <p class="mono" style="font-size: 0.78rem; margin: 0;">
+            Corpus snapshot: {manifest.total_figures} figures · {manifest.total_sources} verified sources ·{' '}
+            {manifest.total_words.toLocaleString()} words indexed
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href={withBase('/')}>Home</a></li>
+            <li><a href={withBase('/figures/')}>Profiled Figures</a></li>
+            <li><a href={withBase('/corpus/')}>Search Primary Corpus</a></li>
+            <li><a href={withBase('/queue/')}>Next Five Figures</a></li>
+            <li><a href={withBase('/methodology/')}>Methodology & Charter</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Project</div>
+          <ul class="footer-links">
+            <li>
+              <a href="https://github.com/michaelrussell4/figures-of-speech" target="_blank" rel="noopener">
+                GitHub Repository
+              </a>
+            </li>
+            <li><a href={withBase('/methodology/#add-figure')}>Add a New Figure</a></li>
+            <li><a href={withBase('/corpus/')}>Full-Text Search Index</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (() => {
+        const btn = document.getElementById('theme-toggle');
+        const label = document.getElementById('theme-label');
+        const sync = () => {
+          const current = document.documentElement.getAttribute('data-theme') || 'light';
+          if (label) label.textContent = current === 'dark' ? 'Light' : 'Dark';
+        };
+        sync();
+        btn?.addEventListener('click', () => {
+          const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('fos-theme', next);
+          sync();
+        });
+
+        const menuBtn = document.getElementById('menu-toggle');
+        const nav = document.getElementById('primary-nav');
+        menuBtn?.addEventListener('click', () => {
+          const open = nav?.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      })();
+    </script>
+  </body>
+</html>

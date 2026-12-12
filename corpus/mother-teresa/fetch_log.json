@@ -1,0 +1,146 @@
+{
+  "figure": "mother-teresa",
+  "updated_at": "2026-12-12T14:18:40.863505+00:00",
+  "results": [
+    {
+      "id": "teresa-nobel-acceptance-1979",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "teresa-nobel-acceptance-1979.html",
+      "bytes": 200759
+    },
+    {
+      "id": "teresa-nobel-lecture-1979",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "teresa-nobel-lecture-1979.html",
+      "bytes": 209832
+    },
+    {
+      "id": "teresa-nobel-presentation-1979",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "teresa-nobel-presentation-1979.html",
+      "bytes": 201704
+    },
+    {
+      "id": "teresa-nobel-biographical-1979",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "teresa-nobel-biographical-1979.html",
+      "bytes": 203107
+    },
+    {
+      "id": "teresa-vatican-beatification-bio-2003",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html",
+      "raw_file": "teresa-vatican-beatification-bio-2003.html",
+      "bytes": 12542
+    },
+    {
+      "id": "teresa-vatican-canonization-homily-2016",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html",
+      "raw_file": "teresa-vatican-canonization-homily-2016.html",
+      "bytes": 40850
+    },
+    {
+      "id": "teresa-mtc-official",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "teresa-mtc-official.html",
+      "bytes": 28877
+    },
+    {
+      "id": "teresa-mti-research",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "teresa-mti-research.html",
+      "bytes": 135486
+    },
+    {
+      "id": "teresa-lancet-fox-1994",
+      "status": "fetched",
+      "raw_file": "teresa-lancet-fox-1994.json",
+      "bytes": 7517
+    },
+    {
+      "id": "teresa-lancet-responses-1994",
+      "status": "fetched",
+      "raw_file": "teresa-lancet-responses-1994.json",
+      "bytes": 8189
+    },
+    {
+      "id": "teresa-larivee-2013",
+      "status": "fetched",
+      "raw_file": "teresa-larivee-2013.json",
+      "bytes": 47470
+    },
+    {
+      "id": "teresa-pmc-india-palliative-policy",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/xml; charset=UTF-8",
+      "raw_file": "teresa-pmc-india-palliative-policy.xml",
+      "bytes": 163533
+    },
+    {
+      "id": "teresa-ia-come-be-my-light",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "application/json",
+      "raw_file": "teresa-ia-come-be-my-light.json",
+      "bytes": 14014
+    },
+    {
+      "id": "teresa-ia-essential-writings",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "application/json",
+      "raw_file": "teresa-ia-essential-writings.json",
+      "bytes": 13890
+    },
+    {
+      "id": "teresa-ia-spink-biography",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "application/json",
+      "raw_file": "teresa-ia-spink-biography.json",
+      "bytes": 14131
+    },
+    {
+      "id": "teresa-ia-egan-vision",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "application/json",
+      "raw_file": "teresa-ia-egan-vision.json",
+      "bytes": 12976
+    },
+    {
+      "id": "teresa-ia-hitchens-missionary",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "application/json",
+      "raw_file": "teresa-ia-hitchens-missionary.json",
+      "bytes": 19554
+    },
+    {
+      "id": "teresa-cua-egan-collection",
+      "status": "archival_reference",
+      "raw_file": "teresa-cua-egan-collection.json"
+    },
+    {
+      "id": "teresa-cua-coworkers-records",
+      "status": "archival_reference",
+      "raw_file": "teresa-cua-coworkers-records.json"
+    }
+  ]
+}

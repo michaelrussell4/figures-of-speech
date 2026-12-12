@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/urls';
+---
+
+<BaseLayout
+  title="Methodology & Technical Pipeline — Figures of Speech"
+  description="How primary sources are sourced, cleaned, translated, indexed, and audited without modern presentism or apologetics."
+>
+  <section class="section">
+    <div class="container prose" style="max-width: 78ch;">
+      <div class="eyebrow">Editorial Charter & Architecture</div>
+      <h1 style="font-size: 2.5rem;">Methodology: Primary Sources Before Opinions</h1>
+      <p style="font-size: 1.12rem; color: var(--ink-muted);">
+        Modern commentary about historical figures frequently relies on third-hand blog posts, decontextualized quote cards,
+        or retroactive moralizing. Our rule is simple: <strong>go upstream to primary texts first</strong>, preserve the
+        original language alongside faithful English translations, and test popular claims honestly—whether the evidence
+        exonerates or convicts.
+      </p>
+
+      <h2>1. Source Hierarchy</h2>
+      <ul>
+        <li>
+          <strong>Tier 1 — Direct Primary Texts & Legal Instruments:</strong> Letters, voyage logs, speeches, royal
+          charters, treaties, and official transcripts (e.g., Columbus's <em>Diario</em> and 1492 Privileges; Mother
+          Teresa's 1979 Oslo speeches).
+        </li>
+        <li>
+          <strong>Tier 2 — Contemporaneous Eyewitness & Clinical Records:</strong> Accounts written by contemporaries who
+          worked alongside or investigated the subject (e.g., Bartolomé de las Casas, Dr. Diego Álvarez Chanca, Robin
+          Fox's 1994 <em>Lancet</em> visit and subsequent clinical letters).
+        </li>
+        <li>
+          <strong>Tier 3 — Peer-Reviewed Structural & Archival Scholarship:</strong> Primary-data studies that supply
+          essential institutional context (e.g., peer-reviewed analyses of India's 1985 NDPS Act restricting oral
+          morphine, or Larivée, Sénéchal & Chénard's 2013 review).
+        </li>
+        <li>
+          <strong>Explicitly Excluded:</strong> Modern clickbait listicles, partisan hot takes, and unverified social-media
+          quote memes.
+        </li>
+      </ul>
+
+      <h2>2. Anti-Presentism vs. Apologetics</h2>
+      <p>
+        Anti-presentism means understanding the legal categories, medical constraints, and moral vocabulary of 1492 Castile
+        or 1994 Calcutta before passing judgment. It does <em>not</em> mean whitewashing wrongdoing: where contemporaries
+        themselves objected (such as Queen Isabella rejecting Columbus's captive shipments, or the Crown arresting him in
+        1500, or Lancet editors flagging unboiled needles in 1994), those primary critiques stand front and center.
+      </p>
+
+      <h2>3. Python Corpus & Search Pipeline</h2>
+      <p>
+        Every document in the archive is managed by our reproducible Python CLI (<code>figures-of-speech</code>):
+      </p>
+      <ol>
+        <li>
+          <strong>Declarative Registry (<code>corpus/&lt;slug&gt;/sources.json</code>):</strong> Lists each source's
+          origin URL, language, access tier (<code>full_text</code>, <code>metadata_only</code>, or{' '}
+          <code>archival_reference</code>), and citation. Paywalled or WAF-protected physical archives are respected—never
+          bypassed—and catalogued cleanly with API metadata or archival pointers.
+        </li>
+        <li>
+          <strong>Fetch & Clean (<code>fetcher.py</code>, <code>cleaner.py</code>):</strong> Downloads raw HTML, OCR
+          text, PubMed/PMC XML, Crossref, OpenAlex, and Internet Archive metadata; strips boilerplate; normalizes encoding;
+          and outputs UTF-8 Markdown with SHA-256 checksums and YAML frontmatter.
+        </li>
+        <li>
+          <strong>Bilingual Companions (<code>translations/*.en.md</code>):</strong> Non-English sources (Spanish, French)
+          receive aligned English companion translations so readers can inspect both side by side.
+        </li>
+        <li>
+          <strong>Dual Indexing (<code>indexer.py</code>):</strong> Builds a local SQLite FTS5 + BM25 search database
+          (<code>corpus/search.db</code>) for research queries and exports a compact JSON index
+          (<code>site/public/data/search-index.json</code>) for instant client-side search on GitHub Pages.
+        </li>
+      </ol>
+
+      <h2 id="add-figure">4. How to Add a New Historical Figure</h2>
+      <p>The repository is built to scale cleanly to dozens of figures in four steps:</p>
+      <ol>
+        <li>Create <code>corpus/&lt;new-slug&gt;/sources.json</code> listing primary texts and archival pointers.</li>
+        <li>Run <code>uv run figures-of-speech fetch --figure &lt;new-slug&gt;</code>, then <code>clean</code>, add any needed <code>translations/*.en.md</code>, and run <code>index</code>.</li>
+        <li>Add a validated JSON dossier at <code>site/src/content/figures/&lt;new-slug&gt;.json</code> matching the Zod schema in <code>site/src/content.config.ts</code>.</li>
+        <li>Push to <code>main</code>—GitHub Actions rebuilds and publishes the static site automatically.</li>
+      </ol>
+
+      <p style="margin-top: 2rem;">
+        <a class="btn btn-primary" href={withBase('/corpus/')}>Browse the Primary Source Corpus</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

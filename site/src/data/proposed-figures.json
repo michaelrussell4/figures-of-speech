@@ -1,0 +1,106 @@
+{
+  "nextFive": [
+    {
+      "rank": 1,
+      "slug": "galileo-galilei",
+      "name": "Galileo Galilei",
+      "lifespan": "1564–1642",
+      "era": "Early 17th-Century Italy & Counter-Reformation Rome",
+      "tone": "Nuanced Reappraisal",
+      "headline": "Beyond the 'Science vs. Religion' Cartoon",
+      "caricature": "Reduced to either a secular martyr tortured in a dungeon for proving Heliocentrism, or a reckless egotist who picked a needless fight with friendly clerics.",
+      "primaryAngle": "Reading the actual 1615 Bellarmine letter, 1616 Holy Office minutes, 1632 Dialogue, and 1633 trial dossier reveals a complex collision of stellar parallax physics, shifting Roman court politics under Pope Urban VIII, and scriptural hermeneutics—with no physical torture, yet genuine institutional censorship.",
+      "corpusTargets": [
+        "1615 Letter to the Grand Duchess Christina (public domain translation)",
+        "Cardinal Robert Bellarmine's 1615 Letter to Paolo Antonio Foscarini",
+        "1616 & 1633 Vatican Secret Archives Trial Transcripts (Favaro Edizione Nazionale)"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "joseph-smith",
+      "name": "Joseph Smith",
+      "lifespan": "1805–1844",
+      "era": "Second Great Awakening & Antebellum American Frontier",
+      "tone": "Complex Primary Record",
+      "headline": "Beyond the 'Frontier Con Man' Shorthand",
+      "caricature": "Dismissed in hostile polemics as a simple money-digging fraudster, or flattened in devotional summaries that omit the legal, economic, and political friction of Ohio, Missouri, and Nauvoo.",
+      "primaryAngle": "Thanks to the open-access Joseph Smith Papers, almost his entire primary archive—journals, letters, revelations, financial ledgers, and court records—is digitized and verifiable. Testing hostile slogans against the sheer scale of his theological synthesis, community-building, and 1830s–1844 primary correspondence shows why simplistic labels fail, while still facing plural marriage, the Kirtland Safety Society, and the Nauvoo Expositor head-on.",
+      "corpusTargets": [
+        "The Joseph Smith Papers (publicly accessible Journals, Documents, and Histories series)",
+        "1826 Bainbridge / South Bainbridge court & early Palmyra/Harmony contemporary affidavits",
+        "1844 Nauvoo City Council minutes & Carthage correspondence"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "napoleon-hill",
+      "name": "Napoleon Hill",
+      "lifespan": "1883–1970",
+      "era": "Gilded Age Mythmaking & 20th-Century Self-Help",
+      "tone": "Unvarnished Critical Dossier",
+      "headline": "When the Primary Record Dismantles the Legend",
+      "caricature": "Celebrated by millions as the modest journalist personally commissioned by Andrew Carnegie to codify the timeless laws of wealth in Think and Grow Rich.",
+      "primaryAngle": "Not every figure profiled here gets a gentler verdict. Putting Hill's own autobiographical claims side by side with Carnegie archival records (no meeting is documented), early 1900s Virginia/Alabama/Illinois court filings, lumber-fraud and securities-scheme newspaper reports, and Hill's vanished 'Betsy Ross/George Washington' schools demonstrates how primary-source scrutiny works in reverse—dismantling a fabricated self-help origin myth.",
+      "corpusTargets": [
+        "Library of Congress Chronicling America newspapers (1908–1928 legal & business notices)",
+        "Andrew Carnegie Papers (Library of Congress / Columbia) cross-reference",
+        "1928 Law of Success & 1937 Think and Grow Rich primary text claims"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "johann-sebastian-bach",
+      "name": "Johann Sebastian Bach",
+      "lifespan": "1685–1750",
+      "era": "German Baroque / Lutheran Municipal & Court Music",
+      "tone": "Humanizing Portrait",
+      "headline": "The Stubborn Craftsman Behind the Marble Bust",
+      "caricature": "Pigeonholed as either a serene church-organist 'fifth evangelist' floating above earthly squabbles, or a dry academic contrapuntist.",
+      "primaryAngle": "Bach's surviving municipal and court paper trail paints a fiercely human, prickly, fiercely protective craftsman: the 1705 Arnstadt consistory minutes over drawing his sword on a student bassoonist ('Geyersbach'), his 1717 month-long arrest in Weimar for insisting on leaving Duke Wilhelm Ernst's employ, and his blisteringly blunt 1730 Entwurf memorandum to the Leipzig Town Council demanding decent singers and pay.",
+      "corpusTargets": [
+        "1705–1706 Arnstadt Consistory Minutes (Bach-Dokumente Vol. II)",
+        "1730 Entwurf einer wohlbestallten Kirchenmusik (Leipzig Memorandum)",
+        "1754 Nekrolog by C.P.E. Bach & J.F. Agricola + Bach's 1730 Erdmann letter"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "isaac-newton",
+      "name": "Isaac Newton",
+      "lifespan": "1643–1727",
+      "era": "Restoration England & Scientific Revolution",
+      "tone": "Complex Primary Record",
+      "headline": "Alchemist, Apocalypticist, and Ruthless Warden",
+      "caricature": "Sanitized in textbooks into a purely rational, secular clockwork physicist hit by a falling apple.",
+      "primaryAngle": "Newton spent more words on alchemy and biblical prophecy than on calculus and optics combined—and as Master/Warden of the Royal Mint he personally interrogated counterfeiters and sent them to Tyburn, while ghost-writing anonymous Royal Society reports (Commercium Epistolicum) to crush Leibniz in the calculus priority dispute.",
+      "corpusTargets": [
+        "The Newton Project (Oxford/Sussex) digitized theological & alchemical manuscripts",
+        "Royal Society Commercium Epistolicum (1712) & Leibniz correspondence",
+        "Royal Mint depositions & Treasury correspondence (1696–1700)"
+      ]
+    }
+  ],
+  "honorableMentions": [
+    {
+      "name": "Brigham Young",
+      "era": "1801–1877",
+      "note": "Rich territorial governance records, Journal of Discourses debates, and Mountain Meadows archival investigations—ideal for separating frontier rhetoric from territorial reality."
+    },
+    {
+      "name": "Gottfried Wilhelm Leibniz",
+      "era": "1646–1716",
+      "note": "Natural companion dossier to Newton: universal polymath, binary arithmetic pioneer, and victim of Voltaire's Candide caricature ('best of all possible worlds')."
+    },
+    {
+      "name": "Socrates",
+      "era": "470–399 BCE",
+      "note": "Testing the 'Socratic problem' across three competing primary witnesses: Plato's Apology, Xenophon's Memorabilia, and Aristophanes's Clouds."
+    },
+    {
+      "name": "Oscar Wilde",
+      "era": "1854–1900",
+      "note": "Comparing the witty dandy persona against the devastating 1895 Queensberry libel trial transcripts and De Profundis prison manuscript."
+    }
+  ]
+}

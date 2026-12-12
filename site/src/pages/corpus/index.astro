@@ -1,0 +1,353 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/urls';
+import { formatAccessStatus, formatSourceType, getManifest } from '../../lib/corpus';
+
+const manifest = getManifest();
+const searchJsonUrl = withBase('/data/search-index.json');
+const corpusBaseUrl = withBase('/corpus/');
+const sourceTypes = Array.from(new Set(manifest.sources.map((s) => s.source_type))).sort();
+const languages = Array.from(new Set(manifest.sources.map((s) => s.original_language))).sort();
+---
+
+<BaseLayout
+  title="Primary Source Corpus & Search — Figures of Speech"
+  description="Search and inspect cleaned primary-source manuscripts, speeches, legal treaties, and scholarly metadata across all figures."
+>
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">Full-Text Search & Source Inventory</div>
+      <h1 style="font-size: 2.45rem; margin-bottom: 0.6rem;">Primary Source Corpus</h1>
+      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1.75rem;">
+        Every claim on this site traces back to the {manifest.total_sources} primary and archival records catalogued below
+        ({manifest.total_words.toLocaleString()} cleaned words). Search passages directly in your browser or filter the catalog.
+      </p>
+
+      <div class="card search-workbench">
+        <div class="search-controls">
+          <div style="flex: 2 1 280px;">
+            <label class="ui label-sm" for="corpus-q">Search Primary Texts & Translations</label>
+            <input
+              id="corpus-q"
+              type="search"
+              placeholder="Search keywords or phrases (e.g. Santangel, nueve á diez, abortion, morphine, Tordesillas)..."
+            />
+          </div>
+          <div>
+            <label class="ui label-sm" for="filter-figure">Figure</label>
+            <select id="filter-figure">
+              <option value="all">All Figures</option>
+              {manifest.figures.map((f) => <option value={f.figure}>{f.name}</option>)}
+            </select>
+          </div>
+          <div>
+            <label class="ui label-sm" for="filter-lang">Language</label>
+            <select id="filter-lang">
+              <option value="all">All Languages</option>
+              {languages.map((l) => <option value={l}>{l.toUpperCase()}</option>)}
+            </select>
+          </div>
+          <div>
+            <label class="ui label-sm" for="filter-access">Access Tier</label>
+            <select id="filter-access">
+              <option value="all">All Tiers</option>
+              <option value="full_text">Full Text</option>
+              <option value="metadata_only">Metadata & Abstract</option>
+              <option value="archival_reference">Archival Pointer</option>
+            </select>
+          </div>
+          <div>
+            <label class="ui label-sm" for="filter-type">Source Type</label>
+            <select id="filter-type">
+              <option value="all">All Types</option>
+              {sourceTypes.map((st) => <option value={st}>{formatSourceType(st)}</option>)}
+            </select>
+          </div>
+        </div>
+
+        <div id="search-status" class="mono" style="font-size: 0.82rem; color: var(--ink-muted); margin-top: 0.9rem;">
+          Type a search query to search indexed primary passages, or filter the full document catalog below.
+        </div>
+
+        <div id="passage-results" class="passage-results" hidden></div>
+      </div>
+
+      <section style="margin-top: 2.5rem;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+          <h2 style="font-size: 1.75rem; margin: 0;">Catalogued Sources</h2>
+          <span class="mono" id="catalog-count" style="font-size: 0.85rem; color: var(--ink-muted);">
+            Showing {manifest.sources.length} of {manifest.sources.length} sources
+          </span>
+        </div>
+
+        <div id="catalog-grid" class="catalog-grid">
+          {
+            manifest.sources.map((src) => (
+              <article
+                class="card catalog-card"
+                data-figure={src.figure}
+                data-lang={src.original_language}
+                data-access={src.access_status}
+                data-type={src.source_type}
+                data-search={`${src.title} ${src.author} ${src.notes} ${src.citation}`.toLowerCase()}
+              >
+                <div style="display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.45rem;">
+                  <span class="mono" style="font-size: 0.76rem; color: var(--brass); font-weight: 600;">
+                    {src.figure_name}
+                  </span>
+                  <div style="display: flex; gap: 0.35rem; flex-wrap: wrap;">
+                    <span class="pill">{src.original_language.toUpperCase()}</span>
+                    {src.has_translation && <span class="pill pill-brass">+EN Trans</span>}
+                    <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
+                  </div>
+                </div>
+                <h3 style="font-size: 1.2rem; margin-bottom: 0.25rem;">
+                  <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
+                </h3>
+                <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted); margin-bottom: 0.55rem;">
+                  {src.author} · {src.date} · {formatSourceType(src.source_type)}
+                </div>
+                <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 0.85rem;">{src.notes}</p>
+                <div class="ui" style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-size: 0.84rem;">
+                  <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
+                  <div style="display: flex; gap: 0.85rem;">
+                    <a href={withBase(`/corpus/${src.id}/`)}>Open reader →</a>
+                    <a href={src.origin_url} target="_blank" rel="noopener">Archive ↗</a>
+                  </div>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline define:vars={{ searchJsonUrl, corpusBaseUrl }}>
+  (() => {
+    const qInput = document.getElementById('corpus-q');
+    const figSel = document.getElementById('filter-figure');
+    const langSel = document.getElementById('filter-lang');
+    const accSel = document.getElementById('filter-access');
+    const typeSel = document.getElementById('filter-type');
+    const statusEl = document.getElementById('search-status');
+    const resultsEl = document.getElementById('passage-results');
+    const catalogCountEl = document.getElementById('catalog-count');
+    const cards = Array.from(document.querySelectorAll('.catalog-card'));
+
+    let indexPromise = null;
+    let indexData = null;
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('q')) qInput.value = params.get('q');
+    if (params.get('figure')) figSel.value = params.get('figure');
+    if (params.get('lang')) langSel.value = params.get('lang');
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function highlightTerms(snippet, terms) {
+      let html = escapeHtml(snippet);
+      for (const term of terms) {
+        if (term.length < 2) continue;
+        const safe = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        html = html.replace(new RegExp(`(${safe})`, 'gi'), '<mark>$1</mark>');
+      }
+      return html;
+    }
+
+    function ensureIndex() {
+      if (indexData) return Promise.resolve(indexData);
+      if (!indexPromise) {
+        statusEl.textContent = 'Loading full-text corpus search index...';
+        indexPromise = fetch(searchJsonUrl)
+          .then((r) => r.json())
+          .then((json) => {
+            indexData = json.passages || [];
+            return indexData;
+          });
+      }
+      return indexPromise;
+    }
+
+    function filterCatalog() {
+      const fig = figSel.value;
+      const lang = langSel.value;
+      const acc = accSel.value;
+      const typ = typeSel.value;
+      const q = qInput.value.trim().toLowerCase();
+
+      let visible = 0;
+      for (const card of cards) {
+        const okFig = fig === 'all' || card.dataset.figure === fig;
+        const okLang = lang === 'all' || card.dataset.lang === lang;
+        const okAcc = acc === 'all' || card.dataset.access === acc;
+        const okType = typ === 'all' || card.dataset.type === typ;
+        const okText = !q || (card.dataset.search || '').includes(q);
+        const show = okFig && okLang && okAcc && okType && okText;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      }
+      catalogCountEl.textContent = `Showing ${visible} of ${cards.length} sources`;
+    }
+
+    async function runSearch() {
+      filterCatalog();
+      const rawQuery = qInput.value.trim();
+      if (rawQuery.length < 2) {
+        resultsEl.hidden = true;
+        resultsEl.innerHTML = '';
+        statusEl.textContent = 'Enter at least 2 characters to search inside primary-source passages, or use the dropdowns to filter the catalog.';
+        return;
+      }
+
+      const passages = await ensureIndex();
+      const fig = figSel.value;
+      const lang = langSel.value;
+      const acc = accSel.value;
+      const typ = typeSel.value;
+
+      const phraseMatch = rawQuery.match(/^"(.+)"$/);
+      const terms = phraseMatch
+        ? [phraseMatch[1].toLowerCase()]
+        : rawQuery.toLowerCase().split(/\s+/).filter((t) => t.length >= 2);
+
+      if (!terms.length) return;
+
+      const matches = [];
+      for (const p of passages) {
+        if (fig !== 'all' && p.f !== fig) continue;
+        if (lang !== 'all' && p.l !== lang) continue;
+        if (acc !== 'all' && p.as !== acc) continue;
+        if (typ !== 'all' && p.st !== typ) continue;
+
+        const hay = `${p.t} ${p.h} ${p.c}`.toLowerCase();
+        let score = 0;
+        let allPresent = true;
+        for (const t of terms) {
+          const idx = hay.indexOf(t);
+          if (idx === -1) {
+            allPresent = false;
+            break;
+          }
+          score += p.t.toLowerCase().includes(t) ? 4 : 1;
+          if (p.tr) score += 1.5;
+        }
+        if (allPresent) {
+          matches.push({ p, score });
+        }
+      }
+
+      matches.sort((a, b) => b.score - a.score);
+      const top = matches.slice(0, 25);
+
+      statusEl.textContent = `Found ${matches.length} matching passage(s) for "${rawQuery}"${matches.length > 25 ? ' (showing top 25)' : ''}.`;
+
+      if (!top.length) {
+        resultsEl.hidden = false;
+        resultsEl.innerHTML = '<div class="panel" style="margin-top:1rem;">No matching passages found in the web index with those filters.</div>';
+        return;
+      }
+
+      resultsEl.hidden = false;
+      resultsEl.innerHTML = top
+        .map(({ p }) => {
+          const firstIdx = p.c.toLowerCase().indexOf(terms[0]);
+          const start = Math.max(0, firstIdx - 110);
+          const snippet = (start > 0 ? '...' : '') + p.c.slice(start, start + 340) + (start + 340 < p.c.length ? '...' : '');
+          const transBadge = p.tr ? '<span class="pill pill-brass">EN Translation</span>' : '';
+          return `
+            <article class="passage-hit">
+              <div style="display:flex;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.35rem;">
+                <span class="mono" style="font-size:0.76rem;color:var(--brass);">${escapeHtml(p.fn)} · ${escapeHtml(p.d)}</span>
+                <div style="display:flex;gap:0.35rem;flex-wrap:wrap;">
+                  <span class="pill">${escapeHtml(p.l.toUpperCase())}</span>
+                  ${transBadge}
+                </div>
+              </div>
+              <h3 style="font-size:1.12rem;margin-bottom:0.25rem;">
+                <a href="${corpusBaseUrl}${encodeURIComponent(p.s)}/">${escapeHtml(p.t)}</a>
+              </h3>
+              <div class="ui" style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:0.45rem;">Section: ${escapeHtml(p.h)}</div>
+              <p style="margin:0;font-size:0.94rem;">${highlightTerms(snippet, terms)}</p>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    let timer = null;
+    const scheduleSearch = () => {
+      clearTimeout(timer);
+      timer = setTimeout(runSearch, 140);
+    };
+
+    qInput.addEventListener('input', scheduleSearch);
+    [figSel, langSel, accSel, typeSel].forEach((el) => el.addEventListener('change', runSearch));
+
+    runSearch();
+  })();
+</script>
+
+<style>
+  .search-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    align-items: flex-end;
+  }
+  .search-controls > div {
+    flex: 1 1 150px;
+  }
+  .label-sm {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+    margin-bottom: 0.3rem;
+  }
+  .search-controls input,
+  .search-controls select {
+    width: 100%;
+    padding: 0.58rem 0.75rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+  }
+  .passage-results {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1.15rem;
+  }
+  .passage-hit {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem 1.15rem;
+  }
+  .catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+  @media (max-width: 860px) {
+    .catalog-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .catalog-card {
+    display: flex;
+    flex-direction: column;
+  }
+</style>

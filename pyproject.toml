@@ -1,0 +1,21 @@
+[project]
+name = "figures-of-speech"
+version = "0.1.0"
+description = "Primary-source research corpus, search pipeline, and static site for Figures of Speech"
+readme = "README.md"
+authors = [
+    { email = "michael.russell.ut@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28",
+    "beautifulsoup4>=4.12",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+figures-of-speech = "figures_of_speech:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"

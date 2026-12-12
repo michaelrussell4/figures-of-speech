@@ -1,0 +1,175 @@
+{
+  "fetched_at": "2026-12-12T14:18:37.541280+00:00",
+  "pubmed_xml": "<?xml version=\"1.0\" ?>\n<!DOCTYPE PubmedArticleSet PUBLIC \"-//NLM//DTD PubMedArticle, 1st January 2025//EN\" \"https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd\">\n<PubmedArticleSet>\n<PubmedArticle><MedlineCitation Status=\"MEDLINE\" Owner=\"NLM\" IndexingMethod=\"Manual\"><PMID Version=\"1\">7818649</PMID><DateCompleted><Year>1994</Year><Month>10</Month><Day>13</Day></DateCompleted><DateRevised><Year>2019</Year><Month>06</Month><Day>11</Day></DateRevised><Article PubModel=\"Print\"><Journal><ISSN IssnType=\"Print\">0140-6736</ISSN><JournalIssue CitedMedium=\"Print\"><Volume>344</Volume><Issue>8925</Issue><PubDate><Year>1994</Year><Month>Sep</Month><Day>17</Day></PubDate></JournalIssue><Title>Lancet (London, England)</Title><ISOAbbreviation>Lancet</ISOAbbreviation></Journal><ArticleTitle>Mother Theresa's care for the dying.</ArticleTitle><Pagination><StartPage>807</StartPage><EndPage>808</EndPage><MedlinePgn>807-8</MedlinePgn></Pagination><AuthorList CompleteYN=\"Y\"><Author ValidYN=\"Y\"><LastName>Fox</LastName><ForeName>R</ForeName><Initials>R</Initials></Author></AuthorList><Language>eng</Language><PublicationTypeList><PublicationType UI=\"D016433\">News</PublicationType></PublicationTypeList></Article><MedlineJournalInfo><Country>England</Country><MedlineTA>Lancet</MedlineTA><NlmUniqueID>2985213R</NlmUniqueID><ISSNLinking>0140-6736</ISSNLinking></MedlineJournalInfo><CitationSubset>IM</CitationSubset><CommentsCorrectionsList><CommentsCorrections RefType=\"CommentIn\"><RefSource>Lancet. 1994 Oct 15;344(8929):1098.</RefSource><PMID Version=\"1\">7934484</PMID></CommentsCorrections><CommentsCorrections RefType=\"CommentIn\"><RefSource>Lancet. 1994 Oct 15;344(8929):1098.</RefSource><PMID Version=\"1\">7934485</PMID></CommentsCorrections><CommentsCorrections RefType=\"CommentIn\"><RefSource>Lancet. 1994 Oct 15;344(8929):1098.</RefSource><PMID Version=\"1\">7934486</PMID></CommentsCorrections></CommentsCorrectionsList><MeshHeadingList><MeshHeading><DescriptorName UI=\"D000368\" MajorTopicYN=\"N\">Aged</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D005260\" MajorTopicYN=\"N\">Female</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D006297\" MajorTopicYN=\"N\">Health Services Accessibility</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D006738\" MajorTopicYN=\"N\">Hospices</DescriptorName><QualifierName UI=\"Q000458\" MajorTopicYN=\"Y\">organization &amp; administration</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D006801\" MajorTopicYN=\"N\">Humans</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D007194\" MajorTopicYN=\"N\" Type=\"Geographic\">India</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D008297\" MajorTopicYN=\"N\">Male</DescriptorName></MeshHeading></MeshHeadingList></MedlineCitation><PubmedData><History><PubMedPubDate PubStatus=\"pubmed\"><Year>1994</Year><Month>9</Month><Day>17</Day></PubMedPubDate><PubMedPubDate PubStatus=\"medline\"><Year>1994</Year><Month>9</Month><Day>17</Day><Hour>0</Hour><Minute>1</Minute></PubMedPubDate><PubMedPubDate PubStatus=\"entrez\"><Year>1994</Year><Month>9</Month><Day>17</Day><Hour>0</Hour><Minute>0</Minute></PubMedPubDate></History><PublicationStatus>ppublish</PublicationStatus><ArticleIdList><ArticleId IdType=\"pubmed\">7818649</ArticleId><ArticleId IdType=\"doi\">10.1016/s0140-6736(94)92353-1</ArticleId></ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>",
+  "crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            5
+          ]
+        ],
+        "date-time": "2024-09-05T13:59:45Z",
+        "timestamp": 1725544785334
+      },
+      "reference-count": 0,
+      "publisher": "Elsevier BV",
+      "issue": "8925",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1994-09-01T00:00:00Z",
+            "timestamp": 778377600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "The Lancet"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1994,
+            9
+          ]
+        ]
+      },
+      "DOI": "10.1016/s0140-6736(94)92353-1",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2003,
+            9,
+            22
+          ]
+        ],
+        "date-time": "2003-09-22T21:50:55Z",
+        "timestamp": 1064267455000
+      },
+      "page": "807-808",
+      "source": "Crossref",
+      "is-referenced-by-count": 6,
+      "title": [
+        "CALCUTTA PERSPECTIVE"
+      ],
+      "prefix": "10.1016",
+      "volume": "344",
+      "author": [
+        {
+          "given": "Robin",
+          "family": "Fox",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "container-title": [
+        "The Lancet"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0140673694923531?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0140673694923531?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            2,
+            23
+          ]
+        ],
+        "date-time": "2019-02-23T22:27:34Z",
+        "timestamp": 1550960854000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0140673694923531"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            1994,
+            9
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "8925",
+        "published-print": {
+          "date-parts": [
+            [
+              1994,
+              9
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "S0140673694923531"
+      ],
+      "URL": "https://doi.org/10.1016/s0140-6736(94)92353-1",
+      "relation": {},
+      "ISSN": [
+        "0140-6736"
+      ],
+      "issn-type": [
+        {
+          "value": "0140-6736",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            1994,
+            9
+          ]
+        ]
+      }
+    }
+  }
+}

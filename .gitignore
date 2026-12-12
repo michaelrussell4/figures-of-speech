@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Generated local search index DB
+corpus/search.db
+
+# Node / Astro static site
+site/node_modules/
+site/dist/
+site/.astro/

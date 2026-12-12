@@ -1,0 +1,438 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/urls';
+import { formatAccessStatus, formatSourceType, getSourcesForFigure } from '../../lib/corpus';
+
+export async function getStaticPaths() {
+  const figures = await getCollection('figures');
+  return figures.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { figure: entry.data },
+  }));
+}
+
+const { figure } = Astro.props;
+const sources = getSourcesForFigure(figure.slug);
+const totalWords = sources.reduce((sum, s) => sum + s.word_count, 0);
+
+function verdictClass(v: string): string {
+  if (v === 'Unsupported / Myth') return 'verdict-badge verdict-myth';
+  if (v === 'Misattributed / Distorted') return 'verdict-badge verdict-distorted';
+  if (v === 'Missing Critical Context') return 'verdict-badge verdict-context';
+  return 'verdict-badge verdict-complex';
+}
+
+const verdicts = Array.from(new Set(figure.claimsAudit.map((c) => c.verdict)));
+---
+
+<BaseLayout title={`${figure.name} — Figures of Speech`} description={figure.summary}>
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress-bar" id="reading-progress-bar"></div>
+  </div>
+
+  <header class="dossier-hero">
+    <div class="container">
+      <div class="ui" style="font-size: 0.85rem; margin-bottom: 1rem;">
+        <a href={withBase('/figures/')}>← All Figures</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 1.15rem; flex-wrap: wrap; margin-bottom: 0.9rem;">
+        <span
+          class="dossier-monogram"
+          style={`background: ${figure.accentColor};`}
+        >
+          {figure.portraitInitials}
+        </span>
+        <div>
+          <div class="mono" style="font-size: 0.82rem; color: var(--ink-muted);">
+            {figure.lifespan} · {figure.era} · {figure.region}
+          </div>
+          <h1 style="font-size: clamp(2.1rem, 4vw, 3.1rem); margin: 0.15rem 0 0;">{figure.name}</h1>
+        </div>
+      </div>
+      <p style="font-size: 1.25rem; font-style: italic; margin-bottom: 1rem;">{figure.epithet}</p>
+      <p style="max-width: 72ch; color: var(--ink-muted); font-size: 1.08rem; margin-bottom: 1.25rem;">
+        {figure.leadThesis}
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+        <span class="pill pill-accent">{figure.editorialStance}</span>
+        <span class="pill">{sources.length} Corpus Sources</span>
+        <span class="pill">{totalWords.toLocaleString()} Cleaned Words</span>
+        <span class="pill">{figure.readTimeMinutes} min read</span>
+        {figure.roles.map((r) => <span class="pill">{r}</span>)}
+      </div>
+    </div>
+  </header>
+
+  <div class="container dossier-layout">
+    <aside class="dossier-toc" aria-label="Dossier sections">
+      <div class="panel" style="padding: 1.1rem;">
+        <div class="eyebrow" style="margin-bottom: 0.65rem;">On This Page</div>
+        <ul class="toc-list">
+          <li><a href="#context">1. Historical Context</a></li>
+          <li><a href="#claims">2. Claims vs. Primary Record</a></li>
+          <li><a href="#timeline">3. Chronology</a></li>
+          <li><a href="#own-words">4. In Their Own Words</a></li>
+          <li><a href="#reckoning">5. Honest Reckoning</a></li>
+          <li><a href="#sources">6. Source Corpus ({sources.length})</a></li>
+        </ul>
+        <hr class="divider" style="margin: 1rem 0;" />
+        <a class="btn btn-secondary" style="width: 100%; font-size: 0.84rem;" href={withBase(`/corpus/?figure=${figure.slug}`)}>
+          Search {figure.name} Corpus
+        </a>
+      </div>
+    </aside>
+
+    <div class="dossier-main">
+      <section id="context" class="dossier-section">
+        <div class="eyebrow">Anti-Presentism Frame</div>
+        <h2>1. Historical Context</h2>
+        <div class="grid-2" style="margin-top: 1rem;">
+          {
+            figure.historicalContext.map((item) => (
+              <div class="card">
+                <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">{item.title}</h3>
+                <p style="margin: 0; font-size: 0.96rem; color: var(--ink-muted);">{item.body}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section id="claims" class="dossier-section">
+        <div class="eyebrow">Primary-Source Audit</div>
+        <h2>2. Modern Claims vs. the Primary Record</h2>
+        <p style="color: var(--ink-muted); margin-bottom: 1rem;">
+          Filter the claims below by archival verdict. Every finding links directly to the cleaned primary document in our corpus.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter claims by verdict">
+          <button class="filter-chip active" type="button" data-verdict="all">
+            All ({figure.claimsAudit.length})
+          </button>
+          {
+            verdicts.map((v) => (
+              <button class="filter-chip" type="button" data-verdict={v}>
+                {v}
+              </button>
+            ))
+          }
+        </div>
+
+        <div class="claims-stack">
+          {
+            figure.claimsAudit.map((item) => (
+              <article class="card claim-card" data-verdict={item.verdict}>
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.65rem;">
+                  <span class={verdictClass(item.verdict)}>{item.verdict}</span>
+                  <span class="mono" style="font-size: 0.76rem; color: var(--ink-muted);">#{item.id}</span>
+                </div>
+                <h3 style="font-size: 1.35rem; margin-bottom: 0.6rem;">"{item.claim}"</h3>
+                <p style="font-weight: 600; color: var(--ink); margin-bottom: 0.65rem;">{item.shortAnswer}</p>
+                <p style="color: var(--ink-muted); margin-bottom: 1rem;">{item.analysis}</p>
+
+                {
+                  item.primaryEvidence.map((ev) => (
+                    <figure class="primary-quote">
+                      <blockquote>"{ev.quote}"</blockquote>
+                      <figcaption>
+                        <strong>{ev.sourceLabel}</strong> ({ev.date}, orig. {ev.originalLanguage.toUpperCase()}) ·{' '}
+                        <a href={withBase(`/corpus/${ev.sourceId}/`)}>Inspect source document →</a>
+                        <div style="margin-top: 0.3rem;">{ev.contextNote}</div>
+                      </figcaption>
+                    </figure>
+                  ))
+                }
+              </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <section id="timeline" class="dossier-section">
+        <div class="eyebrow">Documentary Sequence</div>
+        <h2>3. Primary-Source Chronology</h2>
+        <ol class="timeline-list">
+          {
+            figure.timeline.map((step) => (
+              <li class="timeline-item">
+                <div class="mono timeline-date">{step.date}</div>
+                <div class="card" style="padding: 1.1rem 1.25rem;">
+                  <h3 style="font-size: 1.18rem; margin-bottom: 0.35rem;">{step.title}</h3>
+                  <p style="margin: 0 0 0.4rem; font-size: 0.96rem; color: var(--ink-muted);">{step.detail}</p>
+                  {
+                    step.sourceId && (
+                      <a class="ui" style="font-size: 0.84rem; font-weight: 600;" href={withBase(`/corpus/${step.sourceId}/`)}>
+                        Source record: {step.sourceId} →
+                      </a>
+                    )
+                  }
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section id="own-words" class="dossier-section">
+        <div class="eyebrow">Direct Primary Excerpts</div>
+        <h2>4. In Their Own Words</h2>
+        <div style="display: flex; flex-direction: column; gap: 1.1rem;">
+          {
+            figure.ownWords.map((ex) => (
+              <article class="card">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap;">
+                  <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">{ex.title}</h3>
+                  <span class="mono" style="font-size: 0.78rem; color: var(--ink-muted);">{ex.date}</span>
+                </div>
+                <figure class="primary-quote" style="margin-top: 0.75rem;">
+                  <blockquote>"{ex.quote}"</blockquote>
+                  <figcaption>
+                    Source: <a href={withBase(`/corpus/${ex.sourceId}/`)}>{ex.sourceLabel} →</a>
+                  </figcaption>
+                </figure>
+                <p style="margin: 0; color: var(--ink-muted); font-size: 0.96rem;">{ex.commentary}</p>
+              </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <section id="reckoning" class="dossier-section">
+        <div class="eyebrow">Balanced Synthesis</div>
+        <h2>5. Honest Reckoning</h2>
+        <div class="grid-2" style="margin-top: 1rem;">
+          <div class="card">
+            <h3 style="font-size: 1.22rem; color: var(--verdict-myth-ink); margin-bottom: 0.75rem;">
+              What Modern Caricatures Get Wrong
+            </h3>
+            <ul style="margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.55rem;">
+              {figure.honestReckoning.whatCaricatureGetsWrong.map((pt) => <li>{pt}</li>)}
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="font-size: 1.22rem; color: var(--accent); margin-bottom: 0.75rem;">
+              What Survives Primary-Source Scrutiny
+            </h3>
+            <ul style="margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.55rem;">
+              {figure.honestReckoning.whatSurvivesScrutiny.map((pt) => <li>{pt}</li>)}
+            </ul>
+          </div>
+        </div>
+        <div class="panel" style="margin-top: 1.25rem;">
+          <div class="eyebrow" style="margin-bottom: 0.3rem;">Closing Takeaway</div>
+          <p style="margin: 0; font-size: 1.05rem;">{figure.honestReckoning.closingSynthesis}</p>
+        </div>
+      </section>
+
+      <section id="sources" class="dossier-section">
+        <div class="eyebrow">Verified Repository</div>
+        <h2>6. Archival & Primary Source Corpus ({sources.length})</h2>
+        <div style="display: flex; flex-direction: column; gap: 0.85rem; margin-top: 1rem;">
+          {
+            sources.map((src) => (
+              <div class="card source-row">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; flex-wrap: wrap;">
+                  <div>
+                    <h3 style="font-size: 1.14rem; margin-bottom: 0.2rem;">
+                      <a href={withBase(`/corpus/${src.id}/`)}>{src.title}</a>
+                    </h3>
+                    <div class="ui" style="font-size: 0.84rem; color: var(--ink-muted);">
+                      {src.author} · {src.date}
+                    </div>
+                  </div>
+                  <div style="display: flex; flex-wrap: wrap; gap: 0.35rem;">
+                    <span class="pill">{src.original_language.toUpperCase()}</span>
+                    {src.has_translation && <span class="pill pill-brass">+EN Trans</span>}
+                    <span class="pill pill-slate">{formatAccessStatus(src.access_status)}</span>
+                    <span class="pill">{formatSourceType(src.source_type)}</span>
+                  </div>
+                </div>
+                <p style="margin: 0.55rem 0; font-size: 0.92rem; color: var(--ink-muted);">{src.notes}</p>
+                <div class="ui" style="display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.84rem; align-items: center;">
+                  <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
+                  <a href={withBase(`/corpus/${src.id}/`)}>Read cleaned record →</a>
+                  <a href={src.origin_url} target="_blank" rel="noopener">Original archive ↗</a>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.claim-card');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const verdict = chip.getAttribute('data-verdict');
+        chips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        cards.forEach((card) => {
+          const match = verdict === 'all' || card.getAttribute('data-verdict') === verdict;
+          card.style.display = match ? '' : 'none';
+        });
+      });
+    });
+
+    const bar = document.getElementById('reading-progress-bar');
+    const updateProgress = () => {
+      if (!bar) return;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      bar.style.width = `${pct}%`;
+    };
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  })();
+</script>
+
+<style>
+  .reading-progress {
+    position: fixed;
+    top: 4.25rem;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: transparent;
+    z-index: 40;
+  }
+  .reading-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    transition: width 0.08s linear;
+  }
+  .dossier-hero {
+    padding: 2.75rem 0 2.25rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-panel);
+  }
+  .dossier-monogram {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 12px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+  }
+  .dossier-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 2.25rem;
+    padding-top: 2.25rem;
+    padding-bottom: 2rem;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .dossier-layout {
+      grid-template-columns: 1fr;
+    }
+    .dossier-toc {
+      position: static !important;
+    }
+  }
+  .dossier-toc {
+    position: sticky;
+    top: 5.5rem;
+  }
+  .toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-family: var(--font-ui);
+    font-size: 0.88rem;
+  }
+  .toc-list a {
+    color: var(--ink-muted);
+    text-decoration: none;
+  }
+  .toc-list a:hover {
+    color: var(--accent);
+  }
+  .dossier-section {
+    padding-bottom: 2.75rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 5.5rem;
+  }
+  .dossier-section:last-child {
+    border-bottom: 0;
+    margin-bottom: 0;
+  }
+  .dossier-section h2 {
+    font-size: 1.85rem;
+    margin-bottom: 0.75rem;
+  }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.25rem;
+  }
+  .filter-chip {
+    font-family: var(--font-ui);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-card);
+    color: var(--ink-muted);
+    cursor: pointer;
+  }
+  .filter-chip.active,
+  .filter-chip:hover {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .claims-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  .timeline-list {
+    list-style: none;
+    padding: 0 0 0 1.25rem;
+    margin: 1rem 0 0;
+    border-left: 2px solid var(--border-strong);
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+  .timeline-item {
+    position: relative;
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1.62rem;
+    top: 0.35rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--bg);
+  }
+  .timeline-date {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--brass);
+    margin-bottom: 0.3rem;
+  }
+  .source-row {
+    padding: 1.1rem 1.25rem;
+  }
+</style>

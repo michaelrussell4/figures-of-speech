@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/urls';
+import { formatAccessStatus, formatSourceType, getManifest, loadSourceDocument } from '../../lib/corpus';
+
+export async function getStaticPaths() {
+  const manifest = getManifest();
+  return manifest.sources.map((src) => ({
+    params: { id: src.id },
+    props: { sourceId: src.id },
+  }));
+}
+
+const { sourceId } = Astro.props;
+const doc = loadSourceDocument(sourceId);
+if (!doc) {
+  throw new Error(`Missing corpus source ${sourceId}`);
+}
+const { meta } = doc;
+const hasBilingual = Boolean(doc.translationHtml);
+---
+
+<BaseLayout title={`${meta.title} — Primary Source Reader`} description={meta.notes}>
+  <section class="section">
+    <div class="container">
+      <div class="ui" style="display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.86rem; margin-bottom: 1.15rem;">
+        <a href={withBase('/corpus/')}>← Primary Corpus</a>
+        <a href={withBase(`/figures/${meta.figure}/`)}>← {meta.figure_name} Dossier</a>
+      </div>
+
+      <article class="card" style="margin-bottom: 1.5rem;">
+        <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.75rem;">
+          <span class="pill pill-accent">{meta.figure_name}</span>
+          <span class="pill">{meta.original_language.toUpperCase()}</span>
+          {hasBilingual && <span class="pill pill-brass">English Translation Available</span>}
+          <span class="pill pill-slate">{formatAccessStatus(meta.access_status)}</span>
+          <span class="pill">{formatSourceType(meta.source_type)}</span>
+        </div>
+
+        <h1 style="font-size: clamp(1.75rem, 3.2vw, 2.45rem); margin-bottom: 0.5rem;">{meta.title}</h1>
+        <div class="ui" style="color: var(--ink-muted); font-size: 0.95rem; margin-bottom: 1rem;">
+          <strong>Author / Custodian:</strong> {meta.author} · <strong>Date:</strong> {meta.date}
+        </div>
+
+        <p style="margin-bottom: 1rem;">{meta.notes}</p>
+
+        <div class="panel" style="padding: 1rem 1.15rem; font-size: 0.88rem;">
+          <div style="margin-bottom: 0.4rem;">
+            <strong>Citation:</strong> {meta.citation}
+          </div>
+          <div class="mono" style="font-size: 0.76rem; color: var(--ink-muted); word-break: break-all;">
+            ID: {meta.id} · Words: {meta.word_count.toLocaleString()} · SHA-256: {doc.sha256 || 'n/a'}
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem;">
+          <a class="btn btn-primary" href={meta.origin_url} target="_blank" rel="noopener">
+            View Original Archive ↗
+          </a>
+          <a class="btn btn-secondary" href={doc.githubCleanUrl} target="_blank" rel="noopener">
+            Raw Cleaned Markdown on GitHub ↗
+          </a>
+          {
+            doc.githubTranslationUrl && (
+              <a class="btn btn-secondary" href={doc.githubTranslationUrl} target="_blank" rel="noopener">
+                English Translation Markdown ↗
+              </a>
+            )
+          }
+        </div>
+      </article>
+
+      <div class="reader-toolbar card">
+        <div style="flex: 1 1 260px;">
+          <label class="ui" for="in-doc-find" style="font-size: 0.8rem; font-weight: 600; color: var(--ink-muted); display: block; margin-bottom: 0.25rem;">
+            Highlight / Filter Inside Document
+          </label>
+          <input
+            id="in-doc-find"
+            type="search"
+            placeholder="Find a word or name inside this text..."
+            style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg); color: var(--ink); font-family: var(--font-ui);"
+          />
+        </div>
+        <div id="in-doc-count" class="mono" style="font-size: 0.8rem; color: var(--ink-muted);"></div>
+
+        {
+          hasBilingual && (
+            <div class="mode-switch" role="group" aria-label="Language view">
+              <button class="mode-btn active" type="button" data-mode="translation">English Translation</button>
+              <button class="mode-btn" type="button" data-mode="original">Original ({meta.original_language.toUpperCase()})</button>
+              <button class="mode-btn" type="button" data-mode="side-by-side">Side-by-Side</button>
+            </div>
+          )
+        }
+      </div>
+
+      {
+        doc.originalTruncated && (
+          <div class="panel" style="margin-bottom: 1.25rem; border-left: 3px solid var(--brass);">
+            <strong>Large Volume Notice:</strong> This primary text spans {meta.word_count.toLocaleString()} words. The
+            browser reader displays the opening section (~75,000 characters) for fast loading; view or download the{' '}
+            <a href={doc.githubCleanUrl} target="_blank" rel="noopener">complete cleaned Markdown file on GitHub ↗</a> or
+            use the <a href={withBase(`/corpus/?figure=${meta.figure}`)}>full-text search index</a> to jump to specific passages.
+          </div>
+        )
+      }
+
+      <div class="reader-panes" id="reader-panes" data-mode={hasBilingual ? 'translation' : 'original'}>
+        {
+          hasBilingual && (
+            <section class="card reader-pane pane-translation" aria-label="English Translation">
+              <div class="eyebrow">English Companion Translation</div>
+              <div class="prose" id="translation-body" set:html={doc.translationHtml} />
+            </section>
+          )
+        }
+        <section class="card reader-pane pane-original" aria-label="Cleaned Primary Document">
+          <div class="eyebrow">Cleaned Source Text ({meta.original_language.toUpperCase()})</div>
+          <div class="prose" id="original-body" set:html={doc.originalHtml} />
+        </section>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const panes = document.getElementById('reader-panes');
+    const modeBtns = document.querySelectorAll('.mode-btn');
+    modeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode');
+        modeBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (panes && mode) panes.setAttribute('data-mode', mode);
+      });
+    });
+
+    const findInput = document.getElementById('in-doc-find');
+    const countEl = document.getElementById('in-doc-count');
+    const blocks = Array.from(document.querySelectorAll('.reader-pane .prose p, .reader-pane .prose li, .reader-pane .prose blockquote, .reader-pane .prose h1, .reader-pane .prose h2, .reader-pane .prose h3'));
+
+    findInput?.addEventListener('input', () => {
+      const term = findInput.value.trim().toLowerCase();
+      if (term.length < 2) {
+        blocks.forEach((el) => {
+          el.style.display = '';
+          el.classList.remove('doc-hit');
+        });
+        if (countEl) countEl.textContent = '';
+        return;
+      }
+      let hits = 0;
+      blocks.forEach((el) => {
+        const match = (el.textContent || '').toLowerCase().includes(term);
+        el.style.display = match ? '' : 'none';
+        el.classList.toggle('doc-hit', match);
+        if (match) hits++;
+      });
+      if (countEl) countEl.textContent = `${hits} matching paragraph(s)`;
+    });
+  })();
+</script>
+
+<style>
+  .reader-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+  .mode-switch {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .mode-btn {
+    font-family: var(--font-ui);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.45rem 0.78rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink-muted);
+    cursor: pointer;
+  }
+  .mode-btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .reader-panes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .reader-panes[data-mode='translation'] .pane-original {
+    display: none;
+  }
+  .reader-panes[data-mode='original'] .pane-translation {
+    display: none;
+  }
+  .reader-panes[data-mode='side-by-side'] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (max-width: 900px) {
+    .reader-panes[data-mode='side-by-side'] {
+      grid-template-columns: 1fr;
+    }
+  }
+  .doc-hit {
+    background: var(--brass-soft);
+    padding: 0.35rem 0.55rem;
+    border-radius: 6px;
+  }
+</style>
