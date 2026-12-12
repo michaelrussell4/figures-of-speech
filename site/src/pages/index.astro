@@ -6,9 +6,12 @@ import HistoricalTimeline, { type TimelineFigureItem } from '../components/Histo
 import { withBase } from '../lib/urls';
 import { getManifest, getSourcesForFigure } from '../lib/corpus';
 import { computeFigureConfidence } from '../lib/confidence';
+import { getAnthologyEpub, getOmnibusEpub } from '../lib/epubs';
 
 const figures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const manifest = getManifest();
+const anthologyEpub = getAnthologyEpub();
+const omnibusEpub = getOmnibusEpub();
 const languages = Array.from(new Set(manifest.sources.map((s) => s.original_language.toUpperCase())));
 const fullTextCount = manifest.sources.filter((s) => s.access_status === 'full_text').length;
 
@@ -28,6 +31,7 @@ const enrichedFigures = figures.map(({ data }) => {
     summary: data.summary,
     accentColor: data.accentColor,
     portraitInitials: data.portraitInitials,
+    portraitImage: data.portrait?.image ? withBase(data.portrait.image) : undefined,
     confidenceScore: conf.score,
     confidenceLabel: conf.tierLabel,
     wordCount: figMeta?.total_words ?? conf.metrics.totalWords,
@@ -71,9 +75,9 @@ const timelineItems = enrichedFigures.map((e) => e.timelineItem);
           repeated about them online.
         </p>
         <p class="mono" style="font-size: 0.78rem; color: var(--ink-muted); margin: 0;">
-          Anti-presentism ≠ apologetics. Seventeen primary-source dossiers from Socrates and Marcus Aurelius to
-          Hildegard, Joan of Arc, Thomas More, Columbus, Pascal, Leibniz, Newton, Bach, Johnny Appleseed, Joseph Smith,
-          Brigham Young, Oscar Wilde, Mother Teresa—and Napoleon Hill's con.
+          Anti-presentism ≠ apologetics. Twenty-four primary-source dossiers from Socrates, St. Anthony, Marcus Aurelius,
+          Augustine, and Boethius through Al-Ghazali, Hildegard, Joan, Columbus, More, Montaigne, Galileo, Pascal,
+          Pepys, Newton, Leibniz, Bach, Appleseed, Young, Smith, Douglass, Wilde, Mother Teresa—and Napoleon Hill's con.
         </p>
       </aside>
     </div>
@@ -124,7 +128,16 @@ const timelineItems = enrichedFigures.map((e) => e.timelineItem);
             return (
               <article class="card figure-card">
                 <div class="figure-card-top">
-                  <span class="monogram" style={`background: ${data.accentColor};`}>{data.portraitInitials}</span>
+                  {data.portrait?.image ? (
+                    <img
+                      class="card-portrait-thumb"
+                      src={withBase(data.portrait.image)}
+                      alt={data.portrait.alt}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <span class="monogram" style={`background: ${data.accentColor};`}>{data.portraitInitials}</span>
+                  )}
                   <div>
                     <div class="mono" style="font-size: 0.76rem; color: var(--ink-muted);">{data.lifespan}</div>
                     <h3 style="font-size: 1.38rem; margin: 0.08rem 0 0;">
@@ -174,6 +187,31 @@ const timelineItems = enrichedFigures.map((e) => e.timelineItem);
             />
             <button class="btn btn-primary" type="submit">Search Corpus</button>
           </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="panel epub-promo-grid">
+        <div>
+          <div class="eyebrow">Offline E-Reader Archive (EPUB 3)</div>
+          <h2 style="font-size: 1.65rem; margin-bottom: 0.45rem;">Read Offline on Kindle, Kobo, Apple Books &amp; Calibre</h2>
+          <p style="color: var(--ink-muted); margin: 0;">
+            Every dossier, primary source, and translation can be downloaded individually on its own page—or grabbed in
+            one file below. For dedicated e-ink readers we recommend the Anthology plus individual Figure + Corpus bundles;
+            for tablets and laptops, the Full Omnibus packs all {manifest.total_figures} dossiers and {manifest.total_sources} primary
+            texts ({manifest.total_words.toLocaleString()} words) into a single chapter-chunked book.
+          </p>
+        </div>
+        <div class="epub-promo-actions">
+          <a class="btn btn-primary" href={anthologyEpub.url} download>
+            Download 24-Figure Anthology (.epub · {anthologyEpub.sizeLabel})
+          </a>
+          <a class="btn btn-secondary" href={omnibusEpub.url} download>
+            Download Full Corpus Omnibus (.epub · {omnibusEpub.sizeLabel})
+          </a>
         </div>
       </div>
     </div>
@@ -286,6 +324,31 @@ const timelineItems = enrichedFigures.map((e) => e.timelineItem);
     font-size: 1.15rem;
     font-weight: 700;
     flex-shrink: 0;
+  }
+  .card-portrait-thumb {
+    width: 3.1rem;
+    height: 3.55rem;
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: top center;
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .epub-promo-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  .epub-promo-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  @media (max-width: 820px) {
+    .epub-promo-grid {
+      grid-template-columns: 1fr;
+    }
   }
   .figure-epithet {
     font-style: italic;

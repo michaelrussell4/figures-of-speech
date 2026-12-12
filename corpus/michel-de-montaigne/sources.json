@@ -1,0 +1,36 @@
+{
+  "figure": "michel-de-montaigne",
+  "name": "Michel de Montaigne",
+  "lifespan": "1533–1592",
+  "era": "French Renaissance & Wars of Religion",
+  "sources": [
+    {
+      "id": "montaigne-essays-complete",
+      "title": "Essays of Michel de Montaigne — Complete (Trans. Charles Cotton, Ed. W. C. Hazlitt)",
+      "author": "Michel de Montaigne",
+      "date": "1580–1595 (Cotton/Hazlitt trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/3600",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/3600/pg3600.txt",
+      "fetch_strategy": "text",
+      "citation": "Michel de Montaigne, Essays, trans. Charles Cotton, ed. William Carew Hazlitt (Project Gutenberg #3600).",
+      "notes": "Complete English text of all three books—inventing the personal essay while writing candidly about grief for La Boétie, kidney stones, his cat, cannibals, cruelty, tolerance, and human fallibility."
+    },
+    {
+      "id": "montaigne-travel-journal-1903",
+      "title": "The Journal of Montaigne's Travels in Italy by Way of Switzerland and Germany (1580–1581)",
+      "author": "Michel de Montaigne (Trans. W. G. Waters)",
+      "date": "1580–1581 (1903 Waters trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/thejournalofmont00montuoft",
+      "metadata_url": "https://archive.org/metadata/thejournalofmont00montuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Michel de Montaigne, The Journal of Montaigne's Travels in Italy, trans. W. G. Waters (London: John Murray, 1903; Internet Archive).",
+      "notes": "Unvarnished travel diary never meant for print, capturing Montaigne sampling spas, visiting a Roman synagogue circumcision ceremony, conversing with Inquisition censors, and joking about bad German inns."
+    }
+  ]
+}

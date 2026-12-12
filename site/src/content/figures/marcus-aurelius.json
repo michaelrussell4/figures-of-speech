@@ -8,7 +8,10 @@
   "eraBand": "Antiquity",
   "era": "Antonine Roman Empire & Stoic Philosophy",
   "region": "Rome / Carnuntum (Danube Frontier) / Vindobona",
-  "roles": ["Roman Emperor (161–180 CE)", "Stoic Philosopher"],
+  "roles": [
+    "Roman Emperor (161–180 CE)",
+    "Stoic Philosopher"
+  ],
   "editorialStance": "Reappraisal: Hustle Meme vs. Ancient Reality",
   "summary": "Modern self-help clips package Marcus Aurelius as a secular 'alpha' productivity guru. Reading his private Meditations alongside his affectionate letters to Fronto and Eusebius's account of the 177 CE Lyons persecutions restores a weary, deeply religious Stoic ruler wrestling with plague, war, and imperial conscience.",
   "leadThesis": "If Marcus Aurelius could see his private Danube war-tent diary turned into modern hustle-culture posters, he would scarcely recognize himself. The Meditations ('To Himself') were never meant for publication—they are nocturnal spiritual exercises reminding an exhausted emperor not to despise 'unthankful, envious' courtiers, to accept death calmly, and to trust divine Providence governing every atom of the cosmos. Pair those notebooks with his tender, hypochondriac-warm letters to teacher Cornelius Fronto and the tragic 177 CE martyrdoms at Lyons recorded by Eusebius, and the real Roman emperor emerges in full relief.",
@@ -145,5 +148,49 @@
     "marcus-meditations-long",
     "marcus-fronto-correspondence-1919",
     "marcus-eusebius-lyons-177"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/marcus-aurelius.jpg",
+    "alt": "Marble bust of Emperor Marcus Aurelius",
+    "caption": "Marcus Aurelius (Glyptothek Munich marble bust)",
+    "credit": "Roman Imperial sculpture, Glyptothek Munich / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_Munich.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Family Gratitude & Affectionate Letters to His Teacher",
+    "intro": "Instead of an icy marble Stoic devoid of affection, Meditations Book I opens with an intimate family gratitude roll—and his surviving private letters to tutor Fronto reveal a warm, self-deprecating young man worrying about sore throats and sleepy nights.",
+    "glimpses": [
+      {
+        "title": "Remembering What He Learned from Grandfather Verus & His Mother",
+        "date": "c. 170s CE",
+        "setting": "Writing private reminders by candlelight in Carnuntum army camp",
+        "excerpt": "Of my grandfather Verus I have learned to be gentle and meek, and to refrain from all anger and passion. From the fame and memory of him that begot me I have learned both shamefastness and manlike behaviour.",
+        "sourceId": "marcus-meditations-long",
+        "sourceLabel": "Meditations, Book I",
+        "whyItRevealsThem": "Before offering a single cosmic reflection, an emperor of the Roman world pauses to thank ordinary relatives for teaching gentleness."
+      },
+      {
+        "title": "Warm, Teasing Student Notes to Fronto",
+        "date": "c. 143–165 CE",
+        "setting": "Private Latin correspondence saved by accident",
+        "excerpt": "I must acknowledge and tender you at once, my dearest Fronto, my thanks, that, so far from...",
+        "sourceId": "marcus-fronto-correspondence-1919",
+        "sourceLabel": "Fronto Correspondence (Loeb Classical Library)",
+        "whyItRevealsThem": "Restores young Marcus's natural warmth, literary banter, and ordinary family vulnerability before imperial burdens pressed down."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Correspondence with Marcus Cornelius Fronto",
+        "sourceId": "marcus-fronto-correspondence-1919",
+        "note": "The essential human counterbalance to Meditations—full of bad coughs, birthday wishes, and tender notes about his children."
+      },
+      {
+        "title": "Meditations, Book I (George Long Trans.)",
+        "sourceId": "marcus-meditations-long",
+        "note": "Read the whole opening book slowly as an intimate inventory of debts owed to teachers, parents, and friends."
+      }
+    ]
+  }
 }

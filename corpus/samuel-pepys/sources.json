@@ -1,0 +1,50 @@
+{
+  "figure": "samuel-pepys",
+  "name": "Samuel Pepys",
+  "lifespan": "1633–1703",
+  "era": "English Restoration / Stuart Naval Administration",
+  "sources": [
+    {
+      "id": "pepys-diary-complete",
+      "title": "The Diary of Samuel Pepys — Complete (1660–1669, Ed. Henry B. Wheatley)",
+      "author": "Samuel Pepys",
+      "date": "1660–1669 (1893 Wheatley ed.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/4200",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/4200/pg4200.txt",
+      "fetch_strategy": "text",
+      "citation": "Samuel Pepys, The Diary of Samuel Pepys, ed. Henry B. Wheatley (1893; Project Gutenberg #4200).",
+      "notes": "Complete nine-year private shorthand diary covering the Restoration, Plague of 1665, Great Fire of 1666, Royal Navy reform, Royal Society science, theater, marriage rows, and buried Parmesan cheese."
+    },
+    {
+      "id": "pepys-diary-1660-opening",
+      "title": "Diary of Samuel Pepys — Complete 1660 (Vols. 1–7, Ed. Wheatley)",
+      "author": "Samuel Pepys",
+      "date": "1660",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/4125",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/4125/pg4125.txt",
+      "fetch_strategy": "text",
+      "citation": "Samuel Pepys, Diary of Samuel Pepys — Complete 1660, ed. Henry B. Wheatley (Project Gutenberg #4125).",
+      "notes": "Opening year of the Diary: Pepys sails to bring Charles II back from exile, witnesses the regicides' executions, buys books on credit, and establishes himself at the Navy Board."
+    },
+    {
+      "id": "pepys-diary-1669-closing",
+      "title": "Diary of Samuel Pepys — Complete 1669 (Vols. 73–76, Ed. Wheatley)",
+      "author": "Samuel Pepys",
+      "date": "1669",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/4199",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/4199/pg4199.txt",
+      "fetch_strategy": "text",
+      "citation": "Samuel Pepys, Diary of Samuel Pepys — Complete 1669, ed. Henry B. Wheatley (Project Gutenberg #4199).",
+      "notes": "Final five months before Pepys reluctantly closed his shorthand journal forever on May 31, 1669 out of fear of going blind."
+    }
+  ]
+}

@@ -8,7 +8,11 @@
   "eraBand": "Enlightenment & Baroque",
   "era": "German Baroque / Lutheran Municipal & Court Music",
   "region": "Eisenach / Arnstadt / Weimar / Köthen / Leipzig",
-  "roles": ["Organist & Kapellmeister", "Thomaskantor (Leipzig)", "Composer"],
+  "roles": [
+    "Organist & Kapellmeister",
+    "Thomaskantor (Leipzig)",
+    "Composer"
+  ],
   "editorialStance": "Humanizing Portrait: Primary Paper Trail",
   "summary": "Textbooks flatten Bach into a serene church-organist 'fifth evangelist' floating above earthly conflict. His own municipal minutes, consistory reprimands, Weimar jail record, and blistering Leipzig letters reveal a hot-tempered, fiercely devout Lutheran artisan who fought tooth and nail for musical standards and dignity.",
   "leadThesis": "We love Johann Sebastian Bach's music so much that we turn the man into a placid plaster bust. Yet the earliest documentary biographies—Johann Nikolaus Forkel (1802, drawn straight from Bach's own sons) and Philipp Spitta's three-volume archival compendium—preserve a delightfully fiery human being: a twenty-year-old organist who drew his sword in an Arnstadt street brawl after calling a student bassoonist a 'zany,' walked over 200 miles to Lübeck to hear Buxtehude and overstayed by months, sat under arrest in Weimar for insisting on resigning, and wrote bluntly to his old schoolmate Georg Erdmann about the penny-pinching bureaucrats of Leipzig.",
@@ -141,5 +145,49 @@
     "bach-forkel-biography-1802",
     "bach-spitta-vol1-1899",
     "bach-spitta-vol3-1899"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/johann-sebastian-bach.jpg",
+    "alt": "Oil portrait of Johann Sebastian Bach by Elias Gottlob Haussmann, 1748",
+    "caption": "Johann Sebastian Bach by E. G. Haussmann (1748)",
+    "credit": "Elias Gottlob Haussmann (1748), Bach-Archiv Leipzig / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Frugal Craftsman, Proud Father, and Fiery Choirmaster",
+    "intro": "Forkel and Spitta preserve an irresistibly human Bach: modest about praise ('anyone who works as hard will do as well'), fiercely loyal to his noisy musical household, and quick to snap if town councilors cheaped out on oboists.",
+    "glimpses": [
+      {
+        "title": "Frugal at Table, Open-Handed to Visiting Musicians",
+        "date": "Collected from his sons (1802)",
+        "setting": "Inside the Thomasschule household in Leipzig",
+        "excerpt": "...Modest in their needs, frugal by nature and training, they were content with little, engrossed in and satisfied by their art, and wholly indifferent to the decorations which great men of that time were wont to bestow...",
+        "sourceId": "bach-forkel-biography-1802",
+        "sourceLabel": "Forkel, Life of J. S. Bach (1802)",
+        "whyItRevealsThem": "Collected directly from C. P. E. and Wilhelm Friedemann Bach—showing how deeply unaffected home life stayed beneath the grandeur."
+      },
+      {
+        "title": "Warm Hospitality Mixed with Honest Temper",
+        "date": "1723–1750",
+        "setting": "Hosting travelers and testing local church organs",
+        "excerpt": "...ever hospitable and generous, and yet shrewd and cautious; pugnacious when his art was slighted or his rights were infringed; generous in the extreme to his wife and children...",
+        "sourceId": "bach-forkel-biography-1802",
+        "sourceLabel": "Forkel, Life of J. S. Bach (1802)",
+        "whyItRevealsThem": "Captures the whole paradoxical man—patient father teaching twelve children harpsichord while refusing to take disrespect from Leipzig bureaucrats."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Forkel, On J. S. Bach's Life, Genius, and Works (1802)",
+        "sourceId": "bach-forkel-biography-1802",
+        "note": "The original eyewitness-sourced portrait built straight from letters of his surviving sons."
+      },
+      {
+        "title": "Spitta, Life of Bach Vol. I (Archival Records)",
+        "sourceId": "bach-spitta-vol1-1899",
+        "note": "Read the Arnstadt street-brawl consistory minutes ('zippelfagottist' insult!) and early organ adventures."
+      }
+    ]
+  }
 }

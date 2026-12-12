@@ -1,0 +1,215 @@
+{
+  "slug": "samuel-pepys",
+  "name": "Samuel Pepys",
+  "epithet": "The Shorthand Diarist Who Saved London's Fire Warnings, Buried His Parmesan Cheese, and Rebuilt the Royal Navy",
+  "lifespan": "1633–1703",
+  "birthYear": 1633,
+  "deathYear": 1703,
+  "eraBand": "Renaissance & Early Modern",
+  "era": "English Restoration / Stuart Naval Administration",
+  "region": "London & Huntingdonshire, England",
+  "roles": ["Chief Secretary to the Admiralty", "President of the Royal Society", "Diarist"],
+  "editorialStance": "Honest Scrutiny: Unvarnished Everyday Life",
+  "summary": "Remembered vaguely as a gossipy Restoration rake ending sentences with 'and so to bed,' Samuel Pepys was actually a brilliant, self-made civil servant whose shorthand cipher diary recorded the Great Plague, the Fire of London, Newton's Royal Society presidency, and breathtakingly honest personal flaws.",
+  "leadThesis": "If Samuel Pepys's six locked shorthand volumes in Magdalene College, Cambridge, had never been deciphered in the 1820s, history would remember him solely as the hardworking tailor's son who modernized Royal Navy administration and stood alongside Isaac Newton as President of the Royal Society. Because his cipher Diary survived completely uncut from 1660 to 1669, we get history's most astonishing double exposure: the heroic public official riding to warn Charles II as the Great Fire consumed London—side by side with the petty, music-obsessed, unfaithful, anxious husband burying his pricey Parmesan cheese in the garden.",
+  "portraitInitials": "SP",
+  "portrait": {
+    "image": "/images/portraits/samuel-pepys.jpg",
+    "alt": "Portrait of Samuel Pepys painted by John Hayls in 1666",
+    "caption": "Samuel Pepys holding his song 'Beauty Retire', by John Hayls (1666)",
+    "credit": "John Hayls (1666), National Portrait Gallery / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samuel_Pepys.jpg"
+  },
+  "accentColor": "#2F4568",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "The Tailor's Son Who Built Modern Civil Service",
+      "body": "Born the fifth child of a London tailor, Samuel Pepys survived bladder-stone surgery without anesthesia at twenty-five and rose purely on organizational genius, literacy, and patronage to become Clerk of the Acts and later Secretary of the Admiralty."
+    },
+    {
+      "title": "Shelton's Shorthand & Polyglot Code",
+      "body": "Pepys wrote his 1.27-million-word diary in Thomas Shelton's shorthand cipher—switching into mangled Spanish, French, and Latin whenever recording embarrassments or infidelity so his wife Elizabeth or servants could never read it."
+    },
+    {
+      "title": "1665–1667 Crises of Stuart England",
+      "body": "Within three years Pepys stayed at his London Navy desk while 100,000 died in the Great Plague (1665), organized sailors to blow up firebreaks during the Great Fire of London (1666), and answered Parliament alone when the Dutch burned English warships at Medway (1667)."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Providence, Survivor Gratitude, and Moral Wrestling in Cipher",
+    "summary": "Pepys was no mystic saint, yet he kept an annual solemn anniversary dinner praising God for sparing his life from his painful 1658 stone operation, wept during church music, and wrestled awkwardly in cipher between churchgoing conscience and appetite.",
+    "experiences": [
+      {
+        "title": "His Annual Thanksgiving Over Surviving Stone Surgery (1658)",
+        "date": "Every March 26 (1660–1669)",
+        "detail": "Having endured agonizing pre-anesthesia lithotomy surgery in 1658 (keeping the walnut-sized stone in a custom velvet case), Pepys observed March 26 every year with fasting, prayer, and deep gratitude to Providence.",
+        "sourceId": "pepys-diary-1660-opening"
+      },
+      {
+        "title": "Staying at His Post Through the Great Plague (1665)",
+        "date": "August–November 1665",
+        "detail": "While aristocrats fled London, Pepys stayed managing Navy victualling, haunted by 'buried of the plague seven or eight in a day' on his own street yet steadily commending himself and Elizabeth to God's keeping.",
+        "sourceId": "pepys-diary-complete"
+      },
+      {
+        "title": "May 31, 1669: Closing the Diary in Dread of Blindness",
+        "date": "May 31, 1669",
+        "detail": "Terrified his worsening eyesight meant permanent blindness, Pepys ended nine unbroken years of daily writing with a poignant farewell resembling death itself—though ironically he lived another thirty-four years with spectacles.",
+        "sourceId": "pepys-diary-1669-closing",
+        "quote": "And thus ends all that I doubt I shall ever be able to do with my own eyes in the keeping of my journal... so I betake myself to that course, which is almost as much as to see myself go into my grave..."
+      }
+    ],
+    "whyItMatters": "Omitting Pepys's genuine moral struggle and survivor piety turns the Diary into cheap scandal; keeping both his guilt and his gratitude lets us meet a recognizably conflicted seventeenth-century soul."
+  },
+  "timeline": [
+    {
+      "date": "1633–1658",
+      "title": "London Tailor's Son, Cambridge & Near-Fatal Lithotomy",
+      "detail": "Attends St. Paul's School, watches Charles I's execution at fifteen, graduates Magdalene College Cambridge, marries Elizabeth St Michel, and survives bladder-stone removal.",
+      "sourceId": "pepys-diary-1660-opening"
+    },
+    {
+      "date": "1660",
+      "title": "Opens Shorthand Diary & Sails for King Charles II",
+      "detail": "Starts his diary on January 1, 1660, sails on HMS Naseby to bring Charles II home to England, and joins the Navy Board.",
+      "sourceId": "pepys-diary-1660-opening"
+    },
+    {
+      "date": "1665–1667",
+      "title": "Great Plague, Great Fire & Medway Inquiry",
+      "detail": "Rises early Sept 2, 1666 to alert the King and coordinate naval firebreaks; later defends Admiralty accounts brilliantly before a hostile House of Commons.",
+      "sourceId": "pepys-diary-complete"
+    },
+    {
+      "date": "1669–1703",
+      "title": "Closes Diary, President of Royal Society & Newton's Principia",
+      "detail": "Loses wife Elizabeth shortly after a French tour in 1669, builds a landmark library, and as President of the Royal Society signs the 1686 Imprimatur approving Newton's Principia.",
+      "sourceId": "pepys-diary-1669-closing"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "merely-frivolous-gossip",
+      "claim": "Pepys was just an idle Restoration playboy who spent his days drinking, chasing actresses, and jotting trivia.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "That flattens a tireless administrator who rose at 4 AM, taught himself arithmetic at twenty-nine just to catch corrupt Navy contractors, stayed in London through plague and fire, and championed Royal Society science.",
+      "analysis": "True, Pepys never skipped a London playhouse if work allowed—yet his own daily ledger shows months of exhausting dockyard inspections, double-entry auditing, and lonely bravery defending naval budgets in Parliament.",
+      "primaryEvidence": [
+        {
+          "quote": "He communicated the king's wishes to the Lord Mayor, and he saved the Navy Office by having up workmen from Woolwich and Deptford Dockyards to pull down the houses around, and so prevent the spread of the flames.",
+          "sourceId": "pepys-diary-1660-opening",
+          "sourceLabel": "Wheatley Edition Introduction & Pepys Record",
+          "date": "1666",
+          "originalLanguage": "en",
+          "contextNote": "Pepys's decisive coolness during the Great Fire saved crucial naval archives while City magistrates panicked."
+        }
+      ]
+    },
+    {
+      "id": "self-incriminating-infidelity",
+      "claim": "Pepys's own Diary reveals persistent marital infidelity, workplace favors, and petty jealousy.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Completely corroborated by Pepys's own pen: his encrypted entries unsparingly document his repeated betrayal of his wife Elizabeth, his delight in taking discreet 'gifts' from grateful merchants, and furious household quarrels.",
+      "analysis": "Because Pepys wrote solely for himself, there is zero self-censorship. He records kissing maids behind closed doors in awkward French-Spanish code, catching his wife's tears, and feeling ashamed—forcing readers to see how public competence and private selfishness coexist inside one person.",
+      "primaryEvidence": [
+        {
+          "quote": "...I led her into a little blind alehouse within the walls, and there she and I alone fell to talk and baiser la and toker su mammailles...",
+          "sourceId": "pepys-diary-1669-closing",
+          "sourceLabel": "Pepys Diary (1669 Entry)",
+          "date": "1669",
+          "originalLanguage": "en",
+          "contextNote": "Pepys routinely switched into French/Spanish dog-Latin in cipher whenever documenting infidelity he knew was wrong."
+        }
+      ]
+    },
+    {
+      "id": "and-so-to-bed-cliche",
+      "claim": "Pepys ended virtually every entry with a cheerful 'And so to bed' catchphrase.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "It was real—appearing hundreds of times across 1.27 million words—but served as a tired clerk's ledger sign-off after sixteen-hour workdays rather than a breezy punchline.",
+      "analysis": "Reading the diary straight through shows 'And so to bed' closing nights filled with toothaches, plague deaths, unpaid seamen rioting outside his door, and cold winter nights.",
+      "primaryEvidence": [
+        {
+          "quote": "So to bed, and my wife had a very bad night of it through wind and cold.",
+          "sourceId": "pepys-diary-complete",
+          "sourceLabel": "Diary of Samuel Pepys (January 2–3, 1660)",
+          "date": "1660-01-03",
+          "originalLanguage": "en",
+          "contextNote": "Opening pages immediately show the domestic grit behind the famous closing phrase."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Burying His Parmesan Cheese During the Great Fire (September 4, 1666)",
+      "date": "1666-09-04",
+      "sourceId": "pepys-diary-complete",
+      "sourceLabel": "The Diary of Samuel Pepys",
+      "quote": "did dig another, and put our wine in it; and I my Parmazan cheese, as well as my wine and some other things.",
+      "commentary": "With London burning around him, Pepys calmly evacuates his official papers by boat—then digs a trench in the garden for luxury Italian cheese."
+    },
+    {
+      "title": "Closing His Diary Forever (May 31, 1669)",
+      "date": "1669-05-31",
+      "sourceId": "pepys-diary-1669-closing",
+      "sourceLabel": "Diary of Samuel Pepys — Complete 1669",
+      "quote": "And thus ends all that I doubt I shall ever be able to do with my own eyes in the keeping of my journal, I being not able to do it any longer, having done now so long as to undo my eyes almost every time that I take a pen in my hand...",
+      "commentary": "One of the most moving farewells in English prose."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Unfiltered Life Inside Seventeenth-Century London",
+    "intro": "No other figure in our entire 24-person archive wrote so candidly without any intention of public readers ever seeing a word—preserving marriage fights, absurd luxuries, eye pain, and tender moments alike.",
+    "glimpses": [
+      {
+        "title": "Saving His Wine and Parmesan Cheese From the Great Fire",
+        "date": "September 4, 1666",
+        "setting": "His smoke-filled backyard garden off Seething Lane",
+        "excerpt": "did dig another, and put our wine in it; and I my Parmazan cheese, as well as my wine and some other things... This afternoon, sitting melancholy with Sir W. Pen in our garden...",
+        "sourceId": "pepys-diary-complete",
+        "sourceLabel": "The Diary of Samuel Pepys (Sept 4, 1666)",
+        "whyItRevealsThem": "Between advising King Charles II and pulling down burning buildings, Pepys's eye zooms right into his stomach and garden trench."
+      },
+      {
+        "title": "Guilt, Domestic Tenderness, and Polyglot Whispering",
+        "date": "1667–1669",
+        "setting": "Working in his home office with his wife ill upstairs",
+        "excerpt": "Up, and my wife, poor wretch, still in pain, and then to dress myself and down to my chamber to settle some papers, and thither come to me Willet with an errand from her mistress...",
+        "sourceId": "pepys-diary-complete",
+        "sourceLabel": "The Diary of Samuel Pepys",
+        "whyItRevealsThem": "'My wife, poor wretch' (used affectionately) sitting two lines before a flirtation captures Pepys's divided heart better than any biographer could."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Diary of Samuel Pepys — Complete 1660",
+        "sourceId": "pepys-diary-1660-opening",
+        "note": "Start here for a manageable year-long slice—watching the King return to England alongside Pepys buying his first new coat."
+      },
+      {
+        "title": "Diary of Samuel Pepys — Complete 1669",
+        "sourceId": "pepys-diary-1669-closing",
+        "note": "His dramatic final five months leading up to the heartbreaking May 31 farewell."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Pepys was no lightweight gossip: he built disciplined accounting, naval officer exams, and institutional competence out of chaotic Restoration corruption.",
+      "His Diary is our sharpest eyewitness record of London's Great Plague, the Fire of 1666, and early Royal Society science."
+    ],
+    "whatSurvivesScrutiny": [
+      "His own diary convicts him of serial infidelity toward his devoted wife Elizabeth, accepting lucrative 'fees' from navy suppliers, and occasional spite toward subordinates.",
+      "Even his deep remorse rarely stopped him from repeating temptations once fear passed."
+    ],
+    "closingSynthesis": "Because Pepys turned a mirror on himself without cosmetics, reading him cures every easy illusion: the same man who saved Navy offices and championed Newton could also sneak drinks in dark alleys and bury Parmesan cheese in panic."
+  },
+  "sourceIds": [
+    "pepys-diary-complete",
+    "pepys-diary-1660-opening",
+    "pepys-diary-1669-closing"
+  ]
+}

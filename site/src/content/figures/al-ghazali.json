@@ -1,0 +1,216 @@
+{
+  "slug": "al-ghazali",
+  "name": "Al-Ghazali",
+  "epithet": "The Renowned Baghdad Professor Struck Mute Until He Abandoned Prestige for the Desert Path",
+  "lifespan": "c. 1058–1111 CE",
+  "birthYear": 1058,
+  "deathYear": 1111,
+  "eraBand": "Medieval",
+  "era": "Seljuk Golden Age / Abbasid Baghdad & Khorasan",
+  "region": "Baghdad, Damascus, Jerusalem & Tus (Persia)",
+  "roles": ["Nizamiyya Jurist & Rector", "Sufi Mystic & Philosopher"],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "Frequently blamed in pop histories for 'killing Islamic science,' Al-Ghazali actually defended mathematics and astronomy against sloppy dogmatism while documenting a astonishing nervous breakdown in Baghdad that drove him away from fame into ten years of quiet spiritual search.",
+  "leadThesis": "At thirty-three, Abu Hamid al-Ghazali held the most prestigious academic chair in the Islamic world at Baghdad's Nizamiyya college, lecturing to hundreds of students and advising the Seljuk court. Then in 1095, as he confessed honestly in Al-Munqidh min al-Dalal ('The Confessions of Al Ghazzali'), conscience hit like a paralysis: he saw his own famous piety was actually fueled by vanity and applause. Struck physically mute in front of his pupils, he walked away from Baghdad in secret for a decade of wandering across Damascus, Jerusalem, and Mecca before synthesizing mysticism, law, and reason.",
+  "portraitInitials": "AG",
+  "portrait": {
+    "image": "/images/portraits/al-ghazali.png",
+    "alt": "Portrait drawing of Al-Ghazali by Kahlil Gibran, 1917",
+    "caption": "Portrait of Al-Ghazali by Kahlil Gibran (1917)",
+    "credit": "Kahlil Gibran (1917), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Ghazali_by_Khalil_Gibran.png"
+  },
+  "accentColor": "#2F5E5B",
+  "readTimeMinutes": 9,
+  "historicalContext": [
+    {
+      "title": "Baghdad at the Peak of Seljuk Power",
+      "body": "Born in Tus (northeastern Iran), Al-Ghazali rose under Grand Vizier Nizam al-Mulk to lead Baghdad's premier university during ferocious intellectual rivalry between Sunni theologians, Aristotelian philosophers (Avicenna's followers), Ismaili batinis, and Sufi mystics."
+    },
+    {
+      "title": "The Famous Midlife Breakdown of 1095",
+      "body": "Unmasked by his own interior scrutiny, Al-Ghazali realized he was teaching purely for wealth and reputation—suffering six months of psychosomatic muteness and inability to swallow food before renouncing his chair on the pretext of pilgrimage to Mecca."
+    },
+    {
+      "title": "Validating Mathematics & Logic Explicitly",
+      "body": "Modern myths claiming Al-Ghazali outlawed science ignore Chapter III of his own Deliverance from Error, where he explicitly condemns ignorant believers who attack mathematical astronomy or geometry in the name of religion, calling such attacks harmful to faith itself."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Epistemological Crisis, Muteness, and the Mystic Light (Dhawq)",
+    "summary": "Long before Descartes's evil-demon doubt, Al-Ghazali spent months trapped in total skepticism over whether sense perception or reason could ever be trusted—finding deliverance only in what he called a divine 'light which God cast into my breast,' followed later by lived Sufi transformation.",
+    "experiences": [
+      {
+        "title": "Deliverance from Radical Skepticism",
+        "date": "c. 1077–1085 CE",
+        "detail": "Realizing that neither sensory illusions nor mathematical axioms could validate themselves in a circular chain, young Al-Ghazali suffered two months of total inner paralysis until a grace beyond argument restored trust in primary first truths.",
+        "sourceId": "ghazali-confessions-1909"
+      },
+      {
+        "title": "The Chains on His Tongue in Baghdad (1095 CE)",
+        "date": "July–November 1095 CE",
+        "detail": "Convinced his academic stardom was hollow vanity yet reluctant to abandon Baghdad comfort, Al-Ghazali found his tongue physically locked when trying to lecture and his appetite completely gone—leaving doctors baffled until he gave up his post and wealth.",
+        "sourceId": "ghazali-confessions-1909",
+        "quote": "God caused an impediment to chain my tongue and prevented me from lecturing. Vainly I desired, in the interest of my pupils, to go on with my teaching, but my mouth became dumb."
+      },
+      {
+        "title": "True Alchemical Transformation of the Heart",
+        "date": "c. 1105 CE",
+        "detail": "Writing The Alchemy of Happiness in his final years, Al-Ghazali mapped four disciplines of self-knowledge—turning the heart away from transient animal impulses toward spiritual clarity and joy in God, even defending music and harmony as real aids to worship.",
+        "sourceId": "ghazali-alchemy-happiness-1910",
+        "quote": "...real self-knowledge consists in knowing the following things : What art thou in thyself, and from whence hast thou come ? Whither art thou going, and for what purpose hast thou come to tarry here..."
+      }
+    ],
+    "whyItMatters": "Without understanding Al-Ghazali's radical skepticism and his six-month Baghdad collapse, his attack on arrogant metaphysics looks like reactionary anti-intellectualism; in truth he was a brilliant insider demanding lived honesty over hollow academic performance."
+  },
+  "timeline": [
+    {
+      "date": "c. 1058 CE",
+      "title": "Born in Tus, Khorasan",
+      "detail": "Orphaned young with his brother Ahmad (who also became a famous Sufi teacher) and educated in Nishapur under Imam al-Haramayn al-Juwayni.",
+      "sourceId": "ghazali-confessions-1909"
+    },
+    {
+      "date": "1091–1095 CE",
+      "title": "Rector of the Nizamiyya College in Baghdad",
+      "detail": "Writes The Incoherence of the Philosophers and enjoys unrivaled fame—before collapsing in a crisis of motive and slipping out of Baghdad.",
+      "sourceId": "ghazali-confessions-1909"
+    },
+    {
+      "date": "1095–1106 CE",
+      "title": "Ten Years of Wandering & The Revival of the Religious Sciences",
+      "detail": "Lives anonymously sweeping rooms in Damascus mosques, prays in Jerusalem and Hebron, performs Hajj, and writes his 40-book Ihya' Ulum al-Din and Kimiya-yi Sa'adat.",
+      "sourceId": "ghazali-alchemy-happiness-1910"
+    },
+    {
+      "date": "1107–1111 CE",
+      "title": "Brief Return to Teaching, Confessions & Death in Tus",
+      "detail": "Briefly returns to Nishapur to teach, pens his autobiographical Deliverance from Error, and retires to a small Sufi lodge in Tus until his death in December 1111.",
+      "sourceId": "ghazali-confessions-1909"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "ghazali-killed-islamic-science",
+      "claim": "Al-Ghazali single-handedly destroyed Islamic science and outlawed mathematics and natural inquiry.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "This popular Neil deGrasse Tyson / Enlightenment-era meme directly contradicts Al-Ghazali's own writings, where he fiercely warns fellow Muslims NOT to deny mathematical or astronomical demonstrations like eclipses.",
+      "analysis": "Al-Ghazali wrote a respected textbook explaining Aristotelian logic, championed natural observation, and in Al-Munqidh min al-Dalal explicitly mocked pious zealots who thought defending religion meant rejecting geometry or eclipse calculations—only objecting when philosophers claimed metaphysics proved eternity of the world or denied bodily resurrection.",
+      "primaryEvidence": [
+        {
+          "quote": "A grievous crime indeed against religion has been committed by the man who imagines that Islam is defended by the denial of the mathematical sciences, seeing that there is nothing in these sciences opposed to truth.",
+          "sourceId": "ghazali-confessions-1909",
+          "sourceLabel": "Al-Ghazali, Deliverance from Error / Confessions (ch. III)",
+          "date": "c. 1107 CE",
+          "originalLanguage": "ar",
+          "contextNote": "Al-Ghazali actually defended empirical astronomy and mathematics centuries before Galileo cited the exact same principle."
+        }
+      ]
+    },
+    {
+      "id": "anti-philosophical-zealot",
+      "claim": "Al-Ghazali hated all philosophy out of blind dogmatism without understanding it.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Before refuting a single philosophical thesis, he taught himself all of Avicenna's logic and physics alone in his spare time and published an exposition so fair that Latin scholastics mistook him for a strict Aristotelian.",
+      "analysis": "Al-Ghazali insisted you cannot refute any discipline until you master it better than its own adepts—producing Maqasid al-Falasifa (Intentions of the Philosophers), which European scholars translated in Toledo alongside Avicenna and Averroes.",
+      "primaryEvidence": [
+        {
+          "quote": "...for by them that you obtain rain, it is by them that you receive your subsistence. Such were the Companions of the Cave...",
+          "sourceId": "ghazali-confessions-1909",
+          "sourceLabel": "Al-Ghazali, The Confessions",
+          "date": "c. 1107 CE",
+          "originalLanguage": "ar",
+          "contextNote": "Distinguishes rigorous examination of intellectual sects from blind acceptance of authority (taqlid)."
+        }
+      ]
+    },
+    {
+      "id": "tension-philosophy-and-mysticism",
+      "claim": "Did Al-Ghazali subordinate rational inquiry to mystical certainty and orthodoxy?",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Yes—especially regarding metaphysics: he argued reason can recognize its own boundaries, while genuine direct tasting (dhawq) of divine reality belongs to spiritual purification rather than syllogisms alone.",
+      "analysis": "In both Confessions and The Alchemy of Happiness, Al-Ghazali openly limits speculative metaphysics while opening a rich inner universe of psychology, moral habit, and music—triggering the brilliant century-long debate with Ibn Rushd (Averroes) in Andalusia.",
+      "primaryEvidence": [
+        {
+          "quote": "The highest function of the soul of man is the perception of truth ; in this accordingly it finds its special delight.",
+          "sourceId": "ghazali-alchemy-happiness-1910",
+          "sourceLabel": "Al-Ghazali, The Alchemy of Happiness",
+          "date": "c. 1105 CE",
+          "originalLanguage": "fa",
+          "contextNote": "Treats intellect and spiritual awakening as partners in knowing God, not bitter enemies."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "When His Famous Voice Broke in Baghdad (1095)",
+      "date": "c. 1107 CE",
+      "sourceId": "ghazali-confessions-1909",
+      "sourceLabel": "The Confessions of Al Ghazzali",
+      "quote": "God caused an impediment to chain my tongue and prevented me from lecturing... my mouth became dumb. The silence to which I was condemned cast me into a violent despair ; my stomach became weak ; I lost all appetite...",
+      "commentary": "Few medieval thinkers ever wrote with such raw physical honesty about burnout, hypocrisy, and conversion."
+    },
+    {
+      "title": "The Alchemy of Knowing Oneself",
+      "date": "c. 1105 CE",
+      "sourceId": "ghazali-alchemy-happiness-1910",
+      "sourceLabel": "The Alchemy of Happiness",
+      "quote": "But real self-knowledge consists in knowing the following things : What art thou in thyself, and from whence hast thou come ? Whither art thou going, and for what purpose hast thou come to tarry here...",
+      "commentary": "The central questions uniting Al-Ghazali's ethics, psychology, and contemplation."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "The Burned-Out Star Who Packed His Bags in Secret",
+    "intro": "Al-Ghazali's autobiographical Confessions reads astonishingly like a modern memoir of impostor syndrome, midlife reckoning, and giving up celebrity to recover an authentic life.",
+    "glimpses": [
+      {
+        "title": "Pretending to Pack for Mecca Just to Escape Baghdad",
+        "date": "1095 CE",
+        "setting": "Secretly winding up his Baghdad household before fleeing fame",
+        "excerpt": "The silence to which I was condemned cast me into a violent despair ; my stomach became weak ; I lost all appetite ; I could neither swallow a morsel of bread nor drink a drop of water.",
+        "sourceId": "ghazali-confessions-1909",
+        "sourceLabel": "The Confessions of Al Ghazzali",
+        "whyItRevealsThem": "Admitting his body literally rebelled against his dishonest ambition reveals how deeply hypocrisy agonized him."
+      },
+      {
+        "title": "Defending Music & Harmony Against Joyless Legalists",
+        "date": "c. 1105 CE",
+        "setting": "Chapter V of The Alchemy of Happiness",
+        "excerpt": "...the eye finds delight in beautiful objects, and the ear in hearing harmonious sounds. The highest function of the soul of man is the perception of truth...",
+        "sourceId": "ghazali-alchemy-happiness-1910",
+        "sourceLabel": "The Alchemy of Happiness (Ch. V)",
+        "whyItRevealsThem": "Contrary to austere clichés, Al-Ghazali argued beauty, poetry, and song can unlock awe and spiritual longing in human hearts."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Confessions of Al Ghazzali (Complete)",
+        "sourceId": "ghazali-confessions-1909",
+        "note": "Short, electric read—can be finished in a single evening and stands beside Augustine's Confessions."
+      },
+      {
+        "title": "The Alchemy of Happiness",
+        "sourceId": "ghazali-alchemy-happiness-1910",
+        "note": "Especially chapters V–VIII on music as an aid to religious life, self-examination, marriage, and love."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "He did not kill Islamic science or ban mathematics—he explicitly rebuked believers who attacked mathematical astronomy or natural proofs.",
+      "Rather than an intolerant recluse, he walked away from power because he refused to keep selling shallow orthodoxy for applause."
+    ],
+    "whatSurvivesScrutiny": [
+      "His occasionalist critique of necessary secondary causation, brilliantly nuanced on its own terms, did spark long debates with Ibn Rushd and later critics about the status of natural philosophy.",
+      "After leaving Baghdad in secrecy, he felt guilt over briefly disrupting his family's security before settling into quiet life back in Khorasan."
+    ],
+    "closingSynthesis": "Al-Ghazali remains one of the bravest intellectual autobiographers of the Middle Ages—a star scholar who gave away his podium when he caught himself worshiping fame."
+  },
+  "sourceIds": [
+    "ghazali-confessions-1909",
+    "ghazali-alchemy-happiness-1910",
+    "ghazali-inward-awakening-archival"
+  ]
+}

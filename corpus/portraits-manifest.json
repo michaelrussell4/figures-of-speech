@@ -1,0 +1,170 @@
+{
+  "socrates": {
+    "image": "/images/portraits/socrates.jpg",
+    "license": "Public domain",
+    "artist": "Copy of Lysippos (?)",
+    "date": "1 st century AD date QS:P,+050-00-00T00:00:00Z/7",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+  },
+  "marcus-aurelius": {
+    "image": "/images/portraits/marcus-aurelius.jpg",
+    "license": "Public domain",
+    "artist": "Historical work / unknown artist",
+    "date": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_Munich.jpg"
+  },
+  "anthony-the-great": {
+    "image": "/images/portraits/anthony-the-great.png",
+    "license": "Public domain",
+    "artist": "Michael Damaskinos",
+    "date": "between 1550 and 1593 date QS:P,+1550-00-00T00:00:00Z/7,P131",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_(Damaskinos).png"
+  },
+  "augustine-of-hippo": {
+    "image": "/images/portraits/augustine-of-hippo.jpg",
+    "license": "Public domain",
+    "artist": "Philippe de Champaigne",
+    "date": "between circa 1645 and circa 1650 date QS:P571,+1650-00-00T0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg"
+  },
+  "boethius": {
+    "image": "/images/portraits/boethius.jpg",
+    "license": "Public domain",
+    "artist": "Historical work / unknown artist",
+    "date": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boethius_initial_consolation_philosophy.jpg"
+  },
+  "al-ghazali": {
+    "image": "/images/portraits/al-ghazali.png",
+    "license": "Public domain",
+    "artist": "Kahlil Gibran",
+    "date": "1917",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Ghazali_by_Khalil_Gibran.png"
+  },
+  "hildegard-of-bingen": {
+    "image": "/images/portraits/hildegard-of-bingen.jpg",
+    "license": "Public domain",
+    "artist": "Unknown author Unknown author",
+    "date": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg"
+  },
+  "joan-of-arc": {
+    "image": "/images/portraits/joan-of-arc.jpg",
+    "license": "Public domain",
+    "artist": "Historical work / unknown artist",
+    "date": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg"
+  },
+  "christopher-columbus": {
+    "image": "/images/portraits/christopher-columbus.jpg",
+    "license": "Public domain",
+    "artist": "Sebastiano del Piombo",
+    "date": "before 1519 date QS:P,+1519-00-00T00:00:00Z/7,P1326,+1519-00",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"
+  },
+  "thomas-more": {
+    "image": "/images/portraits/thomas-more.jpg",
+    "license": "Public domain",
+    "artist": "Hans Holbein the Younger",
+    "date": "1527",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg"
+  },
+  "michel-de-montaigne": {
+    "image": "/images/portraits/michel-de-montaigne.jpg",
+    "license": "Public domain",
+    "artist": "Antoine Maurin / François-Séraphin Delpech",
+    "date": "19 th century date QS:P571,+1850-00-00T00:00:00Z/7",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michel_de_Montaigne_1.jpg"
+  },
+  "galileo-galilei": {
+    "image": "/images/portraits/galileo-galilei.jpg",
+    "license": "Public domain",
+    "artist": "Justus Sustermans",
+    "date": "between 1636 and 1640 date QS:P571,+1650-00-00T00:00:00Z/7,P",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg"
+  },
+  "blaise-pascal": {
+    "image": "/images/portraits/blaise-pascal.jpg",
+    "license": "Public domain",
+    "artist": "unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691 [réf. nécessaire] .",
+    "date": "circa 1690 date QS:P571,+1690-00-00T00:00:00Z/9,P1480,Q57279",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG"
+  },
+  "samuel-pepys": {
+    "image": "/images/portraits/samuel-pepys.jpg",
+    "license": "Public domain",
+    "artist": "John Hayls",
+    "date": "1666",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samuel_Pepys.jpg"
+  },
+  "isaac-newton": {
+    "image": "/images/portraits/isaac-newton.jpg",
+    "license": "Public domain",
+    "artist": "Godfrey Kneller",
+    "date": "1689",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg"
+  },
+  "gottfried-wilhelm-leibniz": {
+    "image": "/images/portraits/gottfried-wilhelm-leibniz.jpg",
+    "license": "Public domain",
+    "artist": "Christoph Bernhard Francke",
+    "date": "before 1729 date QS:P571,+1729-00-00T00:00:00Z/7,P1326,+1729",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gottfried_Wilhelm_Leibniz,_Bernhard_Christoph_Francke.jpg"
+  },
+  "johann-sebastian-bach": {
+    "image": "/images/portraits/johann-sebastian-bach.jpg",
+    "license": "Public domain",
+    "artist": "Elias Gottlob Haussmann",
+    "date": "1748 date QS:P571,+1748-00-00T00:00:00Z/9",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+  },
+  "johnny-appleseed": {
+    "image": "/images/portraits/johnny-appleseed.png",
+    "license": "Public domain",
+    "artist": "Unknown author",
+    "date": "1855",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnny_Appleseed_1855.png"
+  },
+  "brigham-young": {
+    "image": "/images/portraits/brigham-young.jpg",
+    "license": "Public domain",
+    "artist": "Charles William Carter",
+    "date": "between 1866 and 1877 date QS:P,+1850-00-00T00:00:00Z/7,P131",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brigham_Young_by_Charles_William_Carter.jpg"
+  },
+  "joseph-smith": {
+    "image": "/images/portraits/joseph-smith.jpg",
+    "license": "Public domain",
+    "artist": "Likely William Warner Major see https://web.archive.org/web/20230122022915/http://silverepicent.com/photofound/photofoun",
+    "date": "circa 1842 date QS:P,+1842-00-00T00:00:00Z/9,P1480,Q5727902",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Smith,_Jr._portrait_owned_by_Joseph_Smith_III.jpg"
+  },
+  "frederick-douglass": {
+    "image": "/images/portraits/frederick-douglass.jpg",
+    "license": "Public domain",
+    "artist": "George Kendall Warren",
+    "date": "circa 1879 date QS:P,+1879-00-00T00:00:00Z/9,P1480,Q5727902",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg"
+  },
+  "oscar-wilde": {
+    "image": "/images/portraits/oscar-wilde.jpg",
+    "license": "Public domain",
+    "artist": "Napoleon Sarony",
+    "date": "circa 1882 date QS:P,+1882-00-00T00:00:00Z/9,P1480,Q5727902",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg"
+  },
+  "napoleon-hill": {
+    "image": "/images/portraits/napoleon-hill.jpg",
+    "license": "Public domain",
+    "artist": "Unknown author Unknown author",
+    "date": "1904",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napoleon_Hill_headshot.jpg"
+  },
+  "mother-teresa": {
+    "image": "/images/portraits/mother-teresa.jpg",
+    "license": "Public domain",
+    "artist": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
+    "date": "16 December 1985",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Mother_Teresa_of_Calcutta_with_Sister_Priscilla_in_Oval_Office_-_DPLA_-_8eecb8f96742ffa50f67ef956b8f2e35.jpg"
+  }
+}

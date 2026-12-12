@@ -8,7 +8,11 @@
   "eraBand": "Enlightenment & Baroque",
   "era": "Restoration England & Scientific Revolution",
   "region": "Woolsthorpe / Cambridge / London",
-  "roles": ["Lucasian Professor of Mathematics", "President of the Royal Society", "Master of the Royal Mint"],
+  "roles": [
+    "Lucasian Professor of Mathematics",
+    "President of the Royal Society",
+    "Master of the Royal Mint"
+  ],
   "editorialStance": "Reappraisal: Full Manuscript Record",
   "summary": "Modern textbooks sanitize Sir Isaac Newton into a purely secular clockwork physicist hit on the head by an apple. His own manuscripts at The Newton Project, Principia's General Scholium, and his Prophecies of Daniel reveal a man who wrote far more on alchemy and biblical apocalypse than on physics—and hunted counterfeiters ruthlessly.",
   "leadThesis": "When John Maynard Keynes purchased Newton's long-hidden Portsmouth papers at Sotheby's in 1936, he famously concluded Newton was 'not the first of the age of reason' but 'the last of the magicians.' Our primary corpus—combining Newton's Principia, Opticks, Observations upon the Prophecies of Daniel, and The Newton Project's Latin and English manuscripts—shows a single fiercely unified mind: Newton believed gravity, light, alchemical 'vegetation,' and Daniel's prophecies were all different chapters of one divine prisca sapientia (ancient wisdom) lost after Eden.",
@@ -160,5 +164,49 @@
     "newton-project-them00001",
     "newton-project-alchemical-catalog",
     "newton-project-mint-catalog"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/isaac-newton.jpg",
+    "alt": "Oil portrait of Isaac Newton at age 46 by Godfrey Kneller, 1689",
+    "caption": "Sir Isaac Newton by Godfrey Kneller (1689)",
+    "credit": "Sir Godfrey Kneller (1689), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Reluctant Author, Meticulous Clerk, and Midnight Scholar",
+    "intro": "Far from purely abstract mathematics, Newton spent thirty years running the Royal Mint catching counterfeiters like William Chaloner—bringing the same obsessive ink-stained ledger discipline to coins, prophecies, and Opticks alike.",
+    "glimpses": [
+      {
+        "title": "Obsessive Precision in His Own Royal Mint Ledgers",
+        "date": "c. 1711–1715",
+        "setting": "Master of the Royal Mint, Tower of London",
+        "excerpt": "Holograph table of receipts and expenditure for each year...",
+        "sourceId": "newton-project-mint-catalog",
+        "sourceLabel": "The Newton Project — Mint Papers Catalog",
+        "whyItRevealsThem": "Newton wasn't an absent-minded professor drifting in clouds: he turned his mind just as fiercely onto silver coinage standards and Treasury receipts."
+      },
+      {
+        "title": "Patient Experimental Revision to His Very Last Years",
+        "date": "1721 / Published 1730",
+        "setting": "Correcting the Third Edition of Opticks by hand",
+        "excerpt": "...from the Third Edition, as it was corrected by the Author's own Hand, and left before his Death with the Bookseller.",
+        "sourceId": "newton-opticks-1704",
+        "sourceLabel": "Opticks (Preface / Frontmatter)",
+        "whyItRevealsThem": "Even into his eighties, Newton kept tinkering directly with wording, prisms, and speculative Queries right until death."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Opticks (Complete English Edition with Queries)",
+        "sourceId": "newton-opticks-1704",
+        "note": "Much more accessible than Principia—read the closing Queries to watch Newton muse aloud on light, matter, and God."
+      },
+      {
+        "title": "Theological Manuscript THEM00001 (Latin + EN Companion)",
+        "sourceId": "newton-project-them00001",
+        "note": "A rare window into the private historical-prophetic notebooks Newton locked inside a trunk."
+      }
+    ]
+  }
 }

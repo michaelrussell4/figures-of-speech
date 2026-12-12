@@ -21,6 +21,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Setup Python with uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Generate EPUB 3 downloads
+        run: uv run figures-of-speech export-epub
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:

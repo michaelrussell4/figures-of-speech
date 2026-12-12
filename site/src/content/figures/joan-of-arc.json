@@ -8,7 +8,10 @@
   "eraBand": "Medieval",
   "era": "Hundred Years' War / Late Medieval France",
   "region": "Domrémy / Orléans / Reims / Rouen",
-  "roles": ["French Military Standard-Bearer", "Defendant at the 1431 Rouen Trial"],
+  "roles": [
+    "French Military Standard-Bearer",
+    "Defendant at the 1431 Rouen Trial"
+  ],
   "editorialStance": "Reappraisal: Verbatim Trial Record",
   "summary": "Almost uniquely among medieval commoners, Joan of Arc's own spoken words survive verbatim in the 1431 Rouen trial transcripts—shattering stereotypes of a delirious teen fanatic and revealing razor-sharp theological poise, wit, and unwavering fidelity to her voices.",
   "leadThesis": "Modern retellings swing between reducing Joan of Arc to a nationalistic mascot or dismissing her as a hallucinating adolescent pawn. Yet Jules Quicherat's critical edition and W. P. Barrett's English translation of notary Guillaume Manchon's 1431 Latin transcript let us hear Joan answer sixty hostile university theologians without counsel or sleep. She never claimed infallibility, outmaneuvered scholastic traps ('If I am not [in God's grace], may God put me there; and if I am, may God so keep me'), and stood firm on her voices until her execution at nineteen.",
@@ -145,5 +148,49 @@
     "joan-rouen-trial-1431",
     "joan-quicherat-proces-1841",
     "joan-gower-documents-1893"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/joan-of-arc.jpg",
+    "alt": "15th-century illumination of Joan of Arc holding sword and banner",
+    "caption": "Joan of Arc (c. 1450–1500 manuscript miniature)",
+    "credit": "Archives Nationales Paris miniature (15th century), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Nineteen Years Old Inside a Hostile Courtroom",
+    "intro": "Through cold notary ink at Rouen in 1431, Joan's spontaneous humor, homesickness, blunt peasant common sense, and quick loyalty burst off the page whenever hostile theologians try to trip her up.",
+    "glimpses": [
+      {
+        "title": "Designing Her Own White Linen Banner",
+        "date": "February 1431",
+        "setting": "Cross-examined under oath in Rouen Castle",
+        "excerpt": "...she had a banner, with a field sown with lilies; the world was depicted on it, and two angels, one at each side; it was white, of white linen...",
+        "sourceId": "joan-rouen-trial-1431",
+        "sourceLabel": "Rouen Trial Transcripts (1431)",
+        "whyItRevealsThem": "Asked repeatedly about witchcraft or enchanted swords, Joan explains her banner with proud craftsmanlike simplicity—she liked her banner forty times better than her sword because she never wanted to kill anyone."
+      },
+      {
+        "title": "Her Disarming Reply on Grace",
+        "date": "February 24, 1431",
+        "setting": "Answering a lethal theological trap before sixty doctors of law",
+        "excerpt": "If I am not, may God put me there; and if I am, may God so keep me. I should be the saddest creature in the world if I knew I were not in His grace.",
+        "sourceId": "joan-rouen-trial-1431",
+        "sourceLabel": "Rouen Trial Transcripts (1431)",
+        "whyItRevealsThem": "The courtroom notaries themselves recorded that the assembled doctors were stunned speechless by an illiterate teenager's lucid answer."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Trial of Jeanne d'Arc (Full 1431 English Transcripts)",
+        "sourceId": "joan-rouen-trial-1431",
+        "note": "Read her day-by-day exchanges directly—her personality is sharper than any movie ever filmed about her."
+      },
+      {
+        "title": "Quicherat, Procès de condamnation (French + English Companion)",
+        "sourceId": "joan-quicherat-proces-1841",
+        "note": "Foundational bilingual critical edition preserving authentic fifteenth-century courtroom minutes."
+      }
+    ]
+  }
 }

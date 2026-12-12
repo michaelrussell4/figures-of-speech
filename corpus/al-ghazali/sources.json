@@ -1,0 +1,49 @@
+{
+  "figure": "al-ghazali",
+  "name": "Al-Ghazali",
+  "lifespan": "c. 1058–1111 CE",
+  "era": "Seljuk Golden Age / Abbasid Baghdad & Khorasan",
+  "sources": [
+    {
+      "id": "ghazali-confessions-1909",
+      "title": "The Confessions of Al Ghazzali (Al-Munqidh min al-Dalal, Trans. Claud Field)",
+      "author": "Abu Hamid Muhammad al-Ghazali",
+      "date": "c. 1107 CE (1909 Field trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/in.ernet.dli.2015.106792",
+      "metadata_url": "https://archive.org/metadata/in.ernet.dli.2015.106792",
+      "fetch_strategy": "ia_text",
+      "citation": "Al-Ghazali, The Confessions of Al Ghazzali, trans. Claud Field (London: John Murray, Wisdom of the East, 1909; Internet Archive).",
+      "notes": "Autobiographical deliverance from epistemological skepticism and spiritual crisis—narrating how the most famous professor in Baghdad lost his voice, walked away from prestige, and spent a decade as a wandering Sufi."
+    },
+    {
+      "id": "ghazali-alchemy-happiness-1910",
+      "title": "The Alchemy of Happiness (Kimiya-yi Sa'adat Selections, Trans. Claud Field)",
+      "author": "Abu Hamid Muhammad al-Ghazali",
+      "date": "c. 1105 CE (1910 Field trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/in.ernet.dli.2015.106793",
+      "metadata_url": "https://archive.org/metadata/in.ernet.dli.2015.106793",
+      "fetch_strategy": "ia_text",
+      "citation": "Al-Ghazali, The Alchemy of Happiness, trans. Claud Field (London: John Murray, Wisdom of the East, 1910; Internet Archive).",
+      "notes": "Distillation of Al-Ghazali's magnum opus on self-knowledge, spiritual discipline, music/listening, friendship, and the knowledge of God."
+    },
+    {
+      "id": "ghazali-inward-awakening-archival",
+      "title": "Ihya' Ulum al-Din & Al-Ghazali's Baghdad/Damascus Manuscripts (Princeton & Leiden)",
+      "author": "Abu Hamid Muhammad al-Ghazali",
+      "date": "1096–1111 CE",
+      "original_language": "ar",
+      "source_type": "archival_reference",
+      "access_status": "archival_reference",
+      "origin_url": "https://www.ghazali.org/",
+      "fetch_strategy": "archival_reference",
+      "citation": "Al-Ghazali Web Project / Ihya' Ulum al-Din (Revival of the Religious Sciences, 40 books); Watt, Montgomery, Muslim Intellectual (1963).",
+      "notes": "Bibliographic anchor for Al-Ghazali's forty-book Ihya' Ulum al-Din and his Tahafut al-Falasifa (Incoherence of the Philosophers), clarifying what he actually criticized in Aristotelian metaphysics rather than science."
+    }
+  ]
+}

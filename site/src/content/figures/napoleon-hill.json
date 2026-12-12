@@ -8,7 +8,11 @@
   "eraBand": "19th & 20th Century",
   "era": "Progressive-Era Hucksterism & 20th-Century Self-Help",
   "region": "Wise County, Virginia / Chicago / Washington, D.C.",
-  "roles": ["Self-Help Author", "Promoter & Magazine Publisher", "Creator of Think and Grow Rich"],
+  "roles": [
+    "Self-Help Author",
+    "Promoter & Magazine Publisher",
+    "Creator of Think and Grow Rich"
+  ],
   "editorialStance": "Critical Dossier: Claims Contradicted by Archive",
   "summary": "Not every subject in Figures of Speech receives a gentler verdict. Putting Napoleon Hill's autobiographical claims alongside Andrew Carnegie's own Autobiography, early 1900s court records, and FTC filings reveals a strangely entertaining pattern of audacious invention.",
   "leadThesis": "If anti-presentism rescues misunderstood figures like Columbus or Mother Teresa from unfair caricature, primary-source scrutiny works just as sharply in reverse when a figure's fame rests on a fabricated origin story. Napoleon Hill claimed for forty years that steel titan Andrew Carnegie personally commissioned him in 1908 to spend twenty years interviewing 500 captains of industry. Yet Andrew Carnegie's detailed 1920 Autobiography contains zero mentions of Napoleon Hill—and contemporary newspapers, Illinois blue-sky warrants, and FTC complaints paint a far funnier, shadier portrait of a serial promoter who kept reinventing himself until Think and Grow Rich finally made the pitch pay.",
@@ -168,5 +172,49 @@
     "hill-carnegie-autobiography-1920",
     "hill-think-and-grow-rich-meta",
     "hill-chronicling-america-archival"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/napoleon-hill.jpg",
+    "alt": "Early-century studio headshot photograph of Napoleon Hill",
+    "caption": "Napoleon Hill (c. 1904 public-domain headshot)",
+    "credit": "Public-domain promotional photograph (1904), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napoleon_Hill_headshot.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Bawdy Pitches, Small-Town Bluster, and Comic Salesmanship",
+    "intro": "Unlike solemn philosophers, reading Napoleon Hill alongside real 1920s records is darkly comical—watching an audacious former lumber-clerk and failed business promoter invent millionaire confidants while sprinkling earnest frontier preaching between confidence tricks.",
+    "glimpses": [
+      {
+        "title": "Dedicating Eight Volumes to a Patron He Likely Never Met",
+        "date": "1928",
+        "setting": "Frontmatter dedication of The Law of Success",
+        "excerpt": "Dedicated to ANDREW CARNEGIE Who suggested the writing of the course, and to HENRY FORD Whose astounding achievements form the foundation for practically all of the Sixteen Lessons...",
+        "sourceId": "hill-law-of-success-1928",
+        "sourceLabel": "The Law of Success (1928)",
+        "whyItRevealsThem": "Reads like classic American P. T. Barnum hustle: bold brass lettering upfront, zero paper trail back in Carnegie's actual letters."
+      },
+      {
+        "title": "Preaching Self-Help Against Six Human Fears",
+        "date": "1928",
+        "setting": "Instructional lectures inside Law of Success",
+        "excerpt": "...the fear of Poverty, the fear of Ill Health, the fear of Old Age, the fear of Criticism, the fear of Loss of Love of Someone and the fear of Death.",
+        "sourceId": "hill-law-of-success-1928",
+        "sourceLabel": "The Law of Success (1928)",
+        "whyItRevealsThem": "Helps explain why sincere readers kept buying Hill's books despite his phony biography: his prose knew exactly how to flatter anxious ambition."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Andrew Carnegie's Autobiography (1920 Complete Text)",
+        "sourceId": "hill-carnegie-autobiography-1920",
+        "note": "Search this entire 117,000-word volume yourself—and verify how cleanly Carnegie disappears Hill's central origin myth."
+      },
+      {
+        "title": "The Law of Success (1928 Complete 8-Lesson Text)",
+        "sourceId": "hill-law-of-success-1928",
+        "note": "Browse the bloated 1928 prototype before editors streamlined it into Think and Grow Rich."
+      }
+    ]
+  }
 }

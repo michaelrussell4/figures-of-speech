@@ -1,0 +1,38 @@
+{
+  "figure": "augustine-of-hippo",
+  "updated_at": "2026-12-12T21:05:40.673958+00:00",
+  "results": [
+    {
+      "id": "augustine-confessions-400",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "augustine-confessions-400.txt",
+      "bytes": 632170
+    },
+    {
+      "id": "augustine-city-of-god-vol1",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "augustine-city-of-god-vol1.txt",
+      "bytes": 1357443
+    },
+    {
+      "id": "augustine-city-of-god-vol2",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "augustine-city-of-god-vol2.txt",
+      "bytes": 1435049
+    },
+    {
+      "id": "augustine-select-letters-1930",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "augustine-select-letters-1930.txt",
+      "bytes": 1135505
+    }
+  ]
+}

@@ -8,7 +8,11 @@
   "eraBand": "Enlightenment & Baroque",
   "era": "Early Enlightenment / Hanover & European Republic of Letters",
   "region": "Leipzig / Paris / Hanover",
-  "roles": ["Mathematician & Inventor of Calculus", "Philosopher & Diplomat", "Pioneer of Binary Logic"],
+  "roles": [
+    "Mathematician & Inventor of Calculus",
+    "Philosopher & Diplomat",
+    "Pioneer of Binary Logic"
+  ],
   "editorialStance": "Reappraisal: Satire vs. Primary Texts",
   "summary": "Millions know Leibniz only through Voltaire's Candide character Dr. Pangloss—a fool repeating 'all is for the best in the best of all possible worlds' amid earthquakes and torture. Reading Theodicy, Monadology, and the Leibniz–Clarke Correspondence restores a dazzling polymath whose philosophy was never naive optimism.",
   "leadThesis": "Few great thinkers have been assassinated by satire as effectively as Gottfried Wilhelm Leibniz. Voltaire's 1759 Candide turned Leibniz's phrase 'the best of all possible worlds' into a punchline for blind denial of evil. Yet reading Leibniz's own 1710 Theodicy reveals he wrote the phrase to grapple painfully with why real suffering exists—arguing mathematically that even an omnipotent God faces trade-offs among compossible goods, not that earthly life is painless. Add his binary arithmetic inspired by Chinese I Ching hexagrams, his lifelong dream of reuniting Catholic and Protestant churches, and his shabby treatment by Newton's Royal Society, and Leibniz emerges as one of history's most unfairly mocked geniuses.",
@@ -152,5 +156,49 @@
     "leibniz-monadology-1714",
     "leibniz-philosophical-works-1890",
     "leibniz-clarke-correspondence-1717"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/gottfried-wilhelm-leibniz.jpg",
+    "alt": "Oil portrait of Gottfried Wilhelm Leibniz by Christoph Bernhard Francke",
+    "caption": "Gottfried Wilhelm Leibniz by C. B. Francke (c. 1700)",
+    "credit": "Christoph Bernhard Francke (c. 1700), Herzog Anton Ulrich Museum / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gottfried_Wilhelm_Leibniz,_Bernhard_Christoph_Francke.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Gentle Diplomat, Tireless Correspondent, and Cheerful Debater",
+    "intro": "Writing over 15,000 surviving letters to Jesuit missionaries in China, queen-students in Prussia, and hostile rivals in England, Leibniz carried immense personal courtesy into fierce philosophical battles.",
+    "glimpses": [
+      {
+        "title": "Reading Across Continents — Even Jesuit Letters from China",
+        "date": "c. 1690–1714",
+        "setting": "Hanover study surrounded by global correspondence",
+        "excerpt": "...and afterwards I saw the letter of reverend Father Mabillon to one of my friends, in which there was the statement that the defense by the reverend Father Le Tellier of the missionaries...",
+        "sourceId": "leibniz-philosophical-works-1890",
+        "sourceLabel": "Leibniz, Philosophical Works (1890 Duncan ed.)",
+        "whyItRevealsThem": "Shows Leibniz's contagious intellectual curiosity: delighted to learn Chinese philosophy and swap notes across rival Christian traditions."
+      },
+      {
+        "title": "Wry Humor in His Final Debate with Newton's Spokesman",
+        "date": "1715–1716",
+        "setting": "Posthumous exchange mediated by Princess Caroline of Wales",
+        "excerpt": "According to their Doctrine, God Almighty wants to wind up his Watch from Time to Time: Otherwise it would cease to move.",
+        "sourceId": "leibniz-clarke-correspondence-1717",
+        "sourceLabel": "Leibniz–Clarke Correspondence (First Paper)",
+        "whyItRevealsThem": "Even in old age, sick and politically isolated at Hanover, Leibniz could still land a playful, unforgettable philosophical jab."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Leibniz–Clarke Correspondence (1717)",
+        "sourceId": "leibniz-clarke-correspondence-1717",
+        "note": "Reads like a thrilling heavyweight correspondence—compact, pointed, and surprisingly funny."
+      },
+      {
+        "title": "The Monadology and Other Philosophical Writings",
+        "sourceId": "leibniz-monadology-1714",
+        "note": "Read his crisp ninety-paragraph distillation written near the end of his life."
+      }
+    ]
+  }
 }

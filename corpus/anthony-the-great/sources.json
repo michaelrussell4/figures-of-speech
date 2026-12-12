@@ -1,0 +1,49 @@
+{
+  "figure": "anthony-the-great",
+  "name": "Anthony the Great (Desert Father)",
+  "lifespan": "c. 251–356 CE",
+  "era": "Late Antiquity / Egyptian Desert",
+  "sources": [
+    {
+      "id": "anthony-athanasius-life-357",
+      "title": "The Life of Antony (Vita Antonii, Trans. H. Ellershaw)",
+      "author": "Athanasius of Alexandria",
+      "date": "c. 357 CE",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://www.newadvent.org/fathers/2811.htm",
+      "fetch_url": "https://www.newadvent.org/fathers/2811.htm",
+      "fetch_strategy": "html",
+      "citation": "Athanasius of Alexandria, Vita S. Antoni, trans. H. Ellershaw, NPNF Series II Vol. 4 (New Advent).",
+      "notes": "Contemporaneous biography written within two years of Anthony's death by Athanasius, Bishop of Alexandria, who knew Anthony personally and transmitted his desert discourses."
+    },
+    {
+      "id": "anthony-paradise-fathers-1907",
+      "title": "The Paradise or Garden of the Holy Fathers, Vol. I (Sayings & Historia Monachorum)",
+      "author": "Palladius, Jerome & Syriac Compilers (Ed. E. A. Wallis Budge)",
+      "date": "4th–5th c. CE (1907 ed.)",
+      "original_language": "en",
+      "source_type": "primary_witness",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/theparadiseorgar00unkwuoft",
+      "metadata_url": "https://archive.org/metadata/theparadiseorgar00unkwuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "E. A. Wallis Budge (trans.), The Paradise or Garden of the Holy Fathers, Vol. I (London: Chatto & Windus, 1907; Internet Archive).",
+      "notes": "Complete English translation of the Syriac monastic collection preserving Athanasius's Life, Palladius's Lausiac History, and sayings (Apophthegmata) of Abba Anthony and the Desert Fathers."
+    },
+    {
+      "id": "anthony-letters-archival",
+      "title": "The Seven Authentic Letters of St. Antony (PG 40 / Rubenson Critical Edition)",
+      "author": "Anthony of Egypt (ed. Samuel Rubenson)",
+      "date": "c. 330–355 CE (1995 critical study)",
+      "original_language": "en",
+      "source_type": "archival_reference",
+      "access_status": "archival_reference",
+      "origin_url": "https://archive.org/details/letters-of-st-antony-rubenson",
+      "fetch_strategy": "archival_reference",
+      "citation": "Samuel Rubenson, The Letters of St. Antony: Monasticism and the Making of a Saint (Minneapolis: Fortress Press, 1995); Patrologia Graeca Vol. 40.",
+      "notes": "Scholarly edition authenticating seven Coptic/Arabic/Syriac letters dictated by Anthony himself—demonstrating a Origenist theology of self-knowledge far richer than the stereotype of an illiterate hermit."
+    }
+  ]
+}

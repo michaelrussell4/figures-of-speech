@@ -8,7 +8,11 @@
   "eraBand": "Enlightenment & Baroque",
   "era": "17th-Century France & Port-Royal Jansenism",
   "region": "Clermont-Ferrand / Paris / Port-Royal",
-  "roles": ["Mathematician & Physicist", "Inventor of the Pascaline Calculator", "Christian Apologist"],
+  "roles": [
+    "Mathematician & Physicist",
+    "Inventor of the Pascaline Calculator",
+    "Christian Apologist"
+  ],
   "editorialStance": "Reappraisal: Science & Mysticism United",
   "summary": "Introductory philosophy textbooks reduce Blaise Pascal to a cynical coin-flip ('Pascal's Wager'). Reading his Pensées, Provincial Letters, and the secret 'Night of Fire' parchment sewn into his coat lining reveals a towering physicist who saw mathematical reason and heart-knowledge as allies.",
   "leadThesis": "Pascal is routinely misrepresented by a single fragment torn out of context. Critics mock 'Pascal's Wager' as shallow spiritual gambling—forgetting that Pascal placed that argument inside an unfinished apologia addressed to Parisian libertine gamblers precisely to clear away apathy, not as his personal reason for faith. His real spiritual anchor was discovered only after he died at thirty-nine: a stitched parchment ('God of Abraham, God of Isaac, God of Jacob, not of philosophers and scholars') sewn inside his coat after an unforgettable two-hour mystical encounter on November 23, 1654.",
@@ -145,5 +149,49 @@
     "pascal-pensees-1670",
     "pascal-provincial-letters-1657",
     "pascal-thoughts-letters-opuscules-1890"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/blaise-pascal.jpg",
+    "alt": "17th-century portrait of Blaise Pascal after François Quesnel",
+    "caption": "Blaise Pascal (Versailles portrait after Quesnel)",
+    "credit": "17th-century French school after Quesnel, Palace of Versailles / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG"
+  },
+  "intimatePortrait": {
+    "heading": "Restless Wit, Scrap-Paper Fragments, and Human Fragility",
+    "intro": "Because Pascal died at thirty-nine leaving unedited paper bundles threaded with string, Pensées reads like overhearing a genius whispering in a quiet room—tossing in sharp maxims about human vanity, boredom, and Cleopatra's nose.",
+    "glimpses": [
+      {
+        "title": "Dreading Quiet Rooms & Infinite Spaces",
+        "date": "c. 1658–1662",
+        "setting": "Scraps written between chronic headaches in Paris",
+        "excerpt": "The eternal silence of these infinite spaces frightens me. How many kingdoms know us not!",
+        "sourceId": "pascal-pensees-1670",
+        "sourceLabel": "Pensées (Section III, #206–207)",
+        "whyItRevealsThem": "Eight words capture both his scientific awe at the new Copernican universe and a lonely man's honest chill."
+      },
+      {
+        "title": "Dry Irony on History's Hinges",
+        "date": "c. 1658–1662",
+        "setting": "Short reflections on vanity and accident",
+        "excerpt": "If the nose of Cleopatra had been shorter, the whole face of the earth would have been changed.",
+        "sourceId": "pascal-thoughts-letters-opuscules-1890",
+        "sourceLabel": "Thoughts, Letters, and Opuscules",
+        "whyItRevealsThem": "Reveals his razor-dry French wit—pricking pompous empires and romantic infatuation alike in one unforgettable line."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Thoughts, Letters, and Opuscules (Wight 1890 Edition)",
+        "sourceId": "pascal-thoughts-letters-opuscules-1890",
+        "note": "Includes his sister Gilberte Périer's intimate biography alongside the Pensées and personal letters."
+      },
+      {
+        "title": "The Provincial Letters (1657)",
+        "sourceId": "pascal-provincial-letters-1657",
+        "note": "Showcases Pascal's sparkling comedic satire—revered by Molière and Voltaire alike."
+      }
+    ]
+  }
 }

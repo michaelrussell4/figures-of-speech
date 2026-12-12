@@ -24,6 +24,16 @@ const figures = defineCollection({
     summary: z.string(),
     leadThesis: z.string(),
     portraitInitials: z.string(),
+    portrait: z
+      .object({
+        image: z.string(),
+        alt: z.string(),
+        caption: z.string(),
+        credit: z.string(),
+        license: z.string(),
+        sourceUrl: z.string(),
+      })
+      .optional(),
     accentColor: z.string(),
     readTimeMinutes: z.number(),
     historicalContext: z.array(
@@ -88,6 +98,32 @@ const figures = defineCollection({
         commentary: z.string(),
       })
     ),
+    intimatePortrait: z.object({
+      heading: z.string(),
+      intro: z.string(),
+      glimpses: z
+        .array(
+          z.object({
+            title: z.string(),
+            date: z.string(),
+            setting: z.string(),
+            excerpt: z.string(),
+            sourceId: z.string(),
+            sourceLabel: z.string(),
+            whyItRevealsThem: z.string(),
+          })
+        )
+        .min(2),
+      furtherReading: z
+        .array(
+          z.object({
+            title: z.string(),
+            sourceId: z.string().optional(),
+            note: z.string(),
+          })
+        )
+        .min(2),
+    }),
     honestReckoning: z.object({
       whatCaricatureGetsWrong: z.array(z.string()),
       whatSurvivesScrutiny: z.array(z.string()),

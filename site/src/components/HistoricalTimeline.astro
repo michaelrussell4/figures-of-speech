@@ -15,6 +15,7 @@ export interface TimelineFigureItem {
   summary: string;
   accentColor: string;
   portraitInitials: string;
+  portraitImage?: string;
   confidenceScore: number;
   confidenceLabel: string;
   wordCount: number;
@@ -144,6 +145,7 @@ const defaultSpotlight = sorted[0];
                   data-fig-summary={fig.summary}
                   data-fig-color={fig.accentColor}
                   data-fig-initials={fig.portraitInitials}
+                  data-fig-portrait={fig.portraitImage || ''}
                   data-fig-score={fig.confidenceScore}
                   data-fig-tier={fig.confidenceLabel}
                   data-fig-words={fig.wordCount}
@@ -173,10 +175,18 @@ const defaultSpotlight = sorted[0];
       {defaultSpotlight && (
         <aside class="tl-spotlight" id="tl-spotlight" aria-live="polite">
           <div class="tl-spot-top">
+            {defaultSpotlight.portraitImage ? (
+              <img
+                class="tl-spot-portrait"
+                id="spot-portrait"
+                src={defaultSpotlight.portraitImage}
+                alt={defaultSpotlight.name}
+              />
+            ) : null}
             <div
               class="tl-spot-avatar"
               id="spot-avatar"
-              style={`background: ${defaultSpotlight.accentColor};`}
+              style={`background: ${defaultSpotlight.accentColor};${defaultSpotlight.portraitImage ? ' display:none;' : ''}`}
             >
               {defaultSpotlight.portraitInitials}
             </div>
@@ -225,6 +235,7 @@ const defaultSpotlight = sorted[0];
     const rows = Array.from(root.querySelectorAll('.tl-row'));
 
     const spotAvatar = document.getElementById('spot-avatar');
+    const spotPortrait = document.getElementById('spot-portrait');
     const spotEra = document.getElementById('spot-era');
     const spotName = document.getElementById('spot-name');
     const spotEpithet = document.getElementById('spot-epithet');
@@ -238,9 +249,18 @@ const defaultSpotlight = sorted[0];
       rows.forEach((r) => r.classList.remove('selected'));
       row.classList.add('selected');
       const d = row.dataset;
-      if (spotAvatar) {
-        spotAvatar.textContent = d.figInitials || '';
-        spotAvatar.style.background = d.figColor || 'var(--accent)';
+      if (spotPortrait && d.figPortrait) {
+        spotPortrait.setAttribute('src', d.figPortrait);
+        spotPortrait.setAttribute('alt', d.figName || '');
+        spotPortrait.style.display = 'block';
+        if (spotAvatar) spotAvatar.style.display = 'none';
+      } else {
+        if (spotPortrait) spotPortrait.style.display = 'none';
+        if (spotAvatar) {
+          spotAvatar.style.display = 'grid';
+          spotAvatar.textContent = d.figInitials || '';
+          spotAvatar.style.background = d.figColor || 'var(--accent)';
+        }
       }
       if (spotEra) spotEra.textContent = `${d.figEra || ''} · ${d.figRegion || ''}`;
       if (spotName) spotName.textContent = d.figName || '';
@@ -610,6 +630,15 @@ const defaultSpotlight = sorted[0];
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 1.15rem;
+    flex-shrink: 0;
+  }
+  .tl-spot-portrait {
+    width: 56px;
+    height: 66px;
+    border-radius: 9px;
+    object-fit: cover;
+    object-position: top center;
+    border: 1px solid var(--border);
     flex-shrink: 0;
   }
 

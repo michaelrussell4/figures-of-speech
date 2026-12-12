@@ -70,9 +70,9 @@ import { withBase } from '../lib/urls';
           receive aligned English companion translations so readers can inspect both side by side.
         </li>
         <li>
-          <strong>Dual Indexing &amp; Visual Scoring (<code>indexer.py</code>, <code>confidence.ts</code>):</strong> Builds a local SQLite FTS5 + BM25 search database
-          (<code>corpus/search.db</code>) for research queries and exports per-figure search shards
-          (<code>site/public/data/search-manifest.json</code> + <code>site/public/data/search/*.json</code>) for instant client-side search on GitHub Pages.
+          <strong>Dual Indexing, EPUB Export &amp; Visual Scoring (<code>indexer.py</code>, <code>epub_exporter.py</code>, <code>confidence.ts</code>):</strong> Builds a local SQLite FTS5 + BM25 search database
+          (<code>corpus/search.db</code>) for research queries, exports per-figure search shards
+          (<code>site/public/data/search-manifest.json</code> + <code>site/public/data/search/*.json</code>) for instant client-side search, and generates standards-compliant EPUB 3 e-books (per-source, per-figure dossier, per-figure complete bundle, anthology, and full-corpus omnibus) at build time.
           Meanwhile, every figure and source receives a deterministic Documentary Confidence &amp; Authorship Proximity score derived directly from archived word counts, source types, and full-text coverage.
         </li>
       </ol>

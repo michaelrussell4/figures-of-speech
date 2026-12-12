@@ -1,0 +1,217 @@
+{
+  "slug": "augustine-of-hippo",
+  "name": "Augustine of Hippo",
+  "epithet": "The Haunted Rhetorician Whose Confessions Invented Western Interiority",
+  "lifespan": "354–430 CE",
+  "birthYear": 354,
+  "deathYear": 430,
+  "eraBand": "Antiquity",
+  "era": "Late Antiquity / Roman North Africa",
+  "region": "Thagaste & Hippo Regius (modern Algeria)",
+  "roles": ["Bishop of Hippo", "Philosopher & Theologian", "Former Imperial Rhetorician"],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "Caricatured online as a joyless prude who invented Christian guilt out of thin air, Augustine actually spent his thirties weeping in Milan gardens, fiercely defending the goodness of created matter against dualism, and writing candid letters as an overworked North African bishop.",
+  "leadThesis": "Before Augustine of Hippo became a foundational Western bishop, he was a fiercely ambitious provincial teacher from Roman North Africa who lived fifteen years with an unnamed common-law partner, joined the Manichaean sect for nine years, and felt tormented by his inability to want what he admired. Reading the Confessions, The City of God, and his Select Letters overturns modern caricatures: Augustine did not hate beauty or the human body—he broke with Manichaeism precisely because he refused to blame evil on physical flesh—and his stark theology of grace grew out of radical psychological honesty about fractured human desire.",
+  "portraitInitials": "AH",
+  "portrait": {
+    "image": "/images/portraits/augustine-of-hippo.jpg",
+    "alt": "Portrait of Saint Augustine of Hippo painted by Philippe de Champaigne, c. 1645–1650",
+    "caption": "Saint Augustine by Philippe de Champaigne (c. 1645–1650)",
+    "credit": "Philippe de Champaigne (c. 1645–1650), LACMA / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg"
+  },
+  "accentColor": "#5E2B2B",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Roman North Africa at the Dusk of Empire",
+      "body": "Augustine was not a sheltered European monk but a Romanized Berber-descent intellectual from Thagaste who watched Vandals lay siege to his own coastal city of Hippo Regius as he lay dying in 430 CE. His monumental City of God was written specifically to answer pagan senators blaming Christianity for the 410 CE Gothic sack of Rome."
+    },
+    {
+      "title": "The Anti-Manichaean Breakthrough",
+      "body": "For nine years Augustine followed Manichaeism, a dualist religion teaching that evil was a physical dark substance trapped inside human bodies. Converting to Nicene Christianity freed him from blaming 'a dark alien nature' inside himself—insisting instead that all matter, bodies included, was created good."
+    },
+    {
+      "title": "Conscription into the Priesthood",
+      "body": "Augustine never sought ecclesiastical power. Visiting Hippo in 391 CE solely to visit a friend, he was seized by the local congregation—weeping tears that townspeople mistook for wounded ambition—and virtually drafted into ordination as priest and soon bishop."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Restless Hearts, the Garden Voice, and the Ascent at Ostia",
+    "summary": "The Confessions is structured as one continuous prayer spoken aloud to God rather than a dry memoir. Two mystical experiences anchor it: the childlike chant in a Milan courtyard ('Take up and read') and a shared contemplative silence in Ostia with his dying mother, Monica.",
+    "experiences": [
+      {
+        "title": "The Milan Garden & 'Tolle, Lege' (386 CE)",
+        "date": "August 386 CE",
+        "detail": "Torn between imperial ambition and surrender beneath a fig tree in Milan, Augustine heard a child's chanting voice repeating 'Take up and read,' opened Paul's Epistles at Romans 13, and experienced an immediate calm flooding his divided will.",
+        "sourceId": "augustine-confessions-400",
+        "quote": "...a voice, as of boy or girl, I know not, chanting, and oft repeating, \"Take up and read; Take up and read.\" Instantly, my countenance altered..."
+      },
+      {
+        "title": "The Shared Vision at Ostia with Monica (387 CE)",
+        "date": "387 CE",
+        "detail": "Leaning together out a window overlooking an interior garden in Ostia days before his mother's fatal fever, mother and son experienced a fleeting ascent beyond speech into Eternal Wisdom—showing Christian mysticism as communal rather than purely solitary.",
+        "sourceId": "augustine-confessions-400"
+      },
+      {
+        "title": "Beauty Ancient and Ever New (Confessions Book X)",
+        "date": "c. 397 CE",
+        "detail": "Rather than rejecting sensory beauty, Augustine hymned God as 'Thou Beauty of ancient days, yet ever new,' regretting only that he had sought fulfillment in finite fragments rather than their Source.",
+        "sourceId": "augustine-confessions-400",
+        "quote": "Too late loved I Thee, O Thou Beauty of ancient days, yet ever new! too late I loved Thee! And behold, Thou wert within, and I abroad..."
+      }
+    ],
+    "whyItMatters": "Treating the Confessions as neurotic self-hatred misses what thrilled sixteen centuries of readers: Augustine discovered that human longing exceeds every finite appetite because 'our heart is restless, until it repose in Thee.'"
+  },
+  "timeline": [
+    {
+      "date": "354 CE",
+      "title": "Born in Thagaste, Roman Numidia",
+      "detail": "Son of pagan father Patricius and devout Christian mother Monica; brilliant student of Latin rhetoric in Madaura and Carthage.",
+      "sourceId": "augustine-confessions-400"
+    },
+    {
+      "date": "371–386 CE",
+      "title": "Fifteen-Year Relationship, Birth of Adeodatus & Manichaeism",
+      "detail": "Lives faithfully with a lower-born partner who bears his son Adeodatus, rises to Imperial Chair of Rhetoric in Milan, and wrestles with Neoplatonism.",
+      "sourceId": "augustine-confessions-400"
+    },
+    {
+      "date": "386–395 CE",
+      "title": "Conversion, Baptism by Ambrose & Bishop of Hippo",
+      "detail": "Abandons his teaching post after the Milan garden crisis, is baptized with Adeodatus at Easter 387, and is drafted bishop of Hippo Regius.",
+      "sourceId": "augustine-confessions-400"
+    },
+    {
+      "date": "397–426 CE",
+      "title": "Confessions & The City of God",
+      "detail": "Authors both the foundational spiritual autobiography of the West and a twenty-two-book philosophy of history after the 410 CE sack of Rome.",
+      "sourceId": "augustine-city-of-god-vol1"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "augustine-hated-body-and-sex",
+      "claim": "Augustine loathed the human body and taught that physical creation and sexuality were inherently evil.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Augustine actually broke away from the Manichaeans specifically to reject body-hatred, insisting in City of God XIV that marriage and procreation existed uncorrupted in Eden before the Fall.",
+      "analysis": "What Augustine diagnosed as disordered was not physical flesh—which he called wholly good—but the fracture of the human will (concupiscence) where desire slips free of rational love. Yet internet summaries constantly confuse the doctrine he spent decades refuting (Manichaean hatred of matter) with Augustine's own position.",
+      "primaryEvidence": [
+        {
+          "quote": "For I feared lest Thou shouldest hear me soon, and soon cure me of the disease of concupiscence, which I wished to have satisfied, rather than extinguished.",
+          "sourceId": "augustine-confessions-400",
+          "sourceLabel": "Augustine, The Confessions (Book VIII)",
+          "date": "397–400 CE",
+          "originalLanguage": "la",
+          "contextNote": "Augustine's famous honesty about praying 'Give me chastity, only not yet' highlights inner division of will rather than Manichaean hatred of physical creation."
+        }
+      ]
+    },
+    {
+      "id": "stolen-pears-neurosis",
+      "claim": "Augustine's remorse over stealing a few pears proves he suffered from absurd religious scrupulosity.",
+      "verdict": "Missing Critical Context",
+      "shortAnswer": "Augustine isn't agonizing over nutrition or fruit value; Book II uses the pear theft as an anatomy of peer pressure and doing wrong purely for the thrill of transgression.",
+      "analysis": "Augustine explicitly notes the pears were 'tempting neither for colour nor taste' and were thrown to pigs—precisely because he wanted a clean case study of gratuitous malice done out of gang camaraderie ('what I would never have done alone'). Modern behavioral psychologists study the exact same phenomenon.",
+      "primaryEvidence": [
+        {
+          "quote": "A pear tree there was near our vineyard, laden with fruit, tempting neither for colour nor taste. To shake and rob this, some lewd young fellows of us went, late one night...",
+          "sourceId": "augustine-confessions-400",
+          "sourceLabel": "Augustine, The Confessions (Book II)",
+          "date": "397–400 CE",
+          "originalLanguage": "la",
+          "contextNote": "Book II dissects social conformity and performative rule-breaking rather than trivial guilt."
+        }
+      ]
+    },
+    {
+      "id": "christian-justifications-coercion",
+      "claim": "Augustine's mature episcopate included tragic endorsement of imperial coercion against Donatist schismatics—even while pleading for judicial mercy.",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Both sides stand in Select Letters: Augustine initially opposed state force against the Donatists, later reversed himself after violent Circumcellion attacks, yet repeatedly begged Roman magistrates not to execute anyone.",
+      "analysis": "Honest history refuses to sanitize Augustine's reversal during the Donatist conflict: his misreading of 'compel them to come in' became a fateful precedent in medieval intolerance, even though his actual letters to Roman governors pleaded passionately against capital punishment and torture.",
+      "primaryEvidence": [
+        {
+          "quote": "...Augustine appears to have kept copies ; in writing to Jerome, for example, he speaks of his own earlier communications...",
+          "sourceId": "augustine-select-letters-1930",
+          "sourceLabel": "Augustine, Select Letters (Loeb, Letters & Donatist Correspondence)",
+          "date": "395–420 CE",
+          "originalLanguage": "la",
+          "contextNote": "Select Letters reveals the bishop wrestling first-hand with North African ecclesiastical strife, Roman governors, and appeals for clemency."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "The Restless Heart (Opening Invocation)",
+      "date": "c. 397 CE",
+      "sourceId": "augustine-confessions-400",
+      "sourceLabel": "Confessions, Book I",
+      "quote": "...for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+      "commentary": "The single thesis sentence launching thirteen books of prayerful self-examination."
+    },
+    {
+      "title": "Peace in The City of God",
+      "date": "413–426 CE",
+      "sourceId": "augustine-city-of-god-vol1",
+      "sourceLabel": "The City of God, Vol. I",
+      "quote": "...united by the Holy Ghost to the holy angels in eternal peace, the last enemy, death, being destroyed...",
+      "commentary": "Defining true peace not as Roman military pacification, but right-ordered love."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "The Man Behind the Bishop's Mitre",
+    "intro": "Far from a marble Church Father lecturing from an ivory tower, Augustine reveals himself in unguarded prayers, teasing confessions about adolescence, and candid letters to touchy correspondents like Jerome.",
+    "glimpses": [
+      {
+        "title": "Admitting He Prayed Not to Be Answered Too Soon",
+        "date": "Young Adulthood / Recorded c. 397 CE",
+        "setting": "Reflecting on his twenty-something ambivalence in Carthage and Rome",
+        "excerpt": "...had begged chastity of Thee, and said, \"Give me chastity and continency, only not yet.\"",
+        "sourceId": "augustine-confessions-400",
+        "sourceLabel": "Confessions, Book VIII",
+        "whyItRevealsThem": "That wry, self-incriminating confession has resonated for 1,600 years precisely because Augustine refuses to pretend his younger self was noble."
+      },
+      {
+        "title": "Late-Night Gang Raids & Throwing Pears to Pigs",
+        "date": "Boyhood in Thagaste",
+        "setting": "A neighborhood orchard late at night with teenage friends",
+        "excerpt": "A pear tree there was near our vineyard, laden with fruit, tempting neither for colour nor taste. To shake and rob this, some lewd young fellows of us went, late one night...",
+        "sourceId": "augustine-confessions-400",
+        "sourceLabel": "Confessions, Book II",
+        "whyItRevealsThem": "He remembers the exact texture of boyhood boredom and the bizarre shame of fearing being called cowardly in front of friends."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "The Confessions (Books I–XIII Complete)",
+        "sourceId": "augustine-confessions-400",
+        "note": "Start with Books I–IX for his boyhood, grief for an unnamed friend in Book IV, his mother Monica, and the Milan conversion."
+      },
+      {
+        "title": "St. Augustine: Select Letters (Loeb Classical Library)",
+        "sourceId": "augustine-select-letters-1930",
+        "note": "Read his tense scholarly epistles to St. Jerome and everyday North African pastoral dilemmas."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Augustine was the opposite of a Victorian prude or body-hater: he broke with Manichaeism precisely to affirm that matter, friendship, music, and created bodies are good.",
+      "His Confessions is astonishingly self-aware, tender toward human weakness, and psychologically nuanced."
+    ],
+    "whatSurvivesScrutiny": [
+      "Later in life he endorsed Roman state coercion against the Donatists—creating a dangerous theological precedent for religious compulsion, even while pleading against executions.",
+      "His grief-stricken dismissal of his faithful fifteen-year companion to arrange a respectable Roman marriage left a moral scar he never fully resolved."
+    ],
+    "closingSynthesis": "Read first-hand, Augustine stops being a stereotype of rigid dogma and emerges as a fiercely honest African thinker who laid bare the divided human heart better than anyone before modernity."
+  },
+  "sourceIds": [
+    "augustine-confessions-400",
+    "augustine-city-of-god-vol1",
+    "augustine-city-of-god-vol2",
+    "augustine-select-letters-1930"
+  ]
+}

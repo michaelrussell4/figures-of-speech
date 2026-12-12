@@ -8,7 +8,11 @@
   "eraBand": "19th & 20th Century",
   "era": "Post-Partition Calcutta / Late 20th-Century Catholic Humanitarianism",
   "region": "Skopje / Calcutta (Kolkata) / Global Missions",
-  "roles": ["Founder, Missionaries of Charity", "1979 Nobel Peace Prize Laureate", "Catholic Religious Sister"],
+  "roles": [
+    "Founder, Missionaries of Charity",
+    "1979 Nobel Peace Prize Laureate",
+    "Catholic Religious Sister"
+  ],
   "editorialStance": "Reappraisal: Hospice Care vs. Modern Expectations",
   "summary": "Measuring Mother Teresa's speeches, private spiritual letters, Lancet medical critiques, and India's 1985 narcotics laws against the modern internet caricature that she 'revelled in suffering' or ran fraudulent hospitals.",
   "leadThesis": "Few 20th-century figures have swung so violently between uncritical hagiography and venomous internet caricature. Judging a 1952 Calcutta street hospice for abandoned dying destitute people as if it were a modern Western teaching hospital—without checking India's severe 1985 opioid laws or what Kalighat actually claimed to be—produces bad history. At the same time, primary medical reports, her own uncompromising 1979 Nobel Lecture, and academic audits raise real, substantive criticisms about medical training, financial transparency, and political donations that an honest portrait refuses to sweep under the rug.",
@@ -256,5 +260,49 @@
     "teresa-ia-hitchens-missionary",
     "teresa-cua-egan-collection",
     "teresa-cua-coworkers-records"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/mother-teresa.jpg",
+    "alt": "Official White House photograph of Mother Teresa of Calcutta meeting in the Oval Office, 1985",
+    "caption": "Mother Teresa at the White House (Official U.S. Federal Photo)",
+    "credit": "White House / National Archives (Public domain U.S. government work)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Mother_Teresa_of_Calcutta_with_Sister_Priscilla_in_Oval_Office_-_DPLA_-_8eecb8f96742ffa50f67ef956b8f2e35.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Small Gestures, Jokes on Stage, and Unflinching Tenderness",
+    "intro": "Both admiring and critical observers noticed the contrast between Mother Teresa's tiny frame and stubborn humor—reminding grand Oslo banquets that loneliness in London or Oslo could hurt worse than hunger in Calcutta.",
+    "glimpses": [
+      {
+        "title": "Asking Why Nobody Smiled Inside a Rich Western Nursing Home",
+        "date": "December 11, 1979",
+        "setting": "Nobel Lecture at Oslo University",
+        "excerpt": "And I did not see a single one with their smile on their face. And I turned to the Sister and I asked: How is that? How is it that the people they have everything here, why are they all looking towards the door, why are they not smiling?",
+        "sourceId": "teresa-nobel-lecture-1979",
+        "sourceLabel": "Nobel Lecture (December 11, 1979)",
+        "whyItRevealsThem": "With zero theoretical jargon, one simple conversation reveals how naturally she read loneliness in wealthy societies."
+      },
+      {
+        "title": "Opening Her Nobel Acceptance with Joy and Peace",
+        "date": "December 10, 1979",
+        "setting": "Oslo City Hall right after declining the ceremonial banquet",
+        "excerpt": "Let us all together thank God for this beautiful occasion where we can all together proclaim the joy of spreading peace, the joy of loving one another...",
+        "sourceId": "teresa-nobel-acceptance-1979",
+        "sourceLabel": "Nobel Acceptance Speech (1979)",
+        "whyItRevealsThem": "Shows the unforced warmth that stayed steady through decades of unspoken interior darkness documented later in Come Be My Light."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "1979 Nobel Lecture (Full Transcript)",
+        "sourceId": "teresa-nobel-lecture-1979",
+        "note": "Unedited speaking voice—conversational, blunt, full of concrete stories from Calcutta and London streets."
+      },
+      {
+        "title": "Come Be My Light (Archival Metadata & Letters Note)",
+        "sourceId": "teresa-ia-come-be-my-light",
+        "note": "Essential pointer for understanding fifty years of private 'darkness' underneath her public calm."
+      }
+    ]
+  }
 }

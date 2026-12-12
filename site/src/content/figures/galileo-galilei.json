@@ -8,7 +8,10 @@
   "eraBand": "Renaissance & Early Modern",
   "era": "Counter-Reformation Rome & Early Modern Physics",
   "region": "Pisa / Padua / Florence / Rome",
-  "roles": ["Mathematician & Astronomer", "Philosopher to the Grand Duke of Tuscany"],
+  "roles": [
+    "Mathematician & Astronomer",
+    "Philosopher to the Grand Duke of Tuscany"
+  ],
   "editorialStance": "Reappraisal: Nuanced Institutional Collision",
   "summary": "Reading Galileo's 1615 Letter to the Grand Duchess Christina alongside Cardinal Bellarmine's letters and the 1633 Inquisition transcripts dissolves the simplistic 'Science vs. Faith' myth—revealing a devout Catholic scientist caught between unproven stellar parallax, wounded papal pride, and real institutional censorship.",
   "leadThesis": "Popular summaries turn the Galileo affair into a morality play where a lone secular rationalist is tortured in a dungeon by anti-science clerics. The primary Vatican and Florentine trial documents tell a far richer story: Galileo was a lifelong Catholic whose daughters were cloistered nuns; Cardinal Bellarmine openly wrote that if heliocentrism were ever physically demonstrated, theologians would have to reinterpret Scripture cautiously; Galileo's own decisive proof (the tides) was physically wrong; and while he was never physically tortured, the Holy Office's 1633 condemnation and house arrest remain a textbook case of genuine institutional overreach.",
@@ -179,5 +182,49 @@
     "galileo-sidereal-messenger-1610",
     "galileo-two-new-sciences-1638",
     "galileo-inquisition-processo-it"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/galileo-galilei.jpg",
+    "alt": "Oil portrait of Galileo Galilei by Justus Sustermans, 1636",
+    "caption": "Galileo Galilei by Justus Sustermans (1636)",
+    "credit": "Justus Sustermans (1636), Uffizi Gallery / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Craftsman's Pride, Candid Vanity, and Restless Wonder",
+    "intro": "Behind the marble martyr of science lived an impatient Florentine craftsman who ground his own lenses with pitch and felt, bragged a little too proudly about winning arguments, and couldn't resist sparkling satirical prose even when it poked powerful hornets' nests.",
+    "glimpses": [
+      {
+        "title": "Admitting Authorial Vanity in His Second Inquisition Deposition",
+        "date": "April 30, 1633",
+        "setting": "Voluntarily returning before the Holy Office commissary after rereading his own book",
+        "excerpt": "Not having seen it for so long, I found it almost a new book by another author... the natural gratification everyone feels for his own subtleties and for showing himself to be cleverer than the average man...",
+        "sourceId": "galileo-depositions-1633",
+        "sourceLabel": "Galileo's Second Deposition (April 30, 1633)",
+        "whyItRevealsThem": "Beneath courtroom strategy glimmers disarming self-knowledge: Galileo knew he loved showing off a clever turn of phrase."
+      },
+      {
+        "title": "First Thrill Pointing His Homemade Tube at Jupiter",
+        "date": "1610",
+        "setting": "Padua garden under crisp winter skies",
+        "excerpt": "...especially respecting Four Planets which revolve round the Planet Jupiter at different distances and in different periodic times, with amazing velocity, and which, after remaining unknown to every one up to this day, the Author recently discovered...",
+        "sourceId": "galileo-sidereal-messenger-1610",
+        "sourceLabel": "Sidereus Nuncius (1610)",
+        "whyItRevealsThem": "Written almost breathless straight after six weeks of nocturnal sketching—pure joy of discovery before controversy hit."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Galileo's Four Depositions (1633)",
+        "sourceId": "galileo-depositions-1633",
+        "note": "Read his actual courtroom voice—crafty, candid, frightened, and endlessly human."
+      },
+      {
+        "title": "The Sidereal Messenger (Sidereus Nuncius, 1610)",
+        "sourceId": "galileo-sidereal-messenger-1610",
+        "note": "Short, luminous pamphlet capturing the week the cosmos suddenly doubled in depth."
+      }
+    ]
+  }
 }

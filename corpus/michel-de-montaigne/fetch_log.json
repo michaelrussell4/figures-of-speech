@@ -1,0 +1,22 @@
+{
+  "figure": "michel-de-montaigne",
+  "updated_at": "2026-12-12T21:06:04.714453+00:00",
+  "results": [
+    {
+      "id": "montaigne-essays-complete",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "montaigne-essays-complete.txt",
+      "bytes": 3105655
+    },
+    {
+      "id": "montaigne-travel-journal-1903",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "montaigne-travel-journal-1903.txt",
+      "bytes": 269317
+    }
+  ]
+}

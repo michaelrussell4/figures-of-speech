@@ -8,7 +8,10 @@
   "eraBand": "19th & 20th Century",
   "era": "Great Basin Colonization & Antebellum/Reconstruction American West",
   "region": "Vermont / Ohio / Nauvoo / Utah Territory",
-  "roles": ["Second President, Church of Jesus Christ of Latter-day Saints", "Governor of Utah Territory"],
+  "roles": [
+    "Second President, Church of Jesus Christ of Latter-day Saints",
+    "Governor of Utah Territory"
+  ],
   "editorialStance": "Reappraisal: Frontier Rhetoric vs. Record",
   "summary": "Reading Brigham Young's unedited shorthand sermons in the Journal of Discourses alongside his territorial records reveals a shrewd, spiritually grounded frontier builder whose hyperbolic 19th-century pulpit rhetoric is routinely weaponized out of context—while still confronting genuine tragedies and territorial policies honestly.",
   "leadThesis": "Brigham Young rarely survives modern commentary intact: enemies splice his sharpest 1850s Reformation-era rhetorical hyperbole into cartoon villainy, while sentimental summaries smooth down one of the most forceful, earthy, plain-spoken figures in American history. Across hundreds of thousands of stenographic words in our corpus (Journal of Discourses Vols. 1–2 and Discourses of Brigham Young), we encounter a frontier carpenter-governor who saw spiritual revelation inside irrigation canals, theaters, schools, and coexistence with Native nations ('feed them, not fight them')—yet whose blunt speech, plural marriage leadership, and 1850s territorial tensions created real, lasting controversies.",
@@ -169,5 +172,49 @@
     "young-discourses-1925",
     "young-jod-vol1-1854",
     "young-utah-territorial-archive"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/brigham-young.jpg",
+    "alt": "19th-century studio photograph of Brigham Young by Charles William Carter",
+    "caption": "Brigham Young (photograph by C. W. Carter, c. 1870)",
+    "credit": "Charles William Carter (c. 1866–1877), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brigham_Young_by_Charles_William_Carter.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Frontier Pragmatism, Singing Pioneers, and Candid Self-Mockery",
+    "intro": "Read Brigham Young's extemporaneous Salt Lake Tabernacle talks directly and a blunt, humorous frontier carpenter steps forward—telling pioneers to laugh, plant peach orchards, play music at dances, and forgive a bishop with a rough tongue.",
+    "glimpses": [
+      {
+        "title": "Exhorting Tired Pioneers Toward Joy & Good Spirits",
+        "date": "1850s–1870s",
+        "setting": "Speaking extemporaneously to Utah settlers",
+        "excerpt": "Saints Should be Happy—Social Amusements—Dancing—The Theater—Excursions...",
+        "sourceId": "young-discourses-1925",
+        "sourceLabel": "Discourses of Brigham Young",
+        "whyItRevealsThem": "Contrasts sharply with grim caricatures: he actively built Salt Lake Theater and praised joyful dancing right alongside hard irrigation labor."
+      },
+      {
+        "title": "Addressing Friends and Enemies Alike with Unfiltered Candor",
+        "date": "1850s",
+        "setting": "Salt Lake City pulpit discourse",
+        "excerpt": "I love my friends, and as for my enemies, I pray for them daily; and if they do not believe me...",
+        "sourceId": "young-discourses-1925",
+        "sourceLabel": "Discourses of Brigham Young",
+        "whyItRevealsThem": "Captures the earthy, combative yet loyal frontier temperament preserved unedited by shorthand clerks."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Journal of Discourses, Volume 1 (1854)",
+        "sourceId": "young-jod-vol1-1854",
+        "note": "Verbatim shorthand sermons full of humor, pioneer practicalities, and raw frontier rhetoric."
+      },
+      {
+        "title": "Discourses of Brigham Young (Widtsoe Comp.)",
+        "sourceId": "young-discourses-1925",
+        "note": "Topical index making it easy to browse his views on home life, education, recreation, and gardening."
+      }
+    ]
+  }
 }

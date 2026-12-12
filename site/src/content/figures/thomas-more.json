@@ -8,7 +8,11 @@
   "eraBand": "Renaissance & Early Modern",
   "era": "Tudor England & English Reformation",
   "region": "London / Chelsea / Tower of London",
-  "roles": ["Humanist Author of Utopia", "Lord Chancellor of England", "Tudor Martyr"],
+  "roles": [
+    "Humanist Author of Utopia",
+    "Lord Chancellor of England",
+    "Tudor Martyr"
+  ],
   "editorialStance": "Reappraisal: Conscience & 16th-Century Law",
   "summary": "Modern culture splits Thomas More in two: either a soft-focus liberal champion of free speech ('A Man for All Seasons'), or a cruel persecutor of early Protestants. Reading his Tower Dialogue of Comfort, William Roper's memoir, and the 1535 Westminster trial records holds both sides together honestly.",
   "leadThesis": "Thomas More is the ultimate test against presentism—and against selective hagiography. In Robert Bolt's famous play, More sounds almost like a 20th-century civil libertarian defending every citizen's right to dissent. In reality, More stood firmly inside 16th-century Christendom: as Lord Chancellor he earnestly prosecuted Lutheran heretics under English statute because he believed heresy destroyed eternal souls—yet when King Henry VIII demanded More swear an oath against the unity of Christendom, More refused to swear against his own conscience, accepted fifteen months in the Tower, and died saying he was 'the King's good servant, and God's first.'",
@@ -148,5 +152,49 @@
     "more-interrogations-margaret-1534",
     "more-trial-report-1535",
     "more-paris-newsletter-1535"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/thomas-more.jpg",
+    "alt": "Oil portrait of Sir Thomas More by Hans Holbein the Younger, 1527",
+    "caption": "Sir Thomas More by Hans Holbein the Younger (1527)",
+    "credit": "Hans Holbein the Younger (1527), Frick Collection / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Tudor Wit, Family Playfulness, and Coal-Written Tower Letters",
+    "intro": "Before Tudor politics closed around his neck, Thomas More filled his Chelsea home with pets, music, adopted orphans, and his famously witty daughters—turning even prison interrogations and the scaffold steps into gentle dark humor.",
+    "glimpses": [
+      {
+        "title": "Greeting His 'Dearly Beloved Daughter' Margaret from the Tower",
+        "date": "May 1535",
+        "setting": "After watching Carthusian monks dragged out past his Tower window to execution",
+        "excerpt": "Our Lord bless you. My dearly beloved daughter. I doubt not but by the reason of the Councilors resorting hither, in this time (in which our Lord be their comfort) these fathers of the Charter-house... that be now judged to death for treason...",
+        "sourceId": "more-interrogations-margaret-1534",
+        "sourceLabel": "Letter to Margaret Roper (May 1535)",
+        "whyItRevealsThem": "Even under terminal pressure, More's first words to Meg mix tender blessing, humor, and refusal to dramatize himself."
+      },
+      {
+        "title": "Roper's Memory of a Quiet Young MP Defying King Henry VII",
+        "date": "1504 / Recorded c. 1556",
+        "setting": "Tudor Parliament chamber before young More's career began",
+        "excerpt": "...a beardless boy had disappointed all his purpose. Whereupon the king, conceiving great indignation towards him, could not be satisfied until he had some way revenged it.",
+        "sourceId": "more-roper-life-1556",
+        "sourceLabel": "William Roper, Life of Sir Thomas More",
+        "whyItRevealsThem": "Decades before his clash with Henry VIII, son-in-law Roper captured More's lifelong mixture of lighthearted charm and steel backbone."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "William Roper, The Life of Sir Thomas More (c. 1556)",
+        "sourceId": "more-roper-life-1556",
+        "note": "Brief, radiant household memoir by his son-in-law covering his Chelsea family table, banter with Henry VIII, and final scaffold joke."
+      },
+      {
+        "title": "Tower Interrogation Letters to Margaret Roper (1534–1535)",
+        "sourceId": "more-interrogations-margaret-1534",
+        "note": "Astonishing verbatim reconstructions of Council interrogations smuggled out to his favorite daughter."
+      }
+    ]
+  }
 }

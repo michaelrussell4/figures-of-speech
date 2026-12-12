@@ -8,7 +8,11 @@
   "eraBand": "19th & 20th Century",
   "era": "Early American Frontier & Swedenborgian Mysticism",
   "region": "Massachusetts / Pennsylvania / Ohio / Indiana",
-  "roles": ["Frontier Nurseryman", "Swedenborgian Colporteur & Preacher", "Landowner"],
+  "roles": [
+    "Frontier Nurseryman",
+    "Swedenborgian Colporteur & Preacher",
+    "Landowner"
+  ],
   "editorialStance": "Reappraisal: Sanitized Folklore Restored",
   "summary": "Schoolbooks turn John Chapman into a barefoot cartoon tossing apple seeds with a tin pot on his head—scrubbing out his passionate Swedenborgian mysticism, claimed conversations with angels, shrewd frontier land-nursery business, and radical compassion for every living creature.",
   "leadThesis": "Johnny Appleseed is one of the clearest examples of modern education scrubbing the soul out of a historical figure. Nineteenth-century Ohio and Indiana eyewitness records compiled by Henry Howe (1848) and W. D. Haley (1871) show that John Chapman did not wander aimlessly scattering seeds for sweet eating apples: he planted strategic cider-apple nurseries ahead of frontier settlement, owned over 1,200 acres of land, and traveled primarily as an ardent Swedenborgian evangelist—tearing apart copies of Emanuel Swedenborg's mystical books to share 'news right fresh from heaven' and claiming ongoing conversations with angels.",
@@ -176,5 +180,49 @@
     "appleseed-knew-him-1922",
     "appleseed-howe-ohio-1848",
     "appleseed-swedenborg-heaven-hell"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/johnny-appleseed.png",
+    "alt": "1855 woodcut illustration of Johnny Appleseed (John Chapman)",
+    "caption": "Johnny Appleseed (1855 American engraving)",
+    "credit": "1855 woodcut illustration, Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnny_Appleseed_1855.png"
+  },
+  "intimatePortrait": {
+    "heading": "Barefoot Hospitality, Campfire Theology, and Gentle Eccentricity",
+    "intro": "Eyewitness frontier memoirs rescued John Chapman from flat nursery cartoons—remembering an odd, fearless wanderer who slept barefoot on log-cabin floors, traded Swedenborg pamphlets by tearing pages apart so two families could read simultaneously, and delighted frontier children.",
+    "glimpses": [
+      {
+        "title": "Marching Barefoot Through Briars to Check on His Saplings",
+        "date": "c. 1820s–1840s (Published 1922)",
+        "setting": "Ohio frontier woods in his sixties",
+        "excerpt": "...plodded on barefoot through the woods and briars until we arrived at the fence in question. He at once commenced an examination, he measured them, counted them, and viewed the roots from whence they came...",
+        "sourceId": "appleseed-knew-him-1922",
+        "sourceLabel": "People Who Knew Johnny Appleseed (1922 Recollections)",
+        "whyItRevealsThem": "Shows how seriously the 'eccentric dreamer' inspected every orchard fence—he was both a tender mystic and a meticulous nurseryman."
+      },
+      {
+        "title": "Refusing Even to Kill Mosquitoes for Comfort",
+        "date": "c. 1820s (Published 1871)",
+        "setting": "By an Ohio campfire",
+        "excerpt": "God forbid that I should build a fire for my comfort which should be the means of destroying any of his creatures...",
+        "sourceId": "appleseed-haley-1871",
+        "sourceLabel": "W. D. Haley, Johnny Appleseed (Harper's 1871)",
+        "whyItRevealsThem": "Whether over a mosquito in his campfire or a bruised horse bought from a cruel drover, his tenderness toward living things stunned rough settlers."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "They Knew Johnny Appleseed (1922 Eyewitness Accounts)",
+        "sourceId": "appleseed-knew-him-1922",
+        "note": "Real memories from aging Ohio and Indiana pioneers who hosted Chapman at their hearths as children."
+      },
+      {
+        "title": "Emanuel Swedenborg, Heaven and Hell",
+        "sourceId": "appleseed-swedenborg-heaven-hell",
+        "note": "The exact book John Chapman carried inside his shirt and read aloud across frontier settlements."
+      }
+    ]
+  }
 }

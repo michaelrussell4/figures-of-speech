@@ -5,6 +5,7 @@ import ConfidenceGauge from '../../components/ConfidenceGauge.astro';
 import { withBase } from '../../lib/urls';
 import { getManifest, getSourcesForFigure } from '../../lib/corpus';
 import { computeFigureConfidence } from '../../lib/confidence';
+import { getFigureEpubs } from '../../lib/epubs';
 
 const figures = (await getCollection('figures')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const manifest = getManifest();
@@ -64,6 +65,7 @@ const enrichedFigures = figures.map(({ data }) => {
         {
           enrichedFigures.map(({ data, conf, figMeta }) => {
             const totalWords = figMeta?.total_words ?? conf.metrics.totalWords;
+            const epubs = getFigureEpubs(data.slug);
             return (
               <article
                 class="card fig-dir-card"
@@ -76,11 +78,20 @@ const enrichedFigures = figures.map(({ data }) => {
                 style="display: flex; flex-direction: column; gap: 0.85rem;"
               >
                 <div style="display: flex; align-items: center; gap: 0.9rem;">
-                  <span
-                    style={`width:3rem;height:3rem;border-radius:10px;background:${data.accentColor};color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.2rem;font-weight:700;flex-shrink:0;`}
-                  >
-                    {data.portraitInitials}
-                  </span>
+                  {data.portrait?.image ? (
+                    <img
+                      src={withBase(data.portrait.image)}
+                      alt={data.portrait.alt}
+                      loading="lazy"
+                      style="width:3.25rem;height:3.8rem;border-radius:9px;object-fit:cover;object-position:top center;border:1px solid var(--border);flex-shrink:0;"
+                    />
+                  ) : (
+                    <span
+                      style={`width:3rem;height:3rem;border-radius:10px;background:${data.accentColor};color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.2rem;font-weight:700;flex-shrink:0;`}
+                    >
+                      {data.portraitInitials}
+                    </span>
+                  )}
                   <div>
                     <div class="mono" style="font-size: 0.78rem; color: var(--ink-muted);">
                       {data.lifespan} · {data.region}
@@ -99,9 +110,10 @@ const enrichedFigures = figures.map(({ data }) => {
                   <span class="pill">{totalWords.toLocaleString()} Words</span>
                   <span class="pill">{data.readTimeMinutes} min read</span>
                 </div>
-                <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-top: auto; padding-top: 0.4rem;">
+                <div style="display: flex; gap: 0.55rem; flex-wrap: wrap; margin-top: auto; padding-top: 0.4rem;">
                   <a class="btn btn-primary" href={withBase(`/figures/${data.slug}/`)}>Read Dossier</a>
                   <a class="btn btn-secondary" href={withBase(`/corpus/?figure=${data.slug}`)}>View Corpus</a>
+                  <a class="btn btn-secondary" href={epubs.dossier.url} download>EPUB ({epubs.dossier.sizeLabel})</a>
                 </div>
               </article>
             );

@@ -6,6 +6,7 @@ import sys
 from typing import Sequence
 
 from .cleaner import run_clean
+from .epub_exporter import run_export_epub
 from .fetcher import run_fetch
 from .indexer import run_index
 from .models import MANIFEST_PATH, load_registries
@@ -55,6 +56,10 @@ def main(argv: Sequence[str] | None = None) -> None:
     p_status = sub.add_parser("status", help="Show corpus inventory and word counts.")
     p_status.add_argument("--figure", help="Limit to a single figure slug.")
 
+    p_epub = sub.add_parser("export-epub", help="Generate EPUB 3 editions across dossiers and primary sources.")
+    p_epub.add_argument("--output-dir", help="Custom output directory (defaults to site/public/downloads).")
+    p_epub.add_argument("--figure", help="Limit to a single figure slug.")
+
     args = parser.parse_args(argv)
 
     if args.command == "fetch":
@@ -76,3 +81,8 @@ def main(argv: Sequence[str] | None = None) -> None:
             print(f"    {snippet}...")
     elif args.command == "status":
         sys.exit(_cmd_status(args.figure))
+    elif args.command == "export-epub":
+        from pathlib import Path
+
+        out = Path(args.output_dir) if args.output_dir else None
+        run_export_epub(output_dir=out, figure_filter=args.figure)

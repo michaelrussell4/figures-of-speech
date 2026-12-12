@@ -1,0 +1,215 @@
+{
+  "slug": "michel-de-montaigne",
+  "name": "Michel de Montaigne",
+  "epithet": "The Retired Mayor Who Invented the Essay by Observing His Cat, His Kidney Stones, and a Torn France",
+  "lifespan": "1533–1592",
+  "birthYear": 1533,
+  "deathYear": 1592,
+  "eraBand": "Renaissance & Early Modern",
+  "era": "French Renaissance / Wars of Religion",
+  "region": "Bordeaux & Château de Montaigne, France",
+  "roles": ["Essayist & Philosopher", "Magistrate & Mayor of Bordeaux"],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "Reduced to 'a cynical early skeptic locked in his tower,' Montaigne actually served two dangerous terms as Mayor of Bordeaux mediating the French Wars of Religion, traveled through Italy debating Inquisition censors and attending Roman synagogue services, and wrote with unmatched tenderness about human folly.",
+  "leadThesis": "At thirty-eight, French magistrate Michel de Montaigne inscribed Greek skepticism mottoes on the rafters of his round tower library and started writing 'essais'—'attempts'—whose true subject was simply himself: 'I am myself the matter of my book.' Pop culture turns him into a detached armchair cynic, forgetting that France around him was slaughtering neighbors in Catholic–Protestant religious war. Montaigne risked his life negotiating between rival princes as Mayor of Bordeaux, hated torture while courts demanded it, praised New World indigenous courage above European cruelty, and observed life down to whether his cat thought him a toy.",
+  "portraitInitials": "MM",
+  "portrait": {
+    "image": "/images/portraits/michel-de-montaigne.jpg",
+    "alt": "19th-century lithograph portrait of Michel de Montaigne after historical likeness",
+    "caption": "Michel de Montaigne (Antoine Maurin lithograph after Renaissance portrait)",
+    "credit": "Antoine Maurin / François-Séraphin Delpech, Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michel_de_Montaigne_1.jpg"
+  },
+  "accentColor": "#6B4E35",
+  "readTimeMinutes": 10,
+  "historicalContext": [
+    {
+      "title": "Writing Inside the French Wars of Religion",
+      "body": "Montaigne's skepticism ('Que sais-je?' — 'What do I know?') was forged in horror at certainty gone murderous: Catholics and Huguenots burned neighbors alive over disputed doctrines while both sides sought Montaigne as an honest go-between."
+    },
+    {
+      "title": "An Unfortified Château in Civil War",
+      "body": "Unlike anxious nobles barricading their estates, Montaigne deliberately kept his château unguarded—winning respect from both Protestant Henry of Navarre and Catholic Henry III through sheer plainspoken candor."
+    },
+    {
+      "title": "A Hidden Travel Diary Across Switzerland, Germany & Italy",
+      "body": "Rediscovered in an old trunk nearly two centuries after his death, Montaigne's 1580–1581 Travel Journal captures him chatting with Lutheran pastors, admiring a Jewish circumcision ritual in Rome, and politely charming Vatican censors inspecting his Essays."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "Humble Skepticism ('Que sais-je?'), Faith Without Cruelty, and Friendship",
+    "summary": "Montaigne's famous balance-scale motto ('What do I know?') did not come from sneering atheism; he remained a practicing Catholic precisely because he distrusted human arrogance claiming to put God inside neat syllogisms or justify burning heretics.",
+    "experiences": [
+      {
+        "title": "The Sacred Bond with Étienne de La Boétie",
+        "date": "1557–1563",
+        "detail": "Twenty-four years old when he met magistrate Étienne de La Boétie, Montaigne forged a soul-friendship whose loss in 1563 left him feeling half-alive for the next three decades—catalyzing the Essays as an ongoing conversation with the dead.",
+        "sourceId": "montaigne-essays-complete",
+        "quote": "...it could no otherwise be expressed, than by making answer: because it was he, because it was I. There is, beyond all that I am able to say, I know not what inexplicable and fated power that brought on this union."
+      },
+      {
+        "title": "Curiosity and Reverence in Foreign Worship (1580–1581)",
+        "date": "January 1581 (Rome)",
+        "detail": "During his Italian journey, Montaigne entered Rome's synagogue not to mock, but to watch attentively, ask learned questions, and record Jewish liturgy and circumcision without hostility.",
+        "sourceId": "montaigne-travel-journal-1903",
+        "quote": "...witnessed the most ancient religious ceremony that still subsists amongst men — to wit, the circumcision of the Jews — and gave most attentive and profitable attention thereto."
+      },
+      {
+        "title": "His Near-Death Horse Fall & 'To Philosophize Is to Learn to Die'",
+        "date": "c. 1569 (Recorded in Essays Book II)",
+        "detail": "Thrown senseless from a galloping horse near his estate, Montaigne awoke watching his own consciousness slowly knit back together—discovering firsthand that dying feels gentler than frightened bystanders imagine.",
+        "sourceId": "montaigne-essays-complete"
+      }
+    ],
+    "whyItMatters": "Reducing Montaigne to a modern agnostic misses his deepest spiritual intuition: true humility kneels before mystery while refusing to roast neighbors in the name of certainty."
+  },
+  "timeline": [
+    {
+      "date": "1533",
+      "title": "Born at Château de Montaigne; Raised Speaking Only Latin",
+      "detail": "His father hires a tutor forbidden to speak French around young Michel so Latin becomes his literal mother tongue—and wakes him every morning to soft music.",
+      "sourceId": "montaigne-essays-complete"
+    },
+    {
+      "date": "1557–1570",
+      "title": "Bordeaux Parlement & Grief for La Boétie",
+      "detail": "Serves thirteen years as judge, mourns his closest friend La Boétie's death in 1563, and resigns his magistracy at thirty-eight to enter his library tower.",
+      "sourceId": "montaigne-essays-complete"
+    },
+    {
+      "date": "1580–1581",
+      "title": "First Essays Published & Travels Across Europe",
+      "detail": "Publishes Books I–II, visits thermal spas for violent kidney stones, meets Inquisition censors in Rome, and learns mid-trip he has been elected Mayor of Bordeaux.",
+      "sourceId": "montaigne-travel-journal-1903"
+    },
+    {
+      "date": "1581–1592",
+      "title": "Two Terms as Mayor During Civil War & Book III",
+      "detail": "Governs Bordeaux through plague and religious blockade, expands Book III ('Of Experience'), and dies quietly at home during Mass in 1592.",
+      "sourceId": "montaigne-essays-complete"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "armchair-ivory-tower-hermit",
+      "claim": "Montaigne hid inside his library tower indifferent to public crisis and civil war.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "He served two turbulent terms as Mayor of Bordeaux, risked capture riding through armed factions to broker truces between King Henry III and Henry of Navarre, and was even briefly thrown into the Bastille in 1588.",
+      "analysis": "Even his famous library retreat was only partial: within ten years he rode across Europe on diplomatic and health travels, took Bordeaux's top executive office in 1581, and repeatedly mediated between Catholic and Huguenot armies.",
+      "primaryEvidence": [
+        {
+          "quote": "This fancy will be more certainly understood by interrogation: \"What do I know?\" as I bear it with the emblem of a balance.",
+          "sourceId": "montaigne-essays-complete",
+          "sourceLabel": "Montaigne, Essays ('Apology for Raimond Sebond')",
+          "date": "1580",
+          "originalLanguage": "fr",
+          "contextNote": "His questioning slogan served as a peace-making check against murderous fanaticism on all sides of the Wars of Religion."
+        }
+      ]
+    },
+    {
+      "id": "antireligious-free-thinker",
+      "claim": "Montaigne secretly mocked all Christianity and only pretended to be Catholic out of cowardice.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Both his private Italian Travel Journal—never meant for print—and his willing submission to Roman censors show an unforced, affectionate loyalty to Catholic custom paired with fierce opposition to burning witches or torturing heretics.",
+      "analysis": "Nobody counterfeits private travel notes hidden in an attic trunk for 180 years just to fool censors: Montaigne genuinely traveled to the shrine of Loreto to leave an ex-voto for his family while still trusting his own judgment over narrow clericalism.",
+      "primaryEvidence": [
+        {
+          "quote": "...gave most attentive and profitable attention thereto. He had already visited their synagogue one Saturday morning...",
+          "sourceId": "montaigne-travel-journal-1903",
+          "sourceLabel": "Montaigne's Travel Journal (Rome, 1581)",
+          "date": "1581",
+          "originalLanguage": "fr",
+          "contextNote": "Private diary entries never intended for public eyes reveal genuine curiosity combined with unforced Catholic practice."
+        }
+      ]
+    },
+    {
+      "id": "anti-colonial-and-plague-retreat",
+      "claim": "Was Montaigne's courage limited when plague struck Bordeaux in 1585?",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Critics both then and now point out that during Bordeaux's devastating 1585 plague—right at the end of his mayoral term—Montaigne remained out in the countryside rather than riding back into the infected city for election formalities.",
+      "analysis": "In Book III, Montaigne defends himself candidly without pretending to be a Stoic superhero—while elsewhere writing one of Renaissance Europe's fiercest indictments of Spanish cruelty in the Americas ('Of Cannibals' & 'Of Coaches') and condemning torture as evil.",
+      "primaryEvidence": [
+        {
+          "quote": "When I play with my cat who knows whether I do not make her more sport than she makes me?",
+          "sourceId": "montaigne-essays-complete",
+          "sourceLabel": "Montaigne, Essays ('Apology for Raimond Sebond')",
+          "date": "1580",
+          "originalLanguage": "fr",
+          "contextNote": "Even his critique of human arrogance starts at ground level—dethroning human vanity before animals, indigenous peoples, and the unknown."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "Why They Were Friends ('Of Friendship')",
+      "date": "1580",
+      "sourceId": "montaigne-essays-complete",
+      "sourceLabel": "Essays, Book I Ch. XXVII",
+      "quote": "...it could no otherwise be expressed, than by making answer: because it was he, because it was I.",
+      "commentary": "Two lines written years after La Boétie's death that define Western literature's portrait of friendship."
+    },
+    {
+      "title": "His Famous Question ('Que sais-je?')",
+      "date": "1580",
+      "sourceId": "montaigne-essays-complete",
+      "sourceLabel": "Essays, Book II Ch. XII",
+      "quote": "This fancy will be more certainly understood by interrogation: \"What do I know?\" as I bear it with the emblem of a balance.",
+      "commentary": "Struck onto a personal medallion depicting balanced scales: neither dogmatic yes nor dogmatic no."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Cats, Kidney Stones, and Unfiltered Domestic Candor",
+    "intro": "Nobody before Montaigne ever wrote openly about how he preferred white wine to red, hated waking up early, struggled to keep servants honest, passed agonizing kidney stones, or got bossed around by his housecat.",
+    "glimpses": [
+      {
+        "title": "Negotiating Playtime with His Cat",
+        "date": "1580",
+        "setting": "Tower library, Château de Montaigne",
+        "excerpt": "When I play with my cat who knows whether I do not make her more sport than she makes me? We mutually divert one another with our play. If I have my hour to begin or to refuse, she also has hers.",
+        "sourceId": "montaigne-essays-complete",
+        "sourceLabel": "Essays, Book II Ch. XII",
+        "whyItRevealsThem": "In the middle of a massive philosophical treatise, Montaigne stops to notice his cat's autonomy and his own absurdity."
+      },
+      {
+        "title": "Missing Friend Étienne de La Boétie Decades Later",
+        "date": "c. 1572–1580",
+        "setting": "Editing Book I alone in his library",
+        "excerpt": "There is, beyond all that I am able to say, I know not what inexplicable and fated power that brought on this union. We sought one another long before we met...",
+        "sourceId": "montaigne-essays-complete",
+        "sourceLabel": "Essays, Book I Ch. XXVII ('Of Friendship')",
+        "whyItRevealsThem": "Shows the tender heartbreak underneath all his sparkling skepticism—the Essays began as a lonely man replacing a lost conversation."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Essays of Michel de Montaigne (Charles Cotton Trans.)",
+        "sourceId": "montaigne-essays-complete",
+        "note": "Start with 'Of Friendship', 'Of Cannibals', 'Of Repentance', and 'Of Experience' (where he talks about aging, food, sleep, and kidney stones)."
+      },
+      {
+        "title": "The Journal of Montaigne's Travels in Italy (1580–1581)",
+        "sourceId": "montaigne-travel-journal-1903",
+        "note": "Unvarnished travel diary never edited for prestige—full of inns, thermal baths, and curious conversations."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "He did not invent sarcasm or cynically sit out civic life—he stood against burning 'witches' ('very high price to roast a man alive for conjectures') and governed a divided city calmly.",
+      "His self-portrait isn't narcissism; it's the radical empathy of realizing 'every man bears the entire form of the human condition.'"
+    ],
+    "whatSurvivesScrutiny": [
+      "He was comfortably insulated as a minor Gascon nobleman, often critical of common peasant instability, and absent from Bordeaux during the worst 1585 plague months.",
+      "His skepticism offered peace to tolerant minds, though later readers sometimes hollowed out its religious humility into indifference."
+    ],
+    "closingSynthesis": "Montaigne remains history's warmest companion in print—an honest civil servant who sat down at forty to study his own quirks and ended up teaching modernity how to think gently without cruelty."
+  },
+  "sourceIds": [
+    "montaigne-essays-complete",
+    "montaigne-travel-journal-1903"
+  ]
+}

@@ -8,7 +8,11 @@
   "eraBand": "19th & 20th Century",
   "era": "Second Great Awakening & Antebellum American Frontier",
   "region": "Vermont / Western New York / Ohio / Missouri / Illinois",
-  "roles": ["Founder, Church of Jesus Christ of Latter-day Saints", "Mayor of Nauvoo", "Presidential Candidate (1844)"],
+  "roles": [
+    "Founder, Church of Jesus Christ of Latter-day Saints",
+    "Mayor of Nauvoo",
+    "Presidential Candidate (1844)"
+  ],
   "editorialStance": "Reappraisal: Complex Documentary Record",
   "summary": "Hostile internet summaries reduce Joseph Smith to a simple 19th-century con man by cherry-picking early treasure-digging rumors while ignoring thousands of pages in The Joseph Smith Papers—texts revealing genuine spiritual intensity, lifelong personal sacrifice, and sophisticated community and theological vision.",
   "leadThesis": "Because Joseph Smith sits at the center of fierce religious polemics, popular commentary often borrows disproportionate hostile talking points without ever reading his own manuscripts. Thanks to The Joseph Smith Papers, scholars and skeptics alike now have open access to his 1832 handwritten autobiography, his 1839 Liberty Jail letters, his 1842 Wentworth Letter, and contemporary witness affidavits. Read honestly and in context, the 'cheap frontier grifter' caricature collapses under the sheer weight of his theological originality, physical endurance through beatings and imprisonments, and steadfast refusal to recant even facing death at Carthage—while still allowing calm, primary-source examination of genuine historical tensions in Kirtland, Missouri, and Nauvoo.",
@@ -193,5 +197,49 @@
     "smith-lucy-mack-memoir-1853",
     "smith-history-church-vol1-1902",
     "smith-book-of-mormon-1830"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/joseph-smith.jpg",
+    "alt": "19th-century painted portrait of Joseph Smith Jr.",
+    "caption": "Joseph Smith Jr. (portrait owned by Joseph Smith III, c. 1842)",
+    "credit": "Attributed to William Warner Major (c. 1842), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Smith,_Jr._portrait_owned_by_Joseph_Smith_III.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Prison Letters to Emma, Loyal Friendship, and Plain Humor",
+    "intro": "Between visionary revelations and public tumult, the Joseph Smith Papers preserve deeply human letters from frozen Missouri jail cells and warm everyday moments recorded by those who wrestled, laughed, and wept beside him.",
+    "glimpses": [
+      {
+        "title": "Writing Across Frozen Miles from Liberty Jail",
+        "date": "March 1839",
+        "setting": "Stone basement cell in Liberty, Missouri, thinking of Emma and his children",
+        "excerpt": "We shall continue to offer further reflections in our next epistle... those who have not been inclosed in the walls of a prison without cause or provocation...",
+        "sourceId": "smith-jsp-liberty-jail-1839",
+        "sourceLabel": "Joseph Smith Papers — Liberty Jail Letter (1839)",
+        "whyItRevealsThem": "During five brutal winter months chained in a cold cell, his correspondence alternates from aching family longing to lyrical assurance."
+      },
+      {
+        "title": "His Mother's Memory of New York Struggles & Courage",
+        "date": "Recorded 1844–1853",
+        "setting": "Family life in Palmyra and early hardships",
+        "excerpt": "Dec. 2, 1827, Palmyra, N.Y. To Emma Hale... Murdered by a mob, June 27, 1844...",
+        "sourceId": "smith-lucy-mack-memoir-1853",
+        "sourceLabel": "Lucy Mack Smith, Biographical Sketches (1853)",
+        "whyItRevealsThem": "Reading his mother's kitchen-table perspective shows the tight family affection behind the public controversy."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Liberty Jail Letter (March 1839, JSP Critical Edition)",
+        "sourceId": "smith-jsp-liberty-jail-1839",
+        "note": "Read the full historical context and letter to friends while families fled Missouri in winter."
+      },
+      {
+        "title": "The Wentworth Letter (1842)",
+        "sourceId": "smith-jsp-wentworth-1842",
+        "note": "Joseph's crisp summary of his early life and core convictions written for a Chicago newspaper editor."
+      }
+    ]
+  }
 }

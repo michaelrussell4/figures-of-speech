@@ -1,0 +1,36 @@
+{
+  "figure": "boethius",
+  "name": "Boethius",
+  "lifespan": "c. 477–524 CE",
+  "era": "Ostrogothic Italy / Late Antiquity",
+  "sources": [
+    {
+      "id": "boethius-consolation-524",
+      "title": "The Consolation of Philosophy (Trans. H. R. James)",
+      "author": "Anicius Manlius Severinus Boethius",
+      "date": "524 CE (1897 James trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/14328",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/14328/pg14328.txt",
+      "fetch_strategy": "text",
+      "citation": "Boethius, The Consolation of Philosophy, trans. H. R. James (London: Elliot Stock, 1897; Project Gutenberg #14328).",
+      "notes": "Written in prison at Pavia while awaiting execution for treason under King Theodoric; dialogues in prose and verse between the condemned statesman and Lady Philosophy."
+    },
+    {
+      "id": "boethius-tractates-loeb-1918",
+      "title": "The Theological Tractates and The Consolation of Philosophy (Loeb Classical Library)",
+      "author": "Boethius (Trans. H. F. Stewart & E. K. Rand)",
+      "date": "c. 512–524 CE (1918 Loeb ed.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/13316",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/13316/pg13316.txt",
+      "fetch_strategy": "text",
+      "citation": "Boethius, The Theological Tractates and The Consolation of Philosophy, trans. H. F. Stewart and E. K. Rand (Loeb Classical Library, 1918; Project Gutenberg #13316).",
+      "notes": "Combines Boethius's five theological opuscula (De Trinitate, Contra Eutychen, etc.) with his prison Consolation—settling the modern debate over his Christian vs. Neoplatonic commitments."
+    }
+  ]
+}

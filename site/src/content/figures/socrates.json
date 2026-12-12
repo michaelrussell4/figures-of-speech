@@ -8,7 +8,10 @@
   "eraBand": "Antiquity",
   "era": "Classical Athens / Post-Peloponnesian Democracy",
   "region": "Athens, Greece",
-  "roles": ["Athenian Citizen & Hoplite Veteran", "Philosopher"],
+  "roles": [
+    "Athenian Citizen & Hoplite Veteran",
+    "Philosopher"
+  ],
   "editorialStance": "Reappraisal: Three Competing Witnesses",
   "summary": "Socrates wrote nothing himself, leaving us to triangulate three competing contemporaries: Plato, Xenophon, and Aristophanes's biting comedy The Clouds. Restoring his genuine religious obedience to the Delphic Oracle and his inner divine sign (daimonion) overturns the cliché that he was simply a secular skeptic.",
   "leadThesis": "In 399 BCE an Athenian jury condemned seventy-year-old Socrates to drink hemlock for 'not believing in the gods of the state, introducing new divinities, and corrupting the youth.' Modern retellings often turn him into either a modern secular free-thinker or a caricature straight out of Aristophanes's 423 BCE comedy The Clouds. Reading Plato's Apology, Crito, and Phaedo alongside Xenophon's Memorabilia reveals the real paradox: Socrates walked Athens's marketplace cross-examining citizens not out of skepticism, but out of pious obedience to Apollo's Delphic Oracle and his mysterious lifelong inner voice—his daimonion.",
@@ -153,5 +156,49 @@
     "socrates-xenophon-memorabilia",
     "socrates-xenophon-apology",
     "socrates-aristophanes-clouds"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/socrates.jpg",
+    "alt": "Marble portrait bust of Socrates (Roman copy after Lysippos)",
+    "caption": "Socrates, Roman marble bust after Lysippos (Louvre)",
+    "credit": "Roman Imperial copy after 4th-c. BCE Greek original, Louvre / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Humor, Friendship, and Quiet Domestic Tenderness",
+    "intro": "Behind the formidable street interrogator of Athens sits an affectionate friend who teased young companions in gymnasia, calmed weeping students on death row, and remembered tiny household obligations seconds before the hemlock took effect.",
+    "glimpses": [
+      {
+        "title": "His Final Debt Before Closing His Eyes",
+        "date": "399 BCE",
+        "setting": "Athenian prison cell moments after drinking hemlock",
+        "excerpt": "he said--they were his last words--he said: Crito, I owe a cock to Asclepius; will you remember to pay the debt?",
+        "sourceId": "socrates-plato-phaedo",
+        "sourceLabel": "Plato, Phaedo",
+        "whyItRevealsThem": "Even at the edge of death—perhaps thanking the god of healing for curing him of life—Socrates cares about settling a small personal debt accurately."
+      },
+      {
+        "title": "Refusing Crito's Pre-Dawn Escape Plot",
+        "date": "399 BCE",
+        "setting": "Visited before daybreak by his oldest friend",
+        "excerpt": "Think not of life and children first, and of justice afterwards, but of justice first...",
+        "sourceId": "socrates-plato-crito",
+        "sourceLabel": "Plato, Crito",
+        "whyItRevealsThem": "Shows how tenderly his wealthy friend Crito tried to rescue him—and the warm, stubborn integrity with which Socrates declined."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Plato, Phaedo (Complete Prison Dialogue)",
+        "sourceId": "socrates-plato-phaedo",
+        "note": "Unforgettable portrait of Socrates playfully stroking Phaedo's hair while discussing the immortality of the soul on his final afternoon."
+      },
+      {
+        "title": "Xenophon, Memorabilia",
+        "sourceId": "socrates-xenophon-memorabilia",
+        "note": "Earth-bound anecdotes of Socrates counseling anxious friends on farming, estranged brothers, and practical hospitality."
+      }
+    ]
+  }
 }

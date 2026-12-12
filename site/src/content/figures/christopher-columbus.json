@@ -8,7 +8,11 @@
   "eraBand": "Renaissance & Early Modern",
   "era": "Late 15th-Century Castile & Early Atlantic World",
   "region": "Genoa / Iberia / Caribbean",
-  "roles": ["Navigator", "Admiral of the Ocean Sea", "Viceroy & Governor of the Indies"],
+  "roles": [
+    "Navigator",
+    "Admiral of the Ocean Sea",
+    "Viceroy & Governor of the Indies"
+  ],
   "editorialStance": "Reappraisal: Complex Primary Record",
   "summary": "A primary-source examination separating viral misattributions—such as claims that Columbus personally assaulted indigenous women or boasted of trafficking nine-year-olds—from his genuine, documented faults as a colonial governor and instigator of early Caribbean captive-taking.",
   "leadThesis": "Modern internet discourse often treats Christopher Columbus as a flat caricature, circulating fabricated or inverted quotes while ignoring the legal, religious, and imperial world of 1492 Castile. Reading Columbus's own journals, royal charters, and letters alongside Bartolomé de las Casas reveals a far more interesting—and morally complex—human being: an extraordinary oceanic navigator driven by apocalyptic theology and hereditary ambition, whose administration genuinely descended into coercion and captive-taking that horrified even the Spanish Crown in 1500, yet who did not commit several of the specific atrocities most frequently pinned on him online.",
@@ -241,5 +245,49 @@
     "columbus-upenn-raccolta-index",
     "columbus-pares-agi",
     "columbus-bne-diario-vitr-6-7"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/christopher-columbus.jpg",
+    "alt": "Oil portrait painted by Sebastiano del Piombo inscribed as Christopher Columbus",
+    "caption": "Portrait Said to Be Christopher Columbus, Sebastiano del Piombo (1519)",
+    "credit": "Sebastiano del Piombo (1519), Metropolitan Museum of Art / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Wonder at Strange Birds, Loyalty to Friends, and Tears at Sea",
+    "intro": "Read past modern caricature into the actual logs and letters, and you meet an observant seaman thrilled by green floating weeds, writing enthusiastically of November nightingales, and sharing tearful brotherhood in disaster.",
+    "glimpses": [
+      {
+        "title": "Delighting in November Songbirds and Palm Trees",
+        "date": "February–March 1493",
+        "setting": "Reflecting back on coastal Cuba in the Santángel Letter",
+        "excerpt": "The nightingale and various other birds without number were singing, in the month of November, when I was exploring them. There are besides in the said island Juana seven or eight kinds of palm trees, which far excel ours in height and beauty...",
+        "sourceId": "columbus-loc-discovery-letter-1892",
+        "sourceLabel": "Discovery Letter to Santángel (1493)",
+        "whyItRevealsThem": "Beside all his nautical calculations and imperial ambition sits a sailor genuinely captivated by coastal beauty."
+      },
+      {
+        "title": "Christmas Shipwreck & Mutual Tears with Guacanagarí",
+        "date": "December 1492",
+        "setting": "Off Haiti after the Santa María ran aground",
+        "excerpt": "...upon hearing the information, shed tears, and dispatched all the people of the town with large canoes to unload the ship...",
+        "sourceId": "columbus-loc-personal-narrative-1827",
+        "sourceLabel": "Personal Narrative of the First Voyage",
+        "whyItRevealsThem": "Captures the striking human warmth of early encounters before later colonial violence poisoned the island."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Personal Narrative of the First Voyage (1492–1493)",
+        "sourceId": "columbus-loc-personal-narrative-1827",
+        "note": "Daily sea log tracking winds, stars, crew anxiety, and wonder week after week."
+      },
+      {
+        "title": "Relaciones y Cartas de Cristóbal Colón (Spanish + EN Companion)",
+        "sourceId": "columbus-relaciones-cartas-1892",
+        "note": "Includes the heartbreaking 1500 letter sent in chains to Juana de la Torre."
+      }
+    ]
+  }
 }

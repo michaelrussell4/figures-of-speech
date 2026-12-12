@@ -1,0 +1,30 @@
+{
+  "figure": "samuel-pepys",
+  "updated_at": "2026-12-12T21:06:06.023521+00:00",
+  "results": [
+    {
+      "id": "pepys-diary-complete",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "pepys-diary-complete.txt",
+      "bytes": 6800848
+    },
+    {
+      "id": "pepys-diary-1660-opening",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "pepys-diary-1660-opening.txt",
+      "bytes": 726855
+    },
+    {
+      "id": "pepys-diary-1669-closing",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "pepys-diary-1669-closing.txt",
+      "bytes": 301294
+    }
+  ]
+}

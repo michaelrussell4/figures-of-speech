@@ -1,0 +1,22 @@
+{
+  "figure": "boethius",
+  "updated_at": "2026-12-12T21:05:46.842298+00:00",
+  "results": [
+    {
+      "id": "boethius-consolation-524",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "boethius-consolation-524.txt",
+      "bytes": 275674
+    },
+    {
+      "id": "boethius-tractates-loeb-1918",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "raw_file": "boethius-tractates-loeb-1918.txt",
+      "bytes": 665773
+    }
+  ]
+}

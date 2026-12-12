@@ -1,0 +1,64 @@
+{
+  "figure": "augustine-of-hippo",
+  "name": "Augustine of Hippo",
+  "lifespan": "354–430 CE",
+  "era": "Late Antiquity / Roman North Africa",
+  "sources": [
+    {
+      "id": "augustine-confessions-400",
+      "title": "The Confessions of St. Augustine (Trans. E. B. Pusey)",
+      "author": "Augustine of Hippo",
+      "date": "397–400 CE (1838 Pusey trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/3296",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/3296/pg3296.txt",
+      "fetch_strategy": "text",
+      "citation": "Augustine of Hippo, The Confessions, trans. Edward Bouverie Pusey (Project Gutenberg #3296).",
+      "notes": "Complete thirteen books of Augustine's spiritual autobiography—covering his Carthaginian youth, Manichaean decade, stolen-pears confession, Ostia mystical ascent with Monica, and conversion in the Milan garden."
+    },
+    {
+      "id": "augustine-city-of-god-vol1",
+      "title": "The City of God, Volume I (Books I–VII, Trans. Marcus Dods)",
+      "author": "Augustine of Hippo",
+      "date": "413–426 CE (1871 Dods trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/45304",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/45304/pg45304.txt",
+      "fetch_strategy": "text",
+      "citation": "Augustine of Hippo, The City of God, Vol. I, trans. Marcus Dods (Edinburgh: T. & T. Clark, 1871; Project Gutenberg #45304).",
+      "notes": "Written immediately after the 410 CE Gothic sack of Rome to refute pagan charges against Christianity and critique Roman imperial mythology."
+    },
+    {
+      "id": "augustine-city-of-god-vol2",
+      "title": "The City of God, Volume II (Books VIII–XXII, Trans. Marcus Dods)",
+      "author": "Augustine of Hippo",
+      "date": "413–426 CE (1871 Dods trans.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/45305",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/45305/pg45305.txt",
+      "fetch_strategy": "text",
+      "citation": "Augustine of Hippo, The City of God, Vol. II, trans. Marcus Dods (Edinburgh: T. & T. Clark, 1871; Project Gutenberg #45305).",
+      "notes": "Books VIII–XXII detailing Platonism, the two cities, justice vs. empire, and Christian eschatology."
+    },
+    {
+      "id": "augustine-select-letters-1930",
+      "title": "St. Augustine: Select Letters (Trans. James Houston Baxter, Loeb)",
+      "author": "Augustine of Hippo",
+      "date": "386–430 CE (1930 Loeb ed.)",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/selectletters00auguuoft",
+      "metadata_url": "https://archive.org/metadata/selectletters00auguuoft",
+      "fetch_strategy": "ia_text",
+      "citation": "Augustine of Hippo, Select Letters, trans. J. H. Baxter (Loeb Classical Library, 1930; Internet Archive).",
+      "notes": "Pastoral, political, and personal correspondence showing Augustine as an overworked North African bishop dealing with Donatist violence, judicial mercy appeals, Jerome's temper, and imperial collapse."
+    }
+  ]
+}

@@ -8,7 +8,11 @@
   "eraBand": "Medieval",
   "era": "High Medieval Rhineland & Benedictine Monasticism",
   "region": "Bermersheim / Disibodenberg / Rupertsberg (Rhineland)",
-  "roles": ["Benedictine Abbess & Mystic", "Composer & Playwright", "Medical & Naturalist Author"],
+  "roles": [
+    "Benedictine Abbess & Mystic",
+    "Composer & Playwright",
+    "Medical & Naturalist Author"
+  ],
   "editorialStance": "Reappraisal: Mysticism & Polymath Agency",
   "summary": "Modern summaries either package Hildegard of Bingen as a dreamy medieval chant composer or reduce her visions to migraine auras. Her surviving Latin letters to St. Bernard of Clairvaux, Queen Eleanor of Aquitaine, and popes—plus Scivias and her medical books—reveal a formidable theologian, naturalist, and public reformer.",
   "leadThesis": "If you think medieval cloistered women stayed quiet and passive, Hildegard of Bingen will cure that illusion in ten pages. Entrusted to an anchorage at age eight and silent for decades about her childhood visions of the 'Living Light,' Hildegard began writing at forty-two after a visionary command, founded her own independent abbey at Rupertsberg against monastic opposition, preached publicly across German cities, rebuked Emperor Frederick Barbarossa over papal schisms, and authored sweeping botanical/medical encyclopedias alongside soaring liturgical music.",
@@ -147,5 +151,49 @@
     "hildegard-letter-eleanor-1154",
     "hildegard-schriften-1922-de",
     "hildegard-may-lebensbild-1911-de"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/hildegard-of-bingen.jpg",
+    "alt": "Medieval miniature of Hildegard of Bingen receiving inspiration",
+    "caption": "Hildegard of Bingen (Rupertsberg Scivias tradition)",
+    "credit": "Medieval illumination (public domain archive), Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Vulnerability, Illness, and Fierce Maternal Honesty",
+    "intro": "Popular memes celebrate Hildegard solely as a triumphant medieval polymath; her own private letters reveal how terrified she was to speak in public—confessing tears of anxiety to St. Bernard while writing brisk, motherly candor to Queen Eleanor of Aquitaine.",
+    "glimpses": [
+      {
+        "title": "Confessing Terror and Weeping to St. Bernard",
+        "date": "1146–1147",
+        "setting": "Private Latin letter seeking reassurance before publishing Scivias",
+        "excerpt": "More than two years ago, indeed, I saw you in a vision, like a man looking straight into the sun, bold and unafraid. And I wept, because I myself am so timid and fearful.",
+        "sourceId": "hildegard-letter-bernard-1146",
+        "sourceLabel": "Letter to Bernard of Clairvaux (1146–47)",
+        "whyItRevealsThem": "She admits falling bedridden whenever she tried to stay silent—humanizing her monumental confidence as courage won right through trembling fear."
+      },
+      {
+        "title": "Zero Flattery for a Restless Queen",
+        "date": "c. 1154–1170",
+        "setting": "Direct spiritual counsel to Eleanor of Aquitaine",
+        "excerpt": "Your mind is like a wall which is covered with clouds, and you look everywhere but have no rest. Flee this and attain stability with God and men...",
+        "sourceId": "hildegard-letter-eleanor-1154",
+        "sourceLabel": "Letter to Eleanor of Aquitaine",
+        "whyItRevealsThem": "Four spare sentences—zero royal flattery, piercing psychological insight straight from a cloistered German abbess to Europe's most glamorous queen."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "Letter to Bernard of Clairvaux (Full Latin & English Text)",
+        "sourceId": "hildegard-letter-bernard-1146",
+        "note": "One of the most candid spiritual self-disclosures of the twelfth century."
+      },
+      {
+        "title": "Hildegard von Bingen — Schriften (with English Translation)",
+        "sourceId": "hildegard-schriften-1922-de",
+        "note": "Anthology of her visions, natural healing writings, and luminous songs."
+      }
+    ]
+  }
 }

@@ -25,6 +25,7 @@ const figuresWithConf = entries.map((entry) => {
     summary: f.summary,
     accentColor: f.accentColor,
     portraitInitials: f.portraitInitials,
+    portraitImage: f.portrait?.image ? withBase(f.portrait.image) : undefined,
     confidenceScore: conf.score,
     confidenceLabel: conf.tierLabel,
     wordCount: conf.metrics.totalWords,

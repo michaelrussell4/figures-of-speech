@@ -1,0 +1,64 @@
+{
+  "figure": "frederick-douglass",
+  "name": "Frederick Douglass",
+  "lifespan": "c. 1818–1895",
+  "era": "Antebellum America, Civil War & Reconstruction",
+  "sources": [
+    {
+      "id": "douglass-narrative-1845",
+      "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+      "author": "Frederick Douglass",
+      "date": "1845",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/23",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/23/pg23.txt",
+      "fetch_strategy": "text",
+      "citation": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (Boston: Anti-Slavery Office, 1845; Project Gutenberg #23).",
+      "notes": "First autobiography naming his former enslavers at great personal risk—including his fierce Appendix distinguishing Christian hypocrisy in slaveholders from 'the Christianity of Christ.'"
+    },
+    {
+      "id": "douglass-bondage-freedom-1855",
+      "title": "My Bondage and My Freedom",
+      "author": "Frederick Douglass",
+      "date": "1855",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://www.gutenberg.org/ebooks/202",
+      "fetch_url": "https://www.gutenberg.org/cache/epub/202/pg202.txt",
+      "fetch_strategy": "text",
+      "citation": "Frederick Douglass, My Bondage and My Freedom (New York: Miller, Orton & Mulligan, 1855; Project Gutenberg #202).",
+      "notes": "Expanded second autobiography chronicling Douglass's break with William Lloyd Garrison over whether the U.S. Constitution was pro-slavery or an anti-slavery liberty document."
+    },
+    {
+      "id": "douglass-life-times-1882",
+      "title": "The Life and Times of Frederick Douglass (1882 Edition)",
+      "author": "Frederick Douglass",
+      "date": "1882",
+      "original_language": "en",
+      "source_type": "primary_text",
+      "access_status": "full_text",
+      "origin_url": "https://archive.org/details/lifetimesoffrede1882doug",
+      "metadata_url": "https://archive.org/metadata/lifetimesoffrede1882doug",
+      "fetch_strategy": "ia_text",
+      "citation": "Frederick Douglass, Life and Times of Frederick Douglass (Hartford: Park Publishing, 1882; Internet Archive).",
+      "notes": "Complete third autobiography covering his meetings with John Brown and Abraham Lincoln, recruiting Black Union regiments, Reconstruction, and his tender reconciliation in 1877 with his former master Thomas Auld."
+    },
+    {
+      "id": "douglass-fourth-of-july-1852",
+      "title": "What to the Slave Is the Fourth of July? (Rochester Oration, July 5, 1852)",
+      "author": "Frederick Douglass",
+      "date": "1852-07-05",
+      "original_language": "en",
+      "source_type": "speech_transcript",
+      "access_status": "full_text",
+      "origin_url": "https://en.wikisource.org/wiki/What_to_the_Slave_Is_the_Fourth_of_July%3F",
+      "fetch_url": "https://en.wikisource.org/wiki/What_to_the_Slave_Is_the_Fourth_of_July%3F",
+      "fetch_strategy": "html",
+      "citation": "Frederick Douglass, 'What to the Slave Is the Fourth of July?', Corinthian Hall, Rochester, NY, July 5, 1852 (Wikisource).",
+      "notes": "Full verbatim text of Douglass's landmark oration—famous both for its scorching rebuke of hypocrisy and its rarely quoted closing defense of the U.S. Constitution as 'a glorious liberty document.'"
+    }
+  ]
+}

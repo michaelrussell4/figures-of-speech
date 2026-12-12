@@ -1,0 +1,32 @@
+{
+  "figure": "frederick-douglass",
+  "updated_at": "2026-12-12T21:07:05.752975+00:00",
+  "results": [
+    {
+      "id": "douglass-narrative-1845",
+      "status": "cached",
+      "raw_file": "douglass-narrative-1845.txt",
+      "bytes": 249061
+    },
+    {
+      "id": "douglass-bondage-freedom-1855",
+      "status": "cached",
+      "raw_file": "douglass-bondage-freedom-1855.txt",
+      "bytes": 798777
+    },
+    {
+      "id": "douglass-life-times-1882",
+      "status": "cached",
+      "raw_file": "douglass-life-times-1882.txt",
+      "bytes": 1314722
+    },
+    {
+      "id": "douglass-fourth-of-july-1852",
+      "status": "fetched",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "douglass-fourth-of-july-1852.html",
+      "bytes": 193561
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "frederick-douglass",
+  "name": "Frederick Douglass",
+  "epithet": "The Self-Taught Abolitionist Who Rebuked American Hypocrisy While Championing the Constitution & Real Christianity",
+  "lifespan": "c. 1818–1895",
+  "birthYear": 1818,
+  "deathYear": 1895,
+  "eraBand": "19th & 20th Century",
+  "era": "Antebellum America, Civil War & Reconstruction",
+  "region": "Maryland, Massachusetts, Rochester NY & Washington, D.C.",
+  "roles": ["Abolitionist Orator & Editor", "Autobiographer", "U.S. Minister to Haiti"],
+  "editorialStance": "Reappraisal: Anti-Presentist Context",
+  "summary": "Modern soundbites quote only the blistering middle of Douglass's 1852 Fourth of July speech and assume he rejected Christianity and the U.S. Constitution outright. Reading the full unabridged speech and his three autobiographies reveals his fierce love for 'the Christianity of Christ' and his bold reversal crowning the Constitution a 'Glorious Liberty Document.'",
+  "leadThesis": "Born enslaved as Frederick Bailey on Maryland's Eastern Shore around 1818, Douglass escaped north at twenty and became nineteenth-century America's commanding moral voice. Popular culture remembers two decontextualized fragments: his scorching critique of pro-slavery churches and the ringing line 'What, to the American slave, is your 4th of July?' Reading the complete 10,489-word Rochester speech alongside his 1845 Narrative and 1855 My Bondage and My Freedom restores the surprise left out of modern clip-reels: Douglass fiercely separated false slaveholding religion from the Gospel he loved, broke painfully with William Lloyd Garrison to defend the Constitution itself as anti-slavery, and in old age returned to sit beside the dying former master who had once held him in chains.",
+  "portraitInitials": "FD",
+  "portrait": {
+    "image": "/images/portraits/frederick-douglass.jpg",
+    "alt": "Cabinet card photograph of Frederick Douglass by George Kendall Warren, c. 1879",
+    "caption": "Frederick Douglass (photograph by George Kendall Warren, c. 1879)",
+    "credit": "George Kendall Warren (c. 1879), National Portrait Gallery / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg"
+  },
+  "accentColor": "#273A4A",
+  "readTimeMinutes": 11,
+  "historicalContext": [
+    {
+      "title": "Baltimore Boyhood & Self-Education Under Threat",
+      "body": "Moved from a plantation to Baltimore around age eight, Douglass learned the alphabet from Sophia Auld until her husband forbade it—accidentally alerting the boy to the exact power of literacy, which he gained by bribing poor white street boys with bread in exchange for spelling lessons."
+    },
+    {
+      "title": "Breaking with Garrison Over the Constitution (1851)",
+      "body": "Early in his lecturing career under William Lloyd Garrison, Douglass parroted the Garrisonian dogma that the U.S. Constitution was 'a covenant with death' and Union should dissolve. Independent study of legal dictionaries convinced Douglass the exact opposite: stripped of false glosses, the Constitution nowhere sanctions slavery."
+    },
+    {
+      "title": "Civil War Strategist, Recruiter & Elder Statesman",
+      "body": "Douglass pressed Abraham Lincoln face-to-face at the White House for equal pay and protection for Black soldiers, recruited the 54th Massachusetts Regiment (including his own sons Charles and Lewis), and later served as U.S. Marshal and Minister Resident to Haiti."
+    }
+  ],
+  "spiritualDimension": {
+    "heading": "'The Christianity of Christ' vs. Slaveholding Religion",
+    "summary": "Critics often mistake Douglass's blistering sarcasm in his 1845 Appendix for atheism or rejection of Christian faith. In fact, Douglass spent his entire life—even in old age—distinguishing cruel counterfeit 'churchianity' from the pure teachings of Jesus he loved.",
+    "experiences": [
+      {
+        "title": "Praying on the Baltimore Wharf for Deliverance (c. 1833)",
+        "date": "c. 1833–1834",
+        "detail": "Sent back to Maryland's brutal 'slave-breaker' Edward Covey, teenage Douglass wept watching white sails glide down Chesapeake Bay—offering fervent prayer that sustained hope until his decisive two-hour physical stand against Covey.",
+        "sourceId": "douglass-narrative-1845",
+        "quote": "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood."
+      },
+      {
+        "title": "Licensed Preacher & The Appendix Distinction (1845)",
+        "date": "1845 Appendix",
+        "detail": "Fearing abolitionist readers would mistake his denunciation of pious slave-whippers for infidelity, Douglass added an explicit Appendix declaring his devotion to 'the pure, peaceable, and impartial Christianity of Christ.'",
+        "sourceId": "douglass-narrative-1845",
+        "quote": "I love the pure, peaceable, and impartial Christianity of Christ: I therefore hate the corrupt, slaveholding, women-whipping, cradle-plundering, partial and hypocritical Christianity of this land."
+      },
+      {
+        "title": "Prophetic Biblical Cadence in Rochester (1852)",
+        "date": "July 5, 1852",
+        "detail": "Throughout his Fourth of July address, Douglass channels Psalm 137 ('By the rivers of Babylon') and Isaiah, holding America accountable before the God of justice while refusing fatalistic despair: 'There are forces in operation, which must inevitably work the downfall of slavery.'",
+        "sourceId": "douglass-fourth-of-july-1852"
+      }
+    ],
+    "whyItMatters": "Stripping Douglass's Christian framework turns his moral standard into arbitrary modern outrage; restoring it explains both why his rebukes stung pious slaveholders so deeply and how he maintained unbreakable hope."
+  },
+  "timeline": [
+    {
+      "date": "c. 1818–1838",
+      "title": "Slavery on the Eastern Shore, Baltimore & Escape North",
+      "detail": "Raised briefly by grandmother Betsey Bailey, learns to read in Baltimore, fights Edward Covey at sixteen, and escapes by train and boat disguised as a sailor in September 1838.",
+      "sourceId": "douglass-narrative-1845"
+    },
+    {
+      "date": "1845–1847",
+      "title": "Publishes Narrative, Flees to Britain & Purchases Legal Freedom",
+      "detail": "Naming his owners puts him at risk of recapture; British Quakers Ellen and Anna Richardson raise £150 sterling to buy his legal manumission from Hugh Auld.",
+      "sourceId": "douglass-life-times-1882"
+    },
+    {
+      "date": "1851–1855",
+      "title": "Rochester Star, July 5 Oration & My Bondage and My Freedom",
+      "detail": "Declares the Constitution a 'Glorious Liberty Document,' breaks publicly with Garrison, and aids Underground Railroad fugitives passing through Rochester.",
+      "sourceId": "douglass-fourth-of-july-1852"
+    },
+    {
+      "date": "1863–1895",
+      "title": "Recruiting Union Soldiers, Meeting Lincoln & Reconciliation (1877)",
+      "detail": "Meets Lincoln repeatedly, reconciles quietly beside dying former master Thomas Auld in St. Michaels in 1877, and dies in Washington in 1895 hours after attending a women's suffrage meeting.",
+      "sourceId": "douglass-life-times-1882"
+    }
+  ],
+  "claimsAudit": [
+    {
+      "id": "anti-constitution-myth",
+      "claim": "In his famous July 5, 1852 Fourth of July speech, Douglass condemned the United States Constitution as an irredeemable pro-slavery pact.",
+      "verdict": "Unsupported / Myth",
+      "shortAnswer": "The exact opposite happens in the speech's neglected closing act: after scorching American hypocrisy, Douglass explicitly repudiates Garrisonian pessimism and defends the U.S. Constitution as 'a Glorious Liberty Document.'",
+      "analysis": "Abridgments routinely cut out the final quarter of the 10,489-word speech. In our full unabridged Wikisource edition, Douglass carefully walks through constitutional construction—arguing neither 'slavery' nor 'slave' appears in it, and freedom—not bondage—is its true principle.",
+      "primaryEvidence": [
+        {
+          "quote": "...interpreted as it ought to be interpreted, the Constitution is a Glorious Liberty Document. Read its preamble, consider its purposes. Is slavery among them? Is it at the gateway? or is it in the temple? it is neither.",
+          "sourceId": "douglass-fourth-of-july-1852",
+          "sourceLabel": "Douglass, What to the Slave Is the Fourth of July? (1852)",
+          "date": "1852-07-05",
+          "originalLanguage": "en",
+          "contextNote": "Usually omitted in viral excerpts, this passage represents Douglass's deliberate constitutional philosophy after breaking with Garrison."
+        }
+      ]
+    },
+    {
+      "id": "anti-christian-quote-cut",
+      "claim": "Douglass hated Christianity as inherently oppressive and rejected religious faith.",
+      "verdict": "Misattributed / Distorted",
+      "shortAnswer": "Douglass repeatedly wrote that his contempt was aimed strictly at American slavery's pious hypocrisy—calling real Christianity 'pure, peaceable, and impartial' and serving as a licensed AME Zion lay preacher in New Bedford.",
+      "analysis": "He saw zero paradox in loving the Sermon on the Mount while exposing pastors who bought and sold church members on Monday.",
+      "primaryEvidence": [
+        {
+          "quote": "between the Christianity of this land, and the Christianity of Christ, I recognize the widest possible difference—so wide, that to receive the one as good, pure, and holy, is of necessity to reject the other as bad, corrupt, and wicked.",
+          "sourceId": "douglass-narrative-1845",
+          "sourceLabel": "Douglass, 1845 Narrative (Appendix)",
+          "date": "1845",
+          "originalLanguage": "en",
+          "contextNote": "Written specifically to correct British and Northern readers tempted to lump Gospel faith together with pro-slavery churches."
+        }
+      ]
+    },
+    {
+      "id": "political-pragmatism-and-lincoln",
+      "claim": "Did Douglass temper fiery abolitionist purity for practical alliance with Abraham Lincoln and Republican politics?",
+      "verdict": "Substantiated / Complex",
+      "shortAnswer": "Yes—though never out of cowardice: Douglass fiercely criticized Lincoln when emancipation lagged, then pragmatically backed him against McClellan in 1864 to win permanent constitutional abolition.",
+      "analysis": "His later three-volume career shows an evolution from uncompromising agitator to elder statesman navigating Reconstruction setbacks, Haiti diplomacy, and even controversial defense of integrated second marriage to Helen Pitts.",
+      "primaryEvidence": [
+        {
+          "quote": "I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us.",
+          "sourceId": "douglass-fourth-of-july-1852",
+          "sourceLabel": "Douglass, Rochester Oration (July 5, 1852)",
+          "date": "1852-07-05",
+          "originalLanguage": "en",
+          "contextNote": "Douglass combined unsparing moral clarity with constitutional hope and tactical political realism."
+        }
+      ]
+    }
+  ],
+  "ownWords": [
+    {
+      "title": "The Immeasurable Distance (July 5, 1852)",
+      "date": "1852-07-05",
+      "sourceId": "douglass-fourth-of-july-1852",
+      "sourceLabel": "What to the Slave Is the Fourth of July?",
+      "quote": "I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us. The blessings in which you, this day, rejoice, are not enjoyed in common.",
+      "commentary": "Delivered before an invited Rochester audience—standing firm while insisting freedom belonged to everyone."
+    },
+    {
+      "title": "Defending the Constitution",
+      "date": "1852-07-05",
+      "sourceId": "douglass-fourth-of-july-1852",
+      "sourceLabel": "What to the Slave Is the Fourth of July?",
+      "quote": "...interpreted as it ought to be interpreted, the Constitution is a Glorious Liberty Document.",
+      "commentary": "The hopeful constitutional turn at the close of the exact same speech."
+    }
+  ],
+  "intimatePortrait": {
+    "heading": "Courage, Forgiveness, and Personal Turning Points",
+    "intro": "Across three autobiographies written over thirty-seven years, Douglass lets us see not only the booming orator on stage, but the frightened sixteen-year-old defending his dignity on a muddy Maryland farm and the gray-haired statesman purchasing his freedom papers so he could return home safely.",
+    "glimpses": [
+      {
+        "title": "Refusing to Yield Again to Covey (Age 16)",
+        "date": "August 1834",
+        "setting": "Edward Covey's Maryland farmyard",
+        "excerpt": "This battle with Mr. Covey was the turning-point in my career as a slave. It rekindled the few expiring embers of freedom, and revived within me a sense of my own manhood.",
+        "sourceId": "douglass-narrative-1845",
+        "sourceLabel": "Narrative of the Life of Frederick Douglass (Ch. X)",
+        "whyItRevealsThem": "Before any speeches or printing presses, Douglass's inner emancipation began with quiet refusal to be broken."
+      },
+      {
+        "title": "Quaker Friends Buying His Legal Freedom So He Could Come Home",
+        "date": "1846",
+        "setting": "While lecturing in Britain as a legal fugitive",
+        "excerpt": "...ascertained that Captain Auld would take one hundred and fifty pounds sterling for me ; and this sum they promptly raised, and paid for my liberation ; placing the papers of my manumission into my hands...",
+        "sourceId": "douglass-life-times-1882",
+        "sourceLabel": "Life and Times of Frederick Douglass",
+        "whyItRevealsThem": "Purists in Boston scolded him for allowing British friends to 'buy' what shouldn't be sold; Douglass chose his wife and children waiting back in Massachusetts."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "What to the Slave Is the Fourth of July? (Unabridged Full Text)",
+        "sourceId": "douglass-fourth-of-july-1852",
+        "note": "Read the whole speech straight through so the blistering rebuke and constitutional defense stay together."
+      },
+      {
+        "title": "Life and Times of Frederick Douglass (1882 Edition)",
+        "sourceId": "douglass-life-times-1882",
+        "note": "His rich late memoir—don't miss the moving 1877 St. Michaels chapter when an elderly Douglass returns to shake hands with his dying former master."
+      }
+    ]
+  },
+  "honestReckoning": {
+    "whatCaricatureGetsWrong": [
+      "Douglass did not hate Christianity or reject the American constitutional founding—he appealed relentlessly to both against the slaveholders betraying them.",
+      "His three autobiographies show tender forgiveness, humor, and fatherly vulnerability alongside prophetic fire."
+    ],
+    "whatSurvivesScrutiny": [
+      "Douglass's later years saw painful public friction with radical black leaders and former Garrisonian friends, and his 1874 Freedman's Bank presidency ended too late to save depositors' lost money.",
+      "His uncompromising personal drive occasionally overshadowed the indispensable quiet work of his first wife, Anna Murray Douglass, who financed his escape."
+    ],
+    "closingSynthesis": "Douglass belongs among America's clearest constitutional minds—a man who stood in the mud of bondage, taught himself to read with street bread, and held a broken republic to the very freedom its founding words promised."
+  },
+  "sourceIds": [
+    "douglass-narrative-1845",
+    "douglass-bondage-freedom-1855",
+    "douglass-life-times-1882",
+    "douglass-fourth-of-july-1852"
+  ]
+}

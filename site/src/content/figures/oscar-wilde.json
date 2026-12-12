@@ -8,7 +8,11 @@
   "eraBand": "19th & 20th Century",
   "era": "Victorian Fin-de-Siècle London & Reading Gaol",
   "region": "Dublin / Oxford / London / Paris",
-  "roles": ["Playwright & Essayist", "Aesthetic Critic", "Prison Reform Witness"],
+  "roles": [
+    "Playwright & Essayist",
+    "Aesthetic Critic",
+    "Prison Reform Witness"
+  ],
   "editorialStance": "Reappraisal: Wit & Spiritual Depth",
   "summary": "Popular culture freezes Oscar Wilde as a sparkling epigram machine in a velvet coat. Pairing the verbatim 1895 courtroom shorthand transcripts with De Profundis and The Ballad of Reading Gaol uncovers a far braver, more tragic, and deeply spiritual artist—one who found humility, compassion, and Christ inside a Victorian prison cell.",
   "leadThesis": "If you only know Oscar Wilde from clever internet quote cards, you miss half the man—and the bravest part of his life. The 1906 shorthand transcripts of his 1895 libel and criminal trials show Wilde initially matching Edward Carson's cross-examination wit for wit before hubris turned into catastrophe, hard labor, and bankruptcy. Yet inside Reading Gaol, stripped of fame, family, and applause, Wilde composed De Profundis—a luminous, aching meditation on sorrow, humility, and Jesus Christ as the supreme poet of human suffering—before dying in Paris exile received into the Catholic Church.",
@@ -146,5 +150,49 @@
     "wilde-soul-of-man-1891",
     "wilde-intentions-1891",
     "wilde-trial-shorthand-1906"
-  ]
+  ],
+  "portrait": {
+    "image": "/images/portraits/oscar-wilde.jpg",
+    "alt": "Studio photograph of Oscar Wilde by Napoleon Sarony, 1882",
+    "caption": "Oscar Wilde by Napoleon Sarony (1882)",
+    "credit": "Napoleon Sarony (1882), Library of Congress / Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg"
+  },
+  "intimatePortrait": {
+    "heading": "Wit Under Cross-Examination, Grief in Reading Gaol, and Hard-Won Mercy",
+    "intro": "Oscar Wilde lived two lives in public view: the dazzling epigrammatist holding London parlors spellbound, and the broken inmate number C.3.3 scrubbing cell floors in Reading Gaol while discovering strange beauty inside sorrow.",
+    "glimpses": [
+      {
+        "title": "Reckoning With One Long Prison Season of Sorrow",
+        "date": "January–March 1897",
+        "setting": "Reading Gaol on prison paper allotted one sheet per day",
+        "excerpt": "For us there is only one season, the season of sorrow. The very sun and moon seem taken from us.",
+        "sourceId": "wilde-de-profundis-1897",
+        "sourceLabel": "De Profundis (1897)",
+        "whyItRevealsThem": "Gone is the protective parlor glitter: what remains in De Profundis is astonishing honesty about both his own vanity and redemptive humility."
+      },
+      {
+        "title": "Finding Christ Reflected in the True Artist's Life",
+        "date": "1897",
+        "setting": "Prison meditation looking back at his earlier 1891 essay",
+        "excerpt": "I see a far more intimate and immediate connection between the true life of Christ and the true life of the artist...",
+        "sourceId": "wilde-de-profundis-1897",
+        "sourceLabel": "De Profundis (1897)",
+        "whyItRevealsThem": "Shows that Wilde's deep fascination with Christ wasn't sudden prison conversion alone—it threaded back through his height of fame."
+      }
+    ],
+    "furtherReading": [
+      {
+        "title": "De Profundis (Unabridged Prison Letter)",
+        "sourceId": "wilde-de-profundis-1897",
+        "note": "One of the finest sustained confessions of nineteenth-century literature."
+      },
+      {
+        "title": "The Ballad of Reading Gaol (1898)",
+        "sourceId": "wilde-reading-gaol-1898",
+        "note": "Written after witnessing another inmate hanged—fierce solidarity with broken prisoners."
+      }
+    ]
+  }
 }

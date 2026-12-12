@@ -4,6 +4,7 @@ import SourceProximityBadge from '../../components/SourceProximityBadge.astro';
 import { withBase } from '../../lib/urls';
 import { formatAccessStatus, formatSourceType, getManifest, loadSourceDocument } from '../../lib/corpus';
 import { computeSourceProximity } from '../../lib/confidence';
+import { getSourceEpub } from '../../lib/epubs';
 
 export async function getStaticPaths() {
   const manifest = getManifest();
@@ -21,6 +22,7 @@ if (!doc) {
 const { meta } = doc;
 const hasBilingual = Boolean(doc.translationHtml);
 const proximity = computeSourceProximity(meta);
+const sourceEpub = getSourceEpub(meta.id);
 ---
 
 <BaseLayout title={`${meta.title} — Primary Source Reader`} description={meta.notes}>
@@ -61,7 +63,10 @@ const proximity = computeSourceProximity(meta);
         </div>
 
         <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem;">
-          <a class="btn btn-primary" href={meta.origin_url} target="_blank" rel="noopener">
+          <a class="btn btn-primary" href={sourceEpub.url} download>
+            Download EPUB ({sourceEpub.sizeLabel})
+          </a>
+          <a class="btn btn-secondary" href={meta.origin_url} target="_blank" rel="noopener">
             View Original Archive ↗
           </a>
           <a class="btn btn-secondary" href={doc.githubCleanUrl} target="_blank" rel="noopener">

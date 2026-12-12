@@ -188,6 +188,17 @@ def _clean_html(raw_bytes: bytes, source: dict[str, Any]) -> str:
                 return _normalize_whitespace("\n\n".join(parts))
     elif "fordham.edu" in source.get("origin_url", ""):
         container = soup.select_one("body")
+    elif "newadvent.org" in source.get("origin_url", ""):
+        container = soup.select_one("#springfield2") or soup.select_one("body")
+        if container is not None:
+            for p in list(container.select("p")):
+                if "support the mission of new advent" in p.get_text(" ", strip=True).lower():
+                    p.decompose()
+    elif "wikisource.org" in source.get("origin_url", ""):
+        container = soup.select_one("#mw-content-text .mw-parser-output") or soup.select_one("#mw-content-text") or soup.select_one("main")
+        if container is not None:
+            for bad in container.select(".ws-noexport, .headertemplate, .footertemplate, #toc, .toc, .mw-editsection, .reference, sup.reference"):
+                bad.decompose()
     elif "cervantes" in sid or "upenn" in sid:
         container = soup.select_one("main") or soup.select_one("#contenido") or soup.select_one("body")
     else:

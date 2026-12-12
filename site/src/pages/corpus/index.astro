@@ -4,8 +4,11 @@ import SourceProximityBadge from '../../components/SourceProximityBadge.astro';
 import { withBase } from '../../lib/urls';
 import { formatAccessStatus, formatSourceType, getManifest } from '../../lib/corpus';
 import { computeSourceProximity } from '../../lib/confidence';
+import { getAnthologyEpub, getOmnibusEpub, getSourceEpub } from '../../lib/epubs';
 
 const manifest = getManifest();
+const anthologyEpub = getAnthologyEpub();
+const omnibusEpub = getOmnibusEpub();
 const searchManifestUrl = withBase('/data/search-manifest.json');
 const searchDataBaseUrl = withBase('/data/');
 const corpusBaseUrl = withBase('/corpus/');
@@ -69,11 +72,24 @@ const langBuckets = languages.map((lang) => ({
     <div class="container">
       <div class="eyebrow">Sharded Full-Text Search & Source Inventory</div>
       <h1 style="font-size: 2.45rem; margin-bottom: 0.6rem;">Primary Source Corpus</h1>
-      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1.35rem;">
+      <p style="color: var(--ink-muted); max-width: 68ch; margin-bottom: 1rem;">
         Every claim on this site traces back to the {manifest.total_sources} primary and archival records across{' '}
         {manifest.total_figures} figures ({manifest.total_words.toLocaleString()} cleaned words). Search passages
-        directly via our per-figure sharded search index or filter the full catalog below.
+        directly via our per-figure sharded search index, filter the full catalog, or export any document as an EPUB 3 e-book.
       </p>
+
+      <div class="panel" style="margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.95rem 1.15rem;">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 0.15rem;">Offline E-Reader Downloads</div>
+          <div class="ui" style="font-size: 0.9rem; color: var(--ink-muted);">
+            Download the {manifest.total_figures}-figure anthology or the complete {manifest.total_words.toLocaleString()}-word archive as a single EPUB 3 book.
+          </div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.55rem;">
+          <a class="btn btn-primary" href={anthologyEpub.url} download>Anthology ({anthologyEpub.sizeLabel})</a>
+          <a class="btn btn-secondary" href={omnibusEpub.url} download>Full Corpus Omnibus ({omnibusEpub.sizeLabel})</a>
+        </div>
+      </div>
 
       <div class="card corpus-overview-viz" aria-label="Archive Composition Overview">
         <div class="cov-col">
@@ -185,6 +201,7 @@ const langBuckets = languages.map((lang) => ({
           {
             manifest.sources.map((src) => {
               const proximity = computeSourceProximity(src);
+              const srcEpub = getSourceEpub(src.id);
               return (
                 <article
                   class="card catalog-card"
@@ -216,8 +233,9 @@ const langBuckets = languages.map((lang) => ({
                   <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 0.85rem;">{src.notes}</p>
                   <div class="ui" style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-size: 0.84rem;">
                     <span class="mono" style="color: var(--ink-muted);">{src.word_count.toLocaleString()} words</span>
-                    <div style="display: flex; gap: 0.85rem;">
+                    <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
                       <a href={withBase(`/corpus/${src.id}/`)}>Open reader →</a>
+                      <a href={srcEpub.url} download>EPUB ({srcEpub.sizeLabel}) ↓</a>
                       <a href={src.origin_url} target="_blank" rel="noopener">Archive ↗</a>
                     </div>
                   </div>
